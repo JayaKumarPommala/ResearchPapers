@@ -1320,3 +1320,115 @@ Bhāgavata 5.23.3 has *tribhis tribhiḥ savanair* in the analogy of animals mov
 | Three circuits around Dhruva provide the stated duration ratio | Spatial/circuit motif only, no verified numerical bridge |
 
 Priority: recover the Sanskrit source underlying the paired named years and a premodern commentary explicitly connecting them, verify Arabic manuscript variants and source lineage, and search for a native explanation of 101 divine months. Seek an independently motivated physical phase marker for each of the three subdivisions before treating 3030 as one third of a measured ~9 kyr leg. No geological date, geographic pole change, magnetic reversal, Kalpa causal identification, or published PDF has been modified. This is a scoped original-language and analytic model audit, not an exhaustive manuscript survey or a new long-term astrometric integration.
+
+
+## 22. Origin of 101/303 divine months: competing native Saptarṣi cycles, manuscript variants and Vedic calendar arithmetic (20 December 2026)
+
+### 22.1 A decisive internal witness: 90 divine months are explicitly stated, not merely reconstructed
+
+Earlier §§17–21 obtained 2700 years from 27 nakṣatras × 100 years each and distinguished that convention from the 3030-year metrological definition. A more direct Sanskrit witness is Brahmāṇḍapurāṇa 2.74.231–232 (GRETIL numbering; 2.3.74 in sectional citation). In 231 the complete 27-mansion circuit and hundred-year stays are specified. In 232 the text explicitly defines the Saptarṣi yuga in divine reckoning:
+
+> सप्तर्षीणां युगं त्वेतद्दिव्यया संख्यया स्मृतम् ।
+> मासा दिव्याः स्मृताः षट्च दिव्याब्दाश्चैव सप्त हि ॥
+
+The meaning is seven divine years and six divine months. Using the text's own conversion in 1.29:
+
+    7 × 360 + 6 × 30 = 2700 human years
+    7 × 12 + 6 = 90 divine months
+    27 × 100 = 2700 human years.
+
+Sources: [Brahmāṇḍa Sanskrit 2.74.231–234 (GRETIL mirror)](https://druvx13.github.io/GRETIL-mirror/gretil/1_sanskr/3_purana/brndp2_u.htm); [Devanagari chapter witness](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_७४); [1.29 metrological text](https://vedapath.app/en/brahmanda-purana/prakriya-pada/29). The 2.74 passage also describes the foremost two stars and the associated nakṣatra, linking its 2700-year yuga to a chronological stellar-mansion reckoning. This establishes 2700 without assuming a physical precession period or emending 3030.
+
+The same Purāṇa's 1.29.17–18 explicitly says a Saptarṣi-vatsara is 3030 and Dhruva-saṃvatsara 9090 human years. Therefore the competing values occur within a single textual tradition, in different passages and with somewhat different technical labels. Whether yuga and vatsara intentionally denote different cycles, or the chapters combine incompatible historical layers, remains unproven. A critical edition should preserve both, not normalize one into the other.
+
+| Textual quantity | Human years | Divine months | Divine years and months |
+|---|---:|---:|---|
+| Saptarṣi-yuga, BdP 2.74.232 | 2700 | 90 | 7 years 6 months |
+| Saptarṣi-vatsara, BdP 1.29.17 | 3030 | 101 | 8 years 5 months |
+| Dhruva-saṃvatsara, BdP 1.29.18 | 9090 | 303 | 25 years 3 months |
+| Difference of two Saptarṣi quantities | 330 | 11 | 11 months |
+| Three times the 2700-year yuga (constructed, not asserted in these verses) | 8100 | 270 | 22 years 6 months |
+| Difference between 9090 and constructed 8100 | 990 | 33 | 2 years 9 months |
+
+A simple 30-mansion/100-year scheme would give 3000, not 3030; adding one year per notional mansion yields 3030 but is an unsupported change to both the number of mansions and the explicitly specified duration. For the attested 27 mansions, 3030 would require 112.222... years per mansion; the text's hundred-year rule does not do this. Inclusive endpoint counting alone does not make 90 divine months equal 101.
+
+### 22.2 Pargiter's manuscript apparatus: a named witness with a mixed reading
+
+F.E. Pargiter, *The Purāṇa Text of the Dynasties of the Kali Age* (1913), chronological and astronomical particulars, printed p.60, lines 14–16 and apparatus notes 64–71, reconstructs the seven-years/six-months line with Brahmāṇḍa support. Unlike a conjecture based only on numerics, this is an actual cross-recension apparatus. The apparatus reports corrupt/divergent forms for the six-month and seven-year phrases in Vāyu and Matsya copies: e.g. ṣaṣṭi (60) rather than ṣaṭ (6), and divine days rather than years in some Vāyu readings. The editor identifies the ṣaṣṭi reading there as erroneous, rather than endorsing a new 60-month period.
+
+Most importantly, note 66 says one Vāyu manuscript, siglum eVā, substitutes two lines for this line, including terminology for divine yugas and a phrase for thirty further years followed by the designation Saptarṣi-vatsara. The first line is difficult in the accessible transcription and its syntax/unit cannot be securely determined. Do NOT translate that line into a conjectural 3000-year total, claim it directly equals 3030, or silently repair its reading. This is nevertheless a concrete manuscript-level place where the two textual traditions might intersect. Pargiter's list of authorities, printed pp.xxxii–xxxiii, identifies eVā as the undated Jones manuscript W 6b, T 38, then in the India Office Library. He remarks that its readings differ from printed editions and at times agree with Matsya. Its original folio containing this specific passage has not been inspected. The catalogue citation is actionable but not an independent fresh manuscript collation.
+
+Sources: [Pargiter, p.60, n.66 and adjacent apparatus](https://griet.ac.in/images/rare/The%20Purana%20Text%20of%20the%20Dynasties%20of%20the%20Kali%20Age.pdf#page=97); same volume printed p.xxxiii, list of authorities. Pargiter's historical reconstruction of dynastic-text transmission is his scholarly hypothesis and should not automatically date all the metrological verses.
+
+Hayashi (2017), p.64, proposes emending Vāyu 57.17 to subtract 300 from 3000. His result 2700 now has independent support as a different passage, but the proposed emendation of that particular verse remains editorial, not authenticated by the manuscripts consulted here, and would disrupt the exact 1:3 named-unit pair. See [Hayashi](https://www.erudit.org/en/journals/hssa/2017-v5-n1-hssa09857/1116265ar.pdf).
+
+### 22.3 Liṅga Sanskrit and context: divine year as an ayana-based human-year conversion
+
+Liṅga 1.4.16–23 was rechecked against [GRETIL, based on Bombay 1906 and Calcutta 1960 editions](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/lip_1_au.htm) and [Devanagari transcription](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_४). The human-year definition is tied to the two ayanas, with 30 human years per divine month. It explicitly states 100 human years = three divine months plus ten divine days, then 360 per divine year, then 3030 Saptarṣi and 9090 dhrauva years, then 36,000 per divine century and 360,000 per divine millennium.
+
+This adjacent century decomposition is internally coherent because 3 × 30 + 10 = 100. Thirty such centuries equal exactly 100 divine months. The Saptarṣi-vatsara adds one additional divine month; the Dhruva number adds three additional months to 300 divine months. Formally:
+
+    S = 30 centuries + one divine month = 3000 + 30
+    D = 90 centuries + three divine months = 9000 + 90.
+
+The additional months correspond to 1% of the respective base duration. The source does not explain this as intercalation, observational correction, extra mansion or a physical folding. An arithmetic pattern alone is not a derivation.
+
+The Sanskrit commentary Śivatoṣiṇī of Gaṇeśa Ballāla Nātū was located in the [partly digitized collection](https://indike.org/pramana/in.purana.linga!ganesa-ballala-natu), whose index lists chapter 4. The chapter endpoint returned an access error and the corresponding printed facsimile passage was not recovered. No gloss is attributed to him in this section. This is an explicit remaining source-authentication task.
+
+### 22.4 Independent Vedic origin for the number 101 — a calendrical whole-plus-parts structure
+
+A relevant, independently stated numerical structure occurs much earlier in Śatapathabrāhmaṇa 10.2.6.1 (Mādhyandina). It describes the year/Prajāpati as one hundred and one-fold (संवत्सरो वै प्रजापतिरेकशतविधः), and makes the year itself the hundred-and-first division (संवत्सर एवैकशततमी विधा).
+
+The actual accounting is:
+
+| Counted component | Number of parts |
+|---|---:|
+| Days and nights counted separately in one representative month | 60 |
+| Half-months of the year | 24 |
+| Months, including the extra month in the enumerated scheme | 13 |
+| Seasons in the three-season division | 3 |
+| Subtotal | 100 |
+| Year considered as a whole | 1 |
+| Total | 101 |
+
+Sources: [original Sanskrit 10.2.6.1–3](https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१०/अध्यायः_२/ब्राह्मण_६); [Eggeling translation](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-english/d/doc63389.html). The next paragraphs similarly count six seasons plus the year itself as seven, and six directions plus the solar disc as seven; the disc is also treated as the 101st constituent after the sun's rays. This shows that 101 has a textually explicit calendrical/cosmological derivation as a structural number, not 101 elapsed months. It also shows that the sevenfold motif and 101 occur in the same ritual exposition. The enumerated parts overlap in time; they must not be summed as elapsed days or months.
+
+Conditional construction for testing: if (not because the Sanskrit states it) one maps each of these 101 structural parts onto a divine month, then 101 × 30 human years = 3030. The number is independently obtained; the mapping onto equal divine months is NOT independently obtained. Likewise the subsequent multiplier of three is not specified by Śatapatha. This is a plausible research lead for the numerical architecture, not a proof of its transmission to the Purāṇic pair or a physical astronomical period.
+
+Bṛhadāraṇyakopaniṣad 3.9.1–2 independently records 303 and 3003 in the Vaiśvadeva deity enumeration, then explains the multiplicity in terms of powers of 33 deities. [Sanskrit 3.9.1](https://vedapath.app/en/upanishads/brihadaranyaka/3/3.9/3.9.1); [3.9.2](https://upanishads.org.in/u/brihadaranyaka/p/3.9.2). Those numbers count deities/manifestations, not months or years. Although 303 is exactly 3 × 101 and matches a conversion of the Dhruva number, neither passage connects it to Saptarṣi, Dhruva or precession. Nor should the 33 deities be used to recover al-Bīrūnī's 33,000-year value by adding an arbitrary factor of 1000. These correspondences are recorded as thematic/number-structure clues only.
+
+### 22.5 Independent calendar test using only classical astronomical constants
+
+Earlier sections tested modern days-per-year conversions. Here use classical ratios alone, with no modern measurements or fitted coefficients.
+
+Hypothesis H: one human year in the 3030/9090 definition is twelve lunar sidereal revolutions, whereas the 2700-year circuit uses solar years. If a source gives M lunar sidereal revolutions and Y solar years over a common period, the number of solar years corresponding to N of the hypothesized short years is N × 12Y/M.
+
+- Vedāṅgajyotiṣa: five-year yuga, 67 lunar sidereal revolutions; supported by [M. Sriram, IIT Gandhinagar History of Mathematics in India workshop, calendar slide](https://sites.iitgn.ac.in/homi/assets/files/Sriram-%20HoMI%20Teachers%27%20Workshop%20-Feb%2024.pdf#page=17), and the [Yājuṣa Jyotiṣa Sanskrit commentary showing 1809 lunar nakṣatra traversals and 1830 civil days](https://sa.wikisource.org/wiki/पृष्ठम्:Jyautisha_Vedangam.pdf/45), where 1809/27 = 67. The full original verse recension is not newly collated here.
+- Sūryasiddhānta 1.29–30: 4,320,000 solar and 57,753,336 lunar sidereal revolutions in a mahāyuga. [Root Sanskrit chapter](https://vedicpupil.in/library/books/surya-siddhanta/chapter-1); [Nīlakaṇṭha's Jyotir-mīmāṃsā quotes SS 1.30 and discusses common lunar revolution numbers](https://vishvasa.github.io/jyotiSham/observation/history/hindu/nIlakaNTha-somayAjI/jyotir-mImAMsA/1_mUlam/); [Sen's comparative revolution table](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0252921100105937#page=6). This Nīlakaṇṭha passage does not link the numbers to the two Purāṇic named years.
+
+| Model of short year | Solar equivalent of 3030 short years | Solar equivalent of 9090 short years | Short years required to produce exactly 2700 solar years |
+|---|---:|---:|---:|
+| Vedāṅgajyotiṣa: 60/67 solar years | 2713.432836 | 8140.298507 | 3015 |
+| Sūryasiddhānta sidereal: 51,840,000/57,753,336 | 2719.759773 | 8159.279319 | 3007.98625 |
+| Sūryasiddhānta synodic: 51,840,000/(57,753,336−4,320,000) | 2939.648013 | 8818.944039 | 2782.98625 |
+
+Exact target conversion requires M/Y = 12 × 3030/2700 = 13.46666667 lunar revolutions per solar year, whereas VJ gives 13.4, and SS gives 13.36882778. The VJ conversion leaves +13.432836 solar years (0.4975%), and SS sidereal +19.759773 (0.7318%). The 15-short-year discrepancy between 3015 and 3030 in VJ is a new exact arithmetic observation, not a recovered added interval rule. Relative to the 3030 target, both ancient ratios are close but not exact.
+
+The synonymous use of lunar/sidereal time should also be avoided: Sūryasiddhānta 14.13–15 defines the ordinary lunar month by thirty tithis and the sidereal day by the celestial circle's circuit. Its distinction of nine time measures does not authorize calling twelve lunar sidereal circuits the Purāṇic human year. [Chapter 14 translation](https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf#page=367). Liṅga's explicit local two-ayana definition favors solar-seasonal reckoning. The unit hypothesis therefore remains unsupported, even if numerically approximate. Any common conversion multiplies S and D by the same factor and necessarily preserves the ratio, rather than explaining its origin.
+
+### 22.6 Adjudication and next evidence gate
+
+| Research question | Result |
+|---|---|
+| Is 2700 an editorial reconstruction only? | No: Brahmāṇḍa 2.74 explicitly equates the Saptarṣi yuga to 7 divine years and 6 months. |
+| Are 2700 and 3030 actually different values within one Purāṇa? | Yes, same received textual tradition, distinct contexts and labels. |
+| Is 101 independently attested as a Vedic calendrical structure? | Yes, Śatapatha 10.2.6.1; not as a count of elapsed months. |
+| Is 303 independently attested in Vedic literature? | Yes, Bṛhadāraṇyaka 3.9.1, as a deity enumeration, not a duration. |
+| Have we independently derived the assignment of 101 divine months to Saptarṣi? | No; the conversion requires an unattested mapping. |
+| Do ancient lunar/solar ratios exactly reconcile 2700 and 3030? | No; quantified residuals above. |
+| Is there a specific manuscript lead joining the two Saptarṣi schemes? | Yes: Pargiter's eVā Jones MS, W 6b, T 38, reported replacement line; obtain and decipher the folio. |
+| Have we recovered an original explicit physical derivation of 1:3? | No. |
+| Is the previous ~9 kyr projection independently established as Dhruva's year? | No; prior model remains a conditional numerical fit. |
+
+Next priority is direct retrieval and collation of the Jones witness and the Śivatoṣiṇī gloss, then investigate whether early source traditions distinguish chronological yuga from metrological vatsara. The 101-fold Vedic year is a substantially better motivated structural lead than arbitrary modern numerical coincidences, but the missing equal-duration assignment and factor three are not filled in by this audit. No modification to geological bounds, Kalpa chronology or the PDF. No claim of exhaustive Sanskrit manuscript/commentary coverage.
+
