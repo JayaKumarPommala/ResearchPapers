@@ -23,3 +23,7 @@ The original companion ZIP is preserved byte-for-byte in three reconstructable s
 ## Reproduce
 
 Run `python3 evidence/Paper_Companion/reproduce.py` for the original calendar, zircon overlap, rotation and translation comparisons. See the revised manuscript for additional calculation details. Reproduction of archived compact data does not independently remeasure the source rocks.
+
+## Research addendum
+
+- [Dhruva, Polar Wander, Ice Ages and Earth’s Rotational Evolution Across Kalpas](reference/Dhruva_Polar_Wander_Ice_Ages.md) — scoped evidence review and reproducible quantitative screening.

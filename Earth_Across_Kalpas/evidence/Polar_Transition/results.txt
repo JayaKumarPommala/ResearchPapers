@@ -1,0 +1,25 @@
+Frozen windows, older to younger (Ma)
+older control 1972.949127 1990.013127
+target 1955.885127 1972.949127
+younger control 1938.821127 1955.885127
+
+Published age limits, not probability distributions
+Pudozhgora 1976 1992 A included False B included False target overlap 0
+Suna River Canyon 1967 1985 A included True B included False target overlap 5.949127
+Unoi 1967 1973 A included True B included False target overlap 5.949127
+Konchezero (age only) 1957 1969 A included False B included False target overlap 12
+
+Rate-equivalent precession periods (years)
+Joffre 11933.7 11067.5 12947.1
+Dagushi obliquity 13208.3 13065.8 13353.9
+Dagushi TimeOptMCMC 13613.4 13377.4 13858.0
+Xiamaling 15106.7 14642.4 15601.3
+
+Karelia apparent pole separation (deg) 30.205328
+Geometric confidence-cap endpoint span, not a formal confidence interval: 17.105 43.305
+Nominal separation / 10 Myr, not a measured rate: 3.021
+Equivalent surface arc / 10 Myr (cm/yr), not the plate or TPW velocity: 33.587
+Huronian last-unit lower age bound minus A (Myr): 247.050873
+Joffre before A (Myr): 487.050873
+Dagushi 1787 after A (Myr): 185.949127
+Surumu GAD paleolatitude magnitude from I=39.4 deg: 22.328
