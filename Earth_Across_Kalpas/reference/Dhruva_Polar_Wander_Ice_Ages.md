@@ -1648,3 +1648,234 @@ The 15 additional handovers in this illustrative future interval (2026–27800) 
 Viṣṇu Purāṇa 1.12.93–94 grants Dhruva Kalpa-duration tenure; Bhāgavata 4.12.26 describes a station not previously occupied by others, and the commentarial traditions include Mahākalpa or enduring abode readings (see §17). The current textual corpus does not enumerate past named, physically identified Dhruvas and the dates of their succession. A list of historical pole markers cannot be equated with a list of Kalpas. In particular the 9090-year named Dhrauva time unit is not textually established as the duration of a pole-star handover, and the census does not produce it as a uniform interval. Ordinary axial precession is independent of magnetic reversals and physical geographic pole migration in the crustal reference frame. No worldwide abrupt transition has been demonstrated by the stellar handover times.
 
 Reproduce by using the table above and §19.6's star(t,row) and erfa.ltpequ(t). For each integer year, maximize dot(pole,star) over eligible rows; accept only if angular distance ≤ chosen cutoff. Group consecutive identical labels; repeat for V ≤ 3 and 5°. Compare across thresholds before linking any time interval to a text. The new section leaves the prior geological analyses and PDF unchanged.
+
+
+## 25. Two hundred millennia of Dhruva handovers, reverse angular criterion and the earlier Dhruva distinction
+
+**20 December 2026.** This section answers five separate questions: count of astronomical handovers; group intervals vs 3030/9090; inverse angular threshold; Krauñca/Dhruva units; and whether the classical Dhruva is an office/reference or specifically one star. All numerical tests use §24 inputs without fitting the target time values. No geological chronology is modified.
+
+### 25.1 Numerical extension and scope
+
+Using the published [Vondrák–Capitaine–Wallace 2011/2012 ERFA equatorial pole coefficients](https://raw.githubusercontent.com/liberfa/erfa/master/src/ltpequ.c), evaluated in JavaScript at every integer Julian epoch in −197974..2026 (200,000 elapsed years, 200,001 samples). Reused the 15 fixed candidate catalog rows in §24.1 (six decimal places for coordinates). Normalize the linear proper-motion direction as in §19.1. Select maximum dot product p·s; the first time a different row wins is a handover, not a sudden change of axis. Repeat without proper motion and with V ≤ 3. The ERFA validity range is approximately ±200,000 years around J2000 and model accuracy deteriorates toward its edges. The stellar linear motion is an extrapolation, neglecting radial velocity, perspective acceleration, binary orbits, changing stellar brightness, and galactic dynamics; the model is NOT an astrometric reconstruction with validated dates for the entire interval. No expanded all-sky catalog was ingested. The control with fixed stars is an intentionally simplified sensitivity analysis, not an equally realistic model.
+
+| Selection | Handover count | 3030 ±1% contiguous groups | 9090 ±1% contiguous groups |
+|---|---:|---:|---:|
+| 15 candidates, linear motion | 98 | 1 | 8 |
+| Same candidates, fixed J2000 positions | 99 | 1 | 13 |
+| Subset V ≤ 3, linear motion | 47 | 0 | 5 |
+
+The primary model has 99 runs, 97 complete interior runs with duration 39–3561 years. Counts vary substantially with brightness and motion. There is no universal count of historical Dhruvas in the model. A 25,000-year block census (not counting crossings between blocks):
+
+| Astronomical start | Last sample | Within-block handovers |
+|---:|---:|---:|
+| -197974 | -172975 | 12 |
+| -172974 | -147975 | 12 |
+| -147974 | -122975 | 11 |
+| -122974 | -97975 | 12 |
+| -97974 | -72975 | 13 |
+| -72974 | -47975 | 12 |
+| -47974 | -22975 | 13 |
+| -22974 | 2025 | 13 |
+The block counts do not sum to the global count if a boundary is omitted; the final 2026 sample is included in the full scan. Past 7000 years reproduce §24 (four handovers).
+
+### 25.2 Independent group interval search and null comparison
+
+The primary test uses every contiguous sequence of k = 1..12 complete interior tenures, with no fitted epoch and no post hoc choice of particular stars. This gives 1098 tested windows per target (97 + 96 + ... + 86). Sum integer tenure lengths; compare separately against absolute error ≤1% of each fixed textual target. Windows overlap; counts are not independent physical events.
+
+| Group length k | Windows tested | Near 3030 | Closest 3030 (yr) | Near 9090 | Closest 9090 (yr) |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 97 | 1 | 3056 | 0 | 3561 |
+| 2 | 96 | 0 | 3067 | 0 | 6435 |
+| 3 | 95 | 0 | 3385 | 0 | 8553 |
+| 4 | 94 | 0 | 5619 | 5 | 9098 |
+| 5 | 93 | 0 | 7056 | 3 | 9125 |
+| 6 | 92 | 0 | 8324 | 0 | 8876 |
+| 7 | 91 | 0 | 9477 | 0 | 9477 |
+| 8 | 90 | 0 | 11948 | 0 | 11948 |
+| 9 | 89 | 0 | 13734 | 0 | 13734 |
+| 10 | 88 | 0 | 16082 | 0 | 16082 |
+| 11 | 87 | 0 | 17766 | 0 | 17766 |
+| 12 | 86 | 0 | 20237 | 0 | 20237 |
+
+All within-1% matches:
+
+| Target | Number of tenures | Interval (yr) | Start epoch | End boundary epoch | Sequence |
+|---:|---:|---:|---:|---:|---|
+| 9090 | 4 | 9163 | -191241 | -182078 | Iota Herculis → Tau Herculis → Edasich → Thuban |
+| 9090 | 4 | 9039 | -179657 | -170618 | Polaris → Iota Cephei → Alfirk → Alderamin |
+| 3030 | 1 | 3056 | -165622 | -162566 | Iota Herculis |
+| 9090 | 5 | 9125 | -162566 | -153441 | Tau Herculis → Edasich → Thuban → Kappa Draconis → Kochab |
+| 9090 | 4 | 9042 | -146604 | -137562 | Alderamin → Deneb → Fawaris → Iota Herculis |
+| 9090 | 5 | 9172 | -103194 | -94022 | Polaris → Errai → Iota Cephei → Alfirk → Alderamin |
+| 9090 | 4 | 9081 | -67415 | -58334 | Deneb → Fawaris → Iota Herculis → Tau Herculis |
+| 9090 | 4 | 9098 | -46635 | -37537 | Iota Cephei → Alderamin → Deneb → Fawaris |
+| 9090 | 5 | 9159 | -37537 | -28378 | Vega → Iota Herculis → Tau Herculis → Edasich → Thuban |
+
+No exact match. The closest 9090 group is 9098 (+8 years) across Iota Cephei, Alderamin, Deneb, Fawaris; the closest 3030 is 3056 (+26 years) for Iota Herculis. Three consecutive near-3030 groups cannot occur because only one such window exists in the entire primary model. Thus the literal 3×3030 pattern is not recovered. The nearest 9090 groups span four or five tenures, not three. Fixed-star control produces a 3032-year Polaris tenure (2 years from target) but that is not robust to proper motion. The V ≤ 3 control produces no 3030 match and a closest 9090 group of 9127.
+
+To assess chance coincidences, shuffle the 97 complete duration values using 1000 Fisher–Yates permutations with a deterministic 32-bit LCG (seed 48191, multiplier 1664525, increment 1013904223). For every permutation rerun k=1..12, 1% window search. This preserves the duration distribution and destroys sequential structure; it is a simple conditional null, not a calibrated geophysical hypothesis test. Observed and null counts:
+
+| Target | Actual matches | Mean shuffled matches | Shuffles ≥ observed | Null count range |
+|---|---:|---:|---:|---:|
+| 3030 | 1 | 2.488 | 100.0% | 1–7 |
+| 9090 | 8 | 8.119 | 58.3% | 0–17 |
+
+The 9090 count is ordinary under this control, and 3030 is below the control mean. Neither establishes a preferred recurrence interval. This test does not establish the null as true; it rules out treating the discovered matches as independently predictive without further criteria.
+
+### 25.3 Reverse engineering the 5-degree criterion
+
+Define D(t)=min angular distance among the 15 candidates. An unoccupied interval at cutoff c is a consecutive interval with D(t)>c. Two anchored gaps are tested: astronomical −5000 (5001 BCE, preceding Thuban) and 0 (1 BCE, between Thuban and Polaris). No star is discarded from the list except through the cutoff. Threshold sweep:
+
+| Cutoff | Occupied runs | Empty runs | Time occupied | Gap containing 5001 BCE | Gap containing 1 BCE | Empty runs within 1% of 3030/9090 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1° | 19 | 19 | 2.82% | 4484 | 4564 | 0/0 |
+| 2° | 30 | 30 | 8.98% | 4116 | 4198 | 0/0 |
+| 3° | 38 | 38 | 16.96% | 3757 | 3838 | 0/0 |
+| 4° | 52 | 50 | 28.95% | 3400 | 3481 | 0/0 |
+| 5° | 74 | 66 | 47.21% | 3044 | 2226 | 1/0 |
+| 6° | 79 | 52 | 63.54% | occupied | 1723 | 0/0 |
+| 7° | 86 | 45 | 75.91% | occupied | 1306 | 1/0 |
+| 8° | 91 | 35 | 86.39% | occupied | 781 | 0/0 |
+| 10° | 97 | 11 | 98.21% | occupied | occupied | 0/0 |
+| 13° | 99 | 0 | 100.00% | occupied | occupied | 0/0 |
+
+At 5° the 3044-year gap is the only gap near 3030 in the whole primary sample. It shrinks to 3400 years at 4°, 3757 at 3° and disappears at 6° (Edasich qualifies); the first two values actually increase as the cutoff decreases. The 5° gap is not a model invariant. Reverse solve cutoff by bisection around the anchored gap for 3030 and 9090 (yearly samples, piecewise constant length):
+
+| Anchor | Target | Inferred threshold boundary | Length immediately below | Length immediately above |
+|---|---:|---:|---:|---:|
+| -5000 | 3030 | 5.036794° | 3031 | 3030 |
+| -5000 | 9090 | 0.525349° | 11556 | 4720 |
+| 0 | 3030 | 4.670567° | 3242 | 2577 |
+| 0 | 9090 | 0.100748° | 63675 | 4821 |
+
+For the 5001 BCE gap **5.036794° (approximately 5° 2′ 12.5″)** yields exactly 3030 yearly samples from astronomical −6717 to −3688 inclusive (6718–3689 BCE). This is fitted from the target, not independent evidence for a historical angle. The equivalent 1 BCE gap jumps from 3242 to 2577 at the Kappa Draconis closest approach, skipping 3030; neither anchored gap can yield 9090 because admission of a star splits the gap discontinuously. The 1 BCE reverse 9090 calculation has a right-censored long gap reaching the end of the scan before splitting; it is not a complete historical interval. There is no textually authenticated 5° universal cutoff in the reviewed passages.
+
+A specific classical angular comparison is independently available: Padmanābha's fifteenth-century *Dhruvabhramaṇādhikāra* auto-commentary, quoted in S. R. Sarma, *The Dhruvabhrama-Yantra of Padmanābha*, p.325, gives 3° from the actual pole to the mouth-star, 13° to the tail-star and 16° between them. Sarma identifies the mouth with Polaris and tail with Kochab. These are instrument geometry/stellar offsets, NOT a general rule that every star within 3°, 5° or 13° is Dhruva. A 3° cutoff does not reproduce 3030 in either anchored gap. Source: [Sarma Sanskrit and translation p.325](https://sanskrit.nic.in/SVimarsha/V6/c20.pdf#page=5).
+
+### 25.4 Fixed position versus self-rotation: what the Sanskrit actually says
+
+Brahmāṇḍa 1.21.95 (1.21.95–96 in edition-dependent numbering) is unusually explicit in juxtaposing the potter's-wheel hub and Dhruva: the hub stays in the same place (tatraiva vartate), and Dhruva turns there itself (tatraiva parīvartate). Verse 94 associates the turning with the day-night of thirty muhūrtas. The ordinary local description is one of a rotating fixed center, not orbital displacement along a pole-star path. This is supported by Viṣṇu 2.8.39–40 and the previously discussed 2.12.26. Source: [Brahmāṇḍa Sanskrit 1.21.93–96](https://library.livingbliss.org/puranas/brahmanda/1-21). Distinguish apparent diurnal rotation in a geocentric cosmology from directly measuring the physical axial spin of the star itself; the verse does not pick an inertial frame or explicitly rule out secular precession in modern terms over billions of years.
+
+Viṣṇu 1.12.93 grants Kalpa-duration residence and Śrīdhara's gloss says up to the end of the Kalpa followed by liberation (§9). Dhruva takes the station after ascent, not necessarily at the start of the Kalpa. Bhāgavata 4.12.26 has explicit prior-nonoccupancy language concerning the supreme station, and commentators differ on its enduring nature (§17). No recovered verse establishes a new physically mapped star for each Kalpa. The fixed geometrical pole/reference, visible marker, narrative incumbent and spiritual abode must remain separate.
+
+### 25.5 Dhruva as station, designation, and the earlier star: new independent source distinctions
+
+1. Taittirīya Āraṇyaka 2.19 lists Abhaya as the fourth tail segment of Śiśumāra and later addresses it/the figure with dhruvasya kṣitam asi (you are Dhruva's abode). R.N. Iyengar (2011), *Dhruva the Ancient Indian Pole Star: Fixity, Rotation and Movement*, pp.32–34, compares the structural parallel in Brahmāṇḍa and Viṣṇu with the Abhaya/Dhruva identification, and reports the Bhāskara and Sāyaṇa commentary equivalence. His candidate is Thuban, most closely polar around 2800 BCE; that identification is a scholarly reconstruction, not a modern star-name written in the Veda. The mantra preserves both the named tail constituent and the place/fixity vocabulary. See [Iyengar article](https://cahc.jainuniversity.ac.in/assets/ijhs/Vol46_1_2_RNIyenger.pdf). The Sanskrit printed commentaries were not freshly collated in this round; the article supplies the report.
+2. Maitrāyaṇīya Upaniṣad 1.4 in conventional numbering (digital index 1.7 in Pramāṇa) explicitly mentions dhruvasya pracalanam alongside cosmic impermanence. This is a direct textual mention of displacement, but without angle, date, cause or successor. Iyengar interprets this as remembered motion; Macdonell–Keith's *Vedic Index* treats astronomical dating by that passage as doubtful. Both readings must be preserved. [Sanskrit context](https://indike.org/pramana/in.veda.upanisad.mukhya.maitri.1).
+3. Sūryasiddhānta 12.43–44 explicitly uses the **dual** dhruvatāre, dhruvayoḥ and ubhaye. The two poles are on the horizon for zero latitude. The printed Sanskrit commentary at [CSU Lucknow p.186](https://www.csu-lucknow.edu.in/e-books/suryasiddhant/p186.html) identifies the southern and northern ends and geometric horizon, not two successive northern Dhruvas. Root [Sanskrit 12.43–44](https://sa.wikisource.org/wiki/सूर्यसिद्धान्त_भूगोलाध्यायः). This is proof of terminology applicable to two directions, not a Kalpa transition rule.
+4. **Padmanābha's actual Sanskrit auto-commentary, DBAC 11 (Sarma p.325):** the two stars were appointed to dhruvatva (dve tārake dhruvatve niyukte); the designation dhruva was made for both (tayor ubhayor dhruva-saṃjñā kṛtā). This is exceptionally relevant to the requested role/position interpretation: the term is assigned, not necessarily unique to a single physical star. The immediate context specifies opposite N/S directions, not multiple successive northern incumbents. Sanskrit also locates the 12-star polar fish around the northern reference, with its bright mouth and tail stars separated from the exact pole. [Original Sanskrit as edited and translated by Sarma](https://sanskrit.nic.in/SVimarsha/V6/c20.pdf#page=5). This is a published Sanskrit edition excerpt, not a handwritten original newly inspected.
+5. Kamalākara Bhaṭṭa, *Siddhāntatattvaviveka* (1658 CE), Bhagrahayutyadhikāra 8, as quoted in Iyengar's 2018 proceedings p.15 n.38, assigns approximately three rāśis (90°) of longitude and 66° of ecliptic latitude to the marriage Dhruva. The designation applies to a star whether moving or fixed (cale'cale'pi dhruvabhe). Iyengar identifies it with the later Polaris and contrasts the older tail-star tradition against the newer polar-fish mouth-star. This is an explicit, historically significant reuse of the Dhruva name and the best bridge here between the older and later observed sky. The original 1924 edition catalogue was located but the specified printed verse itself was not independently collated; the Sanskrit is recovered through Iyengar's footnote, and the interpretation remains attributed to him. [Proceedings, pp.14–16 and n.38](https://cahc.jainuniversity.ac.in/assets/ijhs/rni-ichr-archaeo-astronomy-2018.pdf#page=15). His reconstruction of the earlier Thuban is not proof of the composition date of the whole Vedic or Purāṇic corpus.
+
+### 25.6 Krauñca-saṃvatsara and Dhrauva-saṃvatsara revisited
+
+The user's “ckura” is provisionally resolved as Krauñca (क्रौञ्च), the previously documented name in Vāyu 57.18. Its verse gives 9000 + 90 human years; Matsya 142.14 gives the identical value under Dhruva, as does Brahmāṇḍa 1.29.18 and Liṅga 1.4.21 in their editions. [Vāyu printed-page transcription](https://sa.wikisource.org/wiki/पृष्ठम्:वायुपुराणम्.djvu/४६७), [chapter 57](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_५७). Hayashi (2017), p.47, explicitly identifies this naming variant and translates Krauñca as Heron Year, Dhruva as Polaris Year ([PDF p.49](https://cahc.jainuniversity.ac.in/assets/cached_papers/rni/time-2015-haya-time-units-ancient-india.pdf#page=49)). Those English labels are his translations and not a modern star identification supplied by the Sanskrit. The Sanskrit variants share the time unit, not necessarily its physical referent. Modern Hindi Sūryasiddhānta explanatory material (PDF p.13) proposes prior Krauñca prominence, [source](https://www.sushmajee.com/ms-ppp/text/ss-hindi-arun.pdf#page=13); the assertion occurs in modern commentary, not the SS root verse, and no authenticated premodern source stating that Krauñca was the earlier pole star was found. Do not identify Krauñca with Vega/Tau Herculis or infer any chronological order from variant labels alone. The 1:3 native ratio is still exact, its physical origin still unknown.
+
+### 25.7 Full numerical handover ledger and replication
+
+Epoch labels are astronomical years (year 0 = 1 BCE). Integer start/end samples are inclusive. Durations are sample counts; complete interiors can be interpreted as differences between successive handover samples, boundary samples are censored. All dates are uncertain model outputs, not ancient observations.
+
+| Candidate | First sample | Last sample | Samples | Min pole angle deg during run |
+|---|---:|---:|---:|---:|
+| Alfirk | -197974 | -197018 | 957 | 6.8871 |
+| Alderamin | -197017 | -194695 | 2323 | 6.3673 |
+| Deneb | -194694 | -193880 | 815 | 7.1990 |
+| Fawaris | -193879 | -191242 | 2638 | 5.0087 |
+| Iota Herculis | -191241 | -188064 | 3178 | 0.0069 |
+| Tau Herculis | -188063 | -186235 | 1829 | 5.0686 |
+| Edasich | -186234 | -183893 | 2342 | 1.6664 |
+| Thuban | -183892 | -182079 | 1814 | 0.3712 |
+| Kappa Draconis | -182078 | -180462 | 1617 | 4.3295 |
+| Kochab | -180461 | -179658 | 804 | 7.7113 |
+| Polaris | -179657 | -176275 | 3383 | 1.7652 |
+| Iota Cephei | -176274 | -173850 | 2425 | 2.5465 |
+| Alfirk | -173849 | -172211 | 1639 | 6.8708 |
+| Alderamin | -172210 | -170619 | 1592 | 8.5767 |
+| Deneb | -170618 | -168588 | 2031 | 4.2566 |
+| Fawaris | -168587 | -165623 | 2965 | 1.3232 |
+| Iota Herculis | -165622 | -162567 | 3056 | 3.5915 |
+| Tau Herculis | -162566 | -160035 | 2532 | 1.6801 |
+| Edasich | -160034 | -157873 | 2162 | 4.0743 |
+| Thuban | -157872 | -155964 | 1909 | 1.0582 |
+| Kappa Draconis | -155963 | -154141 | 1823 | 3.6258 |
+| Kochab | -154140 | -153442 | 699 | 8.1054 |
+| Polaris | -153441 | -149988 | 3454 | 0.3647 |
+| Iota Cephei | -149987 | -148662 | 1326 | 5.0845 |
+| Alfirk | -148661 | -146605 | 2057 | 3.6694 |
+| Alderamin | -146604 | -143852 | 2753 | 4.1313 |
+| Deneb | -143851 | -143479 | 373 | 8.4081 |
+| Fawaris | -143478 | -140728 | 2751 | 5.0243 |
+| Iota Herculis | -140727 | -137563 | 3165 | 1.2122 |
+| Tau Herculis | -137562 | -135177 | 2386 | 2.5686 |
+| Edasich | -135176 | -133019 | 2158 | 4.8051 |
+| Thuban | -133018 | -131123 | 1896 | 2.6947 |
+| Kappa Draconis | -131122 | -128249 | 2874 | 1.0163 |
+| Polaris | -128248 | -124688 | 3561 | 4.6146 |
+| Errai | -124687 | -123281 | 1407 | 3.1494 |
+| Iota Cephei | -123280 | -121277 | 2004 | 0.5469 |
+| Alfirk | -121276 | -120551 | 726 | 8.1905 |
+| Alderamin | -120550 | -118131 | 2420 | 6.3933 |
+| Deneb | -118130 | -116972 | 1159 | 6.9366 |
+| Fawaris | -116971 | -114322 | 2650 | 4.8619 |
+| Iota Herculis | -114321 | -111085 | 3237 | 1.8162 |
+| Tau Herculis | -111084 | -109612 | 1473 | 6.6227 |
+| Edasich | -109611 | -107124 | 2488 | 0.1675 |
+| Thuban | -107123 | -105490 | 1634 | 2.6348 |
+| Kochab | -105489 | -103195 | 2295 | 4.9566 |
+| Polaris | -103194 | -99919 | 3276 | 1.2204 |
+| Errai | -99918 | -98457 | 1462 | 3.1998 |
+| Iota Cephei | -98456 | -96082 | 2375 | 0.9228 |
+| Alfirk | -96081 | -96043 | 39 | 10.2188 |
+| Alderamin | -96042 | -94023 | 2020 | 8.4467 |
+| Deneb | -94022 | -91811 | 2212 | 3.1694 |
+| Fawaris | -91810 | -88816 | 2995 | 0.0624 |
+| Vega | -88815 | -88744 | 72 | 11.1525 |
+| Iota Herculis | -88743 | -85609 | 3135 | 3.3702 |
+| Tau Herculis | -85608 | -83139 | 2470 | 1.8276 |
+| Edasich | -83138 | -80927 | 2212 | 3.2572 |
+| Thuban | -80926 | -78965 | 1962 | 0.5313 |
+| Kappa Draconis | -78964 | -77813 | 1152 | 4.9670 |
+| Kochab | -77812 | -76721 | 1092 | 6.4683 |
+| Polaris | -76720 | -73554 | 3167 | 0.0055 |
+| Errai | -73553 | -72117 | 1437 | 4.7009 |
+| Iota Cephei | -72116 | -70994 | 1123 | 3.8306 |
+| Alfirk | -70993 | -70089 | 905 | 4.7419 |
+| Alderamin | -70088 | -67416 | 2673 | 3.7850 |
+| Deneb | -67415 | -66498 | 918 | 7.6895 |
+| Fawaris | -66497 | -63647 | 2851 | 4.2445 |
+| Iota Herculis | -63646 | -60390 | 3257 | 0.0951 |
+| Tau Herculis | -60389 | -58335 | 2055 | 4.0476 |
+| Edasich | -58334 | -56028 | 2307 | 2.3716 |
+| Thuban | -56027 | -54128 | 1900 | 0.5963 |
+| Kappa Draconis | -54127 | -51896 | 2232 | 4.0802 |
+| Polaris | -51895 | -48705 | 3191 | 2.9714 |
+| Errai | -48704 | -46636 | 2069 | 0.6271 |
+| Iota Cephei | -46635 | -44227 | 2409 | 0.9881 |
+| Alderamin | -44226 | -42377 | 1850 | 8.3727 |
+| Deneb | -42376 | -40086 | 2291 | 2.8753 |
+| Fawaris | -40085 | -37538 | 2548 | 0.1701 |
+| Vega | -37537 | -36407 | 1131 | 7.3182 |
+| Iota Herculis | -36406 | -33763 | 2644 | 1.4437 |
+| Tau Herculis | -33762 | -31752 | 2011 | 4.2331 |
+| Edasich | -31751 | -29249 | 2503 | 0.1386 |
+| Thuban | -29248 | -28379 | 870 | 4.7014 |
+| Pherkad | -28378 | -27955 | 424 | 4.2093 |
+| Kochab | -27954 | -25642 | 2313 | 2.1420 |
+| Polaris | -25641 | -23157 | 2485 | 3.0392 |
+| Errai | -23156 | -21493 | 1664 | 4.0522 |
+| Alfirk | -21492 | -20925 | 568 | 4.5429 |
+| Iota Cephei | -20924 | -19772 | 1153 | 3.9516 |
+| Alderamin | -19771 | -17301 | 2471 | 3.9224 |
+| Deneb | -17300 | -15515 | 1786 | 4.5110 |
+| Fawaris | -15514 | -13167 | 2348 | 0.1502 |
+| Vega | -13166 | -11110 | 2057 | 3.4684 |
+| Iota Herculis | -11109 | -8991 | 2119 | 4.7242 |
+| Tau Herculis | -8990 | -6074 | 2917 | 0.5253 |
+| Edasich | -6073 | -3938 | 2136 | 5.1126 |
+| Thuban | -3937 | -1804 | 2134 | 0.1007 |
+| Kappa Draconis | -1803 | -381 | 1423 | 4.6706 |
+| Kochab | -380 | 395 | 776 | 7.3086 |
+| Polaris | 396 | 2026 | 1631 | 0.6285 |
+
+Replication: use §24.1 catalog table, §19.6 star(t,row) with normalized tangential motion and ERFA ltpequ(t). For each integer epoch, pick max dot product. For group windows record all contiguous sums of interior run lengths for k=1..12. For cutoff inversion, take the contiguous component of D(t)>c containing the fixed epoch, and bisect until the sample interval jumps across the desired target. For the permutation control implement the stated LCG and shuffle 1000 times. No observations, calendar conversion, or modern calibration to the target years were used.
+
+Conclusion: the numerical 3030/9090 comparisons do not show robust recurrence. The textual separation of Dhruva's function, exact celestial reference and star marker is strengthened by the dual in Sūryasiddhānta and the explicit assignment language in Padmanābha. Abhaya/Thuban is a strong scholarly earlier visible Dhruva candidate, while Polaris is a later ritual/astronomical identification. This does not establish replacement at ordinary Kalpa boundaries or the prior status of Krauñca. Future work should use a comprehensive bright-star astrometric census with distance/radial velocity and uncertainty propagation, and verify Kamalākara's root verse and earlier commentary facsimiles; no PDF edits.
