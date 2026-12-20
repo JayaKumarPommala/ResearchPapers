@@ -1879,3 +1879,116 @@ Epoch labels are astronomical years (year 0 = 1 BCE). Integer start/end samples 
 Replication: use §24.1 catalog table, §19.6 star(t,row) with normalized tangential motion and ERFA ltpequ(t). For each integer epoch, pick max dot product. For group windows record all contiguous sums of interior run lengths for k=1..12. For cutoff inversion, take the contiguous component of D(t)>c containing the fixed epoch, and bisect until the sample interval jumps across the desired target. For the permutation control implement the stated LCG and shuffle 1000 times. No observations, calendar conversion, or modern calibration to the target years were used.
 
 Conclusion: the numerical 3030/9090 comparisons do not show robust recurrence. The textual separation of Dhruva's function, exact celestial reference and star marker is strengthened by the dual in Sūryasiddhānta and the explicit assignment language in Padmanābha. Abhaya/Thuban is a strong scholarly earlier visible Dhruva candidate, while Polaris is a later ritual/astronomical identification. This does not establish replacement at ordinary Kalpa boundaries or the prior status of Krauñca. Future work should use a comprehensive bright-star astrometric census with distance/radial velocity and uncertainty propagation, and verify Kamalākara's root verse and earlier commentary facsimiles; no PDF edits.
+
+
+## 26. Garbhodakaśāyī Viṣṇu, the Brahmāṇḍa coverings, Dhruva and survival across Kalpas
+
+### 26.1 Recovery of the earlier Brahmāṇḍa commentary
+
+The explicitly relevant earlier research is [Brahmā's Cosmological Second, Light Propagation and Galactic Dimensions.md](https://chatgpt.com/library?file_id=libfile_fde3_f-86d0f0eaee4c8191ab69923dedaa38a3_cfe752b88f8481919629883ecc024e4f&account_id=personal), version 11, §§10.19.2 and 10.20. The following separates its spatial construction from the present temporal question.
+
+* Śrīdhara, commentary on Viṣṇu Purāṇa 2.7.22–26: **कटाहाद् दशोत्तरेण दशगुणेन**, tenfold relative to the shell; **पृथिव्यावरणस्य दशोत्तरत्वाभावात्**, the earth covering itself is not tenfold. In this reading the local comparator for the external water is the kaṭāha. Viṣṇucitta's discussion distinguishes the counted coverings and the unbounded Pradhāna; alternative dimensional readings include the whole egg with its covering. These are not one agreed numerical interpretation.
+* Svacchandatantra 10.342–343 (Śaiva witness): **सप्तसागरमानं तु गर्भोदः** — Garbhoda has the measure of the seven seas. The passage gives a radial measure from Meru and a total extent.
+* Skanda Purāṇa 1.2.37.27: **सप्तसागरमानस्तु गर्भोदस्तदनंतरम्** — after that is Garbhoda, measured by the seven seas. This independently attests the term in a spatial sequence. The earlier audit noted garṭoda/gartoda versus garbhoda in the cited textual tradition; no manuscript stemma or resolution is claimed.
+
+The earlier master reconstructs the following **conditional radial model**, in its textual yojanas:
+
+| Boundary/region | Outer radial coordinate | Radial thickness |
+|---|---:|---:|
+| Outer Lokāloka | 125,360,000 | — |
+| Darkness (Aloka region) | 477,300,000 | 351,940,000 |
+| Internal Garbhoda | 490,000,000 | 12,700,000 |
+| Kaṭāha / egg shell | 500,000,000 | 10,000,000 |
+| External water covering (local tenfold-shell reading only) | 600,000,000 | 100,000,000 |
+
+The final row is an extrapolation under one convention, not a uniform agreement of commentators. None of these dimensions has been measured in modern space; no conversion to SI is required or implied. The internal Garbhoda is not automatically the external ap-covering. Nor has the radial annulus been identified by a direct passage as the very reservoir on which the reclining Viṣṇu lies.
+
+Sources: [Svacchandatantra 10.342](https://www.wisdomlib.org/hinduism/book/svacchanda-tantra-sanskrit/d/doc903922.html); [10.342–343 in context](https://www.wisdomlib.org/hinduism/book/svacchanda-tantra-sanskrit/d/doc903580.html); [Skanda 1.2.37.27](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc737160.html); the linked master for its Śrīdhara/Viṣṇucitta witnesses and arithmetic.
+
+### 26.2 Three Puruṣa manifestations and the meaning of Garbhodakaśāyī
+
+The Gauḍīya three-Puruṣa interpretation (not necessarily the vocabulary of every Vaiṣṇava school) distinguishes three scopes. The Sanskrit Sātvata-tantra citation transmitted at Caitanya-caritāmṛta Madhya 20.251 describes the second as **द्वितीयं त्वण्डसंस्थितम्** (within the egg) and the third as situated in all beings.
+
+| Manifestation | Traditional scope | Relevance |
+|---|---|---|
+| Kāraṇodakaśāyī / Mahāviṣṇu | Causal waters; generation of many cosmic eggs | Larger scope than one Brahmā's universe |
+| Garbhodakaśāyī | Within each Brahmāṇḍa; repose on Śeṣa, source of Brahmā's lotus | Relevant to the inner cosmic creation and the recurring day/night cycle |
+| Kṣīrodakaśāyī | Indwelling ruler, associated with the milk ocean in this tradition | A different scope, not a synonym for external aqueous shell |
+
+Garbhodaka = waters of the interior/womb; śāyin = one who reclines. Caitanya-caritāmṛta Madhya 20.284–289 (Bengali, not Sanskrit) specifically describes the Lord entering the eggs, filling half of an egg with water, reclining on Śeṣa, and the lotus from which Brahmā and the fourteen worlds arise. Its half-egg description cannot silently be equated with the 12.7-million-yojana radial annulus in §26.1. Neither can the causal ocean or the milk ocean.
+
+Sources: [CC Madhya 20.251](https://vedabase.io/en/library/cc/madhya/20/251/); [20.284–289](https://www.vedabase.net/cc/madhya/20/index.htm); [20.286 original Bengali](https://vedabase.io/en/library/cc/madhya/20/286/).
+
+### 26.3 The original Sanskrit connection: Nārāyaṇa, Dhruva and Śiśumāra
+
+Bhāgavata 5.23 is more direct than inference from the word garbha:
+
+| Location | Root passage | Function |
+|---|---|---|
+| Dhruva | 5.23.1–3 | Support/reference of the stellar and planetary wheel |
+| Śiśumāra | 5.23.4–5 | Vāsudeva's cosmic form for meditative concentration; Dhruva at the tail, seven seers around the waist |
+| Nārāyaṇa | 5.23.7, **हृदये नारायणः** | Nārāyaṇa at the heart; Sun on chest, Moon in mind, other grahas and stars distributed over the form |
+| Viṣṇu/time | 5.23.8 | The form is worshipped with reference to cosmic time |
+
+Śrīdhara's Bhāvārthadīpikā introduction to chapter 5.23 explicitly links Dhruva's station as the support of the jyotiścakra with Hari's presence in the Śiśumāra form. Viśvanātha's Sārārthadarśinī identifies Dhruvaloka with the name Viṣṇupada. These two Sanskrit commentary lines were accessible through the indexed electronic compilation, but the full web page was not retrievable during this audit; their reading is provisional until verified against a printed or manuscript folio. Gaṅgāsahāya's independently accessed Anvitārthaprakāśikā on 5.23.2–3 already establishes the supporting-pivot analogy (§2, §10). The commentaries do not provide celestial coordinates of Garbhodakaśāyī.
+
+The structural connection is textual: the reclining Lord and the Śiśumāra Lord are expressions of the same divine principle in these traditions. The root 5.23.7 names Nārāyaṇa, not specifically the compound Garbhodakaśāyī. It does not equate the Śiśumāra heart to the galactic center, the tail to an immutable physical star, or the navel to a measured astronomical coordinate. These would require independent evidence.
+
+Sources: [Bhāgavata 5.23](https://vedabase.io/en/library/sb/5/23/); [5.23.7 Sanskrit](https://vedabase.io/en/library/sb/5/23/7/); [indexed Gauḍīya commentary compilation](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/23_shishumAra-saMsthAnam/); [Gaṅgāsahāya](https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.128).
+
+### 26.4 Naimittika versus Prākṛta Pralaya: an explicit distinction of scope
+
+Bhāgavata 12.4.2–6 describes two scales of dissolution. At the end of a thousand four-yuga cycles is Brahmā's equally long night. In 12.4.3, **त्रयो लोका इमे तत्र कल्पन्ते प्रलयाय हि**, the three worlds are subject to dissolution. Verse 4 identifies this as Naimittika Pralaya and describes the cosmic Lord reclining upon Ananta after withdrawal. The grammatical construction involving Ātmabhūḥ has been rendered differently by translators (Brahmā also sleeps, or Brahmā is included in the withdrawal); neither rendering implies the total destruction of every cosmic level. Verses 5–6 separately place dissolution of the constituent prakṛtis and the aṇḍakośa after Brahmā's two parārdhas.
+
+Viṣṇu Purāṇa 6.4.7–11 agrees on the recurring category. Viṣṇucitta's Sanskrit gloss on 6.4.7 specifies the end of Brahmā's day (brahmaṇo dinānte). Verse 8 contrasts the world acting when the universal Lord awakens and closing when he reclines; verse 9 gives the night the same duration as his day; verse 10 describes renewed creation. Verse 11 calls this kalpa-saṃhāra/avāntara pralaya, then introduces Prākṛta Pralaya separately. This is a substantial counterweight to an interpretation of ordinary visible planetary circuits as explicitly uninterrupted. It is not a mathematical statement of terrestrial angular velocity being zero.
+
+Bhāgavata 3.11.29–32 (some editions number these one earlier) describes absence of Sun and Moon, destructive fire, flight from Maharloka to Janaloka, inundation of the three worlds and the reclining Hari praised by inhabitants of Janaloka. Thus divine continuity, surviving higher regions and the absence of the familiar lower-world astronomical order can coexist within the same textual account.
+
+Sources: [Bhāgavata 12.4 Sanskrit](https://indike.org/pramana/in.purana.bhagavata.12.4); [Bhāgavata 3.11](https://vedabase.io/en/library/sb/3/11/); [Viṣṇu Purāṇa 6.4 including Viṣṇucitta's commentary in the printed volume](https://www.sadagopan.org/ebook/pdf/Sri%20Vishnu%20Puranam-Vol%2006.pdf#page=48). The Sanskrit printed commentary witness is more direct than modern theological summaries; no handwritten folio collation is claimed.
+
+### 26.5 What remains active during the night? Kāla and causal continuity
+
+Bhāgavata 3.8.11–15 is particularly decisive. Verse 11 depicts the subtle elements retained in the reclining Lord, with his time-related potency active, using the analogy of fire latent in wood. Verse 12 explicitly names the duration of repose in water as a thousand four-yuga cycles and the potency called Kāla in relation to karma. Verses 13–15 describe renewed manifestation and Brahmā's lotus. The root text does not say that time stops.
+
+Key expressions: 3.8.11 **कालात्मिकां शक्तिम्** (power having the nature of time); 3.8.12 **चतुर्युगानां च सहस्रमप्सु** (a thousand four-yuga cycles in the waters). Reading caturyugānām as 1000 complete four-age cycles, rather than 4000 Mahāyugas, is independently cross-checked against the explicit equality of day and night in 12.4.2–3 and Viṣṇu 6.4.9.
+
+Under the conventional 4.32-million-year Mahāyuga unit:
+
+- Day = 1000 × 4.32 million = 4.32 billion years.
+- Night = 1000 × 4.32 million = 4.32 billion years.
+- Full day-night = 8.64 billion years.
+- A night occupies a finite, nonzero interval of the traditional time model.
+
+This is internal chronological evidence that Kāla operates during the night, not evidence that terrestrial rotation is the clock that measures that interval. It also supplies no independent 54-Mahāyuga term.
+
+Sources: [Bhāgavata 3.8.11](https://vedabase.io/en/library/sb/3/8/11/); [3.8.12 Sanskrit independent digital witness](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1241714.html); [3.8.13–15 in context](https://vedabase.io/en/library/sb/3/8/).
+
+### 26.6 Successive Kalpas and the Earth recovered by Varāha
+
+Bhāgavata 3.11.35–37 places Brāhma at the opening of the first parārdha, Pādma at its end, and the present Vārāha at the second half. Hari's lotus is the Pādma naming event and the boar manifestation the Vārāha naming event. The grammatical referent in 3.11.36 should be read in the context of the preceding parārdha, rather than asserting that the three named Kalpas are three consecutive ordinary days. It is the continuity of the larger Brahmā chronology and the recurrent divine manifestations that is explicitly established.
+
+Bhāgavata 3.13.30 describes the boar finding the Earth in the waters and raising her, giving a positive textual basis for recovery rather than requiring creation from absolute nothingness. Viṣṇu Purāṇa 1.4 provides the parallel account. Neither passage specifies how long a physically intact rocky Earth remained, its rotation rate, its orientation or age. The transfer from this narrative to a geophysical survival hypothesis therefore cannot be treated as a confirmed inference.
+
+The combined texts also distinguish the Dhruva locus and its visible stellar proxy. 4.9.20–21 gives the domain stability beyond kalpa-dwellers; §10 records Gaṅgāsahāya's explanation of its stability even at dissolution of the three worlds and alternative traditional limits on the individual Dhruva's tenure. 5.23.3 states the circuits operate **आकल्पान्तम्** (up to the Kalpa's end). This does not explicitly extend the ordinary circuits across the night or establish a new named physical pole star at dawn.
+
+Sources: [Bhāgavata 3.11.35–37](https://vedabase.io/en/library/sb/3/11/); [3.11.36](https://vedabase.io/en/library/sb/3/11/36/); [3.11.37](https://vedabase.io/en/library/sb/3/11/37/); [3.13.30](https://vedabase.io/en/library/sb/3/13/30/); [Viṣṇu Purāṇa 1.4](https://indike.org/pramana/in.purana.visnu*crit.1.4); [4.9.20–21](https://vedabase.io/en/library/sb/4/9/20-21/).
+
+### 26.7 Survival matrix and research implications
+
+| Candidate | Ordinary Brahmā-night textual status | Whole-egg dissolution / physical qualification |
+|---|---|---|
+| Nārāyaṇa/Hari | Explicitly continues, reclines, re-manifests creation | Divine continuity is theological, not a measured astronomical object |
+| Ananta/Śeṣa | Explicit support of the reclining Lord | Not a physical orbit or material axis identification |
+| Brahmā | His chronology and alternating days/nights continue | Two-parārdha termination is separate |
+| Kāla | Explicit remaining time-power and finite duration | No identification with Earth-day counting |
+| Karma and subtle constituents | Withdrawn/latent causal order present for renewed manifestation | Not necessarily intact gross matter |
+| Janaloka and higher regions | Janaloka explicitly populated during the event; Maharloka inhabitants relocate | Not proof of particular galaxies or stars persisting |
+| Dhruva domain/pivot | Stable beyond ordinary kalpa-dwellers; commentary supports survival beyond lower-world dissolution | No guarantee of the same material star, celestial direction, or perpetual angular invariance |
+| Egg and external coverings | Not the stated primary object of the ordinary three-world dissolution; continuity plausible by scope contrast | Aṇḍakośa dissolution explicitly associated with the later Prākṛta event; exact night-by-night covering inventory absent |
+| Earth/Bhū | Described as recovered from waters | Intact modern rocky planet and continuous spin not specified |
+| Visible Sun/Moon/planetary system | Sun and Moon described as absent in the night narrative; circuits bounded by kalpa end | No explicit guarantee of uninterrupted ordinary astronomical motion |
+| Entire Śiśumāra stellar figure | Hari survives; no explicit survival inventory of all its stellar components | A theological form is not a proof of unchanged star coordinates |
+
+**New research result:** a meaningful textual model of persistence through a change of manifest configuration is supported, with time and higher-level cosmological order remaining while the three-world order is withdrawn. It is stronger than equating Pralaya with destruction of the entire Brahmāṇḍa at every night. It does not independently establish Earth's survival before the current Kalpa, a switch of spin poles, a magnetic reversal, glaciation, or any recurring 3030/9090-year Dhruva handover. The modern astronomical mechanisms and the geological null hypothesis in §§1–5 remain unchanged.
+
+**Next test:** search the original commentaries on 3.8.11–12, 3.11.29–37, 12.4.2–6 and Viṣṇu 6.3–4 specifically for a contrast between sthāna (station), deha (body), avasthā (state), laya (withdrawal), and kāla (time); test whether any source explicitly preserves a physical moving graha through the night or assigns a distinct Dhruva to a new Kalpa. Obtain dated manuscript or printed commentary facsimiles for Śrīdhara, Viṣṇucitta, and the regional variants; no manuscript-level authentication or new physical observation was completed here. The companion PDF, original master file, and unrelated branches remain unchanged.
