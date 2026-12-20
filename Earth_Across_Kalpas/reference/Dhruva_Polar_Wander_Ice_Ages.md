@@ -980,3 +980,143 @@ Vāyu 57.18 has Krauñca; the parallel Dhruva reading does not include an explic
 | The Saptarṣi alignment proves a worldwide Earth/Kalpa transition | Not demonstrated; no alteration to the frozen geological chronology A/B |
 
 The strongest new observation is that the ancient Saptarṣi rule may preserve an actual changing stellar alignment, later generalized into a chronological scheme. A next higher-resolution astronomical test should use an independently specified long-term precession model, epoch-dependent obliquity, six-dimensional stellar astrometry, uncertainty propagation and pre-registered alternative pointer geometries. No assumed 2,700/3,030/9,090 period or historical date should tune those inputs. For the metrological unit, obtain the original Sanskrit commentaries and manuscripts of all four parallel chapters and specifically look for a gloss explaining the 101-month unit or Krauñca. Preserve both numerical traditions until that evidence is obtained. Physical precession is distinct from geological true polar wander, geomagnetic polarity changes and climate transitions. No new palaeomagnetic or glacial data were generated here, and the published PDF and other files are unchanged.
+
+## 19. Testing the 3,030/9,090-year hypothesis: long-term precession, pointer standstills, pole-star succession and physical alternatives (20 December 2026)
+
+### 19.1 Test design and independent modern model
+
+The target numbers are fixed from the textual record in §§17–18. No epoch, proper motion, obliquity or precession coefficient is fitted to them. Replace the constant-period cone with Vondrák, Capitaine & Wallace (2011, *A&A* 534 A22, [DOI](https://doi.org/10.1051/0004-6361/201117274), and 2012 corrigendum), using the published ERFA realizations [eraLtpequ](https://raw.githubusercontent.com/liberfa/erfa/master/src/ltpequ.c) and [eraLtpecl](https://raw.githubusercontent.com/liberfa/erfa/master/src/ltpecl.c). These provide equatorial and ecliptic pole direction vectors in J2000 mean equatorial coordinates over long intervals. Use the coefficients and signs exactly as supplied. The numerical implementation in this audit was an independent JavaScript evaluation of the polynomial and periodic tables; it was not a linked ERFA executable or externally benchmarked against ERFA. J2000 equatorial pole computed (−3.50e−18, 4.85e−12, 1) as a basic sign/normalization check.
+
+Stellar motion model: for J2000 equatorial coordinates α, δ define unit direction u, east tangent e = (−sin α, cos α, 0), north tangent f = (−cos α sin δ, −sin α sin δ, cos δ). With catalog proper motions μᵅ* and μδ in mas/year, calculate s(t) = unit[u + (t−2000) × (π/648000000) × (μᵅ* e + μδ f)]. The normalization is included; parallax, radial velocity/perspective acceleration, binary orbit, frame bias and uncertainties are omitted. ICRS to J2000 bias is negligible for this coarse screen; stellar extrapolation becomes less certain over the longest intervals. Dates are astronomical Julian epoch years, 0 = 1 BCE.
+
+| Object | J2000 RA (°) | Dec (°) | μᵅ* (mas/y) | μδ (mas/y) |
+|---|---:|---:|---:|---:|
+| Dubhe | 165.931965 | 61.751035 | −134.11 | −34.70 |
+| Merak | 165.460332 | 56.382434 | 81.43 | 33.49 |
+| M44 | 130.054167 | 19.621111 | −36.047 | −12.917 |
+| Regulus | 152.092962 | 11.967209 | −248.73 | 5.59 |
+| Thuban | 211.097323 | 64.375870 | −56.351 | 12.329 |
+| Kochab | 222.676358 | 74.155504 | −32.61 | 11.42 |
+| Polaris | 37.954561 | 89.264109 | 44.48 | −11.85 |
+| Vega | 279.234735 | 38.783689 | 200.94 | 286.23 |
+
+Catalog sources: [Dubhe](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=dubhe&submit=submit+id), [Merak astrometry](https://en.wikipedia.org/wiki/Merak_%28star%29) (rounded values), [M44 SIMBAD](https://simbad.harvard.edu/simbad/sim-basic?Ident=M44), [Regulus SIMBAD](https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Regulus), [Thuban SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=name+thuban), [Kochab SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Kochab&submit=SIMBAD+search), [Polaris SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Polaris), [Vega SIMBAD](https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Vega). These are screened catalog directions, not a comprehensive six-dimensional census.
+
+### 19.2 Rechecking the 100-year claim, including contrary literature
+
+Define m(t)=unit[s_Dubhe(t)+s_Merak(t)], p(t)=equatorial pole and n(t)=unit[p(t)×m(t)]. The signed perpendicular distance of target s from the pointer meridian is asin(n·s). Scan integer years −8000..2000 and linearly interpolate a sign reversal. For M44 adopt the 70′ full visible-cluster width of Sule et al. (2007), then separately the 118.2′ catalog size listed by SIMBAD, not a tuned width.
+
+| Approach | M44 center (astronomical year) | M44 integer-year range, 70′ width | Elapsed endpoint difference | Regulus center |
+|---|---:|---|---:|---:|
+| §18 constant cone, fixed stars | −2249.1 | −2303..−2196 | 107 y | −333.0 |
+| Long-term precession, fixed stars | −2199.19 | −2251..−2148 | 103 y | −321.45 |
+| Long-term precession + proper motion | **−2200.99** | **−2253..−2150** | **103 y** | **−310.18** |
+| Same motion, 118.2′ width | −2200.99 | −2290..−2115 | 175 y | same center |
+
+The 103 years (104 integer samples; approximately 2254–2151 BCE endpoints) replicate the local order-of-magnitude result of Sule et al. better than the constant-cone approximation. The wider modern cluster-size criterion gives 175 years. A visible boundary depends on the definition of the cluster, observers and selection of stars. Neither width establishes an exact 100-year residence across a complete nakṣatra. No direct ancient account of this M44 alignment was recovered. The Regulus result is a closest plane crossing, not a dating of a king or epic event.
+
+A significant contrary source was recovered: K.D. Abhyankar, “Precessional Movement of Saptarṣis,” *Indian Journal of History of Science* 43(1) (2008), [pp.73–78](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol43_1_5_KDAbhyankar.pdf), also accessible via [indexed copy](https://insa.nic.in/%28S%28w2g2oykw00hmxmpjhapy1mqf%29%29/writereaddata/UpLoadedFiles/IJHS/Vol43_1_5_KDAbhyankar.pdf#page=6). Abhyankar accepts the precessional pointer geometry but disputes Sule et al.'s choice of just the Beehive cluster as the full Puṣya domain. His Table 1 gives approximately 1200 years for Puṣya and 1000 for Āśleṣā on the forward traversal, and an explicit summer-solstice interpretation as an alternative to the stellar pointer. The article also notes that the cited ancient statement is about Maghā, not a specific documented Puṣya alignment. Our width-sensitivity experiment supports this caution; it does not invalidate the local physical geometry.
+
+### 19.3 New physical timescale candidate: the asymmetric forward sweep of the Saptarṣi pointer
+
+Abhyankar's 2008 Table 1 reports an 8,200-year forward interval (−5500 to +2700) and 17,600-year return in a simplified 25,800-year cycle. This is especially relevant to the 9,090-year unit, or the separate modern conjectural 8,100 solar-year interpretation in §17. Do not assume either number when calculating turning points.
+
+Extend the preceding model to astronomical years −17000..21000. Let k(t) be either the J2000 fixed ecliptic pole or the evolving ecliptic pole from eraLtpecl. Define q=unit[n×k]; choose the branch satisfying q·m−(q·p)(m·p)>0. For comparison with the fixed frame, calculate L=atan2(q_y cos ε₀+q_z sin ε₀,q_x), with ε₀=84381.406 arcsec. For the moving ecliptic case this is the J2000 longitude of the projected instantaneous intersection, NOT ecliptic longitude of date measured from its moving equinox. An integer-year local extremum satisfies (L(t)−L(t−1))(L(t+1)−L(t))<0. No longitude wrap happens at the detected extrema.
+
+| Numerical configuration | Earlier minimum | Subsequent maximum | Next minimum | Forward time (years) | Return time (years) | Forward shortfall from 9,090 |
+|---|---:|---:|---:|---:|---:|---:|
+| Fixed ecliptic, fixed stars | −5883 | +3031 | +19408 | 8914 | 16377 | 176 (1.94%) |
+| Fixed ecliptic, proper motion | −5883 | +3024 | +19416 | **8907** | 16392 | 183 (2.01%) |
+| Moving ecliptic, proper motion | −5848 | +3027 | +19407 | **8875** | 16380 | 215 (2.37%) |
+
+For fixed ecliptic plus proper motion the extremal longitudes are 108.034°, 165.551° and 112.222°; for moving ecliptic plus proper motion they are 108.514°, 165.558° and 111.958°. Thus the line advances across about 57°, then reverses; it does not physically circle the whole 360° nakṣatra band. The forward interval is about 8.9 kyr and reverse interval about 16.4 kyr in these implementations. This is a genuine duration generated independently by modern rotational geometry, numerically close to 9,090, but discrepant by 176–215 years, not an exact match. The criterion is selected after locating Abhyankar's paper and is exploratory. The ∼39-year spread between these implementations is method sensitivity, not a quantified probability or confidence interval. The forward interval begins before the last 7,000 years and ends about a millennium in the future; no ancient observation of the whole particular interval is known. Moreover, this is a Saptarṣi-pointer timescale, not logically a Dhruva year unless a textual bridge explains why the Purāṇa assigns the unit to Dhruva/Krauñca. It does not explain the factor three or 3,030 separately. Dividing by three yields 2958–2971 years, not 3030, and does not constitute independent validation of 3,030.
+
+Abhyankar's own 8,200-year forward value is 100 years away from the modern conjectural 8,100-year conversion, but the 8.9-kyr refined model is 775–814 years away from 8,100. This demonstrates sensitivity to reconstruction geometry; no numerical coincidence alone licenses conversion from human to lunar years. Abhyankar uses a different simplified coordinate and boundary calculation; the current result is an independently evaluated geometry, not a reproduction of every element of his model.
+
+Important distinction: the numerical maximum near astronomical year +3024/+3027/+3031 is a modern calendar epoch and not a period of 3,030 years. Assigning physical meaning to the near-equality of an epoch label and the ancient duration would be invalid.
+
+### 19.4 A different Dhruva: selected pole-star closest approaches
+
+For each of four commonly discussed pole-star candidates from the catalog above, scan −15000..18000 and minimize arctan2(|p×s|,p·s). Evaluate also a consistent 5° maximum pole-distance criterion, chosen as a simple illustrative threshold, not a recovered Sanskrit visibility threshold. This is not an exhaustive bright-star census, and dates are nearest integer year in the specified scan.
+
+| Star | Epoch of closest approach (astronomical year) | Minimum angular distance | Within 5° in scan (inclusive samples) |
+|---|---:|---:|---|
+| Vega | −12043 | 3.468° | −12635..−11452 |
+| Thuban | −2795 | 0.101° | −3680..−1908 |
+| Kochab | −1059 | 6.528° | Never |
+| Polaris | +2102 | 0.460° | +1217..+2990 |
+
+Candidate pair differences (no textual stellar identification assumed):
+
+- Vega to Thuban: 9248 years = 158 years above 9090 (1.74% relative to 9090). This crosses the late glacial–Holocene interval, and is not a direct succession: additional stars such as Tau Herculis were nearer the pole in intervening millennia. Vega also lies outside the last 7000 years. This pair was selected after examining the results, and cannot authenticate Krauñca as Vega.
+- Kochab to Polaris: 3161 years = 131 above 3030 (4.32%). Kochab fails the same 5° threshold, and other nearer candidates are not enumerated. 
+- Thuban to Polaris: 4897 years, neither target.
+- Thuban and Polaris 5° windows last 1772 and 1773 elapsed years, respectively; Vega's window lasts 1183 years. They are neither 3030 nor 9090.
+
+NASA explains the pole-star change as axial precession ([NASA StarChild](https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question64.html?TB_iframe=true&width=906.3)); [historical pole-star overview](https://www.astronomy.com/science/the-north-star-club/). The result actually disfavors a fixed-duration pole-star office unless classical texts supply a unique stellar identification and a consistent angular selection criterion. The Sanskrit Krauñca is multi-sense and includes a bird name ([Apte dictionary entry](https://www.transliteral.org/dictionary/क्रौञ्च/word)); Hayashi's “Heron year” is not a star-catalog match. No new primary Sanskrit commentary assigning Krauñca to an identifiable star or declaring an immediately preceding Dhruva was recovered in this turn.
+
+### 19.5 Direct axis return test; orbital, solar and geomagnetic controls
+
+For each lag, start at every integer astronomical year −4974..2026 and compute separation between p(t) and p(t+lag). Future end epochs are included for larger lags; this is a geometry test, not an observational dataset. A physical return of the orientation requires separation near zero.
+
+| Lag (years) | Minimum separation | Maximum separation |
+|---:|---:|---:|
+| 2,700 | 14.713° | 15.121° |
+| 3,030 | 16.432° | 16.897° |
+| 9,090 | 40.725° | 42.390° |
+| 27,270 (= 3 × 9,090) | 11.928° | 12.430° |
+
+Thus neither target nor the trial triple of 9090 returns the pole to the original direction for these epochs. The figures represent angular displacement relative to the inertial equatorial frame, not motion of geographic poles over the crust. Near one precessional longitude revolution is not identical to a repeat of the three-dimensional pole vector.
+
+Independent physical comparison:
+
+- Axial precession ~25.8 kyr; climatic precession has major components near 19 and 23 kyr; obliquity ~41 kyr; eccentricity ~100 and 400 kyr. None is a fundamental 3030/9090-year return ([NASA Milankovitch overview](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/), [IPCC orbital forcing](https://www.ipcc.ch/site/assets/uploads/2018/05/ar4_wg1_full_report-1.pdf#page=67)). The natural frequency difference of 19 and 23 kyr has beat period 109,250 y, not either target. Integer fractions of these periods can be manufactured but need an independently specified physical observable and harmonic selection.
+- The Saros is approximately 18.03 y and individual eclipse series last roughly 12–15 centuries ([NASA eclipse Saros](https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html)); neither target is a fundamental Saros. Near-integer multiples by themselves do not reproduce full Earth-Moon-Sun geometry.
+- Solar Hallstatt variability is reported broadly near 2.1–2.5 kyr, with debated physical origin ([2016 review](https://www.sciencedirect.com/science/article/pii/S0012825216301453)); not a calibrated 3030-year cycle and no basis for tripling it.
+- González-López et al. (2021), [*Characteristic periods of the paleosecular variation of the Earth's magnetic field during the Holocene from global paleoreconstructions*](https://doi.org/10.1016/j.pepi.2021.106656), analyze four global field models. Reported characteristic energy times are approximately 7000, 2000, 1000–1400, 600–800 and 250–400 years. The 7000-year feature is a low-frequency trend estimated from two declines and one rise, not proof of periodic reversals. The reported axial dipole characteristic recurrence is not 9090 and no diagnostic 3030-year peak was found in their listed results. The [GFZ CALS10k.2 dataset and code](https://www.gfz.de/en/section/geomagnetism/data-products-services/mag-models/calsxk-10000-3000-years-bp) is a suitable future independent field time-series test; no raw geomagnetic coefficients were processed here.
+- A global 2024 synthesis of 1142 palaeoclimate records finds a strong 8.2 ka excursion primarily centered on the northern Atlantic and no globally coherent 4.2 ka climate excursion ([Nature Communications](https://www.nature.com/articles/s41467-024-50886-w)). Dates before present are event ages, not recurrence intervals. Neither 3.03 ka nor 9.09 ka is independently established as a globally synchronized transition by that comparison. The 7 kyr observation window contains only about 2.31 nominal 3030-year intervals and 0.77 of 9090; the fundamental frequency resolution of a 7 kyr window is about 1/7000 cycles per year. It cannot by itself establish a recurring 9090-year phenomenon. No direct climate or geomagnetic data were fit in this round.
+
+### 19.6 Reproducibility recipe and assessment
+
+To reproduce with an independent installed pyerfa implementation, use this equivalent algorithm (the executed calculation used the explicit ERFA coefficient tables in JavaScript, not this Python snippet):
+
+```python
+import numpy as np
+import erfa
+M = np.pi / 648000000
+eps = np.deg2rad(84381.406/3600)
+def unit(x): return x / np.linalg.norm(x)
+def star(t,row,motion=True):
+    ra,dec,ma,md=row
+    a,b=np.deg2rad([ra,dec])
+    u=np.array([np.cos(a)*np.cos(b),np.sin(a)*np.cos(b),np.sin(b)])
+    east=np.array([-np.sin(a),np.cos(a),0])
+    north=np.array([-np.cos(a)*np.sin(b),-np.sin(a)*np.sin(b),np.cos(b)])
+    return unit(u+(t-2000)*M*(ma*east+md*north) if motion else u)
+def components(t,dubhe,merak,motion=True):
+    p=erfa.ltpequ(t)
+    m=unit(star(t,dubhe,motion)+star(t,merak,motion))
+    return p,m,unit(np.cross(p,m))
+def pointer(t,dubhe,merak,motion=True,moving=False):
+    p,m,n=components(t,dubhe,merak,motion)
+    q=unit(np.cross(n,erfa.ltpecl(t if moving else 2000.)))
+    if q@m-(q@p)*(m@p)<0: q=-q
+    return np.rad2deg(np.arctan2(q[1]*np.cos(eps)+q[2]*np.sin(eps),q[0]))
+def gap(t,dubhe,merak,target,motion=True):
+    _,_,n=components(t,dubhe,merak,motion)
+    return np.rad2deg(np.arcsin(n@star(t,target,motion)))
+# Input rows from the table above; search integer years and local extrema.
+# Direct pole separation = degrees(atan2(norm(cross(p1,p2)), dot(p1,p2))).
+```
+
+| Finding | Assessment |
+|---|---|
+| Local ∼100-year M44 alignment under 70′ visible-width hypothesis | Refined numerical replication; width-dependent |
+| Actual forward Saptarṣi pointer traversal of ∼8.9 kyr | Independently computed physical candidate near 9090, not exact; no textual attribution |
+| Uniform 3030/2700-year stellar revolution | Not supported by pointer geometry |
+| 3030 and 9090 as equal-span Dhruva succession | Not supported on the selected star test |
+| 9090 as a direct axial return | Rejected for tested epochs |
+| 3030-year magnetic/climate cycle or 9090-year global transition | Unestablished; literature screen only |
+| 3,030/9,090 exact relation | Preserved as textual metrological fact; physical origin unresolved |
+
+The new research target is the asymmetric Saptarṣi pointer sweep, rather than an invented 9,090-year full axial revolution. The near numerical agreement merits source investigation, including whether any original text discusses a forward and backward course, a standstill or the boundary stars Punarvasu/Pūrvā Phalguṇī in connection with the named Dhruva/Krauñca year. Until such a bridge and independent observational criterion are recovered, do not identify 9,090 as the forward sweep or infer 3,030 from it. No alteration to the frozen geological dates A/B, no new evidence of rapid geographic polar wander or magnetic flips, and no revision to the published PDF. This turn's direct calculations address the two named intervals and extend earlier §18, not the entirety of all Purāṇas or geological datasets.
