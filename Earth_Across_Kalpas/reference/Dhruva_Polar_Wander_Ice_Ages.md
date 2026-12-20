@@ -362,3 +362,68 @@ Verses 57–64 describe widespread biological loss, seven blazing suns, desiccat
 | 3.186.56–74 | Literary description of environmental upheaval at thousand-yuga end | A specific ice age, measured polar wander or magnetic reversal |
 
 This strengthens the comparative philological question (especially when compared with Maitrī Upaniṣad's reference to Dhruva's displacement) without demonstrating that the accounts describe the same event. The Bhīṣmaparvan portent and Vanaparvan cosmic dissolution are separate narrative settings. No astronomical date, absolute pole direction, motion amplitude, or physical relation between geographically true polar wander, axial precession and geomagnetic reversal is supplied. These mechanisms remain distinct. The 30.205° Karelian apparent-polar-wander target, A/B chronology and geological controls in earlier sections remain unchanged; no new palaeomagnetic calculation or correlation is asserted. A hypothesis of continued rotation with reorientation is physically possible but a common Earth-wide event requires independent geological testing. Neither this surveyed epic material nor the Harivaṃśa supplies an explicit rule appointing a new Dhruva each Kalpa. Further manuscript collation and a complete concordance of dhruva-, kalpa-, pralaya- and directional terms in the epic remain outstanding.
+
+
+## 12. Further physical-Earth descriptions in the Mahābhārata and comparative Purāṇic climate passages (2026-12-20)
+
+### 12.1 Terrestrial phenomena adjacent to the Dhruva portent (Bhīṣmaparvan 6.3)
+
+| Critical Edition verse | Textual description | Physically possible analogue (not identification) |
+|---|---|---|
+| 11 | Repeated shaking of Earth | Seismic shaking |
+| 16 | Unusual motion of Dhruva | Apparent stellar/polar displacement; recensional and commentary caveats in §11 |
+| 18 | Abnormal crops | An agricultural portent; no climatic parameter |
+| 30 | Dust obscuring the directions | Atmospheric dust loading |
+| 32 | Reversed river flow and turbulent wells | Flood backflow and groundwater disturbance |
+| 32–33 | Ulkā and luminous phenomena | Meteoric/atmospheric phenomena |
+| 35 | Peaks of Kailāsa, Mandara and Himavat falling with loud sounds | Landslides and rock avalanches |
+| 36 | Earth shaking and repeated disturbance of four oceans and their shorelines | Seismic marine inundation |
+| 37 | Powerful winds uprooting trees and carrying gravel | Severe winds |
+
+6.3.36:
+
+> महाभूता भूमिकम्पे चतुरः सागरान्पृथक् ।
+> वेलामुद्वर्तयन्ति स्म क्षोभयन्तः पुनः पुनः ॥
+
+Earth shaking and disturbances of the oceans' shores appear together. The chapter is a portent catalogue, not a dated geophysical survey; its four-ocean cosmography is not automatically a modern geographic classification. The association does not demonstrate that all phenomena occurred together or were caused by pole motion. Earthquakes and landslides can generate marine inundation independently of a physical polar reorientation.
+
+Sources: [Critical Edition Bhīṣmaparvan](https://sanskritdocuments.org/mirrors/mahabharata/unic/mbh06_sa.html); [NOAA tsunami mechanisms](https://www.noaa.gov/explainers/science-behind-tsunamis); [USGS earthquake-induced hazard chains](https://www.usgs.gov/publications/earthquake-induced-chains-geologic-hazards-patterns-mechanisms-and-impacts).
+
+### 12.2 A barren Earth during dissolution — Śāntiparvan 12.225.2
+
+> ततः प्रलीने सर्वस्मिन्स्थावरे जङ्गमे तथा ।
+> अकाष्ठा निस्तृणा भूमिर्दृश्यते कूर्मपृष्ठवत् ॥
+
+After the disappearance of mobile and stationary beings, Earth is described as devoid of wood and grass, resembling a tortoise's back. This is a staged distinction between destruction of surface life and the subsequent dissolution of material elements in the chapter. It does not say explicitly that the Earth's solid mass survives all stages of Brahmā's night, and neither the tortoise analogy nor absence of vegetation establishes glaciation or sphericity.
+
+[Śāntiparvan 12.225.2 Sanskrit](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-12/chapter-225/verse-2/).
+
+### 12.3 Polar-season geometry and the cosmographic reference
+
+- Śāntiparvan 12.224.16: *daive rātryahanī varṣaṃ … ahastatrodagayanaṃ rātriḥ syād dakṣiṇāyanam* — one year is a day-night of the gods, northward solar course as day, southward as night. This resembles the geometric polar day/night idealization; at the geographic North Pole daylight is approximately half a year (actual sunrise/sunset affected by atmospheric refraction and solar angular size). The text does not explicitly identify the divine realm with the geographic pole, measure obliquity, or claim a changed axis. [Sanskrit chapter](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-12/chapter-224/).
+- Vanaparvan 3.160.12 locates Meru in the northern direction; 26–29 describe the Sun's path around Meru and the related motion of Moon and constellations. Verses 33–34 link the Sun's returning course with rain, wind and heat sustaining life. This is cosmographic and apparent-motion language, not an explicit assertion of Earth's rotation or a modern heliocentric model. [Sanskrit chapter](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-3/chapter-160/).
+- Bhīṣmaparvan 6.6.12–16 calls Sudarśana-dvīpa *parimaṇḍala* and *cakrasaṃsthita* (round, wheel-configured), surrounded by salt ocean, and seen in the lunar disk as a face in a mirror. The subject is a dvīpa, not an explicitly quantified globe. The lunar comparison does not establish a reflected image of Earth on the Moon or a map of ancient continents. [Sanskrit text](https://indike.org/pramana/in.lit.mahabharata.vyasa.6.6).
+
+### 12.4 Hydrological and seasonal process observations
+
+- Śāntiparvan 12.315.39 describes water conveyed from the oceans by wind and associated with clouds; 41 describes transport of clouds and rainfall. [Sanskrit 12.315.39](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-12/chapter-315/verse-39/).
+- Anuśāsanaparvan 13.97.20 describes the Sun drawing up moisture by its rays and returning it as seasonal rain. [Sanskrit 13.97.20](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-13/chapter-97/verse-20/).
+- Śāntiparvan 12.350.5 describes an eight-month uptake of water and its return in season. This is consistent with a regional seasonal framework, not a globally fixed rainfall calendar or a quantitative evaporation model. [Sanskrit 12.350.5](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-12/chapter-350/verse-5/).
+- For independent modern scholarship on ancient Indian hydrological descriptions, see [Hydrology and water resources management in ancient India, HESS 24 (2020), 4691](https://hess.copernicus.org/articles/24/4691/2020/). Numbering varies with recension; the Sanskrit references above follow the linked witnesses rather than silently harmonizing that paper's numbering.
+
+### 12.5 Particularly relevant comparative link: Brahmāṇḍa Purāṇa 1.22.10–17
+
+1.22.11 (Devanagari normalized from the consulted IAST digital witness):
+
+> वर्षा घर्मो हिमं रात्रिः संध्या चैव दिनं तथा ।
+> शुभाशुभं प्रजानां च ध्रुवात्सर्वं प्रवर्तते ॥
+
+The passage attributes rain, heat, cold/frost/snow (*hima*), night, twilight and day to Dhruva. Verse 10 also lists rising and setting, northern and southern ayanas, equinoxes and planetary appearances. Verses 12–17 connect solar uptake, wind, clouds, precipitation and repeated water circulation with the Dhruva-centred cosmology. [Brahmāṇḍa Purāṇa Sanskrit chapter 1.22](https://indike.org/pramana/in.purana.brahmanda.1.22); [independent chapter translation](https://vedicpeople.com/puranas/maha-puranas/brahmanda-purana/read/as-is-translation/chapter-022).
+
+A parallel cosmology in [Viṣṇu Purāṇa 2.9, academic translation](https://press-files.anu.edu.au/downloads/press/n8264/html/book02.xhtml?page=7) connects Dhruva, the celestial bodies, the Sun and the production of rain. These passages explicitly relate the polar reference to recurring climate/seasonal phenomena in their own cosmological model. They do not describe a shift of Dhruva as triggering an ice age or specify an actual Kalpa-scale change. Shared Purāṇic material is not automatically independent testimony.
+
+### 12.6 Physical correlation without assuming a transition
+
+The celestial pole is the intersection of the spin-axis line with the celestial sphere. Its stellar marker does not cause the climate. Obliquity and orbital precession change seasonal insolation; true polar wander relocates geographical latitudes of crustal sites, whereas geomagnetic reversals need not change the mechanical pole. These mechanisms must be tested separately. [NASA Milankovitch cycles](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/).
+
+The explicit clustering of geophysical portents and anomalous Dhruva in Bhīṣmaparvan 6.3, along with the Dhruva/climate vocabulary in Brahmāṇḍa Purāṇa 1.22, supplies useful textual targets for the research. It does not date a single geological transition, demonstrate cessation or continuation of rotation in Brahmā's night, identify an ice-age deposit, quantify polar wander or establish geomagnetic reversal. The original manuscript witnesses and additional commentaries for these passages have not yet been collated. No prior geological quantities, time targets or conclusions have been altered.
