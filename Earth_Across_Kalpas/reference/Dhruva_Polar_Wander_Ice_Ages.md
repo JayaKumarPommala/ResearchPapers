@@ -769,3 +769,107 @@ As of late 2026 CE the ninth Manvantara start is roughly 496.363 Myr in the futu
 ### 16.6 Consequence for Dhruva/Earth-across-Kalpas hypothesis
 
 The texts establish three different scales of cyclic identity: Yuga-specific Gaṇeśa forms; Kalpa-dependent Gaṇeśa birth accounts; Manvantara-specific Indra offices, with an explicit present-to-future identity for Kārttikeya. These support testing whether *Dhruva* is likewise used as a duration-dependent role rather than necessarily one physical star. They do not establish that a new Dhruva is assigned in every Kalpa, nor map any deity to a particular stellar object. No physical pole shift, magnetic reversal, rotational discontinuity or stratigraphic marker follows from these passages alone. The Sanskrit passages here were checked in accessible electronic editions, not collated against all manuscript witnesses or original commentaries.
+
+
+## 17. Dhruva as a cosmic position: original commentary and Dhruva-saṃvatsara (2026-12-20)
+
+### 17.1 Explicit hierarchy of tenure — distinguish the person, the abode, and the reference
+
+Viṣṇu Purāṇa 1.12.93–94 directly compares divine tenure scales:
+
+> केचिच्चतुर्युगं यावत्केचिन्मन्वन्तरं सुराः ।  
+> तिष्ठन्ति भवतो दत्ता मया वै कल्पसंस्थितिः ॥ ९३ ॥  
+> सुनीतिरपि ते माता त्वदासन्नातिनिर्मला ।  
+> विमाने तारका भूत्वा तावत्कालं निवत्स्यति ॥ ९४ ॥
+
+Some gods remain for a Caturyuga, others for a Manvantara; Dhruva receives Kalpa-duration residence. Sunīti is to reside nearby, taking stellar form for that same duration (*tāvatkālam*). The grant (*dattā*) is an assigned station or tenure, not an explicit rule of succession. Verse 94 does not identify her with any catalogued star; no angular separation or coordinates are supplied. See §9 for Śrīdhara's explicit *ākalpāntam* + subsequent liberation and §16 for explicit Indra succession. The wording of the latter is stronger than the evidence for Dhruva replacement. Source: https://anadidhara.com/scriptures/vishnu-purana/1.12 ; modern scholarly translation McComas Taylor (2021), p. 95, https://wiswo.org/books/_resources/book-reference-pdfs/Taylor-2021-Visnu-Purana.pdf .
+
+A new relevant passage is Bhāgavata 4.12.25–26, especially:
+
+> अनास्थितं ते पितृभिर् अन्यैर् अप्य् अङ्ग कर्हिचित् ।  
+> आतिष्ठ जगतां वन्द्यं तद् विष्णोः परमं पदम् ॥ २६ ॥
+
+Dhruva is invited to occupy the supreme station of Viṣṇu which neither his ancestors nor others had ever occupied. Compare 4.9.20 (*nānyair adhiṣṭhitam*). This is positive counter-evidence against claiming that this very spiritual station had a succession of previous incumbents. It does not say that the physical sky never had an earlier polar reference star.
+
+Original Sanskrit commentaries newly retrieved in electronic transcription:
+- Śrīdhara Svāmin, Bhāvārthadīpikā on 4.9.20: *dhruvā kṣitir nivāso yasmin* (that which has a stable residence). On 4.12.25 he explains the Saptarṣis seeing from below and the Moon and others circling clockwise; *ātiṣṭhādhiṣṭha* is his gloss for taking up residence.
+- Madhva, Bhāgavata-tātparya on 4.12.25: *śiśumāro dhruvaś caiva saṃsthitau yat-pure sadā* — Śiśumāra and Dhruva are ever situated in that abode. No succession is named.
+- Jīva Gosvāmin, Krama-sandarbha on 4.12.25: *jyotiś-cakra-gatyā vyapadiśyate—dhruva-padasya tad-asaktatvāt*; the movement of the celestial circle supplies the description because Dhruva's station is not bound to it. Read in his theological context, this does not give an inertial-frame physical equation.
+- Viśvanātha Cakravartin, Sārārtha-darśinī on 4.9.20–21: *dhruvā nityā kṣitir nivāso yatra tat*. On 4.9.21 he explicitly records two interpretations: *avāntara-kalpa-vāsināṃ parastān mahā-kalpa-paryantaṃ sthāsnu, tato mahā-pralaye sati dhruvasya mahā-vaikuṇṭhārohaṇam iti kecit* — some say the station remains beyond intermediate Kalpa-dwellers through Mahākalpa, with ascent at Mahāpralaya. Others construe it as beyond even Mahākalpa-dwellers because of its eternal nature as Bhagavalloka (*bhagaval-lokatvena nityatvān mahākalpa-vāsinām api parastād ity apare*). This is important original Sanskrit counterweight to a universal day-of-Brahmā replacement rule, and not merely a modern English purport.
+- The accessible 4.12.26 compilation gives no individual gloss at that verse. Do not invent one.
+
+Sources: https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/04/09/ (indexed Sanskrit excerpts; direct full-page retrieval did not succeed); https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/04/12/ (full page and Sanskrit excerpts retrieved); https://sreegd.github.io/shastra-folio/sb/4/9/20-21/ (English commentary parallel). These recover some original-language glosses that were pending in §10.3; no independent manuscript facsimile collation is claimed.
+
+### 17.2 Haribhaktisudhodaya — Kalpa-Dhruva
+
+A further witness, the 20-chapter Haribhaktisudhodaya, traditionally presented as part of a Nāradīya Purāṇa, uses the distinctive compound at 6.2:
+
+> वासुदेव-परं जप्यं जप्त्वा प्राप पुरोऽर्भकः  
+> ध्रुवः कल्प-ध्रुवं स्थानं ब्रह्मादि दिविजोपरि ।
+
+The boy Dhruva attained a Kalpa-stable station after japa directed to Vāsudeva. At 7.35 (the electronic transcription repeats a near-identical verse at 7.34):
+
+> आधार-भूतः सकल-ग्रहाणां  
+> कल्प-ध्रुवः सर्व-जनैश् च वन्द्यः  
+> मम प्रसादात् तव सा च माता  
+> तवान्तिक-स्थास्तु सुनीतिर् आर्या ।
+
+The station/person is described as support of the grahas and *kalpa-dhruva*; his mother is to be nearby by divine grace. Verse 7.33 distinguishes the attained station from eventual attainment of the Lord. The form *kalpa-dhruvaṃ* in the duplicate 7.34 and *kalpa-dhruvaḥ* at 7.35 should not be treated as two independent attestations. The available English translation at 7.34 reads the abode as enduring even during cosmic dissolution, so the Sanskrit and interpretation must be preserved separately. There is no named replacement. The work's Nāradīya association is a traditional attribution, not proof that it belongs to the standard extant Nārada Mahāpurāṇa.
+
+Sources: https://vishvasa.github.io/kalpAntaram/dharmaH/pramANa-sankalanam/haribhakti-works_haribhaktisudhodaya/sarva-prastutiH/06/ ; https://vishvasa.github.io/kalpAntaram/dharmaH/pramANa-sankalanam/haribhakti-works_haribhaktisudhodaya/sarva-prastutiH/07/ ; https://www.wisdomlib.org/hinduism/book/haribhakti-sudhodaya/d/doc1129027.html ; Tanjore manuscript catalogue no. 10558 https://jainqq.org/booktext/Descriptive_Catalogue_of_Sanskrit_Manuscripts_in_Tanjore_Vol_15_Romanized/020240 (catalogue record, not photographed verse).
+
+### 17.3 New numerical finding — Dhruva and Krauñca years
+
+Brahmāṇḍa Purāṇa 1.29.17–18 (also I.2.29 in sectional numbering) gives:
+
+> त्रीणि वर्ष सहस्राणि मानुषाणि प्रमाणतः ।  
+> त्रिंशदन्यानि वर्षाणि मतः सप्तर्षिवत्सरः ॥१७॥  
+> नव यानि सहस्राणि वर्षाणां मानुषाणि तु ।  
+> अन्यानि नवतिश्चैव ध्रुवः संवत्सरः स्मृतः ॥१८॥
+
+Thus the native numbers are 3000+30 and 9000+90 **mānuṣa years**. Vāyu Purāṇa 57.18 has the same number but *krauñcaḥ saṃvatsaraḥ* rather than *dhruvaḥ saṃvatsaraḥ*. The difference is in designation, not duration.
+
+| Source | Location | Saptarṣi year in mānuṣa years | 9,090-year designation |
+|---|---|---:|---|
+| Liṅga | 1.4.19–21 | 3030 | dhrauvaḥ saṃvatsaraḥ |
+| Brahmāṇḍa | 1.29.17–18 | 3030 | dhruvaḥ saṃvatsaraḥ |
+| Matsya | 142.13–14 (143 in another edition) | 3030 | dhruvasaṃvatsaraḥ |
+| Vāyu | 57.17–18 | 3030 | krauñcaḥ saṃvatsaraḥ |
+
+Exact ratio 9090 / 3030 = 3. Parallel material is not four independent measurements. The surrounding Vāyu/Liṅga passages give 360 human years per divine year and 36,000 per hundred divine years. A Brahmāṇḍa electronic reading at 1.29.19 has 26,000 for a hundred divine years, inconsistent with its own earlier 360 ratio; do not silently select it as a precession period or emend without printed witnesses.
+
+Primary texts: https://indike.org/pramana/in.purana.brahmanda.1.29 ; https://library.livingbliss.org/puranas/brahmanda/1-29 ; https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-4 ; https://vedicreserve.miu.edu/puranas/linga_purana.pdf (scan transcription OCR varies); https://vmlt.in/books/matsyapurana/mpur-142 ; https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_५७ ; Vāyu scanned-page transcription record https://sa.wikisource.org/wiki/पृष्ठम्:वायुपुराणम्.djvu/४६७ (unproofread).
+
+Interpretive caution: modern Sūryasiddhānta Hindi explanatory material https://www.sushmajee.com/ms-ppp/text/ss-hindi-arun.pdf (PDF p. 13) proposes prior Krauñca prominence. It does not supply an independent original passage that identifies a predecessor pole-star, and its OCR arithmetic is unreliable. A naming variant is not a succession statement. No star identification, Kalpa ordering of the variant or 360° physical orbit is stated in the defining verses.
+
+### 17.4 Resolve the Saptarṣi-period conflict before testing a physical model
+
+The other native scheme states a hundred human years associated with each Nakṣatra: Bhāgavata 12.2.27–28, Viṣṇu 4.24.25, Vāyu 99.421–422, Matsya 273.42–44 and Varāhamihira Bṛhatsaṃhitā 13.4. Bhāgavata 12.2.27–28 describes the two rising foremost Saptarṣi stars and the Nakṣatra aligned between them. Śrīdhara's original gloss identifies Pulaha and Kratu and repeats the hundred-year rule. With 27 equal steps this arithmetic gives 2700 years, whereas 3030/100=30.3, not an integer mansion count. Even 28 × 100 is 2800, not 3030.
+
+Takao Hayashi, *The Units of Time in Ancient and Medieval India*, History of Science in South Asia 5.1 (2017), pp. 64–65, proposes an emendation of Vāyu 57.17 from words for thirty additional years to words for three hundred fewer, yielding 2700, explicitly an editorial conjecture rather than an authenticated variant across all witnesses. If that number is substituted while leaving 9090 unchanged, the exact threefold relationship disappears: 9090/2700=3.3666667. If both are modified so the ratio remains 3, the result 8100 is a constructed alternative, not the attested 9090 verse. Keep the two schemes separate. Source: https://www.erudit.org/en/journals/hssa/2017-v5-n1-hssa09857/1116265ar.pdf ; original Śrīdhara Sanskrit on Bhāgavata 12.2.27–28 https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/12/02_kali-dharmaH/ .
+
+If attempting to reconcile via different year lengths, 3030 mānuṣa years equal 2700 Julian solar years only if each mānuṣa year is 325.4703 days (using 365.25 days per Julian year). A proposed 12×27-day year is 324 days and instead yields 9090×324/365.25=8063.409 solar years; 12×27.321661 days gives 8159.471 years. Neither yields exactly 8100. More fundamentally, these passages do not prescribe that year conversion. See https://sanskritdocuments.org/sites/puranaindex/html/09pha-bha/tippani/ब्रह्माbrahmaa.html for the modern proposed conversion; do not silently adopt it.
+
+### 17.5 Numerical astronomical countertest — no fitted factors
+
+For a present approximate axial precession period P=25,772 solar years, supported by modern educational astronomy references below, compare only under the provisional assumption that mānuṣa years equal solar years:
+
+| Hypothesis | Period (years) | Difference relative to modern P |
+|---|---:|---:|
+| Attested Dhruva year as a full precession | 9090 | −64.73% |
+| Three Dhruva years as a full precession | 27270 | +5.8125% |
+| Constructed 8100-year value ×3 | 24300 | −5.7116% |
+| Exact modern one-third precession | 8590.6667 | Not 9090 |
+| Native Saptarṣi year as one full precession | 3030 | −88.24% |
+
+At the modern mean phase rate, 9090 years accumulates 126.975° of precessional longitude, not exactly 120°. This is a longitude-phase comparison, not the angular separation of two pole directions on the sphere. There is no textual warrant in the cited time-unit definitions to multiply a Dhruva year by three to obtain a full precession; the native factor 3 relates Saptarṣi to Dhruva only. We reject declaring any of these near matches an independent derivation of axial precession. A number called a year may be a conventional time unit, not a measured orbit. Precession changes slowly, and modern rates cannot be extrapolated to the frozen Kalpa boundary around 1.973 Ga.
+
+Sources: modern illustrative period https://extension.usu.edu/utahmasternaturalist/files/course-materials/master-astronomer-handbook-2019-hi-res.pdf ; NASA on pole motion and historical Thuban https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm .
+
+### 17.6 Decision and research implications
+
+- Established textual structure: assigned Dhruva residence; a Kalpa-scale tenure in Viṣṇu Purāṇa; alternative longer-duration understandings in Bhāgavata commentarial tradition; a native 9090-year unit and its exact threefold relation to a 3030-year Saptarṣi unit.
+- Strong counterevidence to repeated occupancy of the same spiritual station: Bhāgavata 4.9.20 and 4.12.26.
+- New research lead: Krauñca nomenclature and the unresolved 3030/2700 discrepancy. Seek original Śivatoṣiṇī on Liṅga 1.4.19–21, Vāyu/Matsya/Brahmāṇḍa manuscript variants and traditional gloss on what the unit actually measures, including whether *saṃvatsara* denotes an observable return or merely a metrological convention. None was independently recovered for the 9090 definition in this audit.
+- Not established: Krauñca as a previous pole star, a different personal Dhruva appointed in each Kalpa, a 9090-year physical precession cycle, or any new geological event near the frozen boundaries. A physical celestial-pole direction can change without replacing a spiritual abode. No change to the prior geological conclusions or dates A and B.
+
