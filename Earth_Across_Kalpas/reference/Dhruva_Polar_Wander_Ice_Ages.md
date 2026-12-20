@@ -427,3 +427,58 @@ A parallel cosmology in [Viṣṇu Purāṇa 2.9, academic translation](https://
 The celestial pole is the intersection of the spin-axis line with the celestial sphere. Its stellar marker does not cause the climate. Obliquity and orbital precession change seasonal insolation; true polar wander relocates geographical latitudes of crustal sites, whereas geomagnetic reversals need not change the mechanical pole. These mechanisms must be tested separately. [NASA Milankovitch cycles](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/).
 
 The explicit clustering of geophysical portents and anomalous Dhruva in Bhīṣmaparvan 6.3, along with the Dhruva/climate vocabulary in Brahmāṇḍa Purāṇa 1.22, supplies useful textual targets for the research. It does not date a single geological transition, demonstrate cessation or continuation of rotation in Brahmā's night, identify an ice-age deposit, quantify polar wander or establish geomagnetic reversal. The original manuscript witnesses and additional commentaries for these passages have not yet been collated. No prior geological quantities, time targets or conclusions have been altered.
+
+
+## 13. Holocene screening: the last 7,000 years (approximately 4975 BCE–2026 CE)
+
+### 13.1 Scope and dating discipline
+
+This is a separate historical/Holocene comparison, not a replacement for the frozen deep-time A/B Kalpa targets. The traditional Kali epoch (3102 BCE) is used only as a declared comparison date, not a geologically authenticated event or date of the Mahābhārata conflict. Geological ages in calibrated years BP use 1950 CE as reference, not 2026. With no historical year zero, 5051 BP corresponds to 3102 BCE, 5200 BP to approximately 3251 BCE, 5300 BP to approximately 3351 BCE, and 4200 BP to approximately 2251 BCE. Rounded age estimates and broad dating intervals must not be converted into precision event dates.
+
+### 13.2 Positive and negative evidence
+
+| Evidence | Date or interval | Physical interpretation and limitations |
+|---|---|---|
+| Krishna Delta core stratigraphy and 59 AMS dates | Relative sea level rose from ~−9 m to −3 m between 8.3 and 6.3 cal ka BP; stabilized near present level ~5 ka BP | Deglacial coastal change; partly overlaps the screening interval; not instantaneous planetary flooding. |
+| Southern Saurashtra relict mudflat, dunes and marine notches | Mid-Holocene high relative sea level ~7.3–5.1 ka BP | Partly overlaps range. Local relative sea level depends on numerous mechanisms; not a worldwide rise at 3102 BCE. |
+| Northwest Indian lake/proxy records | Aridity may have commenced ~5.3 cal ka BP | Regional onset and uncertainty, not exact event. |
+| Quelccaya buried vegetation and other climate proxies | Approximately 5.2 ka BP (~3251 BCE) | Tropical glacier advance/climate reorganization proposed by Thompson et al. (2006); not a new global glaciation; broad regional comparability requires testing. |
+| Thuban near north celestial pole | Approximately 3000–2700 BCE | Ordinary axial precession; no geographic pole exchange. |
+| Andaman palaeotsunami sand sheets | Inferred prehistoric deposits with age ranges 3020–1780 BCE and 2000–3000 BCE | Regional inundation from probable seismic sources; overlapping intervals do not establish event synchrony or a date in 3102 BCE; oldest events lack established source. Another inferred event before 5600–5300 BCE lies outside requested interval. |
+| Dharamjali cave trace element and isotope records | 4.2–3.97 ka BP (~2251–2021 BCE) | Repeated summer/winter drought episodes. 2024 global review and 1142-record synthesis do not support a synchronous worldwide megadrought. |
+| Kaali crater, Estonia, ejecta charcoal | Impact probably shortly after 1530–1450 BCE in 2016 study; earlier published estimates disagree | Local meteorite impact; no demonstrated worldwide climatic or rotational consequence. |
+| Levantine Iron Age Anomaly | Roughly 10th–8th centuries BCE | Archaeointensity variation in geomagnetic field; not a magnetic polarity reversal or geographical polar displacement. |
+| Late Antique Little Ice Age | ~536–660 CE | Volcanically associated cooling in parts of Northern Hemisphere; no new global ice age. |
+| Himalayan frontal thrust surface rupture | ~1100 CE | Palaeoseismic study in Nepal; approximately 17 m surface displacement; not proof of a global shift. |
+| Sumatra-Andaman earthquake and tsunami | 2004 CE | Observed Mw 9.1 earthquake and tsunami; modern analogue for combined seismic shaking and inundation, not Kalpa transition. |
+| Sutlej abandoned Ghaggar-Hakra palaeochannel | Shortly after ~8 ka BP | Outside requested 7,000-year window. OSL chronology indicates major avulsion before Indus urban civilization, not evidence of a river reversal in 3102 BCE. |
+| Full geomagnetic polarity reversal | Last ~780 ka ago (USGS rounded age) | Outside scope; none in the last 7,000 years. Ordinary secular variation occurred. |
+| Catastrophic geographic pole exchange or sudden many-degree global true polar wander | No authenticated event retrieved in surveyed interval | Distinguish TPW driven by mass redistribution from celestial precession and magnetic secular variation; no proof of absolute immobility either. |
+
+Primary references:
+
+- [Krishna Delta Holocene evolution, Marine Geology 427 (2020)](https://www.sciencedirect.com/science/article/pii/S0025322720301171).
+- [Southern Saurashtra relative sea level, Quaternary International (2021)](https://www.sciencedirect.com/science/article/pii/S1040618220305139).
+- [Prasad and Enzel, Holocene Paleoclimates of India](https://www.cambridge.org/core/journals/quaternary-research/article/abs/holocene-paleoclimates-of-india/F599A2DCBA80D05C10C8E094E25099A1).
+- [Thompson et al., Abrupt tropical climate change, PNAS (2006)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1484420/).
+- [NASA, TESS Shows Ancient North Star Has Eclipses](https://svs.gsfc.nasa.gov/13512).
+- [Andaman palaeotsunami records, Scientific Reports (2019)](https://www.nature.com/articles/s41598-019-54750-6).
+- [Northern India droughts, Communications Earth & Environment (2023)](https://www.nature.com/articles/s43247-023-00763-z).
+- [4.2 ka event global proxy synthesis, Nature Communications (2024)](https://www.nature.com/articles/s41467-024-50886-w).
+- [Kaali crater dating, Meteoritics & Planetary Science (2016)](https://onlinelibrary.wiley.com/doi/10.1111/maps.12616); [alternative older age (2012)](https://www.geochronometria.com/Dating-of-the-Reo-site-Island-of-Saaremaa-Estonia-with-silicate-and-iron-microspherules%2C184408%2C0%2C2.html).
+- [Levantine archaeointensity, PNAS (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8403961/).
+- [Late Antique Little Ice Age, Nature Geoscience (2016)](https://www.nature.com/articles/ngeo2652).
+- [Central Himalayan earthquake, Science (2005)](https://pubmed.ncbi.nlm.nih.gov/15731452/).
+- [NOAA 2004 Indian Ocean tsunami](https://www.noaa.gov/jetstream/2004tsu_max).
+- [Sutlej palaeochannel OSL chronology, Nature Communications (2017)](https://www.nature.com/articles/s41467-017-01643-9).
+- [USGS geomagnetic polarity reversal](https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity?items_per_page=6&page=0&tltagv_gid=466).
+- [Holocene geomagnetic field reconstructions](https://www.sciencedirect.com/science/article/pii/S0031920121000145).
+- [Glacial loading and true polar wander](https://phuybers.sites.fas.harvard.edu/Doc/Daradich_EPSL2017.pdf).
+
+### 13.3 Quantitative normal-precession comparison
+
+For a fixed obliquity epsilon = 23.44 degrees and ideal 26,000-year precession period, phase advance in 7000 years = 360 * 7000/26000 = 96.9231 degrees. This is longitude around the precession cone, NOT the change of the physical axis direction by that amount. At constant obliquity, the old-new spin direction separation on the celestial sphere is arccos(cos(epsilon)^2 + sin(epsilon)^2 cos(phase)) = 34.6449 degrees. This is an illustrative spherical geometry calculation, not a high-precision epoch reconstruction; actual obliquity and precession rates evolve. There is no necessary 34.6-degree geographical pole migration or rotation reversal. [NASA precession explanation](https://earth.gsfc.nasa.gov/geo/multimedia/nutation-and-precession).
+
+### 13.4 Comparison against classical epoch and Mahābhārata portents
+
+The reported ~5.2 ka climate episode precedes 3102 BCE by approximately 149 years in central age; onset of northwest Indian aridity ~5.3 ka precedes it by ~249 years, Thuban was near the pole in this broad era, and the oldest end of the 3020–1780 BCE Andaman interval follows it by ~82 years. This is a chronological screen only. The dated tsunami interval does not contain the traditional 3102 BCE epoch as quoted; no expanded error bar is invented to make it overlap. The 4.2 ka drought is ~851 years later than 3102 BCE and should not be conflated with the ~5.2 ka episode. A selected list of events spread across hundreds of years cannot establish synchrony. A valid test requires an independently justified war/date interval, calibrated age distributions, appropriate regional/global controls, and multiple independent dated signals in the specified window, with mechanisms and null-hypothesis testing. The traditional Kali epoch marks a Yuga, not the beginning of a 4.32-Gyr Kalpa. Thus the Holocene findings cannot validate a Kalpa-boundary transition. No prior geological target, geological angle or chronological anchor has been altered.
