@@ -2203,3 +2203,80 @@ The native distinctions may be formalized as four levels for this research only 
 Consequently, a change in visible Dhruva does not contradict a continuing geometric pole or the terminology of a stable reference. The texts now explicitly support acquisition and installation in a station and the assignment of the Dhruva designation to stars; the bridge from these facts to actually named successive Kalpas is still missing. A genuine positive result for that last column requires a text that explicitly names a previous/next Kalpa and differentiates the material star designation or gives a dated stellar configuration for both. Targeted searches of the terms dhruvatva, kalpadhruva, dhruvapada, dhruvasthāna, pūrvakalpa, kalpāntara and their variants did not recover such a passage in this round. This is not an exhaustive manuscript survey and absence in retrieved passages does not prove absence in every recension.
 
 The previous 200,000-year simulation remains an illustration of pole-marker succession by precession. It cannot be extrapolated to billions of years or used to derive Kalpa transitions, geological dipole wander, magnetic reversal or 9090-year recurrence. This section closes the scoped lexical and commentary comparison with a qualified result, not a claim of universal verification. No prior section, PDF, chronological target or numerical dataset has been overwritten.
+
+
+## 29. Recovery of Śivatoṣiṇī on Liṅga 1.62.35–42: the 1858 printed witness and the question of earlier Dhruvas
+
+**Research date:** 2026-12-20. **Status:** missing commentary in §28 recovered from an early printed Sanskrit witness; independent handwritten collation remains open. This section supersedes §28's *access limitation* for 1.62.35–42, not its distinction between a station and a physical star.
+
+### 29.1 Primary witness and reproducible locator
+
+Gaṇeśa Ballāla Nātū, Śivatoṣiṇī on Liṅgapurāṇa, Bombay 1858, two parts, lithographic edition, 269 + 90 leaves (359 leaves / 718 printed page faces). Google Books ID [Xr1EAAAAcAAJ](https://books.google.com/books?id=Xr1EAAAAcAAJ), original held by Bavarian State Library, digitized 29 October 2010. The full public-domain PDF was retrieved through Google Books' Download PDF control and visually inspected, not simply inferred from snippets. The downloaded PDF contains 725 pages (including unnumbered matter), 202,227,301 bytes, SHA-256 `d1b53ee2326df431c6b209b1d93343a79bbe7f6a587a7ae588c5f34f14c2d8a9`. Printed folio 106 recto = PDF page 217; 106 verso = PDF page 218 (1-based). Rotate the PDF scan 90 degrees clockwise for the normal Sanskrit reading orientation. PDF page 216 contains the beginning of chapter 62 and the earlier commentary on verses 5 and 9; page 217 continues verses 14–30. Page 218 contains verses 31–42, both root-text and commentary colophons, then the start of chapter 63. The root-text and commentary colophons both identify chapter 62; the digital index 66.1 is therefore not a genuine alternate Pūrva chapter numbering in this witness.
+
+Independent bibliography: [Aufrecht, Catalogus Catalogorum, vol. 1 p. 144a](https://gretil.sub.uni-goettingen.de/gretil/6_sres/1_comp/aufrcc_u.htm), records Gaṇeśa son of Ballāla and the Bombay 1858 printing. [British Museum Sanskrit printed-book catalogue, p. 108](https://dsal.uchicago.edu/bibliographic/bmcatalogs/Z7090.B86_1876.pdf#page=116) confirms the two-part lithography. The [New Catalogus Catalogorum vol. V p. 267b](https://vmlt.in/ncc/5?page=154) dates composition to 1847 and lists Saṃskṛta Sāhitya Pariṣat, Calcutta, handlist I.F.37. The commentary is consequently a nineteenth-century interpretation of the older Purāṇa, not itself an ancient inscription or observation. [Later editions bibliography](https://hasp.ub.uni-heidelberg.de/catalog/view/1631/2784/126039#page=3) records Bombay 1906, Delhi 1980 (J. L. Shastri), and Nag Publishers' 1989 reprint with subsequent 1996 and 2004 editions.
+
+### 29.2 Complete gloss audit, 35–42
+
+The 1858 folio labels consecutive verses in its upper commentary band. Not all verse numbers have a verbal gloss: a bare number is printed for unglossed verses. The lower commentary band on this leaf begins chapter 63 after the two colophons. There is no continuation of chapter 62 on the next page. The following is a manually read, normalized transcription of the relevant explanatory content (spaces and punctuation editorial; the connective preceding the mantra compound in 42 is best read as tad-). This is NOT the OCR, which badly corrupts Dhruva and the surrounding terms.
+
+| Root verse | Śivatoṣiṇī, 1858 fol. 106v | Result |
+|---|---|---|
+| 35 | Bare verse numeral | No gloss assigning a previous or later star. |
+| 36 | Bare verse numeral | No explanation converting nitya into a finite stellar tenure. |
+| 37 | Bare verse numeral | No prior named Dhruva supplied for purā labdham. |
+| 38 | Bare verse numeral | No separate gloss on attainment of the station. |
+| 39 | ततो विष्णुवरदानानन्तरं — *tato viṣṇuvaradānānantaraṃ* | Then, after the granting of the boon by Viṣṇu; narrative succession, not stellar succession. |
+| 40 | Bare verse numeral | No additional gloss. |
+| 41 | अवापेत्ययं द्विपाच्छ्लोकः — *avāpety ayaṃ dvipāc chlokaḥ* | Identifies this as a two-pāda verse beginning with avāpa; a metrical/textual note, not a chronology. |
+| 42 | तस्योत्तानपादपुत्रस्य तद्द्वादशाक्षरमन्त्रजपात् यथा पूर्वोक्तप्रकारेण ध्रुवत्वं निश्चलस्थानवर्तित्वमित्यर्थः । | Through recitation of that twelve-syllable mantra, as described previously for Uttānapāda's son, Dhruvatva means being situated in a fixed station. The final defining phrase is the decisive reading; the connective around tad- is less clear in the lithography and should be collated. |
+
+The gloss on 42 is the substantive new evidence:
+
+> ध्रुवत्वं निश्चलस्थानवर्तित्वमित्यर्थः ।
+>
+> dhruvatvaṃ niścalasthānavartitvam ity arthaḥ.
+
+- **dhruvatvam:** state or quality of being Dhruva, abstract noun.
+- **niścala-sthāna:** a stable or unmoving station.
+- **vartitvam:** the state of being situated/abiding there (from vartin).
+- **iti arthaḥ:** explicit semantic explanation by the commentator.
+
+The fixed property grammatically qualifies the station, and *vartitvam* expresses abiding in it. The commentator does not define Dhruvatva as an immutable stellar identity, a particular astronomical catalogue object, or the condition of being replaced periodically. The verse's context is devotional attainment through mantra, not a technical measurement of the pole. This strengthens the semantic distinction in §28 and confirms that the commentator understands Dhruvatva in terms of location/abiding. It does NOT by itself say that the occupant can change, that another star actually succeeded Uttānapāda's son, or that the station is the mathematical intersection of the terrestrial axis and the celestial sphere.
+
+### 29.3 Earlier possessor and named Dhruvas: disentangle competing identities
+
+The root verses 35–39 describe the granting and subsequent installation of Uttānapāda's son in a fixed celestial station; 36–37 describe Viṣṇu's abode as permanent and as formerly obtained from Śaṅkara. The commentary gives no replacement of that narrative with a previous material star. Thus the earlier possessor named by the passage is Viṣṇu in theological terms, not a documented earlier pole-star. The noun referring to the abode is the object of prior acquisition. No preceding Kalpa, epoch, star name or angular displacement is supplied. [Root text 1.62](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_६२).
+
+A new adjacent textual control is Liṅga 1.63.18–20 (1858 PDF page 219, folio 107r). In its account of the eight Vasus, 1.63.19 includes Dhruva alongside Āpa, Soma, Dhara, Anila and Anala. Śivatoṣiṇī's gloss introduces the enumeration of the Vasus by their names, without assigning them a sequence of Kalpas. [Root text 1.63](https://library.livingbliss.org/puranas/linga/63).
+
+Mahābhārata Ādiparvan 1.60.20 (numbering of the linked Sanskrit witness) and Harivaṃśa 1.3.39 identify Kāla as the son of this Dhruva; the Viṣṇu Purāṇa 1.15.110–111 (Taylor's numbering), similarly presents the Vasu Dhruva and his son Kāla. This is a different genealogical presentation from the narrative of Uttānapāda's son and his celestial installation. The later Sanskrit lexicon Vācaspatyam also records the prince, a Vasu, and the pair of northern/southern celestial stars as distinct senses of dhruva. Accordingly, the Vasu is a useful distinct Dhruva tradition to investigate; it is **not** a verified predecessor or successor to the prince. Some modern translations gloss the Vasu as Pole Star, whereas the commentary accompanying the linked Harivaṃśa translation explicitly rejects that literal identification: neither interpretation establishes succession in different Kalpas.
+
+Sources: [Mahābhārata 1.60.20](https://www.sanskritsahitya.org/mahabharatam/1.60.20); [Harivaṃśa 1.3.39](https://www.dvaipayana.net/harivamsha/harivamshaparva/hv_1_3.html); [Viṣṇu Purāṇa, Taylor 2021, p. 116](https://wiswo.org/books/_resources/book-reference-pdfs/Taylor-2021-Visnu-Purana.pdf#page=133); [Vācaspatyam dhruva](https://kosha.sanskrit.today/word/sa/ध्रुव).
+
+### 29.4 Handwritten manuscript and edition provenance: verified leads versus collated witnesses
+
+| Witness | Identifier / reference | What was verified | Remaining work |
+|---|---|---|---|
+| Saṃskṛta Sāhitya Pariṣat, Kolkata | NCC V p.267b, SSPC handlist I.F.37 | Catalogue reference to Śivatoṣaṇī; dated composition 1847 | Obtain actual manuscript images and assess completeness of ch.62, scribal colophon and readings. |
+| Bavarian State Library / Google Books | Xr1EAAAAcAAJ, 1858 lithography, fol. 106v | Direct visual reading of all verse 35–42 gloss positions; exact key definition recovered | Independent handwritten or later printed collation, especially small-print connective on v.42. |
+| Harry Ransom Center, University of Texas at Austin | Sanskrit Collection MS-04889, container 52b, 451 folios | Catalogue calls it Liṅgapurāṇa with Śivatosanī ṭīkā; placed in **Series I, printed books**, not Series II manuscripts; publication details unavailable | Request scans of ch.62 folios and determine which printed edition; do not claim handwritten witness. |
+| Asiatic Society of Mumbai | MS_00000989, Granth Sanjeevani 17124 | Catalogue describes Devanagari handwriting and also associates it with Venkatesvara Press. | Identify whether it actually includes Śivatoṣiṇī, rather than root text; catalogue metadata is internally ambiguous. |
+| British Library | EAP729/1/2/136 | Catalogue records Liṅgapurāṇam in the archive. | Does not identify Śivatoṣiṇī; not evidence of commentary until verified. |
+| Bombay 1906 / Delhi reprints | Nag Publishers 1989 / 1996 / 2004; J.L. Shastri 1980 separate edition | Bibliographic records confirm these editions. | Exact page and gloss collation not obtained in this investigation. |
+| Pramāṇa | digital commentary index 66.1 | Partial glosses up to v.17 with chapter-index mismatch | Do not use as proof of absence of v.42: the complete 1858 folio now supplies it. |
+
+Catalogues: [HRC finding aid PDF, p.10](https://norman.hrc.utexas.edu/fasearch/pdf/00339.pdf#page=10); [HRC full finding aid](https://research.hrc.utexas.edu/fasearch/findingAid.cfm?collection_id=14693); [Granth Sanjeevani](https://granthsanjeevani.com/jspui/handle/123456789/17124); [British Library](https://searcharchives.bl.uk/catalog/040-003320895); [Pramāṇa index 66](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu.66).
+
+### 29.5 Final adjudication of the Kalpa-Dhruva hypothesis
+
+| Proposition | Assessment after 1858 folio inspection |
+|---|---|
+| Dhruvatva defined explicitly as abiding in a fixed station | **Confirmed** for Śivatoṣiṇī 1.62.42. |
+| Named prince acquires that station through mantra/boon | **Confirmed** in root plus commentary. |
+| A distinct Vasu called Dhruva appears alongside the prince narrative | **Confirmed**; different genealogical presentation, not a serial list. |
+| Previously acquired abode of Viṣṇu from Śaṅkara | **Confirmed** in the root narrative; not a prior physical pole-star identification. |
+| Different material stars can serve as markers of the evolving terrestrial celestial pole | **Established independently in astronomy**; §25 illustrates this for 200,000 years. |
+| Śivatoṣiṇī identifies Thuban, Polaris, Vega or any other specific successive material pole markers in separate Kalpas | **Not established**. No such naming or Kalpa transition occurs in the recovered glosses. |
+| A complete handwritten-manuscript collation of the gloss | **Not complete**. Catalogue leads are provided, not fabricated manuscript readings. |
+
+The new finding makes the station-versus-occupant hypothesis more textually precise: in Śivatoṣiṇī, Dhruvatva is an explicitly relational locational status. It leaves the astronomical succession hypothesis compatible at the level of interpretation, but cannot turn ordinary precession into a documented Kalpa transition nor supply a tenure interval. A positive identification of a former and subsequent material Dhruva still requires an independent passage explicitly pairing different occupants of the same station with different Kalpas. No such passage was verified in this investigation. No previous numerical reconstruction or PDF has been changed. 
