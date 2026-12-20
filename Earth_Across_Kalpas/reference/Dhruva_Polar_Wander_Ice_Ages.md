@@ -1120,3 +1120,97 @@ def gap(t,dubhe,merak,target,motion=True):
 | 3,030/9,090 exact relation | Preserved as textual metrological fact; physical origin unresolved |
 
 The new research target is the asymmetric Saptarṣi pointer sweep, rather than an invented 9,090-year full axial revolution. The near numerical agreement merits source investigation, including whether any original text discusses a forward and backward course, a standstill or the boundary stars Punarvasu/Pūrvā Phalguṇī in connection with the named Dhruva/Krauñca year. Until such a bridge and independent observational criterion are recovered, do not identify 9,090 as the forward sweep or infer 3,030 from it. No alteration to the frozen geological dates A/B, no new evidence of rapid geographic polar wander or magnetic flips, and no revision to the published PDF. This turn's direct calculations address the two named intervals and extend earlier §18, not the entirety of all Purāṇas or geological datasets.
+
+## 20. Sanskrit reversal evidence, medieval counter-witnesses and adjudication of the 3,030/9,090-year hypothesis (20 December 2026)
+
+### 20.1 Search scope and evidence rules
+
+Screened targeted Sanskrit searches for Saptarṣi, Dhruva, Krauñca, forward/eastward motion (prāk, pūrva), westward motion (paścāt, paścima), reverse motion (pratiloma, viparīta, parāvṛtya, apasavya), circumambulation (pradakṣiṇa, paricaṅkramaṇa), residence (sthā, tiṣṭhanti) and stationary points. Revisited Bṛhatsaṃhitā 13, the Purāṇic Saptarṣi chronology, Viṣṇu 2.12, Bhāgavata 5.23, Matsya 128, Sūryasiddhānta 3.9–12 and commentary traditions, and tested a medieval Arabic/English transmission via al-Bīrūnī. Search is targeted, not an exhaustive manuscript corpus collation; distinguish explicit Sanskrit statements, later interpretation, medieval reporting, and modern model output. A word such as *bhramati* does not by itself establish a millennial reversal or a physical change of Earth's axis.
+
+### 20.2 Two Sanskrit commentaries explicitly describe celestial reversal — but in the ayana model
+
+Sūryasiddhānta 3.9–10 contains the expression *bhānāṃ cakraṃ prāk parilambate*, and defines the ayana correction from three-tenths of the reduced arc. Verses 3.11–12 use comparison with solar shadow observations and east/west correction. See [root Sanskrit 3.9–12](https://sa.wikisource.org/wiki/सूर्यसिद्धान्तः/अध्यायः_३) and [Central Sanskrit University edition and commentary](https://www.csu-lucknow.edu.in/e-books/suryasiddhant/p85.html).
+
+**Raṅganātha, Gūḍhārthaprakāśikā, ad 3.9–10:** the commentary explicitly interprets *parilambate* as absence of a complete circular revolution of the asterism circle, then gives westward movement, return to the original position, eastward movement and another return. Key Sanskrit tokens: भचक्रपूर्णभ्रमणाभाव, परावर्त्य, यथास्थितम्, पूर्वतः, पश्चिमतः. The full Sanskrit commentary is accessible in the university edition above; its attribution is independently supported by the signed opening and colophons in the [Sūryasiddhānta with Gūḍhārthaprakāśikā scan](https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=130). This is an attested traditional interpretation, not a reconstruction from modern astronomy.
+
+**Kamalākara Bhaṭṭa, Sauravāsanā, ad 3.9–10:** the 1991 Śrīcandra Pāṇḍeya edition, Varanasi, pp.37–38, independently presents the same sequence: westward movement of 27 degrees, reversal to the prior position, eastward movement of the same arc, and reversal to the prior position. The author is identified on the printed title page. [Original commentary scan](https://www.wilbourhall.org/pdfs/SuryaSiddhanta.pdf#page=77). Both commentators may inherit a shared tradition; they are separate witnesses, not two independent ancient observations. Raṅganātha cites Soma/Brahma Siddhānta traditions for 600 oscillations and rejects the alternative reading interpreted as thirty events; this citation has not been authenticated in an independent surviving Sanskrit manuscript of the cited texts during this turn.
+
+The convention conveyed by the commentaries and Burgess/Whitney's 1860 discussion of III.9–12 ([English edition, p.167 of PDF](https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf#page=167)) is a 600-fold libration per 4,320,000-year mahāyuga. Exact internal arithmetic:
+
+- Complete oscillation = 4,320,000 / 600 = **7,200 years**.
+- Each nominal zero-to-extreme leg = 1800 years, amplitude ±27°.
+- Extreme-to-extreme time = 3600 years; total angular excursion between extremes = 54°.
+- Constant absolute speed in this piecewise-linear interpretation = (4 × 27°)/7200 = 0.015°/year = 54 arcsec/year.
+- Reversal at each extreme is an abrupt cusp in the mathematical rule, not a smooth zero derivative of a three-dimensional physical precession solution.
+
+The root text and commentary describe **equinoctial/asterism-circle libration**, not a named Saptarṣi/meridian-pointer cycle, not the changing geographic pole, and not reversal of Earth's daily spin. Modern axial precession has a distinct mechanism; the traditional ±27° libration is not the modern equinox trajectory. Consequently this supports the existence of a traditional reversal concept, but supplies a separate 7,200-year model, not 3,030 or 9,090.
+
+Numerical comparison with §19's fixed-ecliptic proper-motion pointer:
+
+| Observable | Sūryasiddhānta ayana tradition | §19 Saptarṣi pointer |
+|---|---:|---:|
+| Low-to-high angular swing | 54° | 57.517° (165.551−108.034) |
+| Time from first minimum to next maximum | 3600 y | 8907 y |
+| Mean absolute forward angular speed | 54″/y | 23.247″/y |
+| Return interval | 3600 y | 16392 y |
+| Combined low→high→low interval | 7200 y | 25299 y |
+
+The amplitudes are within 3.517° (~6.51% relative to 54°), yet times and symmetry disagree substantially. They are different coordinate constructions; neither their angular proximity nor the reversal vocabulary identifies the two models. Even fixing their amplitudes would not equalize their times. No 9,090-year rule emerges independently from the 600-libration verse.
+
+### 20.3 Saptarṣi-specific Sanskrit: motion and dwelling, not an explicit return sweep
+
+Bṛhatsaṃhitā 13.2–4 explicitly attributes the account to Vṛddha Garga and describes the northern region dancing under Dhruva's direction; it places the sages in Maghā during Yudhiṣṭhira's rule and gives a century per mansion. The second half of 13.4 has variants, including a reading involving the northeastern rising of the sages. [Sanskrit chapter](https://www.wisdomlib.org/hinduism/book/brihat-samhita-sanskrit/d/doc1218045.html); [alternate transcription with variants](https://sanskritdocuments.org/doc_z_misc_sociology_astrology/bRRihatsaMhitA.html). No statement in the inspected chapter sets turning points at Punarvasu or Pūrvā Phalguṇī, or equates a forward journey with the Dhruva year. *Bhramadbhiḥ* denotes revolving or moving; *caranti* expresses movement, not an explicit reversal. *Tiṣṭhanti* (in the Purāṇic century accounts) describes dwelling or being associated with a mansion; it cannot be equated with a zero derivative of the pointer longitude.
+
+The older pointer interpretation of Ratnagarbha is documented in §18; [Sule et al. 2007, p.136, original Sanskrit as reproduced](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_2_ASule.pdf#page=4), explicitly includes *dakṣiṇottara-rekhā*. This supplies a geometrical meridian, but does not specify one forward sweep or endpoint interval. K.D. Abhyankar's Punarvasu/Pūrvā Phalguṇī endpoints are the result of his modern model (2008), not a recovered verse.
+
+The original Bhaṭṭotpala Vivṛti remains a targeted source: [1968 A.V. Tripāṭhī edition catalogue](https://wellcomecollection.org/works/m7zmyc69) and [digital scan catalogue](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/varAhamihiraH/bRhatsaMhitA/bhaTTotpala-vivRtiH/) located; the chapter's authenticated Sanskrit commentary text was not successfully retrieved in this turn. Sule et al. report Bhaṭṭotpala's Vṛddha Garga quotation via Kane; this is still an indirect reference. Do not report full direct commentary collation as completed.
+
+A further source lead is the Vṛddhagārgīya/Gārgīyajyotiṣa textual family. [Geslani, Mak, Yano and Zysk (2017), Garga and Early Astral Science in India](https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_2017%28HSSA%29.pdf) distinguishes multiple Garga texts and manuscript traditions. One must establish which recension or quotation Varāhamihira used rather than identify every modern Garga Saṃhitā with the same source. No original Garga passage stating the sought numerical reversal was recovered.
+
+### 20.4 Distinct Purāṇic Dhruva motions: apparent fixed support and rotation
+
+- Viṣṇupurāṇa 2.12.26, vulgate, gives *sarve dhruve nibaddhāste bhramanto bhrāmayanti tam* (the circling stellar entities attached to Dhruva also cause it to turn). 2.12.27 follows with an oil-press wheel analogy, and v.28 with Pravaha. [Sanskrit transliteration and Wilson 1840 translation](https://indike.org/pramana/in.purana.visnu%2Avulgate.2.12). This is affirmative rotational imagery, not a specified changing inclination, geographic pole relocation, 9090-year period or reversal.
+- Bhāgavata 5.23.2–3 uses *sthāṇur iva* (like a fixed post) and *ākalpāntaṃ paricaṅkramanti* (circumambulation until the end of the Kalpa) in the description of Dhruva and the stellar/planetary circles. [Sanskrit 5.23](https://www.sanskritsahitya.org/srimadbhagavatam/5.23). The term *iva* marks an analogy. The passage depicts Dhruva as the celestial support and the continuity of the other bodies around it; it neither quantifies a 9090-year precession nor states that a different physical star becomes Dhruva in each Kalpa.
+- Matsya 128.135–138 in the MIU-hosted Sanskrit scan (numbering differs among editions) presents a stellar pillar, groups of stars north and south, a wheel and circumambulation. [Sanskrit printed text](https://vedicreserve.miu.edu/puranas/matsya_purana_03.pdf#page=31). The scan's OCR is imperfect; the general imagery is independently supported by the [Gita Press Chapter 128 rendition](https://bharatkosha.org/hi/granth/matsya-puran-gita-press/adhyay/१२८-देव-गृहों-तथा-सूर्य-चन्द्रमाकी-गतिका-वर्णन). This is not a quantitative reversal description.
+
+None bridges the numerical definition in Vāyu 57.17–18 or the parallel Dhruva passages to the specific modern meridian standstills tested in §19.
+
+### 20.5 New medieval witness — the ratio survives while the absolute durations differ
+
+Al-Bīrūnī, *India*, Sachau English translation, vol. I, Chapter XXXV, printed p.352 (consulted public-domain English translation, not an Arabic manuscript), records a tradition of **33,000 human years for the Great Bear, 99,000 for the pole**, alongside 36,000 years for Brahman. He explicitly says he no longer remembers the source; he questions an exceptional stellar revolution and the concept of a year of the pole. [Public-domain original translation](https://www.gutenberg.org/files/79672/79672-h/79672-h.htm), search the heading concerning the Great Bear and pole; [Columbia/Sachau edition scan](https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5949073_001/ldpd_5949073_001.pdf); [parallel typeset PDF p.155](https://indicmandala.com/wp-content/uploads/2018/06/alberuni.pdf#page=155). These are editions of the same translation, not independent witnesses.
+
+| Witness | Saptarṣi/Great Bear year | Dhruva/pole year | Ratio |
+|---|---:|---:|---:|
+| Purāṇic parallel time-unit passages (§17) | 3030 | 9090 | 3 |
+| Al-Bīrūnī's reported unidentified tradition | 33000 | 99000 | 3 |
+
+The ratio survives exactly, while both absolute values differ by a factor 33000/3030 = 99000/9090 = 1100/101 ≈ 10.891089. The two pairs are not related by an exact decimal shift. Under the surrounding Vāyu divine-month convention they represent 101/303 versus 1100/3300 divine months, assuming comparable human-year units. That does not identify a common physical interval. His reported 36,000-year Brahman unit also differs from the Purāṇic classification of 36,000 as 100 divine years, suggesting either a separate system, different terminology, misremembering or transmission error. We cannot assert which without recovering his source or Arabic manuscript variants. The 1:3 ratio may be a structural metrological convention more stable than the absolute periods. This is new counter-evidence against treating the 9090-year magnitude as independently established by every medieval authority.
+
+### 20.6 Another independent historical Saptarṣi rule — Vitteśvara's Karaṇasāra
+
+Al-Bīrūnī, Chapter XLV (check the chapter heading concerning Saptarṣi; Sachau vol. I pp.392–393), quotes Vitteśvara's Karaṇasāra rule: subtract 821 from Śaka year, multiply by 47, add 68,000, divide by 10,000 and read zodiacal signs. [Columbia scan at p.392](https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5949073_001/ldpd_5949073_001.pdf#page=448), [Gutenberg text](https://www.gutenberg.org/files/79672/79672-h/79672-h.htm). The original Sanskrit text of this rule was not independently located; this is a medieval report, not a recovered verse.
+
+Let y be Śaka year and the output S(y) in signs; the reported equation is S=(47(y−821)+68000)/10000. With 30°/sign, its linear drift is 0.141°/year (507.6 arcsec/year), a sign in 10000/47 = 212.765957 years, 13⅓° per mansion in 94.562648 years, and an entire 12-sign revolution in **2553.191489 years**. The rule does not contain a reversal: the derivative is positive and constant. The same author reports the Kashmiri hundred-year-per-mansion convention in the following paragraph. Hence historically there are at least two distinct computational reckoning conventions in addition to the separate cosmological units.
+
+| Saptarṣi convention | Year count for one full circular reckoning (if 27 equal mansions) |
+|---|---:|
+| Karaṇasāra rule, as relayed | 2553.191489 |
+| 27 × 100 chronological system | 2700 |
+| Purāṇic Saptarṣi-vatsara (not established as complete sweep) | 3030 |
+
+The Karaṇasāra derived cycle is ~5.44% shorter than 2700 and ~15.74% shorter than 3030; it is not the modern physical precession cycle. The modern 0.141°/year equivalent of its computational rule is much faster than ordinary equinox precession; it is not a direct measurement of stellar proper motion. A mathematical calendrical algorithm is different from a physical meridian pointer. A bibliographic lead for the primary text is R.N. Rai (1971), [Karaṇasāra of Vaṭeśvara, INSA catalogue](https://insa.ndl.gov.in/items/408d5b6a-a5a9-438e-876a-2397b661d3dc/full).
+
+### 20.7 Adjudication and next evidence gate
+
+| Hypothesis | Current evidence |
+|---|---|
+| Sanskrit astronomers explicitly described forward and backward celestial motion | **Attested**, in ayana/trepidation tradition, with named Sanskrit commentaries |
+| Sanskrit Saptarṣi accounts identify a specific forward and reverse sweep with stationary endpoints | Not recovered; modern geometric construction explains the possibility |
+| Sanskrit commentary explicitly assigns 9090 to the modern Saptarṣi forward sweep | Not recovered |
+| A physical forward meridian sweep of 8875–8914 years | Previously computed (§19), within ~2% of 9090, not exact; no new astrometric model run in this turn |
+| The 1:3 Saptarṣi/Dhruva relationship occurs across numerical traditions | Attested by 3030/9090 and al-Bīrūnī's reported 33000/99000; unidentified source means transmission independence is unknown |
+| All ancient authorities used the same Saptarṣi duration | Not supported by the 2700 tradition, 2553.19-year reported calendar algorithm and divergent named year definitions |
+| Krauñca was a former identifiable northern pole star | Not recovered |
+| Physical axis reversal, magnetic reversal or worldwide Kalpa transition | Not established by any newly inspected text |
+
+A particularly important lead is the 1:3 invariant across numerical traditions, which should be investigated as a native metrological structure independently of the `~8.9 kyr` physical fit. Seek a directly readable Bhaṭṭotpala Sanskrit edition, the Garga quotation in Kane and the Karaṇasāra Sanskrit witness, plus al-Bīrūnī's Arabic text and variant manuscripts. Do not silently correct his 33000/99000 figures to the familiar Purāṇic pair. For the two reversal hypotheses, preserve the decisive distinction between Sūryasiddhānta's 7200-year idealized ayana oscillation and the modern asymmetric meridian sweep. No geological date, frozen hypothesis or PDF was changed; no direct new measurements in this textual audit.
