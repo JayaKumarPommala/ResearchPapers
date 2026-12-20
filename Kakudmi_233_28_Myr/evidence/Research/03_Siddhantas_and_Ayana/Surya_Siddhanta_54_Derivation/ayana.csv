@@ -1,0 +1,3 @@
+cycles_per_M,years_per_cycle,span_deg,path_deg_per_cycle,abs_arcsec_per_year,distance_arcsec_half_M,distance_arcsec_M,circle_equivalents_M
+600,7200,54,108,54,116640000,233280000,180
+30,144000,54,108,27/10,5832000,11664000,9

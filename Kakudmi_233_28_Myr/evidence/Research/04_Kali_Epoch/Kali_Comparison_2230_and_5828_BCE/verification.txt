@@ -1,0 +1,12 @@
+Surya 2230 7 13 95.087854 verified
+Surya 2230 10 13 95.087854 verified
+Surya 5828 7 13 130.671301 verified
+Surya 5828 10 13 138.486934 verified
+Bhaskara 2230 7 13 99.371884 verified
+Bhaskara 2230 10 13 135.097875 verified
+Bhaskara 5828 7 13 136.073278 verified
+Bhaskara 5828 10 13 136.073278 verified
+Bhaskara_westward 2230 7 13 99.371884 verified
+Bhaskara_westward 2230 10 13 112.20071 verified
+Bhaskara_westward 5828 7 13 136.073278 verified
+Bhaskara_westward 5828 10 13 136.073278 verified

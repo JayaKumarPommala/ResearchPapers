@@ -1,0 +1,1514 @@
+[
+  {
+    "sector": 1,
+    "yuga": "Krita",
+    "map_angle_deg": 0.0,
+    "back_arcsec": 669628.4877,
+    "conditional_years": 126308447.25447875
+  },
+  {
+    "sector": 1,
+    "yuga": "Treta",
+    "map_angle_deg": 2.6666666666666665,
+    "back_arcsec": 660028.4877,
+    "conditional_years": 124599853.65719065
+  },
+  {
+    "sector": 1,
+    "yuga": "Dvapara",
+    "map_angle_deg": 4.666666666666667,
+    "back_arcsec": 652828.4877,
+    "conditional_years": 123308122.12525773
+  },
+  {
+    "sector": 1,
+    "yuga": "Kali",
+    "map_angle_deg": 6.0,
+    "back_arcsec": 648028.4877,
+    "conditional_years": 122442029.80561611
+  },
+  {
+    "sector": 2,
+    "yuga": "Krita",
+    "map_angle_deg": 6.666666666666667,
+    "back_arcsec": 645628.4877,
+    "conditional_years": 122007495.9367827
+  },
+  {
+    "sector": 2,
+    "yuga": "Treta",
+    "map_angle_deg": 9.333333333333334,
+    "back_arcsec": 636028.4877,
+    "conditional_years": 120259406.3279451
+  },
+  {
+    "sector": 2,
+    "yuga": "Dvapara",
+    "map_angle_deg": 11.333333333333334,
+    "back_arcsec": 628828.4877,
+    "conditional_years": 118937860.18572347
+  },
+  {
+    "sector": 2,
+    "yuga": "Kali",
+    "map_angle_deg": 12.666666666666666,
+    "back_arcsec": 624028.4877,
+    "conditional_years": 118051833.85434242
+  },
+  {
+    "sector": 3,
+    "yuga": "Krita",
+    "map_angle_deg": 13.333333333333334,
+    "back_arcsec": 621628.4877,
+    "conditional_years": 117607322.72332591
+  },
+  {
+    "sector": 3,
+    "yuga": "Treta",
+    "map_angle_deg": 16.0,
+    "back_arcsec": 612028.4877,
+    "conditional_years": 115819311.85907963
+  },
+  {
+    "sector": 3,
+    "yuga": "Dvapara",
+    "map_angle_deg": 18.0,
+    "back_arcsec": 604828.4877,
+    "conditional_years": 114467881.12426119
+  },
+  {
+    "sector": 3,
+    "yuga": "Kali",
+    "map_angle_deg": 19.333333333333332,
+    "back_arcsec": 600028.4877,
+    "conditional_years": 113561996.52031176
+  },
+  {
+    "sector": 4,
+    "yuga": "Krita",
+    "map_angle_deg": 20.0,
+    "back_arcsec": 597628.4877,
+    "conditional_years": 113107583.45294106
+  },
+  {
+    "sector": 4,
+    "yuga": "Treta",
+    "map_angle_deg": 22.666666666666668,
+    "back_arcsec": 588028.4877,
+    "conditional_years": 111280207.79441388
+  },
+  {
+    "sector": 4,
+    "yuga": "Dvapara",
+    "map_angle_deg": 24.666666666666668,
+    "back_arcsec": 580828.4877,
+    "conditional_years": 109899583.86255303
+  },
+  {
+    "sector": 4,
+    "yuga": "Kali",
+    "map_angle_deg": 26.0,
+    "back_arcsec": 576028.4877,
+    "conditional_years": 108974435.45599213
+  },
+  {
+    "sector": 5,
+    "yuga": "Krita",
+    "map_angle_deg": 26.666666666666668,
+    "back_arcsec": 573628.4877,
+    "conditional_years": 108510458.30228432
+  },
+  {
+    "sector": 5,
+    "yuga": "Treta",
+    "map_angle_deg": 29.333333333333332,
+    "back_arcsec": 564028.4877,
+    "conditional_years": 106645343.83658232
+  },
+  {
+    "sector": 5,
+    "yuga": "Dvapara",
+    "map_angle_deg": 31.333333333333332,
+    "back_arcsec": 556828.4877,
+    "conditional_years": 105237038.455727
+  },
+  {
+    "sector": 5,
+    "yuga": "Kali",
+    "map_angle_deg": 32.666666666666664,
+    "back_arcsec": 552028.4877,
+    "conditional_years": 104293774.98391025
+  },
+  {
+    "sector": 6,
+    "yuga": "Krita",
+    "map_angle_deg": 33.333333333333336,
+    "back_arcsec": 549628.4877,
+    "conditional_years": 103820850.64994626
+  },
+  {
+    "sector": 6,
+    "yuga": "Treta",
+    "map_angle_deg": 36.0,
+    "back_arcsec": 540028.4877,
+    "conditional_years": 101920749.96190898
+  },
+  {
+    "sector": 6,
+    "yuga": "Dvapara",
+    "map_angle_deg": 38.0,
+    "back_arcsec": 532828.4877,
+    "conditional_years": 100487127.54173046
+  },
+  {
+    "sector": 6,
+    "yuga": "Kali",
+    "map_angle_deg": 39.333333333333336,
+    "back_arcsec": 528028.4877,
+    "conditional_years": 99527468.02195717
+  },
+  {
+    "sector": 7,
+    "yuga": "Krita",
+    "map_angle_deg": 40.0,
+    "back_arcsec": 525628.4877,
+    "conditional_years": 99046498.71292447
+  },
+  {
+    "sector": 7,
+    "yuga": "Treta",
+    "map_angle_deg": 42.666666666666664,
+    "back_arcsec": 516028.48770000006,
+    "conditional_years": 97115303.40023834
+  },
+  {
+    "sector": 7,
+    "yuga": "Dvapara",
+    "map_angle_deg": 44.666666666666664,
+    "back_arcsec": 508828.48770000006,
+    "conditional_years": 95659576.20729333
+  },
+  {
+    "sector": 7,
+    "yuga": "Kali",
+    "map_angle_deg": 46.0,
+    "back_arcsec": 504028.48770000006,
+    "conditional_years": 94685799.53635487
+  },
+  {
+    "sector": 8,
+    "yuga": "Krita",
+    "map_angle_deg": 46.666666666666664,
+    "back_arcsec": 501628.48770000006,
+    "conditional_years": 94197965.30803256
+  },
+  {
+    "sector": 8,
+    "yuga": "Treta",
+    "map_angle_deg": 49.333333333333336,
+    "back_arcsec": 492028.48770000006,
+    "conditional_years": 92240660.56509764
+  },
+  {
+    "sector": 8,
+    "yuga": "Dvapara",
+    "map_angle_deg": 51.333333333333336,
+    "back_arcsec": 484828.48770000006,
+    "conditional_years": 90766837.58375937
+  },
+  {
+    "sector": 8,
+    "yuga": "Kali",
+    "map_angle_deg": 52.666666666666664,
+    "back_arcsec": 480028.48770000006,
+    "conditional_years": 89781740.00606996
+  },
+  {
+    "sector": 9,
+    "yuga": "Krita",
+    "map_angle_deg": 53.333333333333336,
+    "back_arcsec": 477628.48770000006,
+    "conditional_years": 89288474.91777407
+  },
+  {
+    "sector": 9,
+    "yuga": "Treta",
+    "map_angle_deg": 56.0,
+    "back_arcsec": 468028.48770000006,
+    "conditional_years": 87311026.66274868
+  },
+  {
+    "sector": 9,
+    "yuga": "Dvapara",
+    "map_angle_deg": 58.0,
+    "back_arcsec": 460828.48770000006,
+    "conditional_years": 85823810.38909632
+  },
+  {
+    "sector": 9,
+    "yuga": "Kali",
+    "map_angle_deg": 59.333333333333336,
+    "back_arcsec": 456028.48770000006,
+    "conditional_years": 84830627.83193545
+  },
+  {
+    "sector": 10,
+    "yuga": "Krita",
+    "map_angle_deg": 60.0,
+    "back_arcsec": 453628.48770000006,
+    "conditional_years": 84333578.46521495
+  },
+  {
+    "sector": 10,
+    "yuga": "Treta",
+    "map_angle_deg": 62.666666666666664,
+    "back_arcsec": 444028.48770000006,
+    "conditional_years": 82342749.93609454
+  },
+  {
+    "sector": 10,
+    "yuga": "Dvapara",
+    "map_angle_deg": 64.66666666666667,
+    "back_arcsec": 436828.48770000006,
+    "conditional_years": 80847380.82375683
+  },
+  {
+    "sector": 10,
+    "yuga": "Kali",
+    "map_angle_deg": 66.0,
+    "back_arcsec": 432028.48770000006,
+    "conditional_years": 79849676.90347478
+  },
+  {
+    "sector": 11,
+    "yuga": "Krita",
+    "map_angle_deg": 66.66666666666667,
+    "back_arcsec": 429628.48770000006,
+    "conditional_years": 79350643.959718
+  },
+  {
+    "sector": 11,
+    "yuga": "Treta",
+    "map_angle_deg": 69.33333333333333,
+    "back_arcsec": 420028.48770000006,
+    "conditional_years": 77353746.96228765
+  },
+  {
+    "sector": 11,
+    "yuga": "Dvapara",
+    "map_angle_deg": 71.33333333333333,
+    "back_arcsec": 412828.48770000006,
+    "conditional_years": 75855802.36802751
+  },
+  {
+    "sector": 11,
+    "yuga": "Kali",
+    "map_angle_deg": 72.66666666666667,
+    "back_arcsec": 408028.48770000006,
+    "conditional_years": 74857328.36336806
+  },
+  {
+    "sector": 12,
+    "yuga": "Krita",
+    "map_angle_deg": 73.33333333333333,
+    "back_arcsec": 405628.48770000006,
+    "conditional_years": 74358195.05509359
+  },
+  {
+    "sector": 12,
+    "yuga": "Treta",
+    "map_angle_deg": 76.0,
+    "back_arcsec": 396028.48770000006,
+    "conditional_years": 72362794.50429131
+  },
+  {
+    "sector": 12,
+    "yuga": "Dvapara",
+    "map_angle_deg": 78.0,
+    "back_arcsec": 388828.48770000006,
+    "conditional_years": 70867959.51349145
+  },
+  {
+    "sector": 12,
+    "yuga": "Kali",
+    "map_angle_deg": 79.33333333333333,
+    "back_arcsec": 384028.48770000006,
+    "conditional_years": 69872498.95038044
+  },
+  {
+    "sector": 13,
+    "yuga": "Krita",
+    "map_angle_deg": 80.0,
+    "back_arcsec": 381628.48770000006,
+    "conditional_years": 69375152.6940686
+  },
+  {
+    "sector": 13,
+    "yuga": "Treta",
+    "map_angle_deg": 82.66666666666667,
+    "back_arcsec": 372028.48770000006,
+    "conditional_years": 67388750.8522245
+  },
+  {
+    "sector": 13,
+    "yuga": "Dvapara",
+    "map_angle_deg": 84.66666666666667,
+    "back_arcsec": 364828.48770000006,
+    "conditional_years": 65902580.557016194
+  },
+  {
+    "sector": 13,
+    "yuga": "Kali",
+    "map_angle_deg": 86.0,
+    "back_arcsec": 360028.48770000006,
+    "conditional_years": 64913791.243328094
+  },
+  {
+    "sector": 14,
+    "yuga": "Krita",
+    "map_angle_deg": 86.66666666666667,
+    "back_arcsec": 357628.48770000006,
+    "conditional_years": 64420045.0200791
+  },
+  {
+    "sector": 14,
+    "yuga": "Treta",
+    "map_angle_deg": 89.33333333333333,
+    "back_arcsec": 348028.48770000006,
+    "conditional_years": 62449770.69203474
+  },
+  {
+    "sector": 14,
+    "yuga": "Dvapara",
+    "map_angle_deg": 91.33333333333333,
+    "back_arcsec": 340828.48770000006,
+    "conditional_years": 60977462.80368193
+  },
+  {
+    "sector": 14,
+    "yuga": "Kali",
+    "map_angle_deg": 92.66666666666667,
+    "back_arcsec": 336028.48770000006,
+    "conditional_years": 59998728.93647115
+  },
+  {
+    "sector": 15,
+    "yuga": "Krita",
+    "map_angle_deg": 93.33333333333333,
+    "back_arcsec": 333628.48770000006,
+    "conditional_years": 59510248.65844181
+  },
+  {
+    "sector": 15,
+    "yuga": "Treta",
+    "map_angle_deg": 96.0,
+    "back_arcsec": 324028.48770000006,
+    "conditional_years": 57562577.021196544
+  },
+  {
+    "sector": 15,
+    "yuga": "Dvapara",
+    "map_angle_deg": 98.0,
+    "back_arcsec": 316828.48770000006,
+    "conditional_years": 56108774.50035639
+  },
+  {
+    "sector": 15,
+    "yuga": "Kali",
+    "map_angle_deg": 99.33333333333333,
+    "back_arcsec": 312028.48770000006,
+    "conditional_years": 55143082.07370071
+  },
+  {
+    "sector": 16,
+    "yuga": "Krita",
+    "map_angle_deg": 100.0,
+    "back_arcsec": 309628.48770000006,
+    "conditional_years": 54661326.53647682
+  },
+  {
+    "sector": 16,
+    "yuga": "Treta",
+    "map_angle_deg": 102.66666666666667,
+    "back_arcsec": 300028.48770000006,
+    "conditional_years": 52741854.83911377
+  },
+  {
+    "sector": 16,
+    "yuga": "Dvapara",
+    "map_angle_deg": 104.66666666666667,
+    "back_arcsec": 292828.48770000006,
+    "conditional_years": 51310495.13074238
+  },
+  {
+    "sector": 16,
+    "yuga": "Kali",
+    "map_angle_deg": 106.0,
+    "back_arcsec": 288028.48770000006,
+    "conditional_years": 50360340.02351425
+  },
+  {
+    "sector": 17,
+    "yuga": "Krita",
+    "map_angle_deg": 106.66666666666667,
+    "back_arcsec": 285628.48770000006,
+    "conditional_years": 49886517.56705087
+  },
+  {
+    "sector": 17,
+    "yuga": "Treta",
+    "map_angle_deg": 109.33333333333333,
+    "back_arcsec": 276028.48770000006,
+    "conditional_years": 47999809.40474181
+  },
+  {
+    "sector": 17,
+    "yuga": "Dvapara",
+    "map_angle_deg": 111.33333333333333,
+    "back_arcsec": 268828.48770000006,
+    "conditional_years": 46594026.24457148
+  },
+  {
+    "sector": 17,
+    "yuga": "Kali",
+    "map_angle_deg": 112.66666666666667,
+    "back_arcsec": 264028.48770000006,
+    "conditional_years": 45661357.59070161
+  },
+  {
+    "sector": 18,
+    "yuga": "Krita",
+    "map_angle_deg": 113.33333333333333,
+    "back_arcsec": 261628.48770000006,
+    "conditional_years": 45196400.413941905
+  },
+  {
+    "sector": 18,
+    "yuga": "Treta",
+    "map_angle_deg": 116.0,
+    "back_arcsec": 252028.48770000006,
+    "conditional_years": 43345900.24164682
+  },
+  {
+    "sector": 18,
+    "yuga": "Dvapara",
+    "map_angle_deg": 118.0,
+    "back_arcsec": 244828.48770000006,
+    "conditional_years": 41967977.202499025
+  },
+  {
+    "sector": 18,
+    "yuga": "Kali",
+    "map_angle_deg": 119.33333333333333,
+    "back_arcsec": 240028.48770000006,
+    "conditional_years": 41054174.525914304
+  },
+  {
+    "sector": 19,
+    "yuga": "Krita",
+    "map_angle_deg": 120.0,
+    "back_arcsec": 237628.48770000006,
+    "conditional_years": 40598729.6133893
+  },
+  {
+    "sector": 19,
+    "yuga": "Treta",
+    "map_angle_deg": 122.66666666666667,
+    "back_arcsec": 228028.48770000006,
+    "conditional_years": 38786741.547806405
+  },
+  {
+    "sector": 19,
+    "yuga": "Dvapara",
+    "map_angle_deg": 124.66666666666667,
+    "back_arcsec": 220828.48770000006,
+    "conditional_years": 37438111.16236975
+  },
+  {
+    "sector": 19,
+    "yuga": "Kali",
+    "map_angle_deg": 126.0,
+    "back_arcsec": 216028.48770000006,
+    "conditional_years": 36543990.470456675
+  },
+  {
+    "sector": 20,
+    "yuga": "Krita",
+    "map_angle_deg": 126.66666666666667,
+    "back_arcsec": 213628.48770000006,
+    "conditional_years": 36098424.5427134
+  },
+  {
+    "sector": 20,
+    "yuga": "Treta",
+    "map_angle_deg": 129.33333333333334,
+    "back_arcsec": 204028.48770000006,
+    "conditional_years": 34326144.05357328
+  },
+  {
+    "sector": 20,
+    "yuga": "Dvapara",
+    "map_angle_deg": 131.33333333333334,
+    "back_arcsec": 196828.48770000006,
+    "conditional_years": 33007423.086553663
+  },
+  {
+    "sector": 20,
+    "yuga": "Kali",
+    "map_angle_deg": 132.66666666666666,
+    "back_arcsec": 192028.48770000006,
+    "conditional_years": 32133265.333506607
+  },
+  {
+    "sector": 21,
+    "yuga": "Krita",
+    "map_angle_deg": 133.33333333333334,
+    "back_arcsec": 189628.48770000006,
+    "conditional_years": 31697680.45760433
+  },
+  {
+    "sector": 21,
+    "yuga": "Treta",
+    "map_angle_deg": 136.0,
+    "back_arcsec": 180028.48770000006,
+    "conditional_years": 29965265.188620258
+  },
+  {
+    "sector": 21,
+    "yuga": "Dvapara",
+    "map_angle_deg": 138.0,
+    "back_arcsec": 172828.48770000006,
+    "conditional_years": 28676315.593833774
+  },
+  {
+    "sector": 21,
+    "yuga": "Kali",
+    "map_angle_deg": 139.33333333333334,
+    "back_arcsec": 168028.48770000006,
+    "conditional_years": 27821910.55404167
+  },
+  {
+    "sector": 22,
+    "yuga": "Krita",
+    "map_angle_deg": 140.0,
+    "back_arcsec": 165628.48770000006,
+    "conditional_years": 27396166.954404447
+  },
+  {
+    "sector": 22,
+    "yuga": "Treta",
+    "map_angle_deg": 142.66666666666666,
+    "back_arcsec": 156028.48770000006,
+    "conditional_years": 25702833.074384198
+  },
+  {
+    "sector": 22,
+    "yuga": "Dvapara",
+    "map_angle_deg": 144.66666666666666,
+    "back_arcsec": 148828.48770000006,
+    "conditional_years": 24442838.79699667
+  },
+  {
+    "sector": 22,
+    "yuga": "Kali",
+    "map_angle_deg": 146.0,
+    "back_arcsec": 144028.48770000006,
+    "conditional_years": 23607538.009166878
+  },
+  {
+    "sector": 23,
+    "yuga": "Krita",
+    "map_angle_deg": 146.66666666666666,
+    "back_arcsec": 141628.48770000006,
+    "conditional_years": 23191280.98343356
+  },
+  {
+    "sector": 23,
+    "yuga": "Treta",
+    "map_angle_deg": 149.33333333333334,
+    "back_arcsec": 132028.48770000006,
+    "conditional_years": 21535413.231998276
+  },
+  {
+    "sector": 23,
+    "yuga": "Dvapara",
+    "map_angle_deg": 151.33333333333334,
+    "back_arcsec": 124828.48770000006,
+    "conditional_years": 20302964.599179752
+  },
+  {
+    "sector": 23,
+    "yuga": "Kali",
+    "map_angle_deg": 152.66666666666666,
+    "back_arcsec": 120028.48770000006,
+    "conditional_years": 19485738.19009647
+  },
+  {
+    "sector": 24,
+    "yuga": "Krita",
+    "map_angle_deg": 153.33333333333334,
+    "back_arcsec": 117628.48770000006,
+    "conditional_years": 19078426.630812123
+  },
+  {
+    "sector": 24,
+    "yuga": "Treta",
+    "map_angle_deg": 156.0,
+    "back_arcsec": 108028.48770000006,
+    "conditional_years": 17457692.714685705
+  },
+  {
+    "sector": 24,
+    "yuga": "Dvapara",
+    "map_angle_deg": 158.0,
+    "back_arcsec": 100828.48770000006,
+    "conditional_years": 16250872.094886094
+  },
+  {
+    "sector": 24,
+    "yuga": "Kali",
+    "map_angle_deg": 159.33333333333334,
+    "back_arcsec": 96028.48770000006,
+    "conditional_years": 15450365.594822451
+  },
+  {
+    "sector": 25,
+    "yuga": "Krita",
+    "map_angle_deg": 160.0,
+    "back_arcsec": 93628.48770000006,
+    "conditional_years": 15051300.269330837
+  },
+  {
+    "sector": 25,
+    "yuga": "Treta",
+    "map_angle_deg": 162.66666666666666,
+    "back_arcsec": 84028.48770000006,
+    "conditional_years": 13462762.84706266
+  },
+  {
+    "sector": 25,
+    "yuga": "Dvapara",
+    "map_angle_deg": 164.66666666666666,
+    "back_arcsec": 76828.48770000006,
+    "conditional_years": 12279227.145199597
+  },
+  {
+    "sector": 25,
+    "yuga": "Kali",
+    "map_angle_deg": 166.0,
+    "back_arcsec": 72028.48770000006,
+    "conditional_years": 11493815.631360848
+  },
+  {
+    "sector": 26,
+    "yuga": "Krita",
+    "map_angle_deg": 166.66666666666666,
+    "back_arcsec": 69628.48770000006,
+    "conditional_years": 11102165.973307367
+  },
+  {
+    "sector": 26,
+    "yuga": "Treta",
+    "map_angle_deg": 169.33333333333334,
+    "back_arcsec": 60028.487700000056,
+    "conditional_years": 9542387.810857866
+  },
+  {
+    "sector": 26,
+    "yuga": "Dvapara",
+    "map_angle_deg": 171.33333333333334,
+    "back_arcsec": 52828.487700000056,
+    "conditional_years": 8379445.126746261
+  },
+  {
+    "sector": 26,
+    "yuga": "Kali",
+    "map_angle_deg": 172.66666666666666,
+    "back_arcsec": 48028.487700000056,
+    "conditional_years": 7607283.272150575
+  },
+  {
+    "sector": 27,
+    "yuga": "Krita",
+    "map_angle_deg": 173.33333333333334,
+    "back_arcsec": 45628.487700000056,
+    "conditional_years": 7222112.096688329
+  },
+  {
+    "sector": 27,
+    "yuga": "Treta",
+    "map_angle_deg": 176.0,
+    "back_arcsec": 36028.487700000056,
+    "conditional_years": 5687252.950394276
+  },
+  {
+    "sector": 27,
+    "yuga": "Dvapara",
+    "map_angle_deg": 178.0,
+    "back_arcsec": 28828.487700000056,
+    "conditional_years": 4541933.22566646
+  },
+  {
+    "sector": 27,
+    "yuga": "Kali",
+    "map_angle_deg": 179.33333333333334,
+    "back_arcsec": 24028.487700000056,
+    "conditional_years": 3781001.4183099796
+  },
+  {
+    "sector": 28,
+    "yuga": "Krita",
+    "map_angle_deg": 180.0,
+    "back_arcsec": 21628.487700000056,
+    "conditional_years": 3401287.6710784165
+  },
+  {
+    "sector": 28,
+    "yuga": "Treta",
+    "map_angle_deg": 182.66666666666666,
+    "back_arcsec": 12028.487700000056,
+    "conditional_years": 1887193.012472552
+  },
+  {
+    "sector": 28,
+    "yuga": "Dvapara",
+    "map_angle_deg": 184.66666666666666,
+    "back_arcsec": 4828.487700000056,
+    "conditional_years": 756311.9309437365
+  },
+  {
+    "sector": 28,
+    "yuga": "Kali",
+    "map_angle_deg": 186.0,
+    "back_arcsec": 28.487700000056066,
+    "conditional_years": 4457.4987018835445
+  },
+  {
+    "sector": 29,
+    "yuga": "Krita",
+    "map_angle_deg": 186.66666666666666,
+    "back_arcsec": 1293628.4877,
+    "conditional_years": 230934462.63847566
+  },
+  {
+    "sector": 29,
+    "yuga": "Treta",
+    "map_angle_deg": 189.33333333333334,
+    "back_arcsec": 1284028.4877,
+    "conditional_years": 229027668.9608936
+  },
+  {
+    "sector": 29,
+    "yuga": "Dvapara",
+    "map_angle_deg": 191.33333333333334,
+    "back_arcsec": 1276828.4877,
+    "conditional_years": 227606256.85395074
+  },
+  {
+    "sector": 29,
+    "yuga": "Kali",
+    "map_angle_deg": 192.66666666666666,
+    "back_arcsec": 1272028.4877,
+    "conditional_years": 226662925.5947251
+  },
+  {
+    "sector": 30,
+    "yuga": "Krita",
+    "map_angle_deg": 193.33333333333334,
+    "back_arcsec": 1269628.4877,
+    "conditional_years": 226192569.26809636
+  },
+  {
+    "sector": 30,
+    "yuga": "Treta",
+    "map_angle_deg": 196.0,
+    "back_arcsec": 1260028.4877,
+    "conditional_years": 224320060.17749646
+  },
+  {
+    "sector": 30,
+    "yuga": "Dvapara",
+    "map_angle_deg": 198.0,
+    "back_arcsec": 1252828.4877,
+    "conditional_years": 222925245.3397144
+  },
+  {
+    "sector": 30,
+    "yuga": "Kali",
+    "map_angle_deg": 199.33333333333334,
+    "back_arcsec": 1248028.4877,
+    "conditional_years": 222000023.54097784
+  },
+  {
+    "sector": 31,
+    "yuga": "Krita",
+    "map_angle_deg": 200.0,
+    "back_arcsec": 1245628.4877,
+    "conditional_years": 221538826.73993236
+  },
+  {
+    "sector": 31,
+    "yuga": "Treta",
+    "map_angle_deg": 202.66666666666666,
+    "back_arcsec": 1236028.4877,
+    "conditional_years": 219703587.7713792
+  },
+  {
+    "sector": 31,
+    "yuga": "Dvapara",
+    "map_angle_deg": 204.66666666666666,
+    "back_arcsec": 1228828.4877,
+    "conditional_years": 218337309.66010085
+  },
+  {
+    "sector": 31,
+    "yuga": "Kali",
+    "map_angle_deg": 206.0,
+    "back_arcsec": 1224028.4877,
+    "conditional_years": 217431348.2715207
+  },
+  {
+    "sector": 32,
+    "yuga": "Krita",
+    "map_angle_deg": 206.66666666666666,
+    "back_arcsec": 1221628.4877,
+    "conditional_years": 216979844.0941406
+  },
+  {
+    "sector": 32,
+    "yuga": "Treta",
+    "map_angle_deg": 209.33333333333334,
+    "back_arcsec": 1212028.4877,
+    "conditional_years": 215183727.5730209
+  },
+  {
+    "sector": 32,
+    "yuga": "Dvapara",
+    "map_angle_deg": 211.33333333333334,
+    "back_arcsec": 1204828.4877,
+    "conditional_years": 213847085.0193844
+  },
+  {
+    "sector": 32,
+    "yuga": "Kali",
+    "map_angle_deg": 212.66666666666666,
+    "back_arcsec": 1200028.4877,
+    "conditional_years": 212960980.61806688
+  },
+  {
+    "sector": 33,
+    "yuga": "Krita",
+    "map_angle_deg": 213.33333333333334,
+    "back_arcsec": 1197628.4877,
+    "conditional_years": 212519427.08804855
+  },
+  {
+    "sector": 33,
+    "yuga": "Treta",
+    "map_angle_deg": 216.0,
+    "back_arcsec": 1188028.4877,
+    "conditional_years": 210763201.2360207
+  },
+  {
+    "sector": 33,
+    "yuga": "Dvapara",
+    "map_angle_deg": 218.0,
+    "back_arcsec": 1180828.4877,
+    "conditional_years": 209456499.28985593
+  },
+  {
+    "sector": 33,
+    "yuga": "Kali",
+    "map_angle_deg": 219.33333333333334,
+    "back_arcsec": 1176028.4877,
+    "conditional_years": 208590329.55428064
+  },
+  {
+    "sector": 34,
+    "yuga": "Krita",
+    "map_angle_deg": 220.0,
+    "back_arcsec": 1173628.4877,
+    "conditional_years": 208158728.52767295
+  },
+  {
+    "sector": 34,
+    "yuga": "Treta",
+    "map_angle_deg": 222.66666666666666,
+    "back_arcsec": 1164028.4877,
+    "conditional_years": 206442160.1029952
+  },
+  {
+    "sector": 34,
+    "yuga": "Dvapara",
+    "map_angle_deg": 224.66666666666666,
+    "back_arcsec": 1156828.4877,
+    "conditional_years": 205164978.46450463
+  },
+  {
+    "sector": 34,
+    "yuga": "Kali",
+    "map_angle_deg": 226.0,
+    "back_arcsec": 1152028.4877,
+    "conditional_years": 204318350.3972316
+  },
+  {
+    "sector": 35,
+    "yuga": "Krita",
+    "map_angle_deg": 226.66666666666666,
+    "back_arcsec": 1149628.4877,
+    "conditional_years": 203896472.36422476
+  },
+  {
+    "sector": 35,
+    "yuga": "Treta",
+    "map_angle_deg": 229.33333333333334,
+    "back_arcsec": 1140028.4877,
+    "conditional_years": 202218429.80613494
+  },
+  {
+    "sector": 35,
+    "yuga": "Dvapara",
+    "map_angle_deg": 231.33333333333334,
+    "back_arcsec": 1132828.4877,
+    "conditional_years": 200969703.56335166
+  },
+  {
+    "sector": 35,
+    "yuga": "Kali",
+    "map_angle_deg": 232.66666666666666,
+    "back_arcsec": 1128028.4877,
+    "conditional_years": 200141808.54501188
+  },
+  {
+    "sector": 36,
+    "yuga": "Krita",
+    "map_angle_deg": 233.33333333333334,
+    "back_arcsec": 1125628.4877,
+    "conditional_years": 199729220.4545652
+  },
+  {
+    "sector": 36,
+    "yuga": "Treta",
+    "map_angle_deg": 236.0,
+    "back_arcsec": 1116028.4877,
+    "conditional_years": 198087786.65200478
+  },
+  {
+    "sector": 36,
+    "yuga": "Dvapara",
+    "map_angle_deg": 238.0,
+    "back_arcsec": 1108828.4877,
+    "conditional_years": 196865891.83057064
+  },
+  {
+    "sector": 36,
+    "yuga": "Kali",
+    "map_angle_deg": 239.33333333333334,
+    "back_arcsec": 1104028.4877,
+    "conditional_years": 196055562.8353355
+  },
+  {
+    "sector": 37,
+    "yuga": "Krita",
+    "map_angle_deg": 240.0,
+    "back_arcsec": 1101628.4877,
+    "conditional_years": 195651656.70616406
+  },
+  {
+    "sector": 37,
+    "yuga": "Treta",
+    "map_angle_deg": 242.66666666666666,
+    "back_arcsec": 1092028.4877,
+    "conditional_years": 194044243.0995144
+  },
+  {
+    "sector": 37,
+    "yuga": "Dvapara",
+    "map_angle_deg": 244.66666666666666,
+    "back_arcsec": 1084828.4877,
+    "conditional_years": 192847081.48476112
+  },
+  {
+    "sector": 37,
+    "yuga": "Kali",
+    "map_angle_deg": 246.0,
+    "back_arcsec": 1080028.4877,
+    "conditional_years": 192052849.07920077
+  },
+  {
+    "sector": 38,
+    "yuga": "Krita",
+    "map_angle_deg": 246.66666666666666,
+    "back_arcsec": 1077628.4877,
+    "conditional_years": 191656869.80056942
+  },
+  {
+    "sector": 38,
+    "yuga": "Treta",
+    "map_angle_deg": 249.33333333333334,
+    "back_arcsec": 1068028.4877,
+    "conditional_years": 190080326.02754784
+  },
+  {
+    "sector": 38,
+    "yuga": "Dvapara",
+    "map_angle_deg": 251.33333333333334,
+    "back_arcsec": 1060828.4877,
+    "conditional_years": 188905405.52194285
+  },
+  {
+    "sector": 38,
+    "yuga": "Kali",
+    "map_angle_deg": 252.66666666666666,
+    "back_arcsec": 1056028.4877,
+    "conditional_years": 188125550.4394612
+  },
+  {
+    "sector": 39,
+    "yuga": "Krita",
+    "map_angle_deg": 253.33333333333334,
+    "back_arcsec": 1053628.4877,
+    "conditional_years": 187736621.74540064
+  },
+  {
+    "sector": 39,
+    "yuga": "Treta",
+    "map_angle_deg": 256.0,
+    "back_arcsec": 1044028.4877,
+    "conditional_years": 186187337.4127711
+  },
+  {
+    "sector": 39,
+    "yuga": "Dvapara",
+    "map_angle_deg": 258.0,
+    "back_arcsec": 1036828.4877,
+    "conditional_years": 185031846.17424765
+  },
+  {
+    "sector": 39,
+    "yuga": "Kali",
+    "map_angle_deg": 259.3333333333333,
+    "back_arcsec": 1032028.4877,
+    "conditional_years": 184264447.74660894
+  },
+  {
+    "sector": 40,
+    "yuga": "Krita",
+    "map_angle_deg": 260.0,
+    "back_arcsec": 1029628.4877,
+    "conditional_years": 183881596.1429079
+  },
+  {
+    "sector": 40,
+    "yuga": "Treta",
+    "map_angle_deg": 262.6666666666667,
+    "back_arcsec": 1020028.4877,
+    "conditional_years": 182355594.62007132
+  },
+  {
+    "sector": 40,
+    "yuga": "Dvapara",
+    "map_angle_deg": 264.6666666666667,
+    "back_arcsec": 1012828.4877,
+    "conditional_years": 181216469.2889864
+  },
+  {
+    "sector": 40,
+    "yuga": "Kali",
+    "map_angle_deg": 266.0,
+    "back_arcsec": 1008028.4877,
+    "conditional_years": 180459449.8096908
+  },
+  {
+    "sector": 41,
+    "yuga": "Krita",
+    "map_angle_deg": 266.6666666666667,
+    "back_arcsec": 1005628.4877,
+    "conditional_years": 180081626.39106777
+  },
+  {
+    "sector": 41,
+    "yuga": "Treta",
+    "map_angle_deg": 269.3333333333333,
+    "back_arcsec": 996028.4877,
+    "conditional_years": 178574649.44452205
+  },
+  {
+    "sector": 41,
+    "yuga": "Dvapara",
+    "map_angle_deg": 271.3333333333333,
+    "back_arcsec": 988828.4877,
+    "conditional_years": 177448635.67978242
+  },
+  {
+    "sector": 41,
+    "yuga": "Kali",
+    "map_angle_deg": 272.6666666666667,
+    "back_arcsec": 984028.4877,
+    "conditional_years": 176699799.31170085
+  },
+  {
+    "sector": 42,
+    "yuga": "Krita",
+    "map_angle_deg": 273.3333333333333,
+    "back_arcsec": 981628.4877,
+    "conditional_years": 176325898.7780075
+  },
+  {
+    "sector": 42,
+    "yuga": "Treta",
+    "map_angle_deg": 276.0,
+    "back_arcsec": 972028.4877,
+    "conditional_years": 174833479.73735815
+  },
+  {
+    "sector": 42,
+    "yuga": "Dvapara",
+    "map_angle_deg": 278.0,
+    "back_arcsec": 964828.4877,
+    "conditional_years": 173717184.09909722
+  },
+  {
+    "sector": 42,
+    "yuga": "Kali",
+    "map_angle_deg": 279.3333333333333,
+    "back_arcsec": 960028.4877,
+    "conditional_years": 172974250.07796746
+  },
+  {
+    "sector": 43,
+    "yuga": "Krita",
+    "map_angle_deg": 280.0,
+    "back_arcsec": 957628.4877,
+    "conditional_years": 172603126.930568
+  },
+  {
+    "sector": 43,
+    "yuga": "Treta",
+    "map_angle_deg": 282.6666666666667,
+    "back_arcsec": 948028.4877,
+    "conditional_years": 171120652.8656683
+  },
+  {
+    "sector": 43,
+    "yuga": "Dvapara",
+    "map_angle_deg": 284.6666666666667,
+    "back_arcsec": 940828.4877,
+    "conditional_years": 170010586.83903122
+  },
+  {
+    "sector": 43,
+    "yuga": "Kali",
+    "map_angle_deg": 286.0,
+    "back_arcsec": 936028.4877,
+    "conditional_years": 169271217.65796676
+  },
+  {
+    "sector": 44,
+    "yuga": "Krita",
+    "map_angle_deg": 286.6666666666667,
+    "back_arcsec": 933628.4877,
+    "conditional_years": 168901699.95964295
+  },
+  {
+    "sector": 44,
+    "yuga": "Treta",
+    "map_angle_deg": 289.3333333333333,
+    "back_arcsec": 924028.4877,
+    "conditional_years": 167424464.64761803
+  },
+  {
+    "sector": 44,
+    "yuga": "Dvapara",
+    "map_angle_deg": 291.3333333333333,
+    "back_arcsec": 916828.4877,
+    "conditional_years": 166317082.37458694
+  },
+  {
+    "sector": 44,
+    "yuga": "Kali",
+    "map_angle_deg": 292.6666666666667,
+    "back_arcsec": 912028.4877,
+    "conditional_years": 165578908.0925788
+  },
+  {
+    "sector": 45,
+    "yuga": "Krita",
+    "map_angle_deg": 293.3333333333333,
+    "back_arcsec": 909628.4877,
+    "conditional_years": 165209809.38955134
+  },
+  {
+    "sector": 45,
+    "yuga": "Treta",
+    "map_angle_deg": 296.0,
+    "back_arcsec": 900028.4877,
+    "conditional_years": 163733059.62881383
+  },
+  {
+    "sector": 45,
+    "yuga": "Dvapara",
+    "map_angle_deg": 298.0,
+    "back_arcsec": 892828.4877,
+    "conditional_years": 162624791.4162488
+  },
+  {
+    "sector": 45,
+    "yuga": "Kali",
+    "map_angle_deg": 299.3333333333333,
+    "back_arcsec": 888028.4877,
+    "conditional_years": 161885431.53055307
+  },
+  {
+    "sector": 46,
+    "yuga": "Krita",
+    "map_angle_deg": 300.0,
+    "back_arcsec": 885628.4877,
+    "conditional_years": 161515561.67290097
+  },
+  {
+    "sector": 46,
+    "yuga": "Treta",
+    "map_angle_deg": 302.6666666666667,
+    "back_arcsec": 876028.4877,
+    "conditional_years": 160034539.98338604
+  },
+  {
+    "sector": 46,
+    "yuga": "Dvapara",
+    "map_angle_deg": 304.6666666666667,
+    "back_arcsec": 868828.4877,
+    "conditional_years": 158921823.94854426
+  },
+  {
+    "sector": 46,
+    "yuga": "Kali",
+    "map_angle_deg": 306.0,
+    "back_arcsec": 864028.4877,
+    "conditional_years": 158178908.4353894
+  },
+  {
+    "sector": 47,
+    "yuga": "Krita",
+    "map_angle_deg": 306.6666666666667,
+    "back_arcsec": 861628.4877,
+    "conditional_years": 157807084.1054867
+  },
+  {
+    "sector": 47,
+    "yuga": "Treta",
+    "map_angle_deg": 309.3333333333333,
+    "back_arcsec": 852028.4877,
+    "conditional_years": 156317071.09029683
+  },
+  {
+    "sector": 47,
+    "yuga": "Dvapara",
+    "map_angle_deg": 311.3333333333333,
+    "back_arcsec": 844828.4877,
+    "conditional_years": 155196385.42396176
+  },
+  {
+    "sector": 47,
+    "yuga": "Kali",
+    "map_angle_deg": 312.6666666666667,
+    "back_arcsec": 840028.4877,
+    "conditional_years": 154447576.60449505
+  },
+  {
+    "sector": 48,
+    "yuga": "Krita",
+    "map_angle_deg": 313.3333333333333,
+    "back_arcsec": 837628.4877,
+    "conditional_years": 154072632.3814224
+  },
+  {
+    "sector": 48,
+    "yuga": "Treta",
+    "map_angle_deg": 316.0,
+    "back_arcsec": 828028.4877,
+    "conditional_years": 152568992.04627976
+  },
+  {
+    "sector": 48,
+    "yuga": "Dvapara",
+    "map_angle_deg": 318.0,
+    "back_arcsec": 820828.4877,
+    "conditional_years": 151436890.33490214
+  },
+  {
+    "sector": 48,
+    "yuga": "Kali",
+    "map_angle_deg": 319.3333333333333,
+    "back_arcsec": 816028.4877,
+    "conditional_years": 150679907.17122284
+  },
+  {
+    "sector": 49,
+    "yuga": "Krita",
+    "map_angle_deg": 320.0,
+    "back_arcsec": 813628.4877,
+    "conditional_years": 150300707.92510062
+  },
+  {
+    "sector": 49,
+    "yuga": "Treta",
+    "map_angle_deg": 322.6666666666667,
+    "back_arcsec": 804028.4877,
+    "conditional_years": 148778939.0615428
+  },
+  {
+    "sector": 49,
+    "yuga": "Dvapara",
+    "map_angle_deg": 324.6666666666667,
+    "back_arcsec": 796828.4877,
+    "conditional_years": 147632090.90784562
+  },
+  {
+    "sector": 49,
+    "yuga": "Kali",
+    "map_angle_deg": 326.0,
+    "back_arcsec": 792028.4877,
+    "conditional_years": 146864737.1699017
+  },
+  {
+    "sector": 50,
+    "yuga": "Krita",
+    "map_angle_deg": 326.6666666666667,
+    "back_arcsec": 789628.4877,
+    "conditional_years": 146480192.48891717
+  },
+  {
+    "sector": 50,
+    "yuga": "Treta",
+    "map_angle_deg": 329.3333333333333,
+    "back_arcsec": 780028.4877,
+    "conditional_years": 144935988.79891953
+  },
+  {
+    "sector": 50,
+    "yuga": "Dvapara",
+    "map_angle_deg": 331.3333333333333,
+    "back_arcsec": 772828.4877,
+    "conditional_years": 143771227.58901426
+  },
+  {
+    "sector": 50,
+    "yuga": "Kali",
+    "map_angle_deg": 332.6666666666667,
+    "back_arcsec": 768028.4877,
+    "conditional_years": 142991425.03679535
+  },
+  {
+    "sector": 51,
+    "yuga": "Krita",
+    "map_angle_deg": 333.3333333333333,
+    "back_arcsec": 765628.4877,
+    "conditional_years": 142600506.23049572
+  },
+  {
+    "sector": 51,
+    "yuga": "Treta",
+    "map_angle_deg": 336.0,
+    "back_arcsec": 756028.4877,
+    "conditional_years": 141029827.156665
+  },
+  {
+    "sector": 51,
+    "yuga": "Dvapara",
+    "map_angle_deg": 338.0,
+    "back_arcsec": 748828.4877,
+    "conditional_years": 139844206.2021212
+  },
+  {
+    "sector": 51,
+    "yuga": "Kali",
+    "map_angle_deg": 339.3333333333333,
+    "back_arcsec": 744028.4877,
+    "conditional_years": 139050033.4705023
+  },
+  {
+    "sector": 52,
+    "yuga": "Krita",
+    "map_angle_deg": 340.0,
+    "back_arcsec": 741628.4877,
+    "conditional_years": 138651793.44895545
+  },
+  {
+    "sector": 52,
+    "yuga": "Treta",
+    "map_angle_deg": 342.6666666666667,
+    "back_arcsec": 732028.4877,
+    "conditional_years": 137050946.55103076
+  },
+  {
+    "sector": 52,
+    "yuga": "Dvapara",
+    "map_angle_deg": 344.6666666666667,
+    "back_arcsec": 724828.4877,
+    "conditional_years": 135841803.73511192
+  },
+  {
+    "sector": 52,
+    "yuga": "Kali",
+    "map_angle_deg": 346.0,
+    "back_arcsec": 720028.4877,
+    "conditional_years": 135031540.67872003
+  },
+  {
+    "sector": 53,
+    "yuga": "Krita",
+    "map_angle_deg": 346.6666666666667,
+    "back_arcsec": 717628.4877,
+    "conditional_years": 134625136.47093245
+  },
+  {
+    "sector": 53,
+    "yuga": "Treta",
+    "map_angle_deg": 349.3333333333333,
+    "back_arcsec": 708028.4877,
+    "conditional_years": 132990869.60458441
+  },
+  {
+    "sector": 53,
+    "yuga": "Dvapara",
+    "map_angle_deg": 351.3333333333333,
+    "back_arcsec": 700828.4877,
+    "conditional_years": 131755898.56971933
+  },
+  {
+    "sector": 53,
+    "yuga": "Kali",
+    "map_angle_deg": 352.6666666666667,
+    "back_arcsec": 696028.4877,
+    "conditional_years": 130928074.67928094
+  },
+  {
+    "sector": 54,
+    "yuga": "Krita",
+    "map_angle_deg": 353.3333333333333,
+    "back_arcsec": 693628.4877,
+    "conditional_years": 130512791.93574718
+  },
+  {
+    "sector": 54,
+    "yuga": "Treta",
+    "map_angle_deg": 356.0,
+    "back_arcsec": 684028.4877,
+    "conditional_years": 128842393.30891973
+  },
+  {
+    "sector": 54,
+    "yuga": "Dvapara",
+    "map_angle_deg": 358.0,
+    "back_arcsec": 676828.4877,
+    "conditional_years": 127579720.71687764
+  },
+  {
+    "sector": 54,
+    "yuga": "Kali",
+    "map_angle_deg": 359.3333333333333,
+    "back_arcsec": 672028.4877,
+    "conditional_years": 126733167.67753278
+  }
+]

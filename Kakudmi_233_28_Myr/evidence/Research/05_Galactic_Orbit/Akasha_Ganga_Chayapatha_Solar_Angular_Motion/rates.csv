@@ -1,0 +1,9 @@
+Quantity,Exact ratio,Decimal,Unit
+Mean solar longitude rate,388800000/394479457,0.985602654589,degrees per mean civil day
+Same rate,1399680000000/394479457,3548.169556520151,arcseconds per mean civil day
+Same rate,58320000000/394479457,147.840398188340,arcseconds per mean civil hour
+Advance per sidereal day,388800000/395559457,0.982911653658,degrees per sidereal day
+Mean solar year,394479457/1080000,365.258756481481,mean civil days
+One equal nakshatra,40/3,13.333333333333,degrees
+Time to cover one equal nakshatra,394479457/29160000,13.528102091907,mean civil days
+Mean annual advance,360,360.000000000000,degrees per mean solar year

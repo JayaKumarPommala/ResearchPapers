@@ -1,0 +1,12 @@
+Quantity,Value,Unit or qualification
+Ayana phase period,7200,solar years
+Maximum correction,27,degrees
+Absolute correction path per cycle,108,degrees
+Absolute correction path per mahayuga,233280000,arcseconds
+Same path,3888000,arcminutes
+Same path,180,whole-circle equivalents
+Net correction over one mahayuga,0,arcseconds
+Time to cover same distance by daily rotation,180,sidereal days
+Time to cover same distance at mean solar rate,180,solar years
+Duration for one arcsecond at mean solar rate,1/1296000,solar years
+Period implied by assumed 180 solar years per arcsecond,233280000,solar years

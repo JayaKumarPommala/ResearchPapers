@@ -1,0 +1,3 @@
+Skyfield independent Julian-year check passed for all 2726 annual winners.
+Surya integer arithmetic verified, seconds from whole-day interval -232.39065590065348
+Bhaskara integer arithmetic verified, seconds from whole-day interval -17394.869491496876

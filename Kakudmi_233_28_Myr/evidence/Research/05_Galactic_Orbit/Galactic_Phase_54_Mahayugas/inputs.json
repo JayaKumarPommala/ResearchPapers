@@ -1,0 +1,27 @@
+{
+  "days_from_J2000_to_2026_12_16_UTC": 9845.500800740741,
+  "SS_days_per_M": 1577917828,
+  "turns_per_kalpa": {
+    "Sun group": 4320000000,
+    "Moon": 57753336000,
+    "Mars": 2296832000,
+    "Mercury sighra": 17937060000,
+    "Jupiter": 364220000,
+    "Venus sighra": 7022376000,
+    "Saturn": 146568000,
+    "Moon apogee": 488203000,
+    "Moon ascending node": -232238000,
+    "Ayana phase": 600000,
+    "Sun apse": 387,
+    "Mars apse": 204,
+    "Mercury apse": 368,
+    "Jupiter apse": 900,
+    "Venus apse": 535,
+    "Saturn apse": 39,
+    "Mars node": -214,
+    "Mercury node": -488,
+    "Jupiter node": -174,
+    "Venus node": -903,
+    "Saturn node": -662
+  }
+}

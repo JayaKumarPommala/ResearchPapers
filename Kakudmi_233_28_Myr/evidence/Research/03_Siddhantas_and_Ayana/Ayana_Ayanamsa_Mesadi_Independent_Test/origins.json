@@ -1,0 +1,49 @@
+{
+  "obliquity_deg": 23.439279444444445,
+  "angle_from_jya_deg": 23.975181903708638,
+  "stars": {
+    "Citra": {
+      "hours_icrs": 13.419883158333333,
+      "decl_icrs": -11.161319472222223,
+      "ra_mean_deg": 201.2982514480107,
+      "ss_deg": 180.0,
+      "ecliptic_lon": 203.84135928775365,
+      "ecliptic_lat": -2.054487251400839,
+      "polar_lon": 203.02118837902077,
+      "polar_lat_deg": -2.212082696032299,
+      "origins_deg": {
+        "polar_J2000": 23.02118837902077,
+        "ecliptic_J2000": 23.841359287753647,
+        "hybrid_nominal_24": 23.109996108001468,
+        "hybrid_jya_ratio": 23.106009737270966
+      }
+    },
+    "Revati": {
+      "hours_icrs": 1.2288575972222224,
+      "decl_icrs": 7.575354027777777,
+      "ra_mean_deg": 18.432868058821377,
+      "ss_deg": 359.8333333333333,
+      "ecliptic_lon": 19.877548913857492,
+      "ecliptic_lat": -0.21343344897099015,
+      "polar_lon": 19.964523079171983,
+      "polar_lat_deg": -0.23047409308242428,
+      "origins_deg": {
+        "polar_J2000": 20.131189745838697,
+        "ecliptic_J2000": 20.044215580524167,
+        "hybrid_nominal_24": 20.210385249925594,
+        "hybrid_jya_ratio": 20.20682981666789
+      }
+    }
+  },
+  "time_models": {
+    "period_ss_yr": 7200.0,
+    "phase_deg_per_ss_yr": 0.05,
+    "branch_arcsec_per_ss_year": 54.0,
+    "assumed_zero_CE": 499.0,
+    "years_approx": 1501.0,
+    "approx_deg": 22.515000000000004,
+    "approx_deg_julian_year_conversion": 22.514460239687455,
+    "munjala_arcsec_per_year": 59.9007,
+    "fixed_499_equinox_modern_projection_deg": 20.89842986536693
+  }
+}

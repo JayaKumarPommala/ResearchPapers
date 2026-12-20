@@ -1,0 +1,12 @@
+phase,signed_turns_per_kalpa,turns_at_grid_count_M,residual_deg_mod_360,least_positive_integer_M_for_return,returns_at_grid_count_M
+Sun apse,387,10449/500,8082/25,1000,False
+Mars apse,204,1377/125,144/25,250,False
+Mercury apse,368,2484/125,7848/25,125,False
+Jupiter apse,900,243/5,216,10,False
+Venus apse,535,2889/100,1602/5,200,False
+Saturn apse,39,1053/500,954/25,1000,False
+Mars node,-214,-2889/250,3996/25,500,False
+Mercury node,-488,-3294/125,5832/25,125,False
+Jupiter node,-174,-2349/250,5436/25,500,False
+Venus node,-903,-24381/500,2142/25,1000,False
+Saturn node,-662,-8937/250,2268/25,500,False

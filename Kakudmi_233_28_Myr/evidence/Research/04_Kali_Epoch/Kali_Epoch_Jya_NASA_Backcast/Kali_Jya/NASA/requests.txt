@@ -1,0 +1,8 @@
+Mercury https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=1&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Venus https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=2&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+EMB https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=3&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Mars https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=4&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Jupiter https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=5&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Saturn https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=6&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Moon https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=301&CENTER=500%40399&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES
+Earth https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=399&CENTER=500%4010&EPHEM_TYPE=ELEMENTS&TLIST=2461390.0&OUT_UNITS=AU-D&CSV_FORMAT=YES

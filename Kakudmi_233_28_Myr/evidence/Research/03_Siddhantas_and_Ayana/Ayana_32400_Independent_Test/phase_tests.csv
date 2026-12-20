@@ -1,0 +1,232 @@
+Type,Phase or difference,Signed turns per kalpa,Least whole Ayana periods for return,Residual turns after proposed interval (mod 1),Returns at proposed interval,First returns at proposed interval
+single,Sun group,4320000000,1,0,True,False
+single,Moon,57753336000,25,0,True,False
+single,Mars,2296832000,75,0,True,False
+single,Mercury sighra,17937060000,10,0,True,False
+single,Jupiter,364220000,30,0,True,False
+single,Venus sighra,7022376000,25,0,True,False
+single,Saturn,146568000,25,0,True,False
+single,Moon apogee,488203000,600,0,True,False
+single,Moon ascending node,-232238000,300,0,True,False
+single,Ayana phase,600000,1,0,True,False
+single,Sun apse,387,200000,449/500,False,False
+single,Mars apse,204,50000,2/125,False,False
+single,Mercury apse,368,37500,109/125,False,False
+single,Jupiter apse,900,2000,3/5,False,False
+single,Venus apse,535,120000,89/100,False,False
+single,Saturn apse,39,200000,53/500,False,False
+single,Mars node,-214,300000,111/250,False,False
+single,Mercury node,-488,75000,81/125,False,False
+single,Jupiter node,-174,100000,151/250,False,False
+single,Venus node,-903,200000,119/500,False,False
+single,Saturn node,-662,300000,63/250,False,False
+difference,Sun group minus Moon,-53433336000,25,0,True,False
+difference,Sun group minus Mars,2023168000,75,0,True,False
+difference,Sun group minus Mercury sighra,-13617060000,10,0,True,False
+difference,Sun group minus Jupiter,3955780000,30,0,True,False
+difference,Sun group minus Venus sighra,-2702376000,25,0,True,False
+difference,Sun group minus Saturn,4173432000,25,0,True,False
+difference,Sun group minus Moon apogee,3831797000,600,0,True,False
+difference,Sun group minus Moon ascending node,4552238000,300,0,True,False
+difference,Sun group minus Ayana phase,4319400000,1,0,True,False
+difference,Sun group minus Sun apse,4319999613,200000,51/500,False,False
+difference,Sun group minus Mars apse,4319999796,50000,123/125,False,False
+difference,Sun group minus Mercury apse,4319999632,37500,16/125,False,False
+difference,Sun group minus Jupiter apse,4319999100,2000,2/5,False,False
+difference,Sun group minus Venus apse,4319999465,120000,11/100,False,False
+difference,Sun group minus Saturn apse,4319999961,200000,447/500,False,False
+difference,Sun group minus Mars node,4320000214,300000,139/250,False,False
+difference,Sun group minus Mercury node,4320000488,75000,44/125,False,False
+difference,Sun group minus Jupiter node,4320000174,100000,99/250,False,False
+difference,Sun group minus Venus node,4320000903,200000,381/500,False,False
+difference,Sun group minus Saturn node,4320000662,300000,187/250,False,False
+difference,Moon minus Mars,55456504000,75,0,True,False
+difference,Moon minus Mercury sighra,39816276000,50,0,True,False
+difference,Moon minus Jupiter,57389116000,150,0,True,False
+difference,Moon minus Venus sighra,50730960000,5,0,True,False
+difference,Moon minus Saturn,57606768000,25,0,True,False
+difference,Moon minus Moon apogee,57265133000,600,0,True,False
+difference,Moon minus Moon ascending node,57985574000,300,0,True,False
+difference,Moon minus Ayana phase,57752736000,25,0,True,False
+difference,Moon minus Sun apse,57753335613,200000,51/500,False,False
+difference,Moon minus Mars apse,57753335796,50000,123/125,False,False
+difference,Moon minus Mercury apse,57753335632,37500,16/125,False,False
+difference,Moon minus Jupiter apse,57753335100,2000,2/5,False,False
+difference,Moon minus Venus apse,57753335465,120000,11/100,False,False
+difference,Moon minus Saturn apse,57753335961,200000,447/500,False,False
+difference,Moon minus Mars node,57753336214,300000,139/250,False,False
+difference,Moon minus Mercury node,57753336488,75000,44/125,False,False
+difference,Moon minus Jupiter node,57753336174,100000,99/250,False,False
+difference,Moon minus Venus node,57753336903,200000,381/500,False,False
+difference,Moon minus Saturn node,57753336662,300000,187/250,False,False
+difference,Mars minus Mercury sighra,-15640228000,150,0,True,False
+difference,Mars minus Jupiter,1932612000,50,0,True,False
+difference,Mars minus Venus sighra,-4725544000,75,0,True,False
+difference,Mars minus Saturn,2150264000,75,0,True,False
+difference,Mars minus Moon apogee,1808629000,600,0,True,False
+difference,Mars minus Moon ascending node,2529070000,60,0,True,False
+difference,Mars minus Ayana phase,2296232000,75,0,True,False
+difference,Mars minus Sun apse,2296831613,600000,51/500,False,False
+difference,Mars minus Mars apse,2296831796,150000,123/125,False,False
+difference,Mars minus Mercury apse,2296831632,12500,16/125,False,False
+difference,Mars minus Jupiter apse,2296831100,6000,2/5,False,False
+difference,Mars minus Venus apse,2296831465,120000,11/100,False,False
+difference,Mars minus Saturn apse,2296831961,600000,447/500,False,False
+difference,Mars minus Mars node,2296832214,100000,139/250,False,False
+difference,Mars minus Mercury node,2296832488,75000,44/125,False,False
+difference,Mars minus Jupiter node,2296832174,300000,99/250,False,False
+difference,Mars minus Venus node,2296832903,600000,381/500,False,False
+difference,Mars minus Saturn node,2296832662,300000,187/250,False,False
+difference,Mercury sighra minus Jupiter,17572840000,15,0,True,False
+difference,Mercury sighra minus Venus sighra,10914684000,50,0,True,False
+difference,Mercury sighra minus Saturn,17790492000,50,0,True,False
+difference,Mercury sighra minus Moon apogee,17448857000,600,0,True,False
+difference,Mercury sighra minus Moon ascending node,18169298000,300,0,True,False
+difference,Mercury sighra minus Ayana phase,17936460000,10,0,True,False
+difference,Mercury sighra minus Sun apse,17937059613,200000,51/500,False,False
+difference,Mercury sighra minus Mars apse,17937059796,50000,123/125,False,False
+difference,Mercury sighra minus Mercury apse,17937059632,37500,16/125,False,False
+difference,Mercury sighra minus Jupiter apse,17937059100,2000,2/5,False,False
+difference,Mercury sighra minus Venus apse,17937059465,120000,11/100,False,False
+difference,Mercury sighra minus Saturn apse,17937059961,200000,447/500,False,False
+difference,Mercury sighra minus Mars node,17937060214,300000,139/250,False,False
+difference,Mercury sighra minus Mercury node,17937060488,75000,44/125,False,False
+difference,Mercury sighra minus Jupiter node,17937060174,100000,99/250,False,False
+difference,Mercury sighra minus Venus node,17937060903,200000,381/500,False,False
+difference,Mercury sighra minus Saturn node,17937060662,300000,187/250,False,False
+difference,Jupiter minus Venus sighra,-6658156000,150,0,True,False
+difference,Jupiter minus Saturn,217652000,150,0,True,False
+difference,Jupiter minus Moon apogee,-123983000,600,0,True,False
+difference,Jupiter minus Moon ascending node,596458000,300,0,True,False
+difference,Jupiter minus Ayana phase,363620000,30,0,True,False
+difference,Jupiter minus Sun apse,364219613,600000,51/500,False,False
+difference,Jupiter minus Mars apse,364219796,150000,123/125,False,False
+difference,Jupiter minus Mercury apse,364219632,12500,16/125,False,False
+difference,Jupiter minus Jupiter apse,364219100,6000,2/5,False,False
+difference,Jupiter minus Venus apse,364219465,120000,11/100,False,False
+difference,Jupiter minus Saturn apse,364219961,600000,447/500,False,False
+difference,Jupiter minus Mars node,364220214,100000,139/250,False,False
+difference,Jupiter minus Mercury node,364220488,75000,44/125,False,False
+difference,Jupiter minus Jupiter node,364220174,300000,99/250,False,False
+difference,Jupiter minus Venus node,364220903,600000,381/500,False,False
+difference,Jupiter minus Saturn node,364220662,300000,187/250,False,False
+difference,Venus sighra minus Saturn,6875808000,25,0,True,False
+difference,Venus sighra minus Moon apogee,6534173000,600,0,True,False
+difference,Venus sighra minus Moon ascending node,7254614000,300,0,True,False
+difference,Venus sighra minus Ayana phase,7021776000,25,0,True,False
+difference,Venus sighra minus Sun apse,7022375613,200000,51/500,False,False
+difference,Venus sighra minus Mars apse,7022375796,50000,123/125,False,False
+difference,Venus sighra minus Mercury apse,7022375632,37500,16/125,False,False
+difference,Venus sighra minus Jupiter apse,7022375100,2000,2/5,False,False
+difference,Venus sighra minus Venus apse,7022375465,120000,11/100,False,False
+difference,Venus sighra minus Saturn apse,7022375961,200000,447/500,False,False
+difference,Venus sighra minus Mars node,7022376214,300000,139/250,False,False
+difference,Venus sighra minus Mercury node,7022376488,75000,44/125,False,False
+difference,Venus sighra minus Jupiter node,7022376174,100000,99/250,False,False
+difference,Venus sighra minus Venus node,7022376903,200000,381/500,False,False
+difference,Venus sighra minus Saturn node,7022376662,300000,187/250,False,False
+difference,Saturn minus Moon apogee,-341635000,120,0,True,False
+difference,Saturn minus Moon ascending node,378806000,300,0,True,False
+difference,Saturn minus Ayana phase,145968000,25,0,True,False
+difference,Saturn minus Sun apse,146567613,200000,51/500,False,False
+difference,Saturn minus Mars apse,146567796,50000,123/125,False,False
+difference,Saturn minus Mercury apse,146567632,37500,16/125,False,False
+difference,Saturn minus Jupiter apse,146567100,2000,2/5,False,False
+difference,Saturn minus Venus apse,146567465,120000,11/100,False,False
+difference,Saturn minus Saturn apse,146567961,200000,447/500,False,False
+difference,Saturn minus Mars node,146568214,300000,139/250,False,False
+difference,Saturn minus Mercury node,146568488,75000,44/125,False,False
+difference,Saturn minus Jupiter node,146568174,100000,99/250,False,False
+difference,Saturn minus Venus node,146568903,200000,381/500,False,False
+difference,Saturn minus Saturn node,146568662,300000,187/250,False,False
+difference,Moon apogee minus Moon ascending node,720441000,200,0,True,False
+difference,Moon apogee minus Ayana phase,487603000,600,0,True,False
+difference,Moon apogee minus Sun apse,488202613,600000,51/500,False,False
+difference,Moon apogee minus Mars apse,488202796,150000,123/125,False,False
+difference,Moon apogee minus Mercury apse,488202632,75000,16/125,False,False
+difference,Moon apogee minus Jupiter apse,488202100,6000,2/5,False,False
+difference,Moon apogee minus Venus apse,488202465,40000,11/100,False,False
+difference,Moon apogee minus Saturn apse,488202961,600000,447/500,False,False
+difference,Moon apogee minus Mars node,488203214,300000,139/250,False,False
+difference,Moon apogee minus Mercury node,488203488,6250,44/125,False,False
+difference,Moon apogee minus Jupiter node,488203174,300000,99/250,False,False
+difference,Moon apogee minus Venus node,488203903,600000,381/500,False,False
+difference,Moon apogee minus Saturn node,488203662,100000,187/250,False,False
+difference,Moon ascending node minus Ayana phase,-232838000,300,0,True,False
+difference,Moon ascending node minus Sun apse,-232238387,600000,51/500,False,False
+difference,Moon ascending node minus Mars apse,-232238204,150000,123/125,False,False
+difference,Moon ascending node minus Mercury apse,-232238368,18750,16/125,False,False
+difference,Moon ascending node minus Jupiter apse,-232238900,6000,2/5,False,False
+difference,Moon ascending node minus Venus apse,-232238535,40000,11/100,False,False
+difference,Moon ascending node minus Saturn apse,-232238039,600000,447/500,False,False
+difference,Moon ascending node minus Mars node,-232237786,300000,139/250,False,False
+difference,Moon ascending node minus Mercury node,-232237512,25000,44/125,False,False
+difference,Moon ascending node minus Jupiter node,-232237826,300000,99/250,False,False
+difference,Moon ascending node minus Venus node,-232237097,600000,381/500,False,False
+difference,Moon ascending node minus Saturn node,-232237338,100000,187/250,False,False
+difference,Ayana phase minus Sun apse,599613,200000,51/500,False,False
+difference,Ayana phase minus Mars apse,599796,50000,123/125,False,False
+difference,Ayana phase minus Mercury apse,599632,37500,16/125,False,False
+difference,Ayana phase minus Jupiter apse,599100,2000,2/5,False,False
+difference,Ayana phase minus Venus apse,599465,120000,11/100,False,False
+difference,Ayana phase minus Saturn apse,599961,200000,447/500,False,False
+difference,Ayana phase minus Mars node,600214,300000,139/250,False,False
+difference,Ayana phase minus Mercury node,600488,75000,44/125,False,False
+difference,Ayana phase minus Jupiter node,600174,100000,99/250,False,False
+difference,Ayana phase minus Venus node,600903,200000,381/500,False,False
+difference,Ayana phase minus Saturn node,600662,300000,187/250,False,False
+difference,Sun apse minus Mars apse,183,200000,441/500,False,False
+difference,Sun apse minus Mercury apse,19,600000,13/500,False,False
+difference,Sun apse minus Jupiter apse,-513,200000,149/500,False,False
+difference,Sun apse minus Venus apse,-148,150000,1/125,False,False
+difference,Sun apse minus Saturn apse,348,50000,99/125,False,False
+difference,Sun apse minus Mars node,601,600000,227/500,False,False
+difference,Sun apse minus Mercury node,875,4800,1/4,False,False
+difference,Sun apse minus Jupiter node,561,200000,147/500,False,False
+difference,Sun apse minus Venus node,1290,20000,33/50,False,False
+difference,Sun apse minus Saturn node,1049,600000,323/500,False,False
+difference,Mars apse minus Mercury apse,-164,150000,18/125,False,False
+difference,Mars apse minus Jupiter apse,-696,25000,52/125,False,False
+difference,Mars apse minus Venus apse,-331,600000,63/500,False,False
+difference,Mars apse minus Saturn apse,165,40000,91/100,False,False
+difference,Mars apse minus Mars node,418,300000,143/250,False,False
+difference,Mars apse minus Mercury node,692,150000,46/125,False,False
+difference,Mars apse minus Jupiter node,378,100000,103/250,False,False
+difference,Mars apse minus Venus node,1107,200000,389/500,False,False
+difference,Mars apse minus Saturn node,866,300000,191/250,False,False
+difference,Mercury apse minus Jupiter apse,-532,150000,34/125,False,False
+difference,Mercury apse minus Venus apse,-167,600000,491/500,False,False
+difference,Mercury apse minus Saturn apse,329,600000,383/500,False,False
+difference,Mercury apse minus Mars node,582,100000,107/250,False,False
+difference,Mercury apse minus Mercury node,856,75000,28/125,False,False
+difference,Mercury apse minus Jupiter node,542,300000,67/250,False,False
+difference,Mercury apse minus Venus node,1271,600000,317/500,False,False
+difference,Mercury apse minus Saturn node,1030,60000,31/50,False,False
+difference,Jupiter apse minus Venus apse,365,120000,71/100,False,False
+difference,Jupiter apse minus Saturn apse,861,200000,247/500,False,False
+difference,Jupiter apse minus Mars node,1114,300000,39/250,False,False
+difference,Jupiter apse minus Mercury node,1388,150000,119/125,False,False
+difference,Jupiter apse minus Jupiter node,1074,100000,249/250,False,False
+difference,Jupiter apse minus Venus node,1803,200000,181/500,False,False
+difference,Jupiter apse minus Saturn node,1562,300000,87/250,False,False
+difference,Venus apse minus Saturn apse,496,37500,98/125,False,False
+difference,Venus apse minus Mars node,749,600000,223/500,False,False
+difference,Venus apse minus Mercury node,1023,200000,121/500,False,False
+difference,Venus apse minus Jupiter node,709,600000,143/500,False,False
+difference,Venus apse minus Venus node,1438,300000,163/250,False,False
+difference,Venus apse minus Saturn node,1197,200000,319/500,False,False
+difference,Saturn apse minus Mars node,253,600000,331/500,False,False
+difference,Saturn apse minus Mercury node,527,600000,229/500,False,False
+difference,Saturn apse minus Jupiter node,213,200000,251/500,False,False
+difference,Saturn apse minus Venus node,942,100000,217/250,False,False
+difference,Saturn apse minus Saturn node,701,600000,427/500,False,False
+difference,Mars node minus Mercury node,274,300000,199/250,False,False
+difference,Mars node minus Jupiter node,-40,15000,21/25,False,False
+difference,Mars node minus Venus node,689,600000,103/500,False,False
+difference,Mars node minus Saturn node,448,9375,24/125,False,False
+difference,Mercury node minus Jupiter node,-314,300000,11/250,False,False
+difference,Mercury node minus Venus node,415,120000,41/100,False,False
+difference,Mercury node minus Saturn node,174,100000,99/250,False,False
+difference,Jupiter node minus Venus node,729,200000,183/500,False,False
+difference,Jupiter node minus Saturn node,488,75000,44/125,False,False
+difference,Venus node minus Saturn node,-241,600000,493/500,False,False

@@ -1,0 +1,8 @@
+Motion or timing assumption,Time unit,Arcseconds per unit,Time units per arcminute,Time units per arcsecond,Meaning
+Daily stellar rotation,prana,60,1,1/60,"I.11-12, I.28, XIV.15"
+Daily stellar rotation,mean solar year,2373356742/5,50/395559457,5/2373356742,I.34
+Mean Sun,mean solar year,1296000,1/21600,1/1296000,I.29
+Uniform auxiliary phase,mean solar year,180,1/3,1/180,III.9-10 under 600-cycle reading
+"Ayana correction, absolute speed",mean solar year,54,10/9,1/54,Signed speed reverses at the two extremes
+First three ages per circle,mean solar year,1/3,180,3,Test assumption only
+Sixty first-three-age spans per circle,mean solar year,1/180,10800,180,Additional time rule required

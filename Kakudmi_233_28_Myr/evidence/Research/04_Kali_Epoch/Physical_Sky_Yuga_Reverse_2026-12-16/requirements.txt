@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+skyfield==1.55
+skyfield-data==7.0.0
+rebound==5.2.4
+pyswisseph==2.10.3.2

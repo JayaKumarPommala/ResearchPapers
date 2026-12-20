@@ -1,0 +1,118 @@
+{
+  "Surya": {
+    "period_days": "394479457/13358334",
+    "period_decimal": 29.53058794607172,
+    "reference": {
+      "conjunction_index": 63423,
+      "mean_months": 0,
+      "days_before_reference": 1872925.1960552244,
+      "gap_days": 0.0,
+      "nearest_day": 0,
+      "offset_s": 0.0,
+      "max7_deg": 8.83005645390539,
+      "max10_deg": 8.83005645390539
+    },
+    "earlier": {
+      "conjunction_index": 97129,
+      "mean_months": 33706,
+      "days_before_reference": 2868283.193365518,
+      "gap_days": 995357.9973102934,
+      "nearest_day": 995358,
+      "offset_s": -232.39065590065348,
+      "max7_deg": 130.67130112524228,
+      "max10_deg": 157.99173948848033
+    },
+    "interval_exact": "6648162288821/6679167",
+    "seconds_exact": "-517392000/2226389",
+    "exact_repeat_months": 13358334,
+    "exact_repeat_days": 394479457,
+    "other_5828_ten": {
+      "conjunction_index": 97130,
+      "mean_months": 33707,
+      "days_before_reference": 2868312.723953464,
+      "gap_days": 995387.5278982394,
+      "nearest_day": 995388,
+      "offset_s": -40789.5921153042,
+      "max7_deg": 138.48693433626326,
+      "max10_deg": 138.48693433626326
+    },
+    "comparison_2230": {
+      "conjunction_index": 52627,
+      "mean_months": -10796,
+      "days_before_reference": 1554112.9685894342,
+      "gap_days": -318812.2274657903,
+      "nearest_day": -318812,
+      "offset_s": -19653.044279324055,
+      "max7_deg": 95.0878542563861,
+      "max10_deg": 95.0878542563861
+    },
+    "closer_shorter": 183,
+    "rank": 184,
+    "percent_at_least_as_close": 0.5458968729603038,
+    "per_month_shift_to_exact_seconds": 0.006894637628334821,
+    "complete_years": 2726,
+    "closer_years": 14,
+    "closest_annual": {
+      "year_BCE": 5072,
+      "conjunction_index": 87779,
+      "mean_months": 24356,
+      "days_before_reference": 2592172.196069747,
+      "gap_days": 719247.0000145228,
+      "nearest_day": 719247,
+      "offset_s": 1.2547672486703807,
+      "max7_deg": 126.5574401234793,
+      "max10_deg": 146.36614701523982
+    },
+    "closest_annual_end_BCE": 3103,
+    "best_combined_deg": 86.70631257985643
+  },
+  "Bhaskara": {
+    "period_days": "10519443/356222",
+    "period_decimal": 29.53058205276485,
+    "reference": {
+      "conjunction_index": 63423,
+      "mean_months": 0,
+      "days_before_reference": 1872924.8222826824,
+      "gap_days": 0.0,
+      "nearest_day": 0,
+      "offset_s": 0.0,
+      "max7_deg": 18.309106371402592,
+      "max10_deg": 55.026704281792426
+    },
+    "earlier": {
+      "conjunction_index": 97129,
+      "mean_months": 33706,
+      "days_before_reference": 2868282.6209531743,
+      "gap_days": 995357.798670492,
+      "nearest_day": 995358,
+      "offset_s": -17394.869491496876,
+      "max7_deg": 136.07327790039295,
+      "max10_deg": 136.07327790039295
+    },
+    "interval_exact": "177284172879/178111",
+    "seconds_exact": "-3098217600/178111",
+    "exact_repeat_months": 356222,
+    "exact_repeat_days": 10519443,
+    "other_5828_ten": {
+      "conjunction_index": 97129,
+      "mean_months": 33706,
+      "days_before_reference": 2868282.6209531743,
+      "gap_days": 995357.798670492,
+      "nearest_day": 995358,
+      "offset_s": -17394.869491496876,
+      "max7_deg": 136.07327790039295,
+      "max10_deg": 136.07327790039295
+    },
+    "comparison_2230": {
+      "conjunction_index": 52628,
+      "mean_months": -10795,
+      "days_before_reference": 1554142.1890230859,
+      "gap_days": -318782.63325959654,
+      "nearest_day": -318783,
+      "offset_s": 31686.37085862187,
+      "max7_deg": 99.3718841667094,
+      "max10_deg": 165.7684873721125
+    }
+  },
+  "difference_seconds_per_month": 0.5091817135108355
+}

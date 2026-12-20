@@ -1,0 +1,5 @@
+# Preserve the exact file bytes recorded by the fieldbook checksum manifest.
+* -text
+*.png binary
+*.glb binary
+*.ttf binary

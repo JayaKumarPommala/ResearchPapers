@@ -1,0 +1,5 @@
+Mean origin, recovered days, RMS 22.870082612644183 1872924.5830197856 4.899605650002175
+Normalized chord RMS expressed in degrees 4.897177486210591
+Solar apogee in SS 77.12999999999738
+Earth J2000 model 206.4564310811622
+All 70 rows verified

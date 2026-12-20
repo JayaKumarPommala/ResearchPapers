@@ -1,0 +1,21 @@
+{
+  "now": {
+    "max_change_deg": 0.0,
+    "Jupiter_Saturn_deg": 139.05546256553703
+  },
+  "conditional": {
+    "max_change_deg": 9.63692618256573e-05,
+    "Jupiter_Saturn_deg": 61.6146998068599
+  },
+  "blind_mean_candidate": {
+    "max_change_deg": 0.00012305952336078008,
+    "Jupiter_Saturn_deg": 40.94663856181302
+  },
+  "uniform_model": {
+    "max_change_deg": 0.00011475031209329245,
+    "Jupiter_Saturn_deg": 36.763517967703194
+  },
+  "nonlunar_max_error_at_overlap_deg": 0.1039991407159846,
+  "lunar_error_at_overlap_deg": 22.246900795968088,
+  "gap_years": 670.2897857565649
+}

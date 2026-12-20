@@ -1,0 +1,21 @@
+Quantity,Exact,Decimal,Unit,Source,Interpretation
+Shared stellar rotation,394479457/395559457,0.997269689851,mean civil day,"SS I.34,37,39 and XII.73, XIV.15",One sidereal day
+Shared stellar rotation on a 24-hour clock,34083025084800/395559457,86164.101203122038,seconds,"SS I.34,37",86400 seconds per mean civil day by convention
+Mean solar circuit relative to zodiac,394479457/1080000,365.258756481481,mean civil days,"SS I.29,37",One mean solar year
+Rise to rise in the mean model,1,1.000000000000,mean civil day,"SS I.39, XIV.18",Relative turn of the two rates
+Motion of the solar apse,480000000/43,11162790.697674418605,solar years,SS I.41,"A direction of the solar model, not the Sun and planets as a group"
+Solar circumference before rounding,21657501/5,4331500.200000000000,yojanas,SS XII.81–86,Mean solar path
+Stellar circumference,259890012,259890012.000000000000,yojanas,"SS XII.80,89",Different from the solar path
+Reference circumference,18712080864000000,18712080864000000.000000000000,yojanas,"SS XII.81–82,90",Also the accumulated mean distance in a kalpa
+Common linear rate under the SS convention,21657501/5,4331500.200000000000,yojanas per year,SS XII.81–82,Model rate on each separate path
+Stellar length divided by model rate,60,60.000000000000,solar years,SS XII.80–82,Distance equivalent along separate paths
+Reference distance divided by model rate,4320000000,4320000000.000000000000,solar years,SS XII.81–82,Recovers input kalpa by construction
+Auxiliary phase period,7200,7200.000000000000,solar years,SS III.9–10,Repeating correction
+Auxiliary phase turns,600,600.000000000000,turns per mahayuga,SS III.9–10,Phase parameter
+Accumulated correction,180,180.000000000000,circle equivalents per mahayuga,SS III.9–10,Sum of absolute changes
+Net correction after all cycles,0,0.000000000000,degrees,SS III.9–10,Returns to starting correction
+Four station time,60,60.000000000000,ghatikas,BhP V.21.7–11,Four quarters of the local day
+Duration in muhurtas,30,30.000000000000,muhurtas,BhP III.11.8 and V.21.10–11,Two nadikas per muhurta
+Manasottara circumference,95100000,95100000.000000000000,Puranic yojanas,BhP V.21.7,Quoted length
+Rate times day under uniform-rate reading,102024000,102024000.000000000000,Puranic yojanas,BhP V.21.12,Check against V.21.7
+Unreconciled difference,6924000,6924000.000000000000,Puranic yojanas,"BhP V.21.7,12",No input was adjusted
