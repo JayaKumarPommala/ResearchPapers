@@ -873,3 +873,110 @@ Sources: modern illustrative period https://extension.usu.edu/utahmasternaturali
 - New research lead: Krauñca nomenclature and the unresolved 3030/2700 discrepancy. Seek original Śivatoṣiṇī on Liṅga 1.4.19–21, Vāyu/Matsya/Brahmāṇḍa manuscript variants and traditional gloss on what the unit actually measures, including whether *saṃvatsara* denotes an observable return or merely a metrological convention. None was independently recovered for the 9090 definition in this audit.
 - Not established: Krauñca as a previous pole star, a different personal Dhruva appointed in each Kalpa, a 9090-year physical precession cycle, or any new geological event near the frozen boundaries. A physical celestial-pole direction can change without replacing a spiritual abode. No change to the prior geological conclusions or dates A and B.
 
+
+## 18. Why 3,030 and 9,090? Native metrology, classical pointer geometry and an independent precession calculation (20 December 2026)
+
+### 18.1 A new independent arithmetic relation within the same Purāṇic chapter
+
+Vāyu 57.10–18 supplies the relevant units directly, not from a modern estimate of precession. One Pitṛ year consists of 360 human months; one divine month consists of 30 human years; one divine year consists of 360 human years. Assuming twelve human months per calendrical human year (the native conversion in v.11 independently makes this explicit: 100 human years = 3 Pitṛ years and 4 Pitṛ months), the Pitṛ year and divine month are each 30 human years.
+
+| Named unit | Human years | Pitṛ years / divine months | Divine years |
+|---|---:|---:|---:|
+| One conventional 27 × 100 Saptarṣi reckoning | 2,700 | 90 | 7.5 |
+| Saptarṣi-vatsara (Vāyu 57.17) | 3,030 | **101** | 8 + 5/12 |
+| Krauñca-saṃvatsara (Vāyu 57.18; Dhruva in the parallel texts) | 9,090 | **303** | 25 + 3/12 |
+
+Thus 3,030 = 30 × (100 + 1) and 9,090 = 30 × 3 × (100 + 1). This is an exact native metrological decomposition that does not require lunar-year conversion or astronomical calibration. The two figures can also be expressed as 101 and 303 Pitṛ years. The factor 3 is explicit in the numerical relation but the reason for 101 rather than 100, 90 or any other coefficient is not explained by the adjacent verses. The decomposition is not a recovered traditional derivation. Treat it as a new hypothesis of unit construction, not proof of either an intentional 101-month convention or a physical return. Under the 2,700 conjectural correction, 90 divine months is an integer too, so divisibility alone cannot decide the original reading. In the English translation the 57.15 conversion of 100 human years to three divine months and three days is internally inconsistent; Hayashi's textual reconstruction yields three months plus ten days. Neither disputed line is required for the calculation above. Sources: [Vāyu English translation, p.398, vv.10–20](https://rapeutation.com/vayupurana.pdf#page=461); [Hayashi 2017, pp.64–65](https://www.erudit.org/en/journals/hssa/2017-v5-n1-hssa09857/1116265ar.pdf).
+
+### 18.2 The 2,700 reckoning and its historically attested function
+
+Matsya 273.39 states the successive century residence in the nakṣatra circle; 273.41–43 gives the first-two-stars criterion and associates Maghā with Parikṣit. This is present within the same Purāṇa that supplies the 3,030 unit at 142.13. Vāyu 99.419–422 likewise supplies the series rule (99.421–422 reproduced with a textual emendation by Hayashi); it is not necessary to convert 3,030 lunar years to obtain 2,700. Varāhamihira's Bṛhatsaṃhitā 13.2 explicitly attributes his account of Saptarṣi motion to Vṛddha Garga; 13.3 relates Maghā to Yudhiṣṭhira; 13.4 says “एकैकस्मिन्न् ऋक्षे शतं शतं ते चरन्ति वर्षाणाम्” (they spend a hundred years in each stellar mansion). The second half of 13.4 has textual variants. A ten-mansion interval in the Purāṇic dynastic scheme is a thousand years. The earliest qualifying calendrical practice need not have required astronomical verification of every mansion boundary.
+
+Richard Salomon, *Indian Epigraphy* (1998), p.195 in print (PDF p.219), describes the historically used Saptarṣi/Laukika era, its conventional 3076 BCE epoch, continuous year numbering despite nominal 2,700-year cycles, and inscriptions that omit the century digits. This is independent evidence for the calendar, not the physical revolution or the historical date of Parikṣit. Neither the calendrical implementation nor the separate 3,030 metrological definition establishes that the two were intended to describe identical elapsed durations.
+
+Sources: [Matsya 273 Sanskrit](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२७३); [Bṛhatsaṃhitā Sanskrit, ch.13](https://sanskritdocuments.org/doc_z_misc_sociology_astrology/bRRihatsaMhitA.html); [Salomon, Indian Epigraphy](https://rapeutation.com/salomonindianepigraphy.pdf#page=219); [Hayashi, op. cit.](https://www.erudit.org/en/journals/hssa/2017-v5-n1-hssa09857/1116265ar.pdf).
+
+### 18.3 A decisive classical commentary lead: an observable Saptarṣi pointer
+
+Sule, Vahia, Joglekar and Bhujle, “Saptarṣi’s Visit to Different Nakṣatras: Subtle Effect of Earth’s Precession,” *Indian Journal of History of Science* 42(2) (2007), pp. 133–147, reproduce Sanskrit from Śrīratnagarbha Bhaṭṭācārya’s Vaiṣṇava-kūṭacandrikā commentary on Viṣṇu Purāṇa 4.24 (vv.105–106 in their edition), via J. Filliozat (1962). The key terms are *pulaha-kratu* and *dakṣiṇottara-rekhā* (north–south line). This identifies Merak (β UMa) and Dubhe (α UMa) as the relevant part of the cart-shaped constellation, with a meridional line through their gap toward a lunar mansion. The quoted commentary also refers to the neighboring stars; the computational convention here is the midpoint of Merak and Dubhe, as in Sule et al. Original root verses leave the precise construction somewhat ambiguous. This is original Sanskrit commentary as reproduced in a scholarly paper; an independent printed commentary manuscript witness has not yet been collated. The same paper reports Bhaṭṭotpala's citation of Vṛddha Garga indirectly through P.V. Kane; the original Sanskrit gloss of Bhaṭṭotpala and the Śivatoṣiṇī on Liṅga 1.4 still need direct authentication.
+
+The 2007 study's simulations associate the pointer with Punarvasu in remote epochs, Puṣya (their M44/Beehive identification) around 2200–2100 BCE, Āśleṣā thereafter and Maghā in later centuries. They find approximately 100 years across the narrow M44 cluster, not a uniform residence across equal 13⅓° ecliptic sectors. Their proposed origin of the tradition in observations of the third millennium BCE is a historical hypothesis. It does not date the Mahābhārata, prove the composition date of any Purāṇa, or establish that M44 was universally the Puṣya yogatārā. Their detailed dates are model outputs, not dated ancient records.
+
+Source: [Sule et al., full article, especially pp.135–137, 142–145](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_2_ASule.pdf).
+
+### 18.4 Independent numerical test — no assumed 2,700, 3,030, 9,090 or Kalpa epoch
+
+Implement a simplified transparent model in a fixed J2000 ecliptic frame. Inputs independently taken from modern astronomy: axial-precession period P = 25,771.5 years (NASA); fixed obliquity ε = 23.43928°; J2000 equatorial coordinates (degrees) Dubhe = (165.931965, 61.751035), Merak = (165.460332, 56.382434), M44 = (130.054167, 19.621111), Regulus = (152.092962, 11.967209). Ignore proper motion, changing obliquity, precession-rate variation, nutation, perspective acceleration and epoch ecliptic drift. This is a first-order screening model; year numbers are astronomical (year 0 = 1 BCE), not high-precision historical dates.
+
+For a star with (α, δ), form the equatorial unit vector (cos α cos δ, sin α cos δ, sin δ), and rotate it about x by −ε into the J2000 ecliptic frame. Let m = unit(Dubhe + Merak). At astronomical year t construct the pole p(t) at ecliptic longitude 90° − 360°(t−2000)/P and latitude 90°−ε. The meridian plane normal n(t) = unit(p(t) × m). Its intersection q with the ecliptic is unit(n × (0,0,1)); choose the antipodal branch whose projection perpendicular to p has positive dot product with m. The signed distance from a stellar unit vector s to this plane is asin(n·s). Unlike the fixed great circle through Dubhe and Merak themselves, the chosen meridian plane changes when the pole moves. Invariance of the inertial pair by itself is therefore not a valid objection to all classical alignment interpretations.
+
+Computed samples (longitude in fixed J2000 ecliptic; last column = signed change over following 100 years):
+
+| Astronomical year | Pointer longitude (°) | Change/100 yr (°) |
+|---:|---:|---:|
+| −5000 | 109.934 | +0.189 |
+| −3030 | 119.437 | +0.859 |
+| −2700 | 122.417 | +0.983 |
+| −2200 | 127.672 | +1.143 |
+| −2100 | 128.815 | +1.168 |
+| −1800 | 132.380 | +1.224 |
+| −1000 | 142.284 | +1.210 |
+| −300 | 150.267 | +1.023 |
+| 800 | 159.454 | +0.605 |
+| 2000 | 164.450 | +0.218 |
+| 5030 | 162.719 | −0.257 |
+
+Annual sweep of starting years −8000 to 1999: maximum absolute century change = 1.248° (start −1444); minimum approximately zero near −5871; motion reverses. This is not the required 13.333° per century for uniformly traversing all 27 equal sectors in 2,700 years. The apparent pointer need not circulate through every sector.
+
+Scanning the signed plane distance at one-year steps with linear interpolation:
+- M44 center crossing: astronomical year −2249.1 (approximately 2250 BCE). For the paper's adopted 70 arcminute cluster width, use a ±35 arcminute plane-distance tolerance: integer years −2303 through −2196 (108 sampled years; elapsed between first and last sample 107 years). This independently reproduces the order-of-magnitude century-long alignment with a narrow feature. The center is about a century earlier than the epoch interval highlighted in Sule et al.; model limitations and pointer definitions preclude a precise ancient date.
+- Regulus center crossing: astronomical year −333.0 (approximately 334 BCE), compared with Sule et al.'s approximate 300 BCE center crossing. The paper separately gives other Maghā-associated stars at earlier epochs. The Regulus center alignment alone cannot date Parikṣit or Yudhiṣṭhira.
+- The two tests are computed from modern precession and fixed catalog directions without fitting to a Purāṇic date or number. The cluster width is adopted from the 2007 paper, so the approximate duration is a conditional geometric replication rather than wholly independent evidence of the choice of Puṣya. Model output is not an ephemeris.
+
+Reproduction pseudocode (angles in radians except the displayed degree quantities):
+
+```python
+import numpy as np
+from math import sin, cos, atan2, asin, radians, degrees
+P, eps = 25771.5, radians(23.43928)
+def unit(x): return x / np.linalg.norm(x)
+def vec(a,b):
+    a,b = radians(a), radians(b)
+    return np.array([cos(a)*cos(b),sin(a)*cos(b),sin(b)])
+def ecl(a,b):
+    x,y,z=vec(a,b)
+    return np.array([x,cos(eps)*y+sin(eps)*z,-sin(eps)*y+cos(eps)*z])
+m=unit(ecl(165.931965,61.751035)+ecl(165.460332,56.382434))
+def pole(t): return vec(90-360*(t-2000)/P,90-degrees(eps))
+def normal(t): return unit(np.cross(pole(t),m))
+def longitude(t):
+    p=pole(t)
+    q=unit(np.cross(normal(t),[0,0,1]))
+    if q@m-(q@p)*(m@p)<0: q=-q
+    return degrees(atan2(q[1],q[0]))%360
+def gap(t,s): return degrees(asin(normal(t)@s))
+M44=ecl(130.054167,19.621111)
+Regulus=ecl(152.092962,11.967209)
+# Scan -8000..2000; interpolate a sign change in gap for center crossing.
+# Select abs(gap(t,M44)) <= 35/60 for approximate cluster residence.
+```
+
+Data sources: [NASA axial precession](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/); [Dubhe coordinates](https://en.wikipedia.org/wiki/Dubhe) and [SIMBAD Dubhe](https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Dubhe); [SIMBAD Merak](https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Merak); [SIMBAD M44](https://simbad.harvard.edu/simbad/sim-id?Ident=Name+Praesepe+cluster); [SIMBAD Regulus](https://simbad.harvard.edu/simbad/sim-id?Ident=Regulus).
+
+### 18.5 Why the Krauñca/Dhruva name still cannot identify an earlier polar star
+
+Vāyu 57.18 has Krauñca; the parallel Dhruva reading does not include an explicit succession, an epoch, coordinates, or a statement that a named star ceased to be the pole star. Hayashi translates the former as Heron year and catalogs it as a metrological unit. The modern Krauñca-predecessor interpretation remains an unverified suggestion and cannot be assigned to Thuban, Vega, Kochab or an arbitrary constellation. The new meridional calculation establishes sensitivity to the moving celestial pole, not a link to the 9,090-year unit. 2,700, 3,030 and 9,090 years correspond in the constant-period model to precessional phases 37.716°, 42.326° and 126.977° respectively, not full returns. A full revolution in each would require 480, 427.723 and 142.574 arcsec/year respectively versus ~50.288 arcsec/year today. These are phase comparisons, not evidence for variable precession of that magnitude in the last 7,000 years.
+
+### 18.6 Conclusion and next validation gate
+
+| Finding | Evidence status |
+|---|---|
+| 3,030 and 9,090 have an exact 101/303 native-divine-month (or Pitṛ-year) representation | Arithmetic established from surrounding units; original intent unresolved |
+| Saptarṣi 2,700-year chronological scheme | Established by textual and historical calendar evidence; not a physical 2,700-year revolution |
+| Classical Ratnagarbha interpretation permits a precessing meridian pointer | Recovered Sanskrit via scholarly reproduction; original commentary edition still to collate |
+| A century-long local alignment with M44 under adopted 70′ width | Independently computed with simplified modern precession; approximate 107-year elapsed residence |
+| All 27 equal mansions visited in uniform 100-year intervals | Rejected for the explicit meridian model tested |
+| Krauñca was a former pole star or 9,090 measures successive Dhruvas | Not demonstrated |
+| The Saptarṣi alignment proves a worldwide Earth/Kalpa transition | Not demonstrated; no alteration to the frozen geological chronology A/B |
+
+The strongest new observation is that the ancient Saptarṣi rule may preserve an actual changing stellar alignment, later generalized into a chronological scheme. A next higher-resolution astronomical test should use an independently specified long-term precession model, epoch-dependent obliquity, six-dimensional stellar astrometry, uncertainty propagation and pre-registered alternative pointer geometries. No assumed 2,700/3,030/9,090 period or historical date should tune those inputs. For the metrological unit, obtain the original Sanskrit commentaries and manuscripts of all four parallel chapters and specifically look for a gloss explaining the 101-month unit or Krauñca. Preserve both numerical traditions until that evidence is obtained. Physical precession is distinct from geological true polar wander, geomagnetic polarity changes and climate transitions. No new palaeomagnetic or glacial data were generated here, and the published PDF and other files are unchanged.
