@@ -482,3 +482,99 @@ For a fixed obliquity epsilon = 23.44 degrees and ideal 26,000-year precession p
 ### 13.4 Comparison against classical epoch and Mahābhārata portents
 
 The reported ~5.2 ka climate episode precedes 3102 BCE by approximately 149 years in central age; onset of northwest Indian aridity ~5.3 ka precedes it by ~249 years, Thuban was near the pole in this broad era, and the oldest end of the 3020–1780 BCE Andaman interval follows it by ~82 years. This is a chronological screen only. The dated tsunami interval does not contain the traditional 3102 BCE epoch as quoted; no expanded error bar is invented to make it overlap. The 4.2 ka drought is ~851 years later than 3102 BCE and should not be conflated with the ~5.2 ka episode. A selected list of events spread across hundreds of years cannot establish synchrony. A valid test requires an independently justified war/date interval, calibrated age distributions, appropriate regional/global controls, and multiple independent dated signals in the specified window, with mechanisms and null-hypothesis testing. The traditional Kali epoch marks a Yuga, not the beginning of a 4.32-Gyr Kalpa. Thus the Holocene findings cannot validate a Kalpa-boundary transition. No prior geological target, geological angle or chronological anchor has been altered.
+
+
+## 14. Focused screening, 3400–2800 BCE: pole reconstruction and independent age constraints
+
+### 14.1 Fixed comparison window and independent astronomical reconstruction
+
+The candidate interval is fixed at 3400–2800 BCE, or 5349–4749 cal yr BP. The traditional 3102 BCE Kali Yuga epoch = 5051 cal yr BP, not a proven date of the epic narrative. This is a Yuga-scale historical screen, not the current Kalpa's beginning.
+
+Use Vondrák, Capitaine & Wallace (2011), equation 9, Table 2 and Appendix A.2, which gives the mean equator pole (X,Y,sqrt(1-X²-Y²)) in the J2000 mean-equator/equinox system. T=(Julian epoch−2000)/100; historical BCE b has astronomical year 1−b. Long-term periodic and polynomial terms are expressed in arcseconds before conversion to direction cosines. Thuban J2000 position from SIMBAD: RA 14h04m23.3575968507s, Dec +64°22′33.130623243″. Adopt approximate proper motion mu_alpha*=−56.351 and mu_delta=+12.329 mas/yr (catalogue values as reproduced by Star Facts); divide mu_alpha* by cos(dec) for coordinate RA propagation. Linear coordinate propagation is an approximation; binary motion, perspective acceleration, frame bias and short-period nutation are not modeled. No Sanskrit date used to tune any coefficient.
+
+| BCE | Mean pole RA J2000 degrees | Mean pole Dec J2000 degrees | Separation from propagated Thuban degrees |
+|---:|---:|---:|---:|
+| 3400 | 215.111416 | 61.422178 | 3.410942 |
+| 3300 | 214.438890 | 61.891795 | 2.846713 |
+| 3200 | 213.767598 | 62.364890 | 2.282425 |
+| 3102 | 213.110912 | 62.831829 | 1.729570 |
+| 3000 | 212.428647 | 63.321230 | 1.154806 |
+| 2900 | 211.760952 | 63.804334 | 0.594082 |
+| 2800 | 211.094418 | 64.290631 | 0.102901 |
+| 2700 | 210.429027 | 64.780051 | 0.553376 |
+| 2600 | 209.764758 | 65.272522 | 1.113198 |
+
+At 3102 BCE Thuban lies 1.729570° from the mean north celestial pole. A one-year search over 3400–2400 BCE yields minimum 0.100837° in 2796 BCE (model result, not exact observed date). From 3400 to 3102 BCE the separation declines 1.681372° in 298 years, not a sudden jump. The normal-precession hypothesis does not require a change in Earth's physical geographical poles. J2000 check yields (approximately 0, 4.85e−12, 1), confirming correct coefficient ordering and units.
+
+Reproduction (Python standard library; coefficients from published mathematical table, ordered period, cosine X, cosine Y, sine X, sine Y):
+
+```python
+from math import sin, cos, sqrt, acos, radians, degrees, atan2, asin, pi
+terms = [[256.75,-819.940624,75004.344875,81491.287984,1558.515853],[708.15,-8444.676815,624.033993,787.163481,7774.939698],[274.2,2600.009459,1251.136893,1251.296102,-2219.534038],[241.45,2755.17563,-1102.212834,-1257.950837,-2523.969396],[2309,-167.659835,-2660.66498,-2966.79973,247.850422],[492.2,871.855056,699.291817,639.744522,-846.485643],[396.1,44.769698,153.16722,131.600209,-1393.124055],[288.9,-512.313065,-950.865637,-445.040117,368.526116],[231.1,-819.415595,499.754645,584.522874,749.045012],[1610,-538.071099,-145.18821,-89.756563,444.704518],[620,-189.793622,558.116553,524.42963,235.934465],[157.87,-402.922932,-23.923029,-13.549067,374.049623],[220.3,179.516345,-165.405086,-210.157124,-171.33018],[1200,-9.814756,9.344131,-44.919798,-22.899655]]
+as2r = radians(1/3600)
+ra0 = radians(15*(14+4/60+23.3575968507/3600))
+dec0 = radians(64+22/60+33.130623243/3600)
+def pole(y):
+    t = (y-2000)/100
+    x = 5453.282155 + .4252841*t - .00037173*t*t - .000000152*t**3
+    yv = -73750.930350 - .7675452*t - .00018725*t*t + .000000231*t**3
+    for period,cx,cy,sx,sy in terms:
+        a = 2*pi*t/period
+        x += cx*cos(a)+sx*sin(a)
+        yv += cy*cos(a)+sy*sin(a)
+    x,yv = x*as2r,yv*as2r
+    return (x,yv,sqrt(1-x*x-yv*yv))
+def separation(bce):
+    y=1-bce
+    v=pole(y)
+    dt=y-2000
+    r=ra0-56.351/1000*as2r*dt/cos(dec0)
+    d=dec0+12.329/1000*as2r*dt
+    s=(cos(d)*cos(r),cos(d)*sin(r),sin(d))
+    return degrees(acos(max(-1,min(1,sum(a*b for a,b in zip(v,s))))))
+print(pole(2000), separation(3102))
+print(min(range(2400,3401),key=separation))
+```
+
+Sources: [Vondrák et al. 2011 DOI](https://doi.org/10.1051/0004-6361/201117274); [Appendix A.2 accessible PDF](https://www.archaeoastronomy.it/Archaeoastronomy%20Program/Vondrak/Vondrak.pdf); [SIMBAD Thuban](https://simbad.harvard.edu/simbad/sim-id?Ident=Thuban); [proper motion values](https://www.star-facts.com/thuban/).
+
+### 14.2 A new directly overlapping regional inundation constraint — Karagan Lagoon, Sri Lanka
+
+Jackson et al. (2014), Geology, Table 1 and discussion, identifies palaeotsunami V, bounded above by sediment dated 4764 ± 140 cal yr BP and below by 5152 ± 178 cal yr BP (reported means ±2 sigma; not an event-age probability distribution). Nominal bracket 5152–4764 BP corresponds to 3203–2815 BCE, containing 5051 BP (3102 BCE). Endpoint uncertainties should be kept, not collapsed into a claimed date of 3102 BCE. The arithmetic midpoint of the bracketing means is 4958 BP (3009 BCE), which is 93 years after 3102 BCE; authors round their midpoint to 5000 BP. Other deposits in Kirinda and Okanda lagoons are interpreted as correlating with coastal event V, but the sources and source-rupture extent remain uncertain. The age compatibility is meaningful, but neither the midpoint nor the overlap dates the Mahābhārata itself. The local inundation does not establish that all Indian Ocean coasts, or the planet, were flooded at the same time.
+
+[Jackson et al., Holocene Indian Ocean tsunami history in Sri Lanka, DOI:10.1130/G35796.1](https://doi.org/10.1130/G35796.1); [full paper, Table 1](https://falkamelung.github.io/Publications/Jackson_SriLankaTsunami_Geology_2014.pdf).
+
+### 14.3 Controls: Andaman, Aceh and Maldives
+
+| Record | Chronological result | 3102 BCE test |
+|---|---|---|
+| Badabalu, Andaman (Malik et al. 2019) | Event intervals 3020–1780 BCE and 3000–2000 BCE | Both overlap part of the 3400–2800 BCE screening range, neither contains the reference date as published. |
+| Aceh cave, Rubin et al. 2017, Table 1 | Event F 5357–5575 BP (3626–3408 BCE), event G 3304–3363 BP (1414–1355 BCE), the model's 5–95% event limits | 5051 BP lies within the long interval without identified deposits between F and G, not in either event interval. This argues against assuming a synchronous Sunda-wide tsunami; different rupture sources and imperfect deposition/preservation remain possible. |
+| Rasdhoo Atoll, Maldives | Nearest reported event-layer intervals 5480–5760 BP and 3890–4330 BP | Neither overlaps 5349–4749 BP; event-layer mechanisms may include processes other than tsunami. |
+
+The Sri Lankan bracket is thus a positive temporal overlap and the Aceh/Maldives sequences are negative controls against a selectively assembled global catastrophe. Do not treat absence of a local deposit as a conclusive demonstration that no tsunami occurred anywhere. For previously retrieved Port Blair cores from a newer preprint, Table 1 has sample age within event VII of 2888–2635 BCE and bracketing samples for event VIII earlier than the candidate period. Publication/peer-review status and event-age model were not confirmed, so that preprint is not used as decisive evidence.
+
+Sources: [Malik et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6895190/); [Rubin et al. 2017, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524937/); [Klostermann et al. 2014](https://www.sciencedirect.com/science/article/abs/pii/S0025322713002545).
+
+### 14.4 Independently dated climate evidence and limits
+
+- Lunkaransar (Thar Desert), Enzel et al. 1999, records complete lake desiccation and dune destabilization at ~4800 conventional radiocarbon yr BP. This is not 4800 calibrated calendar yr BP; no calendar date or exact overlap is asserted without sample-specific calibration and uncertainty. [Science 284, 125–128](https://pubmed.ncbi.nlm.nih.gov/10102808/).
+- Prasad & Enzel's regional review (2006) suggests possible onset of NW Indian aridity ~5300 cal BP, in the target window, but stresses regional dating limitations and differing lake versus marine proxies. It is a review and not an additional independent observation if it summarizes the same underlying sediment records. [Quaternary Research 66](https://doi.org/10.1016/j.yqres.2006.05.008).
+- Quelccaya, Peru: Thompson et al. (2006) proposed a ~5200 yr BP tropical cooling episode using vegetation buried beneath ice and other proxies. A 2009 follow-up reports 17 in-place plant samples at two sites clustering around 5100 and 4700 cal BP (~3151 and 2751 BCE); the older group falls in the selected interval. These dates constrain ice-cover history locally, not onset of an instantaneous worldwide glaciation. The studies from the same glacier are not independent climatic events. [2006 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC1484420/); [2009 follow-up](https://doi.org/10.1016/j.yqres.2009.02.007).
+- Sahiya cave (Kathayat et al. 2017), northern India, offers a composite oxygen-isotope monsoon reconstruction spanning ~5700 years, with average resolution ~1.8 years and additional U-Th dates. Long-term monsoon weakening and substantial variability are reported. Raw target-window isotope observations and age-model ensembles were not retrieved in this pass (NOAA metadata endpoint returned an error on open). No invented local change point or anomaly significance at 5051 BP. [Primary article](https://doi.org/10.1126/sciadv.1701296); [NOAA archive metadata](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-cave-40715).
+- Saurashtra and Krishna Delta coastal records in §13 establish mid-Holocene relative sea-level trends; Kris​hna present-level stabilization near ~5 ka BP does not provide a sudden rise event at 5051 BP.
+- 4.2 ka drought and major Indus urban changes lie well after this interval; retain them as a temporal control, not a match.
+
+### 14.5 Adjudication
+
+| Hypothesis | Result for fixed screen |
+|---|---|
+| Dhruva near Thuban at 3102 BCE | Computed, ordinary continuous precession; no identification of the mythic figure as a particular physical star mandated. |
+| Sudden rotational-axis shift at that date | Not established; normal-precession baseline already predicts gradual stellar relative motion. |
+| Regional major marine inundation during 3400–2800 BCE | Supported by Sri Lanka and broad Andaman intervals. |
+| Marine inundation compatible with 3102 BCE exactly | Sri Lanka event V has a nominal bracketing interval containing the date; no precise event dating. |
+| Globally synchronous inundation | Not established; independent controls do not record a shared event at this date. |
+| Climate deterioration and local ice advance in candidate centuries | Supported by selected regional records; no common event-age distribution or global ice age proven. |
+| Geomagnetic reversal, geographic pole swap or Kalpa transition | Not evidenced. |
+
+Next falsifiable steps: recover Sahiya measurements and U-Th age-model uncertainties; prespecify time windows and test a changepoint versus stationary/gradual variability; retrieve calibrated tsunami age distributions and model regional rupture-source compatibility; compare against equal-duration pre/post windows. The geographical and astronomical datasets cannot be merged into a single age merely because broad ranges overlap. No previous Kalpa-scale A/B anchors or geological angle estimates changed.
