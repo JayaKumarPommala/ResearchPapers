@@ -181,3 +181,115 @@ Four observables must be tracked independently: spin magnitude (day length), spi
 Modern precession is approximately 26,000 years, compared with the traditional 4.32-billion-year Kalpa; a constant-rate division gives about 166,000 cycles, a scale illustration only, not a valid extrapolation given changing Earth–Moon dynamics and stellar motions. Identifying Dhruva with one modern star across the entire interval is not justified. [NASA reference systems and precession](https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/).
 
 **Research impact:** strengthen the textual case for a Kalpa-bounded Dhruva residence and a dissolution boundary, not the claim of a physical pole-star reset. Preserve frozen geological dates A = 1972.949127 Ma, B = 1955.885127 Ma and the earlier 30.205° Karelian apparent-pole result. No new geological observation or statistical coincidence was introduced in this commentary audit. Still required: photographs of the original printed pages/manuscripts, evidence from independently constrained cratons, magnetic and climatic proxies, and an independent chronology before identifying a worldwide transition.
+
+
+## 10. Cross-Purāṇa succession audit and independent geophysical comparison (20 December 2026)
+
+### 10.1 Scope and criteria
+
+The specific question is whether a different person, celestial station or physical star is assigned as Dhruva in each Kalpa. These are three distinct claims. Positive evidence of succession would need a statement equivalent to *kalpe kalpe* (in each Kalpa) with an appointment or replacement, an explicit *anyaḥ dhruvaḥ* (another Dhruva) in that sense, or a named previous/future incumbent. A reference to the duration of a boon, a fixed pivot, or the dissolution of the lower worlds is insufficient alone. Search terms included Dhruva, Auttānapāda, Dhruvapada, Dhruvatva, Kalpānta, Kalpāntara, Kalpe Kalpe, Kalpavāsin and Śiśumāra in Roman and Devanāgarī forms. Homonyms (including a Vasu named Dhruva and other characters) are not successive pole stars.
+
+### 10.2 Cross-text witnesses
+
+The following are targeted passages, not a claim to have read all eighteen Mahāpurāṇas or all manuscript recensions. Sanskrit means that the relevant verse was retrieved in Sanskrit; translation-only witnesses are flagged. Translations and interpretations below are our own unless specified.
+
+| Witness | Key finding | Implication for succession | Source grade |
+|---|---|---|---|
+| Viṣṇu 1.12.93–94; Śrīdhara ad loc. | Kalpa-bounded tenure; liberation subsequently | Incumbent's tenure has an endpoint in this tradition, not an explicit successor | Sanskrit mūla and commentary, §9 |
+| Bhāgavata 4.9.20–21 | *nānyair adhiṣṭhitam*, *sthāsnu parastāt kalpavāsinām*: a station not occupied by others and enduring beyond Kalpa-dwellers | Important contrary evidence to automatic recurring replacement; see §10.3 | Sanskrit |
+| Bhāgavata 5.23.1–3 | Auttānapāda as support of Kalpa-lived beings; organized celestial circuits through Kalpa-end | Finite described circuit does not specify an expiry date of the station itself | Sanskrit |
+| Bhāgavata 12.4.2–5 | Brahmā's day and equally long night; dissolution of the three worlds; elemental dissolution distinguished at end of Brahmā's lifetime | Ordinary Kalpa dissolution must not be conflated with the greater dissolution | Translation checked |
+| Devī Bhāgavata 8.17.2–9 | *ājīvyaḥ kalpajīvinām*; *ākalpāntaṃ ca kramanti* | Same distinction as Bhāgavata; no next Dhruva identified | Sanskrit |
+| Brahmāṇḍa 1.22.6–10; 1.23.104–108 | Uttānapāda's son is the pivot, at Śiśumāra's tail; luminary circuits, rising/setting and solstices described in relation to Dhruva | Current narrative identifies a person and a function, not a succession sequence | Sanskrit |
+| Matsya 125.5–7 | *uttānapādaputro'sau meḍhībhūto dhruvo divi*; celestial bodies follow his rotation | No allocation to a future or prior Kalpa in this passage | Sanskrit |
+| Liṅga, pūrvabhāga 54.26–31 | Potter-wheel hub analogy; Dhruvatva attained by Auttānapāda through Viṣṇu's grace; *sadā* (always) | Attainment of a state is not a transferable-office rule; permanence language must be retained | Sanskrit |
+| Liṅga 54.54–55 | Kalpa-end rain/flood in the night | Describes destruction context, but does not connect flood directly to a change of Dhruva | Sanskrit |
+| Vāyu 51–52 | Cosmic pivot and circuits of luminaries; parallel to Brahmāṇḍa | No successor rule recovered; translation and imperfect Sanskrit OCR checked, not a clean full edition | Translation / OCR |
+| Brahma 2.9–10, 22.1–6 | Uttānapāda's son; asceticism and placement at Śiśumāra's tail; support hierarchy | No replacement claim in retrieved portion | Sanskrit for genealogy; translation for chapter 22 |
+| Śiva, Umā-saṃhitā 19.6–8 | *meḍhībhūta* Dhruva; worlds below him; *kalpavāsinaḥ* refers to Maharloka residents | Kalpa-lived residents and the celestial pivot are distinct | Sanskrit |
+| Agni 120.8–9 | Dhruva as upper boundary and Maharloka above, inhabited by Kalpa-lived beings | Similar cosmic hierarchy; no successor | Sanskrit |
+
+Primary and parallel sources: [Bhāgavata 4.9.20–21](https://vedabase.io/en/library/sb/4/9/20-21/), [5.23.1–3](https://en.bhaktivedantalibrary.com/books/sb/5/23/), [12.4](https://www.bhagavata.org/canto12/chapter4.html); [Devī Bhāgavata 8.17](https://satishsanthanam.bitbucket.io/datafiles/B08/C17/8.17.html); [Brahmāṇḍa 1.22](https://indike.org/pramana/in.purana.brahmanda.1.22), [1.23](https://indike.org/pramana/in.purana.brahmanda.1.23), [translation 22](https://vedicpeople.com/puranas/maha-puranas/brahmanda-purana/read/as-is-translation/chapter-022); [Matsya 125.5–7](https://sumvid.dharmaposhanam.in/sumvid/topics/matsya-pole-star/), [125.7](https://vedapath.app/en/matsya-purana/dhruva-as-cosmic-pivot-motions-of-sunmoonplanets-rain/7); [Liṅga 54](https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-54), [translation](https://www.wisdomlib.org/purana/book/the-linga-purana/d/doc1195267.html); [Vāyu 34–53](https://soolabablog.com/wp-content/uploads/2018/05/vayu-purana-cosmography-34-53-danavir.pdf), [Vāyu 32–53](https://soolabablog.com/wp-content/uploads/2018/05/vayu-purana-cosmography-32-53-sharma.pdf); [Brahma 2](https://samskritsamhita.org/book/brahma-purana/node/cmnvfzf1p00sc4jbj6k2dozuc), [22](https://www.wisdomlib.org/hinduism/book/brahma-purana-english/d/doc216092.html); [Śiva 19.6–10](https://www.siva.sh/siva-purana/uma-samhita/19/6-10); [Agni 120](https://indike.org/pramana/in.purana.agni.120).
+
+The Vāyu–Brahmāṇḍa passages are explicitly parallel literary material; other passages also share wording (Matsya and Brahmāṇḍa; Bhāgavata and Devī Bhāgavata). Do not count parallel textual traditions as independent observations of a physical event. Contrast the different Śiśumāra anatomical assignments in Brahmāṇḍa 1.23 and Devī Bhāgavata 8.17; these cannot both be mapped mechanically onto the same modern stellar positions without an independent reconstruction. Neither the indexed search for Padma, Skanda, Nārada, Garuḍa, Varāha and Mārkaṇḍeya nor the Purāṇa-index lookup yielded an authenticated explicit successor passage; this is only a retrieval result, not a negative exhaustive reading.
+
+### 10.3 Original Sanskrit commentary — the station may survive
+
+**Gaṅgāsahāya Śarman, Anvitārthaprakāśikā on Bhāgavata 4.9.20–21**: the digitized commentary in chapter-index 81, passage 81.24 (misaligned with the base verse number), preserves the crucial statement:
+
+> avāntarakalpavāsināṃ parastādapi sthāsnu lokatrayanāśe'pi sthitiśīlam
+
+Own translation: “Enduring even beyond those who dwell for an intermediate Kalpa; disposed to remain even upon the destruction of the three worlds.”
+
+This is the strongest newly recovered Sanskrit counterweight to a claim that Dhruva's *station* must be destroyed and recreated at the conclusion of each day of Brahmā. The gloss immediately goes on to explain Dhruva's attainment of the Lord's station and non-return. It does not name a successor. The text is from Ramtej Pandey's edition, digitized by Pramāṇa, not from an independently inspected autograph manuscript. [Original Sanskrit, Anvitārthaprakāśikā index 81](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.81); [edition details](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika).
+
+Gaṅgāsahāya's 5.23.2–3 gloss likewise distinguishes Dhruva as central support from the luminaries' courses, explains the three courses by northern/southern solstice and equinoctial divisions, and expressly repeats *ākalpāntam*. [Original Sanskrit, index 128](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.128). This is consistent with the circuit description ending at the Kalpa without requiring the physical destruction of the reference.
+
+**Śukadeva's Siddhāntapradīpa**: G. V. Tagare's translation and annotation on 4.9.21 independently report that the assigned place survives destruction of Kalpa-lived beings. The accessible original Sanskrit transcription is incomplete for this canto, so the English note is secondary evidence, not a quotation claimed from original Sanskrit. [Tagare, chapter 9, footnote 9](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1127093.html); [commentary catalogue](https://indike.org/pramana/in.purana.bhagavata%21sukadeva).
+
+**Śrīdhara, Viṣṇucitta**: §9 remains the authenticated original Sanskrit commentary evidence for the Viṣṇu Purāṇa and is not superseded. The available multiple-commentary catalogue for Bhāgavata Canto 4 includes Śrīdhara, Jīva, Viśvanātha, Madhva and portions of Śrīnātha, but their exact original glosses on 4.9.20–21 were not recovered in this retrieval. The 1966 Kṛṣṇa Śaṅkara Śāstrī collection includes further commentaries; it remains a manuscript/printed-page verification target. The original Śivatoṣiṇī and Nīlakaṇṭha glosses on the Liṅga and Devī Bhāgavata passages were not recovered. [Jiva Grantha Mandira Canto 4](https://grantha.jiva.org/index.php?e_no=766&show=entry); [1966 collection record](https://prabhupadaslibrary.org/book/srimad-bhagavat-mahapuranam-4th-canto/).
+
+Reconciliation, not a forced harmonization: an occupant can have a finite tenure while a station persists, and the two Purāṇic traditions might differ in their accounts of duration. Yet Bhāgavata's *nānyair adhiṣṭhitam* also warns against asserting previous occupancy. The personal status, spiritual station and material reference star remain separate. The literal recurring appointment proposition is **not established**.
+
+### 10.4 Independent Vedic witness: displacement of Dhruva
+
+Maitrāyaṇīya Upaniṣad, first prapāṭhaka §4 (or 1.7 in Pramāṇa's finer segmentation):
+
+> śoṣaṇaṃ mahārṇavānāṃ śikhariṇāṃ prapatanaṃ dhruvasya pracalanaṃ
+
+Own translation: drying of the great oceans, falling of mountain peaks, displacement/shaking of Dhruva. The extended passage speaks of wind-cords being severed (variant reading), Earth being submerged and celestials departing their places. This is a strong textual clue that even the paradigmatically fixed reference is not necessarily unchanging in the cosmological description. It is not a date, measured angle, geographical pole swap or claim that the magnetic field reversed. The immediate context is the king's recognition of impermanence and request for deliverance.
+
+Rāmatīrtha's *Maitryupaniṣaddīpikā*, first prapāṭhaka, available digital section 1.4, frames the passage as showing transience of enjoyments, their abodes and experiencers, leading to renunciation. The retrieved commentary's clause-by-clause prose immediately preceding the displayed root passage is incomplete for the Dhruva expression. No exact Rāmatīrtha astronomical gloss on *pracalanam* was authenticated; do not attribute a modern physical explanation to him.
+
+Historical debate: Jacobi used the passage in discussions of polar-star motion; Keith (1910) objected that it is a cosmological catastrophe motif, not necessarily an observation of precession. Thus both astronomical and philosophical readings have precedent, and neither yields the Kalpa-boundary geological age. [Maitrāyaṇīya Sanskrit and Hume translation](https://indike.org/pramana/in.veda.upanisad.mukhya.maitri.1.7); [Rāmatīrtha Sanskrit](https://indike.org/pramana/in.veda.upanisad.mukhya.maitri%21ramatirtha); [Cowell 1935 edition](https://bhagavata.org/downloads/MaitriUpanishad.pdf); [Keith, JRAS 1910, p. 462 n. 1](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/antiquity-of-vedic-culture/E5893AFDACFE92C2203949A491FDB8E9).
+
+A further symbolic clue in Bhāgavata 4.10.1: Dhruva marries Bhramī, daughter of Śiśumāra, and their children are named Kalpa and Vatsara. R. N. Iyengar interpreted the genealogy as an allegory associating the fixed reference with rotation and time units; this is modern interpretive scholarship, not a Sanskrit statement about periodic successor stars. [Iyengar, Characterisation of Elapsed Time as Historical Past in Hinduism, §15](https://cahc.jainuniversity.ac.in/assets/cached_papers/rni/QJMS_116_2_Hindu_Time.pdf).
+
+### 10.5 Geological correlation: separate celestial and crustal reorientation
+
+Let n be the unit vector along Earth's angular momentum in inertial space and R the rotation mapping solid-Earth coordinates to inertial coordinates. The geographical spin pole in solid-Earth coordinates is p = Rᵀ n. A celestial pole-star change concerns n relative to the stellar sky; TPW concerns p relative to the solid Earth. A changing R can alter p while n is approximately conserved in space. Conversely n can precess while the rotational pole remains nearly fixed in crustal coordinates. A magnetic dipole direction m in crust coordinates can change independently; a time-averaged geocentric axial dipole is an approximation, not an inertial star tracker. Therefore an inferred TPW angle cannot identify the previous celestial Dhruva or an inertial-axis displacement of the same angle.
+
+Reconfirmed Karelian result using Lubnina et al. (2017): 30.205° separation, nominal centers 1985 and 1975 Ma, both before frozen A. Specifically their offsets from A are +12.050873 and +2.050873 Myr (older). The 1970 ± 3 Ma Unoi sill and 1976 ± 9 Ma Suna dolerite ages touch or encompass A, not B. They are constituent dates of a combined pole, not separate age-resolved before/after mean directions. A95 cap envelope from §5 remains descriptive. The older group's two intrusions do not establish that secular variation is averaged.
+
+**New independent tectonic countertest:** the 2021 East-Central Minnesota Batholith study finds that paired Superior/Slave Paleoproterozoic poles between 2.23 and 1.89 Ga constrain differential cratonic motion before Laurentia assembly, with convergence of the records after assembly around 1.8 Ga. That span contains A and B, so a tectonic alternative is empirically relevant. It provides no demonstrated time-specific common rotation at A or B. The 1975 Ma Superior/Slave/Amazonia/Karelia reconstruction remains a single provisional snapshot, not a matched multi-craton trajectory across the transition.
+
+Sources: [Lubnina et al. 2017](https://www.sciencedirect.com/science/article/pii/S0301926816303576); [Laurentia paleogeography study, DOI 10.1029/2021TC006751](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021TC006751), [USGS record](https://pubs.usgs.gov/publication/70248969); [Torsvik et al. 2008, 320 Myr mantle-reference reconstruction](https://www.nature.com/articles/nature06824); [Evans, older TPW reference-frame limitation](https://earth.yale.edu/sites/default/files/2024-12/Evans%20doc%2083.pdf); [2025 mantle-frame TPW paper](https://doi.org/10.1029/2024AV001515).
+
+### 10.6 New conditional quantitative test, not an event reconstruction
+
+Use 30.205° from §5 *only as a hypothetical TPW magnitude*; do not fit it to the Kalpa interval. For hypothetical relocation of a geographic pole through angle θ, the angular distance between old and new polar positions is θ, the arc is Rθ in radians, and at a fixed crustal site its latitude change cannot exceed θ (spherical triangle inequality).
+
+Using R = 6371 km and θ = 30.205°:
+
+| Derived quantity | Value | Meaning |
+|---|---:|---|
+| Pole-to-pole displacement arc | 3,358.643 km | Illustrative surface distance |
+| If spread uniformly over frozen A–B = 17.064 Myr | 1.7701°/Myr | Scenario only, not a fitted rate |
+| Same scenario as surface arc velocity | 19.6826 cm/yr | Scenario only, no temporal data supporting uniformity |
+| Maximum absolute latitude change | 30.205° | Equals θ only along the appropriate great circle |
+| Example initial latitude 60° N | 29.795° to 90° N | Geometric bounds, not ancient site reconstruction |
+| Antipode of observed same-polarity pole separation | 149.795° | If polarity convention inverted, not proof of a reversal or 180° swap |
+
+An illustrative climate sensitivity follows from noon equinox direct-beam horizontal irradiance proportional to cos(latitude). Moving a hypothetical location from 60° to 29.795° at fixed orbital distance and equinox geometry changes the ratio cos(29.795°)/cos(60°) = 1.7356. This is ~73.6% higher **instantaneous top-of-atmosphere noon irradiance**, not global annual mean sunlight, temperature change, or an ice-age prediction. Sign and magnitude vary by site. TPW can reorganize climate zones without changing the global distribution of latitude or the planet's total received sunlight for the same solar distance; real climate response depends on land/ocean geography, atmosphere and feedback. No evidence for a 30.205° global event has been added.
+
+Reproduction (Python standard library):
+
+    from math import radians, cos
+    theta, R, dt = 30.205, 6371, 17.064
+    arc = R*radians(theta)
+    print(arc, theta/dt, arc/dt*0.1)
+    print(cos(radians(60-theta))/cos(radians(60)))
+    print(180-theta)
+
+### 10.7 Adjudication and next discriminating evidence
+
+| Hypothesis | Testable prediction | Current status |
+|---|---|---|
+| A new individual Dhruva is appointed each Kalpa | Named successive holder or unambiguous rule in text | Not recovered; no proof by analogy from rotating offices such as Manu or Indra |
+| Dhruva station persists while personal residence expires | Explicit enduring-station language with finite residence elsewhere | Directly attested in differing textual traditions; not a physical identification |
+| The visible pole star changes with continued spin | Stellar and inertial-axis evolution | Physically ordinary on precessional timescales; no specific catalogue at A or B |
+| Kalpa-linked TPW | Shared residual rotation from age-matched independent cratons after tectonic correction in common frame | Unresolved; Karelian result and competing differential plate motion |
+| Joint magnetic reversal and TPW | Independent magnetic-polarity sequences and rotation reconstruction | Unresolved; APW alone cannot establish either joint event |
+| Synchronous global ice age | Independently dated glacial facies within target, not chosen post hoc | Not supported by surveyed chronology (§6) |
+
+The additional Sanskrit evidence strengthens the research question concerning persistence and displacement of the celestial reference, but weakens a literal mandatory replacement at every Kalpa because a documented commentary explicitly allows station survival. Do not retroactively shift A or B, assume an angle (including 180°), infer a physical celestial direction from magnetization, or claim that the modern geological evidence validates the textual cosmology. A positive test of a common TPW event requires balanced sampling across A and B and matched controls, multiple cratons with structural/tectonic constraints and age posteriors, as defined in §7; a second or third independently documented Kalpa boundary would be needed to test recurrence. The Earth age itself permits only a limited sample under the proposed 4.32-Gyr daytime and equal night timescale. The present investigation used publicly retrievable Sanskrit digital witnesses and selected translations; original scans for missing commentaries, a complete Purāṇa concordance, raw palaeomagnetic data analysis, and an independently established celestial star identity remain outstanding.
