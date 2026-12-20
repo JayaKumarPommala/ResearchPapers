@@ -1,0 +1,39 @@
+Calendar in Myr. Negative times precede today.
+Night begins -6292.949127
+Earth forms (approx.) -4540
+Kalpa opens -1972.949127
+Computational origin -1955.885127
+Present kalpa ends 2347.050873
+Next kalpa opens 6667.050873
+Earth formed about 1752.949127 Myr into night and 2567.050873 Myr before dawn
+Vredefort predates boundary by about 50.050873 Myr
+Rotation proxies on either side (Myr) 487.050873 572.949127
+
+Ma | width | type | older | younger | older IDs | younger IDs | common IDs | union IDs
+1972.949127 | 5 | all | 257 | 270 | 179 | 205 | 56 | 328
+1972.949127 | 5 | igneous | 32 | 29 | 19 | 20 | 7 | 32
+1972.949127 | 5 | detrital | 225 | 241 | 160 | 185 | 49 | 296
+1972.949127 | 10 | all | 525 | 519 | 314 | 340 | 113 | 541
+1972.949127 | 10 | igneous | 114 | 66 | 38 | 29 | 16 | 51
+1972.949127 | 10 | detrital | 411 | 453 | 276 | 311 | 97 | 490
+1972.949127 | 25 | all | 1271 | 1167 | 612 | 591 | 279 | 924
+1972.949127 | 25 | igneous | 245 | 151 | 62 | 57 | 26 | 93
+1972.949127 | 25 | detrital | 1026 | 1016 | 550 | 534 | 253 | 831
+1955.885127 | 5 | all | 224 | 192 | 164 | 149 | 38 | 275
+1955.885127 | 5 | igneous | 34 | 22 | 18 | 17 | 2 | 33
+1955.885127 | 5 | detrital | 190 | 170 | 146 | 132 | 36 | 242
+1955.885127 | 10 | all | 449 | 420 | 294 | 291 | 108 | 477
+1955.885127 | 10 | igneous | 52 | 54 | 27 | 34 | 11 | 50
+1955.885127 | 10 | detrital | 397 | 366 | 267 | 257 | 97 | 427
+1955.885127 | 25 | all | 1268 | 1206 | 594 | 586 | 253 | 927
+1955.885127 | 25 | igneous | 207 | 262 | 54 | 78 | 26 | 106
+1955.885127 | 25 | detrital | 1061 | 944 | 540 | 508 | 227 | 821
+
+Angular momentum scale. Constant inertia, same spin direction at endpoints.
+I (kg m^2) 8.018904737665017e+37
+Older, younger, difference, sum (kg m^2/s) 8.281437282605131e+33 7.492306749251963e+33 7.891305333531673e+32 1.5773744031857093e+34
+Ratio and endpoint sensitivity range 19.988764044943775 15.977578475336317 26.71428571428575
+
+Seven-start translation control on the archived score grids
+25 Myr bins, placements, observed, mean, fraction >= observed 12432 0.5260677376802858 0.5279436881663373 0.4674227799227799
+50 Myr bins, placements, observed, mean, fraction >= observed 9932 0.41025641025641024 0.48549304993122955 1.0

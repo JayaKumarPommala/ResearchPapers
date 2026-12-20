@@ -1,0 +1,6 @@
+Ma before present
+start of preceding night 6292.949127
+start of present day 1972.949127
+start of motion calculation 1955.885127
+Myr from start of night to conventional Earth age 1752.949127
+Myr between conventional Earth age and day start 2567.050873

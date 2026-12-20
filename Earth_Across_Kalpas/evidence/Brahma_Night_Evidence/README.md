@@ -1,0 +1,11 @@
+# Earth and the proposed night of Brahmā
+
+This is a chronological comparison. The dates of Brahmā's night are assumptions supplied by an astronomical tradition. Geology supplies independent physical dates. Aligning them cannot establish that the proposed night was a physical event.
+
+Run python check.py to regenerate counts.csv and print the timeline in millions of years. The extra decimal places in timeline.txt preserve the arithmetic and carry no geological precision. The conventional present position uses six completed Manu reigns, seven junctions, 27 completed four-age cycles, the first three ages of the next cycle and about 5,127 elapsed Kali years. The 17.064 Myr subtraction belongs to the start of planetary calculations. No age of a physical planet is deduced from that subtraction.
+
+Use sources.tsv for references and scope. The source selection concerns texts that specifically address creation, survival or motion. It is a targeted reading of available editions and commentaries. The Sūrya Siddhānta commentary is particularly important. Use the scanned page at PDF 42 instead of the searchable OCR for the compound referring to destruction of the planetary system. PDF 307 discusses the always-moving Aniruddha. Treating these as an equation for modern orbital motion during the entire night would go beyond the text.
+
+The included 6,242 rows are selected from the EarthByte Puetz et al. zircon Lu–Hf extract. The selection retains sample_key, age_ma and rock_class for nominal ages 1,900 to 2,020 Ma inclusive. See origin.txt for the original file hash and link. Source data by Puetz, Spencer, Condie and Roberts, 2024, https://doi.org/10.6084/m9.figshare.24852987 under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ with extraction by EarthByte. The reduced age table retains that license. To verify the selection against a downloaded source, run python check.py --full hf_zircon_grains.csv.gz.
+
+The sensitivity windows use 5, 10 and 25 Myr on each side of each fixed date. Multiple grains can belong to a single sample. Counts do not measure the rate of crust formation, number of living species or duration of illumination. Reworking, dating precision, age rounding and uneven sampling preclude using them to rule out a short-lived disturbance. No simulation of billions of years of orbital phases has been attempted.

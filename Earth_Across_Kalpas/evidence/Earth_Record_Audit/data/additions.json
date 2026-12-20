@@ -1,0 +1,37 @@
+[
+  {
+    "file": "Haq2024_Hybrid_SealevelCurve.dat",
+    "url": "https://raw.githubusercontent.com/EarthByte/pyBacktrack/09086404dd577e6d0e67a39cc5afa3935df599de/pybacktrack/bundle_data/sea_level/Haq2024_Hybrid_SealevelCurve.dat",
+    "sha256": "d4634187e1d128a745b284cd9f1c6e54836771cdd0abe4eb6617bb3f79caf2bf"
+  },
+  {
+    "file": "Scotese_GAT_2021.mat",
+    "url": "https://raw.githubusercontent.com/bjwmills/SCION/734e4df24a3f069282d02d949a015f5e3ef759c2/data/Scotese_GAT_2021.mat",
+    "sha256": "90b892ef0b9152380f7eab40e9fbdfaad34261e2c6f7f49e1b85ba4f0b4c128d"
+  },
+  {
+    "file": "data.mat",
+    "url": "https://raw.githubusercontent.com/bjwmills/COPSE/307d526125d7e85233ab204dc9df0fd6635423e9/data/data.mat",
+    "sha256": "a89e22a2c2f4da3961f38a4c48c7f73d959f1a06c500e1a4d3826a1d5e03c65f"
+  },
+  {
+    "file": "ice_LIP_suture_lengths.csv",
+    "url": "https://raw.githubusercontent.com/Swanson-Hysell-Group/Arc_Continent_Analysis/a927d06ca04ffb71215d3e28558083e1c178f042/code_output/ice_LIP_suture_lengths.csv",
+    "sha256": "cc23af5d90cf5ae74e3fdf3125fc2ff106db17daa31a1ab30302ba603f60d5ff"
+  },
+  {
+    "file": "impact17.pdf",
+    "url": "https://arxiv.org/pdf/1701.08953",
+    "sha256": "b69ab058b8fb9e15339cea4ea48680de62cfa48f9a3e6a0e510e994d5249cc2b"
+  },
+  {
+    "file": "anoxia.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41561-023-01296-y/MediaObjects/41561_2023_1296_MOESM2_ESM.xlsx",
+    "sha256": "f57776aa596c24adeaba29b7cd4073d53a8c9d290d4a2dec1a7b630a6649e860"
+  },
+  {
+    "file": "hf.csv.gz",
+    "url": "https://raw.githubusercontent.com/EarthByte/GPlately-pyGMT-tutorials/ed9ee24ac9eac42496e5756bc5c089664f200407/data/hf_nd_isotopes/hf_zircon_grains.csv.gz",
+    "sha256": "96dc1d6de622f2043b336a5ea1a5c555c80c58cf5941da90da5cb3cbfdbd4b25"
+  }
+]

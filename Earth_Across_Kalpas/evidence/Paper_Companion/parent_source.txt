@@ -1,0 +1,2 @@
+96dc1d6de622f2043b336a5ea1a5c555c80c58cf5941da90da5cb3cbfdbd4b25
+https://raw.githubusercontent.com/EarthByte/GPlately-pyGMT-tutorials/ed9ee24ac9eac42496e5756bc5c089664f200407/data/hf_nd_isotopes/hf_zircon_grains.csv.gz

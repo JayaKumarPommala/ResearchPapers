@@ -1,0 +1,109 @@
+[
+  {
+    "file": "o2.xlsx",
+    "repo": "bjwmills/AREPS_2023_O2_estimate",
+    "path": "Mills_etal_2023_AREPS_O2.xlsx",
+    "commit": "5311dbfb6800ffff53b4fb4fc5169efa6d8ac95d",
+    "git_blob": "9fdfcfd7f6b9d75cbd926a0c9baf433a4fdf1139",
+    "url": "https://raw.githubusercontent.com/bjwmills/AREPS_2023_O2_estimate/5311dbfb6800ffff53b4fb4fc5169efa6d8ac95d/Mills_etal_2023_AREPS_O2.xlsx",
+    "sha256": "873a445a3a3068126fe3658b1248ead5bb3c7fc28fd65859fd572bd1b3410a7b"
+  },
+  {
+    "file": "macrostrat.csv",
+    "repo": "brenhinkeller/GreatUnconformity",
+    "path": "macrostrat/macrostrat.csv",
+    "commit": "3cd5f8cd01d3b0923d7336865d224bf62b6def67",
+    "git_blob": "1e8d87241f04b20f7cc6ec4c64a34fec8619a67b",
+    "url": "https://raw.githubusercontent.com/brenhinkeller/GreatUnconformity/3cd5f8cd01d3b0923d7336865d224bf62b6def67/macrostrat/macrostrat.csv",
+    "sha256": "16050e78f58a73e084a0e42f57fa643aa8f57cc7228bbaa405068f63b77af30d"
+  },
+  {
+    "file": "phanerozoic_data_raw.csv",
+    "repo": "Geodels/paleoPhysiography",
+    "path": "dataset/phanerozoic_data_raw.csv",
+    "commit": "43c1f193477b90d64b732ec8beaa7c698b39b397",
+    "git_blob": "0f1cb0cd5691f50ccda7fe5eb1c51f6b02185dcb",
+    "url": "https://raw.githubusercontent.com/Geodels/paleoPhysiography/43c1f193477b90d64b732ec8beaa7c698b39b397/dataset/phanerozoic_data_raw.csv",
+    "sha256": "1cde41b10510a7141de27fd01726a565a8fa7bd4100c5761849095aad5318437"
+  },
+  {
+    "file": "sedflux_vs_marinebio.csv",
+    "repo": "Geodels/paleoPhysiography",
+    "path": "biodiversity/sedflux_vs_marinebio.csv",
+    "commit": "43c1f193477b90d64b732ec8beaa7c698b39b397",
+    "git_blob": "aeac914e3e433a1c12dfaba2d26e82728f1d06bb",
+    "url": "https://raw.githubusercontent.com/Geodels/paleoPhysiography/43c1f193477b90d64b732ec8beaa7c698b39b397/biodiversity/sedflux_vs_marinebio.csv",
+    "sha256": "42a49169291796c4bd6b8923a93732050d164e7b36fa54b7ea8a2fede42e22c4"
+  },
+  {
+    "file": "mountain.csv",
+    "repo": "EarthByte/Paleo-topography-in-deep-time",
+    "path": "Global_crustal_thickness_with_paleo_coords copy.csv",
+    "commit": "9ffd37bfc7cb5f36da16d62f583f509418161141",
+    "git_blob": "05b852052cc5186f0bc69f1baa4dbcaf33c0527c",
+    "url": "https://raw.githubusercontent.com/EarthByte/Paleo-topography-in-deep-time/9ffd37bfc7cb5f36da16d62f583f509418161141/Global_crustal_thickness_with_paleo_coords%20copy.csv",
+    "sha256": "0ea2848202d263918a01aef1186086cc111296814585dd7dc9e70814146f01b6"
+  },
+  {
+    "file": "brown4.xlsx",
+    "url": "https://ecl.earthchem.org/dl_multi.php",
+    "post": "id=1316&verifySubmit=yes&system=ec&filename=1316-1_secularchange.xlsx&dlFormat=single",
+    "doi": "10.1594/IEDA/111316",
+    "sha256": "e7a0eac7f997a71ad92b3eaed19455b1551a070ed7b89e3a1d95bfbf065bfe86"
+  },
+  {
+    "file": "old.csv",
+    "url": "https://paleobiodb.org/data1.2/occs/list.csv?min_ma=540&max_ma=2100&show=class,genus,coords",
+    "sha256": "7a133092abffd6d3b2df9edfaf9cb6fba6023a4fbdfb641dd2efd76cbb621a6a"
+  },
+  {
+    "file": "orog2.xlsx",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1674987126001702-mmc2.xlsx",
+    "doi": "10.1016/j.gsf.2026.102416",
+    "sha256": "3a4ee86626f29940c646e9fccaf5f3b1cf13805ec940594e247151730b210b85"
+  },
+  {
+    "file": "orog6.xlsx",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1674987126001702-mmc6.xlsx",
+    "doi": "10.1016/j.gsf.2026.102416",
+    "sha256": "53ecda2bd77f5ddb6e46da345e8e2053e3ba18d100b3eb6a5efe3b01c63139e3"
+  },
+  {
+    "file": "orog7.xlsx",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1674987126001702-mmc7.xlsx",
+    "doi": "10.1016/j.gsf.2026.102416",
+    "sha256": "f8836a98ce38f3f313d4d7a06edcc894145e9c88ae92ad85054385659f1f7c8e"
+  },
+  {
+    "file": "orog8.xlsx",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1674987126001702-mmc8.xlsx",
+    "doi": "10.1016/j.gsf.2026.102416",
+    "sha256": "14c9f9b92acea698877443b2c168a5b119fa3173dae81ffdd7d24d6474d849cc"
+  },
+  {
+    "file": "o171.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09471-4/MediaObjects/41586_2025_9471_MOESM1_ESM.xlsx",
+    "doi": "10.1038/s41586-025-09471-4",
+    "sha256": "ada25d8b7caf71a523a8449d9f9cd4ab383d89de7951721f113f121c4a0d7a53"
+  },
+  {
+    "file": "o172.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09471-4/MediaObjects/41586_2025_9471_MOESM2_ESM.xlsx",
+    "doi": "10.1038/s41586-025-09471-4",
+    "sha256": "3fc169c579059232f58413e017941a47d5a725a20fb9a47fd49f5fe7da0da2b6"
+  },
+  {
+    "file": "soil1.xlsx",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1342937X22001538-mmc1.xlsx",
+    "sha256": "859aa767965e8537295e1a4c395c28ca86eedf2ccffbb5f0ce9f284059b89a83"
+  },
+  {
+    "file": "sepkoski.rda",
+    "repo": "cran/sepkoski",
+    "path": "data/sepkoski.rda",
+    "commit": "5cc8d93f4a667df994f1747d0e233a73feffca78",
+    "git_blob": "2084f3fe2453f9b8a338adfa6beb1c60e73c5e0c",
+    "url": "https://raw.githubusercontent.com/cran/sepkoski/5cc8d93f4a667df994f1747d0e233a73feffca78/data/sepkoski.rda",
+    "sha256": "a07363ff51342a86f1c70ac609deb739868330f5897a08f482c52c548bec4e19"
+  }
+]
