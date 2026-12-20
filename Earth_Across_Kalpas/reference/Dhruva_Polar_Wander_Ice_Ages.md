@@ -578,3 +578,123 @@ Sources: [Malik et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6895190/);
 | Geomagnetic reversal, geographic pole swap or Kalpa transition | Not evidenced. |
 
 Next falsifiable steps: recover Sahiya measurements and U-Th age-model uncertainties; prespecify time windows and test a changepoint versus stationary/gradual variability; retrieve calibrated tsunami age distributions and model regional rupture-source compatibility; compare against equal-duration pre/post windows. The geographical and astronomical datasets cannot be merged into a single age merely because broad ranges overlap. No previous Kalpa-scale A/B anchors or geological angle estimates changed.
+
+
+## 15. Independent atmospheric and surface-process candidates (3400–2800 BCE)
+
+### 15.1 New lead: prolonged volcanic sulfur deposition
+
+A useful alternative to a sudden reorientation of Earth is an atmospheric episode during continued normal rotation. Sigl et al. (2022), HolVol, reconstruct prolonged Greenland sulfate deposition over 5110–5042 years BP (68 elapsed years). In historical BCE notation (without year zero) this is approximately 3161–3093 BCE; the paper's astronomical year notation is −3160 to −3092. BP here uses 1950 CE as reference, so the traditional 3102 BCE Kali epoch corresponds to 5051 BP. The epoch falls **inside the nominal interval**, not uniquely at its beginning or end. Independent GRIP ice-core evidence corroborates the extended deposition; the paper favors prolonged volcanic release, probably Icelandic, over purely marine sulfur. The inferred source is not a verified individual volcano, and continuous elevated sulfate deposition is not equivalent to continuous stratospheric opacity, sustained global cooling, worldwide darkness or a new ice age.
+
+Sources: Sigl et al. (2022), *Volcanic stratospheric sulfur injections and aerosol optical depth during the Holocene (past 11,500 years) from a bipolar ice-core array*, Earth System Science Data 14, 3167–3196, https://essd.copernicus.org/articles/14/3167/2022/ ; Sigl & Toohey (2024), HolVol version 1.1, https://doi.org/10.1594/PANGAEA.971971 (data: https://doi.pangaea.de/10.1594/PANGAEA.971971?format=html ).
+
+### 15.2 Quantitative screening of HolVol v1.1
+
+Read the published data table, selecting all records with historical year 3400–2800 BCE inclusive (BP 5349–4749), without imposing a magnitude threshold. There are 75 database records, with 8 estimated volcanic stratospheric sulfur injection (VSSI) values at least 10 Tg S. Records are not necessarily independent eruptions: some represent prolonged deposition and duplicate nominal dates. Values below are sulfur mass (Tg S), not SO2 mass or measured aerosol concentration. The uncertainty column reproduces the dataset's VSSI uncertainty field; it is not a dating error or a confidence interval on climatic response.
+
+| Nominal historical BCE | BP | VSSI Tg S | VSSI uncertainty Tg S | Observation |
+|---:|---:|---:|---:|---|
+| 3153 | 5102 | 39.60 | 12.06 | Bipolar; Greenland and Antarctic deposition fields 97.8 and 20.9 |
+| 3128 | 5077 | 14.75 | 5.23 | Within nominal prolonged Greenland episode |
+| 3121 | 5070 | 20.28 | 6.21 | Within nominal prolonged Greenland episode |
+| 3109 | 5058 | 3.88 | 1.12 | Seven nominal years before epoch |
+| 3104 | 5053 | 10.25 | 2.94 | Bipolar; Greenland and Antarctic deposition fields 23.7 and 7.0 |
+| 3102 | 5051 | 0.59 | 2.79 | Greenland-only signal (17.8; Antarctic 0); magnitude uncertainty exceeds estimate; inferred latitude 64°N is an assignment, not source identification |
+| 2914 | 4863 | 55.06 | 12.67 | Largest estimated VSSI in selected 600-year interval; 188 nominal years after epoch |
+
+Dataset comparison values: Pinatubo 1991 = 8.20 Tg S; Tambora 1815 = 28.08 Tg S. These compare estimates of injection mass, not equal climate forcing; season, source latitude, injection height, particle growth and transport matter. The nominal 3104 BCE episode is eighth-largest of the 75 records, not the largest. The 3102 BCE entry itself is very small and uncertain. The 2024 dataset metadata indicates dating uncertainty under about ±10 years for this older period; the 2022 chronology discussion describes early-Holocene uncertainties on the scale of years to decades (including larger offsets in pre-correction chronologies). These should not be treated as precise independent Gaussian errors. No exact year match, eruption identity, calendar synchronization, physical pole displacement, or causal connection to the traditional epoch is established. No significance p-value is inferred from this historical-date-centered, exploratory screen.
+
+For reproducibility, all 75 extracted records in original table order:
+
+| Historical BCE | BP | VSSI Tg S | VSSI uncertainty Tg S |
+|---:|---:|---:|---:|
+| 2833 | 4782 | 4.84 | 1.55 |
+| 2844 | 4793 | 0.56 | 0.12 |
+| 2850 | 4799 | 0.40 | 0.09 |
+| 2854 | 4803 | 0.18 | 0.04 |
+| 2858 | 4807 | 5.83 | 2.14 |
+| 2864 | 4813 | 0.22 | 0.05 |
+| 2874 | 4823 | 5.18 | 1.90 |
+| 2887 | 4836 | 1.17 | 0.43 |
+| 2891 | 4840 | 1.40 | 0.51 |
+| 2898 | 4847 | 0.74 | 0.27 |
+| 2904 | 4853 | 0.19 | 0.04 |
+| 2914 | 4863 | 55.06 | 12.67 |
+| 2919 | 4868 | 5.72 | 1.36 |
+| 2924 | 4873 | 4.45 | 1.37 |
+| 2930 | 4879 | 0.47 | 0.10 |
+| 2995 | 4944 | 1.16 | 0.42 |
+| 3000 | 4949 | 0.19 | 0.04 |
+| 3003 | 4952 | 0.18 | 0.04 |
+| 3015 | 4964 | 1.28 | 0.47 |
+| 3018 | 4967 | 1.26 | 0.28 |
+| 3057 | 5006 | 1.65 | 0.36 |
+| 3071 | 5020 | 0.34 | 0.07 |
+| 3075 | 5024 | 2.57 | 0.94 |
+| 3095 | 5044 | 0.28 | 1.30 |
+| 3098 | 5047 | 0.35 | 1.64 |
+| 3098 | 5047 | 0.36 | 1.71 |
+| 3102 | 5051 | 0.59 | 2.79 |
+| 3104 | 5053 | 10.25 | 2.94 |
+| 3106 | 5055 | 0.33 | 1.54 |
+| 3109 | 5058 | 3.88 | 1.12 |
+| 3110 | 5059 | 0.54 | 2.53 |
+| 3112 | 5061 | 0.36 | 1.69 |
+| 3115 | 5064 | 0.43 | 2.04 |
+| 3116 | 5065 | 0.77 | 3.63 |
+| 3119 | 5068 | 1.10 | 5.21 |
+| 3121 | 5070 | 20.28 | 6.21 |
+| 3124 | 5073 | 0.69 | 3.27 |
+| 3126 | 5075 | 1.25 | 5.87 |
+| 3128 | 5077 | 14.75 | 5.23 |
+| 3130 | 5079 | 1.45 | 6.84 |
+| 3134 | 5083 | 1.45 | 6.84 |
+| 3136 | 5085 | 0.77 | 3.60 |
+| 3138 | 5087 | 1.27 | 5.96 |
+| 3141 | 5090 | 1.19 | 5.62 |
+| 3142 | 5091 | 0.97 | 4.55 |
+| 3145 | 5094 | 0.43 | 2.01 |
+| 3147 | 5096 | 0.35 | 1.67 |
+| 3149 | 5098 | 0.41 | 1.95 |
+| 3153 | 5102 | 39.60 | 12.06 |
+| 3154 | 5103 | 0.24 | 1.13 |
+| 3156 | 5105 | 0.29 | 1.35 |
+| 3158 | 5107 | 0.60 | 2.82 |
+| 3161 | 5110 | 0.45 | 2.10 |
+| 3180 | 5129 | 11.54 | 4.23 |
+| 3186 | 5135 | 2.08 | 0.76 |
+| 3195 | 5144 | 4.84 | 1.78 |
+| 3208 | 5157 | 11.57 | 4.24 |
+| 3212 | 5161 | 0.23 | 0.05 |
+| 3237 | 5186 | 0.30 | 0.07 |
+| 3241 | 5190 | 0.38 | 0.08 |
+| 3274 | 5223 | 0.85 | 0.19 |
+| 3276 | 5225 | 0.21 | 0.04 |
+| 3285 | 5234 | 8.58 | 3.03 |
+| 3288 | 5237 | 0.61 | 0.13 |
+| 3293 | 5242 | 11.28 | 2.88 |
+| 3319 | 5268 | 1.91 | 0.70 |
+| 3332 | 5281 | 1.30 | 0.48 |
+| 3341 | 5290 | 2.86 | 1.05 |
+| 3345 | 5294 | 0.49 | 0.11 |
+| 3354 | 5303 | 3.83 | 1.41 |
+| 3358 | 5307 | 1.69 | 0.62 |
+| 3368 | 5317 | 0.32 | 0.07 |
+| 3376 | 5325 | 0.46 | 0.10 |
+| 3391 | 5340 | 1.57 | 0.57 |
+| 3399 | 5348 | 2.60 | 0.96 |
+
+### 15.3 Alternative explanations and negative controls
+
+- **Cosmogenic radiation:** Wang et al. (2017) reported a candidate annual carbon-14 excursion nominally 3372–3371 BCE in one Chinese wingnut chronology. Jull et al. (2021) tested independently dated North American bristlecone pine and French oak and did not reproduce it. This remains unconfirmed; it cannot establish either a solar storm at 3102 BCE or a geomagnetic reversal. Sources: https://doi.org/10.1038/s41467-017-01698-8 ; https://doi.org/10.1038/s41467-020-20695-y .
+- **Saharan landscape transformation:** A physically important alternative is the end of the African Humid Period. A 2026 analysis finds geographically uneven transitions, and Lake Yoa's relatively high-resolution pollen sequence does not support one abrupt transition. This is a regional-to-continental hydrological/ecological change with orbitally driven insolation and feedbacks, not evidence of a sudden global change in Earth's axis at 3102 BCE. Source: https://cp.copernicus.org/articles/22/2153/2026/ .
+- **Köfels impact hypothesis:** A giant Alpine landslide sometimes proposed as a candidate for a fourth-millennium-BCE impact is independently dated to 9527–9498 calibrated BP, approximately 7578–7549 BCE using historical BCE notation. This predates the proposed epoch by millennia; exclude it as a 3102 BCE candidate. The dated landform is a landslide, not a verified impact crater. Source: Nicolussi et al. (2015), https://doi.org/10.1016/j.geomorph.2015.05.001 .
+- **Historical rotation constraint:** The long eclipse/occultation-derived Earth-rotation reconstruction of Stephenson, Morrison & Hohenkerk (2016) begins in 720 BCE, and cannot directly determine a rotation-rate jump at 3102 BCE. It identifies real millisecond-scale length-of-day changes in the measured interval, not an extrapolatable abrupt ancient transition. Source: https://doi.org/10.1098/rspa.2016.0404 .
+
+### 15.4 Connection to textual observations and next tests
+
+If an original Sanskrit passage reports apparent obscuration, anomalous solar/lunar color, haze, dust, unusual weather, crop failure or cold, the volcanic-atmospheric mechanism is a plausible **class of explanations**, alongside eclipses, dust storms, smoke and ordinary literary conventions. This audit does not assign those descriptions to a particular eruption, date the text, or assert that a yuga or kalpa transition caused atmospheric changes. The 3102 BCE epoch is used as an independently specified traditional chronological target, not as a demonstrated historical Mahābhārata date. No new Sanskrit commentary or manuscript authentication is claimed in this section.
+
+Next test: inspect the annual and subannual ice-core sulfate profiles for the extended episode and candidate 3104 BCE bipolar feature; test whether tephra geochemistry identifies an eruption; use aerosol optical-depth ensembles and independently dated tree-ring, speleothem and lake records to assess temperature/hydroclimate response with uncertainties and control windows. Separate globally distributed forcing from local deposition and regional climate responses. If testing a change in geographic pole, geomagnetic pole, obliquity, rate of rotation or celestial pole, use independent proxies specific to those observables; atmospheric sulfate cannot measure any of them.
+
+**Assessment:** A previously separate physical mechanism is now supported by actual ice-core data in the candidate centuries. The 68-year volcanic episode and relatively large 3104 BCE signal are useful targeted research leads, not proof of extraordinary planetary motion, a worldwide simultaneous catastrophe, or any Kalpa transition. Existing conclusions and numerical bounds concerning Dhruva, precession and Earth orientation are unchanged.
