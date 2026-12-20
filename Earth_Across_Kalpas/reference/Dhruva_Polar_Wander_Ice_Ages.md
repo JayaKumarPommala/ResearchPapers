@@ -1525,3 +1525,126 @@ This is the first simultaneous integer recurrence of three idealized clocks shar
 | Is a geometrical folding or worldwide planetary reorientation demonstrated? | No. |
 
 The decisive next evidence is a legible target-folio image of W 6b with adjacent context, comparison with independently catalogued Brahmāṇḍa and Liṅga witnesses, and an explicit bridge assigning 101 divine months to a Saptarṣi cycle and three such units to Dhruva. Until recovered, retain 1:3 as a verified textual ratio with an independently attested threefold astronomical analogy, and keep the folding interpretation separate from the geological evidence. No PDF changes, no new calibration, no claim of exhaustive manuscript coverage.
+
+
+## 24. How many physical Dhruva transitions have occurred? A consistent stellar handover census
+
+**20 December 2026.** Extend §19.4 from four individual closest approaches to the continuous nearest-star sequence. This answers an astronomical question, not the number of Purāṇic Kalpa transitions. The pole is continuously reorienting under normal precession; there is no sudden physical axis jump at a nearest-star handover. No all-time count exists without a star selection criterion, time window and brightness/angle thresholds.
+
+### 24.1 Definition and input data
+
+Use the same independently specified long-term Vondrák–Capitaine–Wallace equatorial pole model and normalized linear proper motion as §19.1. Evaluated the published [ERFA equatorial-pole coefficient table](https://raw.githubusercontent.com/liberfa/erfa/master/src/ltpequ.c) in JavaScript at each integer Julian year. J2000 output (−3.50e−18, 4.85e−12, 1), reproducing the previous sign check. Select the closest angular distance among 15 named bright candidates (all V ≤ 4); additionally test V ≤ 3 and a maximum distance of 5°. This is a fixed candidate set, not an exhaustive Hipparcos/Gaia or naked-eye census. Variable-star magnitudes are representative. No perspective acceleration, binary motion, extinction, nutation or observation-site visibility is modeled. Use astronomical year 0 = 1 BCE. Window −23745..2026 spans 25,771 elapsed years (approximately one current precession period, not an exact return of the pole).
+
+| Candidate | RA J2000 deg | Dec J2000 deg | PM RA* mas/y | PM Dec mas/y | V mag |
+|---|---:|---:|---:|---:|---:|
+| Polaris | 37.954561 | 89.264109 | 44.48 | -11.85 | 1.98 |
+| Thuban | 211.097323 | 64.375870 | -56.351 | 12.329 | 3.65 |
+| Kochab | 222.676358 | 74.155504 | -32.61 | 11.42 | 2.08 |
+| Vega | 279.234735 | 38.783689 | 200.94 | 286.23 | 0.03 |
+| Tau Herculis | 244.935153 | 46.313365 | -13.33 | 38.48 | 3.86 |
+| Iota Herculis | 264.866193 | 46.006332 | 7.48 | 4.53 | 3.8 |
+| Edasich | 231.232394 | 58.966065 | -8.36 | 17.08 | 3.29 |
+| Kappa Draconis | 188.370596 | 69.788239 | -58.571 | 10.11 | 3.82 |
+| Pherkad | 230.182150 | 71.834017 | -17.73 | 17.9 | 3.05 |
+| Errai | 354.837125 | 77.632364 | -64.86 | 171.159 | 3.21 |
+| Iota Cephei | 342.420071 | 66.200406 | -65.89 | -125.17 | 3.507 |
+| Alfirk | 322.164987 | 70.560715 | 12.54 | 8.39 | 3.23 |
+| Alderamin | 319.644885 | 62.585575 | 150.55 | 49.09 | 2.46 |
+| Deneb | 310.357917 | 45.280278 | 1.99 | 1.95 | 1.25 |
+| Fawaris | 296.243661 | 45.130810 | 44.07 | 48.66 | 2.87 |
+
+Sources: previous §19.1 SIMBAD sources for four stars; rounded astrometry from linked catalog summaries for [Tau Herculis](https://en.wikipedia.org/wiki/Tau_Herculis), [Iota Herculis](https://en.wikipedia.org/wiki/Iota_Herculis), [Edasich](https://en.wikipedia.org/wiki/Iota_Draconis), [Kappa Draconis](https://en.wikipedia.org/wiki/Kappa_Draconis), [Pherkad](https://en.wikipedia.org/wiki/Pherkad), [Errai](https://en.wikipedia.org/wiki/Gamma_Cephei), [Iota Cephei](https://en.wikipedia.org/wiki/Iota_Cephei), [Alfirk](https://en.wikipedia.org/wiki/Beta_Cephei), [Alderamin](https://en.wikipedia.org/wiki/Alpha_Cephei), [Deneb](https://en.wikipedia.org/wiki/Deneb), [Fawaris](https://en.wikipedia.org/wiki/Delta_Cygni). Magnitudes and motion are screening inputs, not a fresh primary catalog validation. Independent context: [Astronomy Magazine pole-star succession](https://www.astronomy.com/science/earths-axis-precesses-bright-stars-become-the-north-star/) and [Master Astronomer Handbook, Table 2](https://darksky.truman.edu/files/2024/07/master-astronomer-handbook-2019-hi-res-1.pdf#page=36). Closest approach and handover are different concepts. All yearly boundaries below are model samples, not historical observations or year-precision archaeological dates. Sample count (end − start + 1) equals the difference between successive handover years for complete runs; boundary runs are truncated.
+
+### 24.2 Past approximately 25,771 years: 14 selected-candidate handovers
+
+| Nearest candidate | First sampled year | Last sampled year | Yearly samples | Closest within tenure |
+|---|---|---|---:|---|
+| Polaris | 23746 BCE | 23158 BCE | 589 | 23746 BCE; 4.263° |
+| Errai | 23157 BCE | 21494 BCE | 1664 | 22178 BCE; 4.052° |
+| Alfirk | 21493 BCE | 20926 BCE | 568 | 20926 BCE; 4.543° |
+| Iota Cephei | 20925 BCE | 19773 BCE | 1153 | 20540 BCE; 3.952° |
+| Alderamin | 19772 BCE | 17302 BCE | 2471 | 18876 BCE; 3.922° |
+| Deneb | 17301 BCE | 15516 BCE | 1786 | 16031 BCE; 4.511° |
+| Fawaris | 15515 BCE | 13168 BCE | 2348 | 14533 BCE; 0.150° |
+| Vega | 13167 BCE | 11111 BCE | 2057 | 12044 BCE; 3.468° |
+| Iota Herculis | 11110 BCE | 8992 BCE | 2119 | 10198 BCE; 4.724° |
+| Tau Herculis | 8991 BCE | 6075 BCE | 2917 | 7608 BCE; 0.525° |
+| Edasich | 6074 BCE | 3939 BCE | 2136 | 4708 BCE; 5.113° |
+| Thuban | 3938 BCE | 1805 BCE | 2134 | 2796 BCE; 0.101° |
+| Kappa Draconis | 1804 BCE | 382 BCE | 1423 | 1303 BCE; 4.671° |
+| Kochab | 381 BCE | 395 CE | 776 | 381 BCE; 7.309° |
+| Polaris | 396 CE | 2026 CE | 1631 | 2026 CE; 0.629° |
+
+The 15 consecutive runs contain 14 changes, with 14 distinct winning stars (Polaris appears at both boundaries). Pherkad never wins in this particular candidate set and interval. Across the 13 complete interior tenures, the range is 568–2917 years, median 2057, mean 1811.7 years. No complete tenure is 3030 or 9090 years. The longest, Tau Herculis, is 113 years shorter than 3030 and not an independently predicted match. Switching the magnitude cut to V ≤ 3 gives only 6 changes in the same window; a fainter but closer star can be excluded by such a cut, including Thuban. The count therefore is criterion-dependent.
+
+### 24.3 Last 7000 years: four handovers among the 15 candidates
+
+| Nearest candidate | First sampled year | Last sampled year | Yearly samples | Closest within tenure |
+|---|---|---|---:|---|
+| Edasich | 4975 BCE | 3939 BCE | 1037 | 4708 BCE; 5.113° |
+| Thuban | 3938 BCE | 1805 BCE | 2134 | 2796 BCE; 0.101° |
+| Kappa Draconis | 1804 BCE | 382 BCE | 1423 | 1303 BCE; 4.671° |
+| Kochab | 381 BCE | 395 CE | 776 | 381 BCE; 7.309° |
+| Polaris | 396 CE | 2026 CE | 1631 | 2026 CE; 0.629° |
+
+Thuban's nearest-candidate tenure is ~2134 years (not its close-alignment duration). Kochab is the nearest of this limited list for part of the interval but never reaches 5° in §19.4. The model nearest-candidate choice does not prove a particular ancient culture designated that star as Dhruva. The four handover years in this predefined sample are 3938 BCE, 1804 BCE, 381 BCE and 396 CE. The successive complete intervals between these handovers are 2134, 1423 and 776 years; none is 3030 or 9090.
+
+### 24.4 Apply the 5° requirement: some epochs have no convincing marker
+
+| Selected candidate | First sampled year | Last sampled year | Yearly samples | Closest within tenure |
+|---|---|---|---:|---|
+| Polaris | 23746 BCE | 23574 BCE | 173 | 23746 BCE; 4.263° |
+| No candidate within 5° | 23573 BCE | 22678 BCE | 896 | — |
+| Errai | 22677 BCE | 21679 BCE | 999 | 22178 BCE; 4.052° |
+| No candidate within 5° | 21678 BCE | 21225 BCE | 454 | — |
+| Alfirk | 21224 BCE | 20926 BCE | 299 | 20926 BCE; 4.543° |
+| Iota Cephei | 20925 BCE | 20015 BCE | 911 | 20540 BCE; 3.952° |
+| No candidate within 5° | 20014 BCE | 19494 BCE | 521 | — |
+| Alderamin | 19493 BCE | 18262 BCE | 1232 | 18876 BCE; 3.922° |
+| No candidate within 5° | 18261 BCE | 16389 BCE | 1873 | — |
+| Deneb | 16388 BCE | 15675 BCE | 714 | 16031 BCE; 4.511° |
+| No candidate within 5° | 15674 BCE | 15428 BCE | 247 | — |
+| Fawaris | 15427 BCE | 13642 BCE | 1786 | 14533 BCE; 0.150° |
+| No candidate within 5° | 13641 BCE | 12637 BCE | 1005 | — |
+| Vega | 12636 BCE | 11453 BCE | 1184 | 12044 BCE; 3.468° |
+| No candidate within 5° | 11452 BCE | 10517 BCE | 936 | — |
+| Iota Herculis | 10516 BCE | 9881 BCE | 636 | 10198 BCE; 4.724° |
+| No candidate within 5° | 9880 BCE | 8490 BCE | 1391 | — |
+| Tau Herculis | 8489 BCE | 6726 BCE | 1764 | 7608 BCE; 0.525° |
+| No candidate within 5° | 6725 BCE | 3682 BCE | 3044 | — |
+| Thuban | 3681 BCE | 1909 BCE | 1773 | 2796 BCE; 0.101° |
+| No candidate within 5° | 1908 BCE | 1595 BCE | 314 | — |
+| Kappa Draconis | 1594 BCE | 1011 BCE | 584 | 1303 BCE; 4.671° |
+| No candidate within 5° | 1010 BCE | 1216 CE | 2226 | — |
+| Polaris | 1217 CE | 2026 CE | 810 | 2026 CE; 0.629° |
+
+There are 13 occupied runs (including the initial and final truncated Polaris runs) and 11 no-marker gaps. These are not 14 instantaneous transfers under the stricter rule. In particular a 3044-sample interval from 6725 to 3682 BCE has no candidate within 5°. It is 14 years longer than 3030, but this is a gap, not a Dhruva tenure, and depends on the arbitrary 5° threshold and incomplete star list. No significance is assigned to this post hoc closeness. In the last 7000 years, the defined close-marker runs are Thuban (3681–1909 BCE), Kappa Draconis (1594–1011 BCE), and Polaris (1217 CE onward); dates are inclusive sample boundaries.
+
+### 24.5 Future comparison
+
+| Nearest candidate | First sampled year | Last sampled year | Yearly samples | Closest within tenure |
+|---|---|---|---:|---|
+| Polaris | 2026 CE | 3156 CE | 1131 | 2102 CE; 0.460° |
+| Errai | 3157 CE | 5128 CE | 1972 | 4134 CE; 1.831° |
+| Alfirk | 5129 CE | 5750 CE | 622 | 5750 CE; 4.569° |
+| Iota Cephei | 5751 CE | 6632 CE | 882 | 6100 CE; 4.079° |
+| Alderamin | 6633 CE | 9292 CE | 2660 | 7539 CE; 1.921° |
+| Deneb | 9293 CE | 10367 CE | 1075 | 10202 CE; 7.456° |
+| Fawaris | 10368 CE | 12752 CE | 2385 | 11545 CE; 3.220° |
+| Vega | 12753 CE | 14196 CE | 1444 | 13597 CE; 5.695° |
+| Iota Herculis | 14197 CE | 16748 CE | 2552 | 15459 CE; 0.641° |
+| Tau Herculis | 16749 CE | 19053 CE | 2305 | 17842 CE; 2.882° |
+| Edasich | 19054 CE | 21393 CE | 2340 | 20425 CE; 2.654° |
+| Thuban | 21394 CE | 23390 CE | 1997 | 22348 CE; 1.661° |
+| Kochab | 23391 CE | 23527 CE | 137 | 23527 CE; 5.963° |
+| Kappa Draconis | 23528 CE | 24235 CE | 708 | 23867 CE; 5.589° |
+| Kochab | 24236 CE | 25441 CE | 1206 | 24236 CE; 6.031° |
+| Polaris | 25442 CE | 27800 CE | 2359 | 27180 CE; 0.452° |
+
+The 15 additional handovers in this illustrative future interval (2026–27800) are not historical events. The different sequences/tenures demonstrate why proper motion and changing pole path preclude assuming an exact recurrence of the same series. The geometrical model predicts closest approach of Polaris around 2102 CE, in agreement with §19.4; that is not the date of the next nearest-star change.
+
+### 24.6 Textual and geological interpretation
+
+Viṣṇu Purāṇa 1.12.93–94 grants Dhruva Kalpa-duration tenure; Bhāgavata 4.12.26 describes a station not previously occupied by others, and the commentarial traditions include Mahākalpa or enduring abode readings (see §17). The current textual corpus does not enumerate past named, physically identified Dhruvas and the dates of their succession. A list of historical pole markers cannot be equated with a list of Kalpas. In particular the 9090-year named Dhrauva time unit is not textually established as the duration of a pole-star handover, and the census does not produce it as a uniform interval. Ordinary axial precession is independent of magnetic reversals and physical geographic pole migration in the crustal reference frame. No worldwide abrupt transition has been demonstrated by the stellar handover times.
+
+Reproduce by using the table above and §19.6's star(t,row) and erfa.ltpequ(t). For each integer year, maximize dot(pole,star) over eligible rows; accept only if angular distance ≤ chosen cutoff. Group consecutive identical labels; repeat for V ≤ 3 and 5°. Compare across thresholds before linking any time interval to a text. The new section leaves the prior geological analyses and PDF unchanged.
