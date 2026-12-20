@@ -2086,3 +2086,120 @@ An instructive independent limit comes from §25.3's existing 200,001 samples: u
 | Dhruva's station = modern spin-axis direction = spiritual abode | A proposed analogy only, not an established identity |
 
 **Strongest new result:** the combination of recurrent names/forms and the explicit distinction between celestial places and their inhabitants gives a genuine classical textual basis for testing the role-versus-material-marker interpretation. It complements, but does not replace, the specific Dhruvaloka commentary. The permanent reference with successive visible stars resolves the apparent logical contradiction between a relatively fixed Dhruva and a changing sky; it does not resolve the causal, temporal or geological questions of Kalpa transition. No physical event is asserted at the frozen A/B dates, no changes made to the 3030/9090 analysis, and no new astronomical simulation is claimed. For a direct association require a named earlier/later Dhruva in the same intended sense, a specific placement or temporal relationship, and independent evidence of its astronomical identity. Further manuscript collation should target the Vāyu/Brahmāṇḍa variants, Śāntiparvan variants, and the Sanskrit commentaries on Bhāgavata 4.9.20–21 and Viṣṇu 1.5.63–66. The original electronic Sanskrit texts and available original-language bhāṣya excerpts have been compared; no handwritten folio or complete commentary edition has been newly collated.
+
+
+## 28. Sthāna, Sthānin, Dhruvatva and Kalpa-Dhruva: semantic and succession adjudication
+
+**20 December 2026.** This audit tests the specific hypothesis of different stars occupying Dhruva's position in successive Kalpas, without assuming it. It adds a previously unexamined chapter of Liṅga Purāṇa, verifies portions of the Śivatoṣiṇī commentary by identifying the actual chapter behind misaligned digital indices, and examines Sanskrit grammatical discussions of relative fixity independently of the cosmological narratives. No new geological chronology or fit to 3030/9090 is introduced.
+
+### 28.1 Four terms that must not be conflated
+
+| Term | Morphology / immediate meaning | What would establish succession? |
+|---|---|---|
+| स्थान (sthāna) | Place, position, abode, station; from sthā, to stand | Identification of the same position in different periods |
+| स्थानिन् (sthānin; nom. sg. स्थानी, gen. pl. स्थानिनाम्) | One possessing/occupying a position; context determines whether an inhabitant or titular holder | Distinct occupants explicitly related to the same station |
+| ध्रुवत्व (dhruvatva) | The state, quality or function of being dhruva; abstract neuter noun | Evidence that different entities are designated or appointed to that state |
+| कल्पध्रुव (kalpa-dhruva) | A compound describing Kalpa-related stability; precise time limit depends on context | A verse explicitly naming different Kalpa-Dhruvas or their replacement, not merely stability throughout a Kalpa |
+
+Pāṇini 5.1.119, *tasya bhāvas tvatalau*, and the Kāśikāvṛtti explain the formation of abstract qualities with -tva and -tā. The condition/quality of being fixed is therefore semantically distinguishable from the object bearing it. It does not follow from morphology alone that an official post or celestial star is reassigned. [Pāṇini and Kāśikā 5.1.119](https://ashtadhyayi.github.io/sutra-details/?sutra=5.1.119).
+
+A useful independent lexical analogy is Pāṇini 1.1.49 (sthāne-yogā) and 1.1.56 (sthānivad ādeśo 'nalvidhau). Kāśikā on the latter recognizes the original and its substitute as distinct (*sthānyādeśayoḥ pṛthaktvāt*); for permitted grammatical operations the substitute behaves like the original. This is an attested technical distinction between an original and its functional substitute, with explicit domain limitations. It is grammatical, not a Purāṇic succession rule. [Kāśikā 1.1.49](https://avg-sanskrit.org/sutras/1-1-49.html); [1.1.56](https://avg-sanskrit.org/sutras/1-1-56.html).
+
+### 28.2 Newly recovered independent Sanskrit witness: Liṅga Purāṇa 1.62, Dhruvasaṃsthānavarṇana
+
+The chapter itself is a focused account of how the son of Uttānapāda becomes the pivot of the grahas. The sequence, including the person already named Dhruva **before** his appointment (62.5), is highly relevant.
+
+| Verse | Key Sanskrit expression | Own contextual reading |
+|---|---|---|
+| 62.1 | meḍhībhūtaḥ (variant sandhi/orthography) | How did Dhruva become the pivot of the grahas? |
+| 62.5 | dhruvo nāma | The boy is already given the personal name Dhruva before the narrative appointment |
+| 62.10–16 | dhruvaṃ ... sthānam; sarveṣām uparisthānam | A stable and supreme station is sought |
+| 62.35 | sthānaṃ dhruvaṃ samāsādya | Having attained the stable position, become foremost among the luminaries |
+| 62.36 | matsthānam etat paramaṃ dhruvaṃ nityam | Viṣṇu identifies that station as his own, stable and enduring |
+| 62.37 | purā labdhaṃ hi śaṅkarāt | It was formerly obtained from Śaṅkara; the preceding first-person declaration and the traditional English rendering connect this with Viṣṇu's own abode |
+| 62.38 | dhruvaṃ sthānaṃ prapadyate | A qualified devotee may attain the stable abode |
+| 62.39 | dhruvaṃ ... tasmin sthāne nyaveśayan | The gods installed the named person in that station, together with his mother |
+| 62.40 | jyotiṣāṃ sthānam āptavān | He attained the station of the luminaries |
+| 62.42 | dhruvasālokyam ... dhruvatvam | Sharing the same world as Dhruva and attaining steadiness is offered as a devotional result |
+
+The most important clause is **तस्मिन् स्थाने न्यवेशयन्** (they placed/installed him in that station). The station is described before the installation and is not merely another grammatical name of the boy. The additional assertion of former acquisition from Śaṅkara (purā labdhaṃ hi śaṅkarāt) has no dates, named Kalpa or star coordinates. The accepted contextual reading in the English translation is Viṣṇu acquiring the abode, not a previous physical pole-star occupant. Likewise *sālokya* means sharing the same world; access for other devotees does not imply that they each take over a unique astronomical post. The root text thus supplies direct installation language and a pre-existing station, with a strong theological context and no explicit series of stellar incumbents.
+
+Primary Sanskrit: [Liṅga Purāṇa Pūrvabhāga 62, complete chapter](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_६२); [parallel Sanskrit 35–42](https://library.livingbliss.org/puranas/linga/62); [42 morphology witness](https://vmlt.in/books/lingapurana/lipur-1-62); [English chapter, vv.35–42](https://vedicpeople.com/puranas/maha-puranas/linga-purana/read/as-is-translation/chapter-062). The Sanskrit sources are transcriptions rather than independent manuscript recensions.
+
+### 28.3 Śivatoṣiṇī commentary—actual chapter identified despite index displacement
+
+Gaṇeśa Ballāla Nātū's Śivatoṣiṇī on the Liṅga Purāṇa was catalogued earlier but the relevant gloss was unavailable at the apparently corresponding number. The partly digitized Pramāṇa edition was re-examined in this round by following the catalogue links and comparing chapter content, colophons and tagged root verses. This yields a real original-language witness, not an invented gloss.
+
+- Digital index **66.1** contains *sūtaḥ mārkaṇḍeyasaṃvādena dhruvacaritaṃ kathayati* (Sūta relates Dhruva's story through the dialogue with Mārkaṇḍeya). It explicitly links the root Liṅga 1.62.2, not root chapter 66. In its numbered gloss 9 (near root 62.10) the mother urges Dhruva to attain a stable station by his own strength (*svaśaktyā dhruvaṃ sthānaṃ samāpnuyāḥ*). The reading confirms that sthāna is an attainment. The available portion stops around gloss 17; the actual commentary on root 62.35–42 is not present in this digital entry. Do not attribute the root installation or the Śaṅkara-acquisition gloss to Nātū.
+- Digital **62.4**, linked to root 1.59.5, glosses the solar/lunar grahas as *devasthānāni* (stations of the gods) in the context of *devagṛha*. This adds a distinction between celestial abodes and divine inhabitants in the same commentator's language. It does not say that Dhruva is a succession of physical stars.
+- Digital **56.1**, after the colophon for chapter 53, begins the jyotiścakra discussion and explains *devakṣetrāṇi* as *sthānāni* surveyed to understand the courses of the grahas. Digital 56.18 glosses Dhruva as the loka bearing that name (*dhruvaḥ tatsaṃjñakalokaḥ*) in the cosmographic layer description. Another extremely imperfect OCR line at 56.40 juxtaposes Dhruva, Maharloka and daily pralaya: the syntax/referent is not securely recoverable and should not be quoted as Nātū's verdict that Dhruva survives or perishes.
+- Digital **58.7–8**, explicitly linked to root 1.55.8, explains the Sun chariot's cords/axis connection and rotation with Dhruva. The wording is about the purāṇic rotational arrangement, not about change between Kalpas. The digital 57 link, a likely continuation relevant to root 54.30–31, failed to open; the exact Śivatoṣiṇī gloss on those two verses is still unverified.
+
+Sources: [Śivatoṣiṇī catalogue, partly digitized](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu); [digital 66](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu.66); [digital 62](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu.62); [digital 56](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu.56); [digital 58](https://indike.org/pramana/in.purana.linga%21ganesa-ballala-natu.58); [1989 printed edition catalogue](https://ge.nii.ac.jp/ncid/BA1981248X). The original-language transcription is partly digitized and visibly corrupt in places; the printed facsimile has not been directly collated for these clauses. This supersedes the previous blanket statement that no relevant Śivatoṣiṇī gloss was recovered, but does not establish the missing glosses.
+
+### 28.4 Dhruvatva as acquired status and as a relative reference
+
+**Liṅga 1.54.26–31** explicitly combines Dhruva's rotation at the central position with acquired dhruvatva. Verse 30 has *auttānapādasya sadā dhruvatvaṃ vai prasādataḥ*, and 31 associates its attainment with Viṣṇu's grace. The construction includes sadā (always), a counterweight to assigning an unqualified short tenure to this passage. Verse 28 compares the center of the rotating potter's wheel. The combined imagery is a fixed reference with rotation, not an absolute denial of all motion. [Sanskrit 54.26–31](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_५४).
+
+**A major independent grammatical witness: Bhartṛhari, Vākyapadīya 3.7.138–141.** The root at 138 states:
+
+> dravyasvabhāvo na dhrauvyam iti sūtre pratīyate /
+> apāyaviṣayaṃ dhrauvyaṃ yat tu tāvad vivakṣitam //
+
+Own contextual translation: in this sūtra fixedness is not an inherent property of the substance; what is intended is fixedness relative to the act of separation. Verse 139 illustrates it using rider and horse; vv.140–141 discuss two moving rams and how each can be the reference for the other depending on which action is considered. This is a clear ancient statement of relational stability **in grammatical semantics**. The earlier Pāṇini 1.4.24 (*dhruvam apāye 'pādānam*) is the sūtra under discussion. Kāśikā explains dhruva as *avadhibhūta* (the limiting/reference entity); Nyāsa expands on the example of a moving horse. Kaiyaṭa, Haradatta and Nāgeśa similarly discuss the relativity of the notion in their commentarial tradition, as documented with Sanskrit text and references by N. Kudo. Bhaṭṭoji's Śabdakaustubha preserves related verses attributed to Bhartṛhari. Two of those verses are not in extant Vākyapadīya recensions, as Kudo explicitly notes, so cite them as transmitted commentary quotations rather than inventing modern verse numbers.
+
+Sources: [GRETIL original Vākyapadīya 3.7.137–143](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhartRhari-vAkyapadIya.htm); [Iyer translation and commentary 3.7.139](https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1337222.html); [Kāśikā and Nyāsa on 1.4.24](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.24.htm); [Kudo, A Study on Sanskrit Syntax (2), p.148](https://nagoya.repo.nii.ac.jp/record/17127/files/7_SAMBHASA-18.pdf#page=6); [Śabdakaustubha](https://sa.wikisource.org/wiki/शब्दकौस्तुभः/अध्यायः_१-पादः_४/आह्निकम्_३).
+
+This is a strong conceptual parallel to apparent diurnal fixity of a pole marker while the reference direction moves on a much longer timescale. It establishes a recognized Sanskrit sense of relational fixedness; it is not evidence that Bhartṛhari knew axial precession or intended an astronomical application.
+
+An earlier negative control: Taittirīya Saṃhitā 6.5.2.2 uses the expression *dhruvasya dhruvatvam* in a Soma ritual involving the Dhruva vessel. It must not be counted as an astronomical reference or a cycle. [Taittirīya padapāṭha](https://vedavms.in/docs/TS6-Padam/TS%206.5%20Sanskrit%20Pada%20Paatam%20with%20Vaakyam.pdf#page=10).
+
+### 28.5 Kalpa-Dhruva: duration versus named successor
+
+Haribhaktisudhodaya is an especially useful direct text because it joins the temporal and spatial terms without relying on English translation. Reopened the original Sanskrit chapters 6 and 7:
+
+- 6.2: *dhruvaḥ kalpa-dhruvaṃ sthānaṃ ...* — dhruvaḥ is nominative, the boy; kalpa-dhruvam is accusative neuter agreeing with sthānam (the station that is stable on the scale of a Kalpa).
+- 7.33: *sthānaṃ paraṃ prāpnuhi ... kālena māṃ prāpsyasi* — attain the supreme station, and in time attain the Lord. This is a distinction between station and further divine attainment.
+- 7.35: *ādhāra-bhūtaḥ sakala-grahāṇāṃ kalpa-dhruvaḥ* — nominative masculine designation of the one who is the support of the grahas, characterized by Kalpa-related stability. Verse 7.34 is a near-duplicate with a partly inconsistent accusative form and corrupted wording; count as a textual variant/duplicate, not a second independent attestation.
+- Neither passage says *kalpe kalpe anyaḥ dhruvaḥ* (a different Dhruva in each Kalpa; constructed diagnostic phrase, NOT a source quotation), nor does it give a replacement date. The temporal compound alone does not distinguish exactly one ordinary Kalpa from stability even at ordinary Pralaya. The English rendering of 7.34 favors survival through dissolution. The Sanskrit duration should be read together with Viṣṇu 1.12.93–94 and the different Bhāgavata commentarial durations in §§9 and 17.
+
+Sources: [Haribhaktisudhodaya 6.2](https://vishvasa.github.io/kalpAntaram/dharmaH/pramANa-sankalanam/haribhakti-works_haribhaktisudhodaya/sarva-prastutiH/06/); [7.33–35](https://vishvasa.github.io/kalpAntaram/dharmaH/pramANa-sankalanam/haribhakti-works_haribhaktisudhodaya/sarva-prastutiH/07/); [English 7.34](https://www.wisdomlib.org/hinduism/book/haribhakti-sudhodaya/d/doc1129027.html). Its traditional Nāradīya association and manuscript catalogue record are already documented in §17.2; no independent manuscript or ancient gloss on the compound has been collated here.
+
+### 28.6 The astronomical author who explicitly assigns Dhruvatva to stars
+
+Padmanābha's fifteenth-century Dhruvabhramādhikāra auto-commentary (DBAC 11) was directly re-read in S. R. Sarma's edited Sanskrit, based on eight manuscripts. Unlike a generic abstract-quality argument, it explicitly applies dhruvatva to celestial objects:
+
+> dve tārake dhruvatve niyukte | tayor ubhayor dhruva-saṃjñā kṛtā |
+
+Own translation: two stars were assigned to the state/function of Dhruva; the designation Dhruva was applied to both. The immediately preceding words identify the southern and northern termini and say *pūrvaṃ sṛṣṭyādau* (formerly at creation's beginning). This is literal assignment of the designation to more than one celestial star, but refers to opposite directions simultaneously, not a temporal sequence of northern stars at successive Kalpas. The text's two bright stars at the mouth and tail of the northern polar fish are offset from the pole by 3° and 13°, and 16° apart. Sarma identifies them with Polaris and Kochab.
+
+Two older astronomers independently describe the daily rotation of Dhruvamatsya: Brahmagupta, Brāhmasphuṭasiddhānta 11.3, and Bhāskara II, Vāsanābhāṣya on Siddhāntaśiromaṇi Golādhyāya, Bhuvanakośa 10. Bhāskara's own Sanskrit gloss in Sarma p.326 describes the mouth and tail stars reversing their apparent east-west positions during the night. Sarma explicitly contrasts the older Purāṇic Dhruva at Śiśumāra's tail (Viṣṇu 2.9.5) with the later reference near the mouth of Dhruvamatsya. This supplies independent traditional astronomical evidence of differing layouts alongside Iyengar's historical Thuban/Polaris interpretation (§25.5). Distinguish the physical constellation figures and their names; do not assume one anatomical arrangement over all periods.
+
+Source: [S. R. Sarma, The Dhruvabhrama-Yantra of Padmanābha, pp.324–326, DBAC 11 and footnotes](https://sanskrit.nic.in/SVimarsha/V6/c20.pdf#page=5). This is an expertly collated eight-manuscript Sanskrit excerpt, not eight manuscripts newly inspected by this project.
+
+### 28.7 Final cross-test of the successive-Kalpa proposition
+
+The native distinctions may be formalized as four levels for this research only (a modern conceptual schema, not a recovered unified ancient system):
+
+1. Sthāna: the defined cosmological or geometrical reference.
+2. Sthānin: whatever person/object the particular passage places there.
+3. Dhruvatva: the functional or stable property applied in that context.
+4. Kalpa-Dhruva: a Dhruva or stable station characterized in relation to a Kalpa.
+
+| Test | Result |
+|---|---|
+| The specific Dhruva station is described before installation of a named incumbent | Direct Liṅga 1.62.35–40 support |
+| The person was called Dhruva before appointment | Direct Liṅga 1.62.5 |
+| Sthāna and sthānin are distinct cosmological concepts | Vāyu 2.38.123 and parallel Brahmāṇḍa 3.1.120–121, §27 |
+| Graha can be described as a divine station/abode | Śivatoṣiṇī original Sanskrit digital 62.4 |
+| Dhruvatva is an abstract status/relative reference | Pāṇini's morphology, Bhartṛhari's semantic account; Liṅga 1.54 acquisition |
+| More than one star receives designation Dhruva | Explicit Padmanābha, N/S simultaneity |
+| Kalpa-Dhruva appears both as a quality of the station and as an epithet | Explicit Haribhaktisudhodaya 6.2 and 7.35 |
+| Different traditional visible pole markers over historical time | Supported by historical astronomy and precession; no association to ordinary Kalpa transitions established |
+| Names and occupants generally change/recur across cosmic cycles | Mahābhārata, Viṣṇu/Mārkaṇḍeya and Brahmasūtra commentaries, §27 |
+| The specific Dhruva abode persists through ordinary Pralaya | Strong Gaṅgāsahāya and alternate longer-duration readings, §§10, 17, 27 |
+| A different material Dhruva star is explicitly installed at every successive ordinary Kalpa | **Not recovered**; counterevidence includes Bhāgavata's prior-nonoccupancy language and sadā/nitya readings |
+
+Consequently, a change in visible Dhruva does not contradict a continuing geometric pole or the terminology of a stable reference. The texts now explicitly support acquisition and installation in a station and the assignment of the Dhruva designation to stars; the bridge from these facts to actually named successive Kalpas is still missing. A genuine positive result for that last column requires a text that explicitly names a previous/next Kalpa and differentiates the material star designation or gives a dated stellar configuration for both. Targeted searches of the terms dhruvatva, kalpadhruva, dhruvapada, dhruvasthāna, pūrvakalpa, kalpāntara and their variants did not recover such a passage in this round. This is not an exhaustive manuscript survey and absence in retrieved passages does not prove absence in every recension.
+
+The previous 200,000-year simulation remains an illustration of pole-marker succession by precession. It cannot be extrapolated to billions of years or used to derive Kalpa transitions, geological dipole wander, magnetic reversal or 9090-year recurrence. This section closes the scoped lexical and commentary comparison with a qualified result, not a claim of universal verification. No prior section, PDF, chronological target or numerical dataset has been overwritten.
