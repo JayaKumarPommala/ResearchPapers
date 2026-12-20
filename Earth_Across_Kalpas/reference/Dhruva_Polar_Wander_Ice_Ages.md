@@ -1214,3 +1214,109 @@ The Karaṇasāra derived cycle is ~5.44% shorter than 2700 and ~15.74% shorter 
 | Physical axis reversal, magnetic reversal or worldwide Kalpa transition | Not established by any newly inspected text |
 
 A particularly important lead is the 1:3 invariant across numerical traditions, which should be investigated as a native metrological structure independently of the `~8.9 kyr` physical fit. Seek a directly readable Bhaṭṭotpala Sanskrit edition, the Garga quotation in Kane and the Karaṇasāra Sanskrit witness, plus al-Bīrūnī's Arabic text and variant manuscripts. Do not silently correct his 33000/99000 figures to the familiar Purāṇic pair. For the two reversal hypotheses, preserve the decisive distinction between Sūryasiddhānta's 7200-year idealized ayana oscillation and the modern asymmetric meridian sweep. No geological date, frozen hypothesis or PDF was changed; no direct new measurements in this textual audit.
+
+
+## 21. Folding the precession cone, Arabic witness and origin of the 1:3 relationship (20 December 2026)
+
+### 21.1 Distinguish classical quadrant folding from physical projection
+
+The Sūryasiddhānta 3.9–12 tradition (§20.2) uses a reduced arc and the multiplier 3/10. A modern mathematical representation of its signed triangular folding is B(x) = arcsin(sin x), with angles in degrees and principal arcsine, and a(x) = 0.3 B(x), up to phase/sign convention. A full 360° computational argument thus produces a bounded ±27° correction with a 54° peak-to-peak swing. Under the 600-libration mahāyuga convention, the full triangle period is 7200 y, with equal 3600-y extreme-to-extreme legs. This is not a claim that the classical Sanskrit authors used modern inverse-trigonometric notation. Nor is this the same as a spatial yojana scale or disk-folding conversion.
+
+The physical Saptarṣi meridian of §18–19 can also be understood as a projection of a full polar cycle, but its projection rule differs. Derive it without using any Purāṇic period or forcing a 27° amplitude.
+
+In a fixed ecliptic coordinate system rotate the x-axis to the ecliptic longitude of the normalized midpoint of Dubhe and Merak, m = (cos β, 0, sin β). Let the northern rotational pole be p = (sin ε cos φ, sin ε sin φ, cos ε), with constant obliquity ε and uniform pole phase φ. The chosen meridian has normal p × m. Its intersection with the ecliptic is proportional to ((p × m) × z), or
+
+    q ∝ (cos ε cos β − sin ε cos φ sin β, −sin ε sin φ sin β, 0).
+
+For r = tan ε tan β, 0 < r < 1, the longitude offset from m is
+
+    θ(φ) = atan2(−r sin φ, 1 − r cos φ).
+    dθ/dφ = (r² − r cos φ)/(1 − 2r cos φ + r²).
+
+This is the argument of a circle of radius r centered at (1, 0): the projection reaches its extrema along the two tangent rays. The maxima and minima occur at cos φ = r. Consequently,
+
+    A = asin(r)                   (half-amplitude)
+    total angular sweep = 2A
+    Δφ_short = 180° − 2A
+    Δφ_long  = 180° + 2A
+    T_short  = P (180° − 2A)/360°
+    T_long   = P (180° + 2A)/360°.
+
+The sign and order of the oscillation depend on the precession phase convention; the intervals do not. The pole continues moving throughout. The apparent reversal is the change of sign of the projected derivative, not a spin reversal or cessation of rotation. It is a smooth extremum, unlike the classical triangular rule's cusp.
+
+Inputs: Dubhe and Merak J2000 coordinates and fixed ε = 23.43928° from §18.4; P = 25771.5 y from [NASA's Milankovitch overview](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/). Catalog links: [Dubhe](https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Dubhe), [Merak](https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Merak). Normalize the sum of the equatorial unit vectors, rotate by −ε about x, and take β = asin(m_z). Results: β = 47.42614266°, r = 0.47191714, A = 28.15881460°, short phase 123.68237079°, long phase 236.31762921°.
+
+| Model | Swing | Short leg (y) | Long leg (y) | Combined (y) |
+|---|---:|---:|---:|---:|
+| Traditional triangular ayana | 54° | 3600 | 3600 | 7200 |
+| Independent fixed cone projection | 56.317629° | 8854.1117 | 16917.3883 | 25771.5 |
+| §19 long-term proper-motion pointer | 57.517° | 8907 | 16392 | 25299 |
+| Same projection, imposing classical A = 27° | 54° | 9020.025 | 16751.475 | 25771.5 |
+
+The independent cone result is 235.888 y (~2.595%) below 9090 and the proper-motion model is 183 y (~2.013%) below it. The independent amplitude exceeds 54° by 4.292%. The mismatch with classical time is not resolved merely by changing coordinates. The last row is a hybrid sensitivity test, not an independent prediction: it inserts the classical amplitude into the modern geometry.
+
+### 21.2 A conditional 54° → 126° → approximately 9090-year bridge
+
+At A = 27°, the short precession phase is 180° − 54° = 126°, the long phase 234°. Therefore T_short = 0.35 P and T_long = 0.65 P. At NASA's P, 9020.025 differs from 9090 by 69.975 y (0.770%). At a rounded P = 26000 y, T_short = 9100, differing by 10 y (0.110%); that rounding is not independent evidence for a 9090-year period. Exact 9090 at A = 27° would require P = 25971.42857 y. Exact 9090 at the nominal modern P would require A = 26.51126244°. The midpoint latitude for A = 27° at the reference obliquity would be 46.31913°, not the observed 47.42614°. If the 54″/y absolute classical rate were instead extended hypothetically around 360° (P = 24000 y), this 35% interval would be 8400 y, not 9090; the actual classical text is interpreted as a 7200-y oscillation.
+
+This gives a concrete geometric bridge for further investigation of the angular similarity, but it uses a different physical full-cycle clock from the ayana construction, and no inspected Sanskrit verse directs the reader to apply this projection to the Dhruva year.
+
+### 21.3 Native metrological structure and the original Arabic witness
+
+Matsya 142.13–14 directly juxtaposes 3000 + 30 human years for Saptarṣi and 9000 + 90 human years for Dhruva. Vāyu 57.17–18 gives the same magnitudes, naming the latter Krauñca; Brahmāṇḍa has parallel values. See [Matsya Sanskrit chapter](https://vedapath.app/en/matsya-purana/measures-of-time-caturyuga-computation-manvantara-length), [Vāyu printed-page transcription](https://sa.wikisource.org/wiki/पृष्ठम्:वायुपुराणम्.djvu/४६७), and [Takao Hayashi, The Units of Time in Ancient and Medieval India (2017), Vāyu 57.17–18 and Matsya discussion](https://www.erudit.org/en/journals/hssa/2017-v5-n1-hssa09857/1116265ar.pdf). In the same local time-unit system a divine day equals a human year and a divine month equals 30 human years. Thus the exact native relations are:
+
+    S = 3030 = 3 × 1010 = 101 × 30
+    D = 9090 = 9 × 1010 = 303 × 30
+    D/S = 303/101 = 3.
+
+This is a directly attested arithmetic relation, not a recovered explanation for the choice of 101 or the multiplier 3. The numbers are separately stated rather than explicitly derived by the text as three Saptarṣi cycles. Hayashi's proposed emendation of S to 2700 would break the exact relation if D remains 9090, and is not silently adopted here.
+
+The original Arabic of al-Bīrūnī's *Taḥqīq mā li-l-Hind*, chapter on months and years, p.265 of the digitized Arabic edition, was recovered: [Arabic text and apparatus](https://najafdesertlibrary.com/book/تحقيق-ما-للهند/v/1/p/265). It contains the number phrases for thirty-three thousand and ninety-nine thousand, assigning the former to the Great Bear (banāt naʿsh) and latter to the pole (al-quṭb); the intervening Brahman number is 36,000. The author writes وقد أنسيت معدنه (he has forgotten the source). The edition's notes 1–3 register spelling/inflection variants of the number components between sigla ز and ش, not changes to the numeric values in those displayed notes. This confirms §20.5's Sachau reading independently of English translation, not an independent Indian observational tradition. Original manuscript images and full recension collation remain unverified. Al-Bīrūnī himself associates 36,000 with 360° at 100 years per degree, questions the anomalous Great Bear revolution and rejects a literal rotational year of the pole. Do not omit his objection.
+
+| Witness | S | D | D/S |
+|---|---:|---:|---:|
+| Purāṇic human-year definitions | 3030 | 9090 | 3 |
+| Purāṇic divine-month conversion | 101 | 303 | 3 |
+| Al-Bīrūnī, original Arabic, human years | 33000 | 99000 | 3 |
+
+Both reported year magnitudes rescale by 1100/101 ≈ 10.89109, not a decimal shift. A stable ratio with different absolute magnitudes is consistent with a shared schematic or metrological relationship, but the transmission route and historical origin are unknown.
+
+### 21.4 Can calendar-unit conversion explain 3030 versus 2700?
+
+A secondary modern interpretation ([Astronomy compilation, p.25](https://www.sushmajee.com/ms-ppp/text/astronomy.pdf#page=25), author attribution not independently authenticated in this audit) proposes 2700 solar years = 3030 years of 327 days (twelve lunar sidereal circuits), and by extension 8100 solar years = 9090 such short years. It explicitly claims equality. Check the claim rather than treating it as a source for the ancient ratio:
+
+    2700 × 365.25 = 986175 days
+    3030 × 327    = 990810 days
+    difference     = 4635 days (0.4700% of solar total)
+    3030 × 327 / 365.25 = 2712.68994 solar years
+    exact short year required = 2700 × 365.25 / 3030
+                              = 325.470297 days.
+
+For the corresponding D pair the discrepancy is three times as many days, and the fractional discrepancy is identical. The required short year differs even from the proposal's rounded 327-day convention. Further, the Sanskrit explicitly uses human-year reckoning and its local human/divine conversion, not an explicit 12-sidereal-month year. Therefore this is an approximate reconciliation of the 2700/3030 discrepancy, not an exact derivation or proof of the 1:3 relation. A common unit change preserves a ratio already present; it cannot originate it.
+
+### 21.5 Test whether the factor three is produced by physical folding
+
+For the projection in §21.1,
+
+    T_short : T_long = (180 − 2A) : (180 + 2A).
+
+To obtain exactly 1:3 between two complementary extreme-to-extreme intervals requires A = 45° (90° swing). Neither the observed A = 28.1588° nor classical A = 27° satisfies that condition. Their long/short ratios are 1.91068 and 13/7 ≈ 1.85714 respectively. The short interval equals one third of the full cycle at A = 30° (60° swing), a different relationship; its duration would be 8590.5 years at the nominal modern P. It is not a derivation of S = 3030 and D = 9090.
+
+If instead D is identified with the short interval, dividing by 3 gives 2951.3706 y (independent cone), 2969 y (§19 model), or 3006.675 y (hybrid A = 27°). Those numbers are conditional subdivisions of model intervals; there are no three equally spaced natural turning points on that leg. Reproducing S by assuming the target ratio is circular reasoning. Equating D to one third of a full period would require 27270 y, 5.815% above NASA's nominal period. Neither a third of the 54° amplitude nor the ayana conversion rate of 3/10 supplies a time ratio by itself.
+
+### 21.6 Purāṇic structural clues and evidence gates
+
+Bhāgavata 5.23.3 has *tribhis tribhiḥ savanair* in the analogy of animals moving around a central post, and inner/outer paths tied to Dhruva. [Sanskrit and word gloss](https://vedabase.io/en/library/sb/5/23/3/). The reference to three movements/positions makes a three-part spatial or circuit arrangement a candidate for historical investigation. The modern published gloss describes three relative positions around the post. The previously consulted Anvitārthaprakāśikā (§2) relates the description to solar courses; this does not quantify a Saptarṣi–Dhruva time ratio. No new authenticated Śrīdhara/Bhaṭṭotpala commentary explicitly deriving the factor three was recovered. Viṣṇu 2.7.9–10 gives equal 100,000-yojana steps from Saturn to Saptarṣi and from Saptarṣi to Dhruva ([original Sanskrit](https://sa.wikisource.org/wiki/विष्णुपुराणम्/द्वितीयांशः/अध्यायः_७)); there is no explicit 3:1 distance or orbital-period rule between these two in those verses. Do not apply physical orbital mechanics to cosmographic heights without an independently defined geometry.
+
+| Candidate explanation | Assessment |
+|---|---|
+| Named units linked arithmetically | Exact 1:3, firmly attested in the textual numbers; origin unknown |
+| Stable ratio across Purāṇic and Arabic testimony | Confirmed as a transmitted numerical relationship, source independence unknown |
+| Classical quadrant fold produces symmetric legs | Attested and mathematically distinct |
+| Physical projection naturally produces ~54–58° swing with unequal legs | Independently derived here, extends §18–19 |
+| Hybrid classical 54° and modern period projects to ~9.02 kyr | Suggestive conditional agreement; not exact or independently identified by the text |
+| 1:3 is the ratio of two physical projection legs | Rejected for this geometry/amplitude |
+| 1:3 is a lunar/solar calendar conversion | Unsupported; proposed calendar conversion is not exact, and ratio is preserved rather than generated |
+| Three circuits around Dhruva provide the stated duration ratio | Spatial/circuit motif only, no verified numerical bridge |
+
+Priority: recover the Sanskrit source underlying the paired named years and a premodern commentary explicitly connecting them, verify Arabic manuscript variants and source lineage, and search for a native explanation of 101 divine months. Seek an independently motivated physical phase marker for each of the three subdivisions before treating 3030 as one third of a measured ~9 kyr leg. No geological date, geographic pole change, magnetic reversal, Kalpa causal identification, or published PDF has been modified. This is a scoped original-language and analytic model audit, not an exhaustive manuscript survey or a new long-term astrometric integration.
