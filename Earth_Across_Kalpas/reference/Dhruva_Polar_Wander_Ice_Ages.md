@@ -698,3 +698,74 @@ If an original Sanskrit passage reports apparent obscuration, anomalous solar/lu
 Next test: inspect the annual and subannual ice-core sulfate profiles for the extended episode and candidate 3104 BCE bipolar feature; test whether tephra geochemistry identifies an eruption; use aerosol optical-depth ensembles and independently dated tree-ring, speleothem and lake records to assess temperature/hydroclimate response with uncertainties and control windows. Separate globally distributed forcing from local deposition and regional climate responses. If testing a change in geographic pole, geomagnetic pole, obliquity, rate of rotation or celestial pole, use independent proxies specific to those observables; atmospheric sulfate cannot measure any of them.
 
 **Assessment:** A previously separate physical mechanism is now supported by actual ice-core data in the candidate centuries. The 68-year volcanic episode and relatively large 3104 BCE signal are useful targeted research leads, not proof of extraordinary planetary motion, a worldwide simultaneous catastrophe, or any Kalpa transition. Existing conclusions and numerical bounds concerning Dhruva, precession and Earth orientation are unchanged.
+
+
+## 16. Vināyaka and Kumāra: Kalpa-dependent manifestations and Manvantara succession
+
+### 16.1 Śiva Purāṇa — explicit Kalpabheda
+
+Rudra Saṃhitā, Kumāra Khaṇḍa 13.5–6 (also numbered 2.4.13.5–6; continuous Rudra chapter 131):
+
+> कल्पभेदाद्गणेशस्य जनिः प्रोक्ता विधेः परात् ।  
+> शनिदृष्टं शिरश्छिन्नं संचितं गजमाननम् ॥ ५ ॥  
+> इदानीं श्वेतकल्पोक्ता गणेशोत्पत्तिरुच्यते ।  
+> यत्र च्छिन्नं शिरस्तस्य शिवेन च कृपालुना ॥ ६ ॥
+
+The ablative *kalpabhedāt* explicitly attributes different accounts of Gaṇeśa's birth to Kalpa differences. The Śani-glance account is contrasted with the Śveta-Kalpa account of Śiva severing the head. The surrounding narrative (13.1–4) has Nārada ask Brahmā for Gaṇeśa's birth after hearing the Kārttikeya narrative. The J. L. Shastri English edition's note identifies Śveta with Śvetavārāha and explains recurrence with variations. This identification is an editorial explanation, not the full compound in verse 6. Neither verse specifies the Manvantara, Mahāyuga or numerical date of either birth, or the name of the other Kalpa. It does not establish the physical cause of a Kalpa change.
+
+Sources: Sanskrit https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc392553.html ; full Sanskrit chapter https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१३ ; translation with editorial note https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html .
+
+### 16.2 Mārkaṇḍeya and Brahmāṇḍa Purāṇas — Kumāra becomes future Indra
+
+Mārkaṇḍeya Purāṇa 94.7 (91.7 in another numbering):
+
+> साम्प्रतं कार्तिकेयो यो वह्निपुत्रः षडाननः ।  
+> अद्भुतो नाम शक्रोऽसौ भावी तस्यान्तरे मनोः ॥७॥
+
+The presently six-faced Kārttikeya (*sāmpratam*, son of fire) will be Śakra named Adbhuta (*bhāvī*) in that Manu's period. Verses 4–6 introduce the ninth Manu. This is explicit prospective identity, not merely a similarity of names. The Brahmāṇḍa Purāṇa, Uttarabhāga chapter 1, verses 62–64a in Tagare's numbering, explicitly identifies future Adbhuta with Skanda, son of Pārvatī, also called Kārttikeya/Pāvaki; the period is called Rohita and its Manu Merusāvarṇi in that account. Compare the *Bhāgavata Purāṇa* 8.13.18–20 and *Viṣṇu Purāṇa* 3.2.20–22, which name Adbhuta the ninth Manvantara Indra, without identifying him as Skanda in those cited verses. The latter two corroborate the office and name, not independently the identification. Differences in Manu origin/name across texts must be retained.
+
+Sources: Sanskrit https://enjoylearningsanskrit.com/scriptures/markandeya-purana/chapter-91/verse-7/ ; https://dharmasthan.in/books/markandeya-purana/adhyaya-94/hi ; Pargiter translation https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117176.html ; Brahmāṇḍa translation https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362934.html ; Bhāgavata https://vedabase.io/en/library/sb/8/13/ ; Viṣṇu https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/viShNu-chitta-TIkA/en/03/02/ .
+
+The Mahābhārata Āraṇyakaparvan 3.218 (Ganguli section 228) describes Skanda being offered the Indra office but declining it at that point and accepting military command. The Skanda Purāṇa Kaumārikā Khaṇḍa chapter 29, verses 182–187 and following, contains a related account; the early Skandapurāṇa critical recension 163 also has the episode. This is not an assertion of ninth-Manvantara accession by the epic; it is compatible with, but distinct from, the later appointment prediction. Sources: https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc366015.html ; comparison of early Skandapurāṇa and epic in https://ediss.sub.uni-hamburg.de/bitstream/ediss/8096/1/Dissertation.pdf (printed pp. 40–41).
+
+### 16.3 Gaṇeśa Purāṇa — Yuga-specific forms
+
+Krīḍākhaṇḍa 2.85.13–15:
+
+> युगे दशभुजः पूर्वे सिंहारूढो विनायकः ।  
+> द्वितीये षड्भुजो बर्हिवाहनः शशिसन्निभः ॥ १३ ॥  
+> मयूरेश इति ख्यातो नानादैत्यनिबर्हणः ।  
+> तृतीये तु युगे देवो रक्तवर्णश्चतुर्भुजः ॥ १४ ॥  
+> गजानन इति ख्यातो धूम्रवर्णः कलौ युगे ।  
+> धूमकेतुरिति ख्यातो द्विभुजः सर्वदैत्यहा ॥ १५ ॥
+
+| Yuga | Manifestation | Arms | Vehicle |
+|---|---|---:|---|
+| Kṛta | Vināyaka (Mahotkaṭa in the wider narrative) | 10 | Lion |
+| Tretā | Mayūreśa | 6 | Peacock |
+| Dvāpara | Gajānana | 4 | Mouse (verse 18's meditation confirms Yuga assignments; wider narrative supplies vehicle) |
+| Kali | Dhūmaketu (also commonly Dhūmraketu) | 2 | Horse in wider narrative, not stated in vv. 13–15 |
+
+Source: https://sa.wikisource.org/wiki/गणेशपुराणम्/खण्डः_२(क्रीडाखण्डम्)/अध्यायाः_०८१-०८५ (2.85.13–18). Note *Dhūmaketu* is the reading printed in verse 15, distinct from common *Dhūmraketu*. A related Mudgala Purāṇa 3.16 Yuga sequence is cited in a secondary source; exact edition, verse numbering and manuscript validation remain pending (https://www.ebharatisampat.in/pdfs/1740805208.pdf). The Yuga sequence does not fix the numbered Mahāyuga or prove manifestations recur identically in all 1000 Mahāyugas.
+
+### 16.4 Additional temporal anchor in Skanda Purāṇa
+
+Vaiṣṇava Khaṇḍa, Veṅkaṭācala Māhātmya 3.2–4 dates Śrīnivāsa's arrival at Svāmipuṣkariṇī to the first Kṛta Yuga of Vaivasvata Manvantara. It then describes continuing worship by Kārttikeya and the Lord's invisible residence until Kalpa end. The first-Kṛta date grammatically anchors Śrīnivāsa's arrival, not an explicit Kārttikeya birth date. Chapter 2.26–27 also directly raises the question of Janārdana's ability to abide in another Kalpa. Sources: https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc370682.html ; https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc370681.html .
+
+Skanda Purāṇa Prabhāsa Khaṇḍa chapter 19.12–15 separately reckons a Manvantara as 71 Caturyugas, fourteen Indras per Kalpa and Brahmā's night as a thousand Caturyugas. Source: https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc626807.html . Thus Indra is an explicitly recurring cosmic office within this scheme.
+
+### 16.5 Timeline arithmetic — no geological calibration
+
+Use Sūrya Siddhānta 1.15–20, conventional solar-year units: Mahāyuga M=4.320 Myr; Manvantara proper 71M=306.720 Myr; sandhi S=1.728 Myr; 14 Manvantaras +15 sandhis=4320 Myr. With the initial sandhi included, start(n)=(n−1)×306.720+n×1.728 Myr from Kalpa dawn. Current Kali onset is start(7)+27M+3.888=1972.944 Myr from Kalpa dawn under the conventional 28th-Mahāyuga system.
+
+| Manvantara | Indra | Start from Kalpa dawn (Myr) | End of reign, before sandhi (Myr) | Difference from traditional Kali onset (Myr) |
+|---|---|---:|---:|---:|
+| 7 Vaivasvata | Purandara | 1852.416 | 2159.136 | −120.528 |
+| 8 Sāvarṇi | Bali | 2160.864 | 2467.584 | +187.920 |
+| 9 Dakṣasāvarṇi | Adbhuta (Kārttikeya per Mārkaṇḍeya and Brahmāṇḍa) | 2469.312 | 2776.032 | +496.368 |
+
+As of late 2026 CE the ninth Manvantara start is roughly 496.363 Myr in the future in this conventional chronology (not a physical prediction). The first Kṛta Yuga of the seventh Manvantara begins 120.528 Myr before Kali onset; its conventional duration is 1.728 Myr. The narrative cannot independently date a geological event to that interval. Source for arithmetic https://www.siva.sh/surya-siddhanta/1/16-20 ; for Indra succession https://vedabase.io/en/library/sb/8/13/ .
+
+### 16.6 Consequence for Dhruva/Earth-across-Kalpas hypothesis
+
+The texts establish three different scales of cyclic identity: Yuga-specific Gaṇeśa forms; Kalpa-dependent Gaṇeśa birth accounts; Manvantara-specific Indra offices, with an explicit present-to-future identity for Kārttikeya. These support testing whether *Dhruva* is likewise used as a duration-dependent role rather than necessarily one physical star. They do not establish that a new Dhruva is assigned in every Kalpa, nor map any deity to a particular stellar object. No physical pole shift, magnetic reversal, rotational discontinuity or stratigraphic marker follows from these passages alone. The Sanskrit passages here were checked in accessible electronic editions, not collated against all manuscript witnesses or original commentaries.
