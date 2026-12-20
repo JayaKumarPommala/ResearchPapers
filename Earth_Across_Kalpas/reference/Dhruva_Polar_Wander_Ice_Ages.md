@@ -125,3 +125,59 @@ Sources: [Huronian ages, Kopp et al. 2005](https://pmc.ncbi.nlm.nih.gov/articles
 ## Reproducibility
 
 [Python arithmetic](../evidence/Polar_Transition/reproduce.py) and [recorded results](../evidence/Polar_Transition/results.txt). Standard library only. The script verifies the boundary arithmetic, reported-age overlaps, reciprocal rates, apparent pole separation, and example paleolatitude from published summary statistics. It does not reprocess raw rock measurements or simulate ancient orbital phases. Source dataset acquisition and global model testing remain future research.
+
+
+## 9. Commentary audit: Dhruva's tenure and the end of the Kalpa (2026-12-20)
+
+### 9.1 Śrīdhara Svāmin — Ātmaprakāśa, first aṃśa, chapter 12
+
+A significant clarification occurs in the commentary introducing the boon (the digital index labels the excerpt 13.84; the chapter colophon identifies it as first aṃśa, chapter 12). The Sanskrit is:
+
+> tataścākalpāntaṃ dhruve jananyā saha sthitvā paścād mokṣaṃ prāpsyasi
+
+Own translation: “Then, having remained at Dhruva with your mother until the end of the Kalpa, afterwards you will attain liberation.”
+
+The preceding context provides for enjoyment of royal rule before residence at Dhruva. Thus the phrase does not require residence from the first instant of the Kalpa, or a full 4.32-billion-year interval starting at Dhruva's ascent. The endpoint is explicit: **ākalpāntam** (up to the end of the Kalpa); **paścāt** (afterwards) introduces liberation. In the same chapter the gloss on Sunīti explains her residence through her motherhood. The closing gloss on *sthirāyati* relates enduring future fruition to liberation. The station, duration of occupancy and ultimate liberation are consequently distinguishable.
+
+Source: [Śrīdhara, Ātmaprakāśa, digital index 13, especially 13.84, 13.63, 13.67, 13.100 and colophon](https://indike.org/pramana/in.purana.visnu%21sridhara.13). The text is a partly digitized printed-edition transcription, with scrambled passage alignments; the quoted clause is present in Sanskrit and its chapter can be independently confirmed by the colophon, not by assuming that the digital index is a mūla verse number. Printed-page/folio comparison remains outstanding.
+
+### 9.2 Viṣṇucitta (Engaḷ Āḻvān) — Viṣṇucittīya
+
+The Sanskrit transcription based on P. B. Aṇṇaṅgarācārya's 1972 edition groups the relevant text under 12.87 and labels the interval 88–99 without an individual gloss on the Kalpa verse. Its closing gloss at digital 12.100 includes:
+
+> sthirāyati-sthirottarakālaṃ, sthiraiśvaryam
+
+Own translation: enduring in the future; having stable sovereignty. He explains Sunīti's attainment of an exalted Viṣṇupada supporting the three worlds through bearing Dhruva. The available transcription has no explicit replacement-star rule, axis-angle or pole-reversal statement. Since the edition is only partly digitized this is not proof of absence across the complete commentary or manuscript tradition.
+
+The independent lecture edition reproduces the gloss on the closing verse (numbered 1.12.101 there, 1.12.100 in the critical text) and explains the tenure verse as enduring for one Kalpa. Its modern explanatory prose erroneously says ten thousand chaturyugas per Kalpa: the conventional count is **one thousand**, not ten thousand; the prose error is not attributed to Viṣṇucitta. It does not print a separate Viṣṇucitta gloss on 1.12.93. Additionally, its transcription of the commentary on VP 2.8.98 interprets the Dhruva-associated Viṣṇupada as a station on the way to gradual liberation (*krama-mukti*), not the final abode of the already liberated. This reinforces the distinction between station and ultimate destination, without asserting that all occupants exit at the same time.
+
+Sources: [Viṣṇucittīya, Sanskrit, index 12](https://indike.org/pramana/in.purana.visnu%21visnucitta.12); [lecture edition vol. 1, printed pp. 433–437](https://www.sadagopan.org/ebook/pdf/Sri%20Vishnu%20Puranam-Vol%2001.pdf); [vol. 2, printed pp. 152–154](https://www.sadagopan.org/ebook/pdf/Sri%20Vishnu%20Puranam-Vol%2002.pdf). The lecture translation and ancient commentary are distinct evidence.
+
+### 9.3 Independent dissolution boundary: VP 2.8.95–104
+
+The critical text 2.8.97 reads:
+
+> yāvanmātre pradeśe tu maitreyāvasthito dhruvaḥ /  
+> kṣayamāyāti tāvattu bhūmerābhūtasaṃplavāt //
+
+Own translation: the extent from Earth as far as the region occupied by Dhruva undergoes dissolution at the inundation/destruction of beings. The context defines the lifetime of the three worlds as relative immortality (2.8.95), follows with Dhruva above/north of the sages (2.8.98), and identifies the Dhruva-associated region with Viṣṇupada. The spatial endpoint does not unambiguously say that the physical star itself is annihilated. Read alongside 2.7 (the three lower worlds transient, Maharloka intermediate), the passage describes a bounded cosmological dissolution, not a terrestrial geophysical mechanism.
+
+VP 2.8.39–40 separately describes Dhruva's rotation in place by analogy with the hub of the potter's wheel. This is a rotational description within the text's cosmological frame; it is not a measurement of terrestrial spin, a determination of a Galactic rotation period, or a statement that rotation continues during the entire Brahmā night. Bhāgavata 5.23.3 describes the luminaries' circling around Dhruva until the end of the Kalpa, whereas 4.9.20–21 describes a stable celestial station beyond ordinary Kalpa-dwellers. These statements concern a cosmic reference and its associated beings; do not conflate the person, station, celestial pole and individual physical star.
+
+Sources: [Viṣṇupurāṇa critical Sanskrit, GRETIL, 2.8.39–40, 95–104](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm); [Wilson, Book II chapter VIII](https://shaswatgyan.org/scriptures/read/archive-vishnu-purana-wilson?chapter=8&part=2); [Bhāgavata 5.23.3](https://vedabase.io/en/library/sb/5/23/3/); [Bhāgavata 4.9.20–21](https://vedabase.io/en/library/sb/4/9/20-21/).
+
+### 9.4 Physical hypothesis, separated from textual findings
+
+| Proposition | Adjudication |
+|---|---|
+| Dhruva's assigned residence is Kalpa-bounded | Strong textual and Śrīdhara commentary support |
+| The cosmic extent up to Dhruva is associated with dissolution | Explicit in VP 2.8.97; inclusion of the endpoint is not unambiguous |
+| Dhruva is explicitly replaced by another named star in the next Kalpa | No authenticated statement found in the passages checked |
+| Rotation can continue while the celestial pole direction changes | Established physical compatibility; axial precession already demonstrates this |
+| A specific Kalpa-end change of terrestrial spin orientation, magnetic polarity or climate occurs | Not derived from these verses; geological hypothesis only |
+
+Four observables must be tracked independently: spin magnitude (day length), spin direction in an inertial celestial frame (precession/obliquity), orientation of solid Earth relative to spin (true polar wander), and magnetic dipole orientation relative to Earth (geomagnetic reversal). Precession changes the star closest to the pole without demanding global geological disruption. A true polar-wander event can shift geographic paleolatitudes (and hence climate exposure) but does not necessarily reverse the field, nor does a magnetic reversal exchange geographic north and south. The finite duration of the current celestial reference is compatible with rotating-Earth models but does not choose between these mechanisms.
+
+Modern precession is approximately 26,000 years, compared with the traditional 4.32-billion-year Kalpa; a constant-rate division gives about 166,000 cycles, a scale illustration only, not a valid extrapolation given changing Earth–Moon dynamics and stellar motions. Identifying Dhruva with one modern star across the entire interval is not justified. [NASA reference systems and precession](https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/).
+
+**Research impact:** strengthen the textual case for a Kalpa-bounded Dhruva residence and a dissolution boundary, not the claim of a physical pole-star reset. Preserve frozen geological dates A = 1972.949127 Ma, B = 1955.885127 Ma and the earlier 30.205° Karelian apparent-pole result. No new geological observation or statistical coincidence was introduced in this commentary audit. Still required: photographs of the original printed pages/manuscripts, evidence from independently constrained cratons, magnetic and climatic proxies, and an independent chronology before identifying a worldwide transition.
