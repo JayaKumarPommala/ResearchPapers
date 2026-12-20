@@ -1992,3 +1992,97 @@ Sources: [Bhāgavata 3.11.35–37](https://vedabase.io/en/library/sb/3/11/); [3.
 **New research result:** a meaningful textual model of persistence through a change of manifest configuration is supported, with time and higher-level cosmological order remaining while the three-world order is withdrawn. It is stronger than equating Pralaya with destruction of the entire Brahmāṇḍa at every night. It does not independently establish Earth's survival before the current Kalpa, a switch of spin poles, a magnetic reversal, glaciation, or any recurring 3030/9090-year Dhruva handover. The modern astronomical mechanisms and the geological null hypothesis in §§1–5 remain unchanged.
 
 **Next test:** search the original commentaries on 3.8.11–12, 3.11.29–37, 12.4.2–6 and Viṣṇu 6.3–4 specifically for a contrast between sthāna (station), deha (body), avasthā (state), laya (withdrawal), and kāla (time); test whether any source explicitly preserves a physical moving graha through the night or assigns a distinct Dhruva to a new Kalpa. Obtain dated manuscript or printed commentary facsimiles for Śrīdhara, Viṣṇucitta, and the regional variants; no manuscript-level authentication or new physical observation was completed here. The companion PDF, original master file, and unrelated branches remain unchanged.
+
+
+## 27. Surviving Dhruva station versus changing celestial configurations: original Sanskrit evidence for recurrent names and vacant stations
+
+**20 December 2026.** This is a new textual test of the interpretation suggested in §26, not a refitting of the 200,000-year numerical census. The important distinction is between the continuing function of the celestial pole, the material stellar marker of that function, the individual Uttānapāda's son, and a theological Viṣṇupada. The new sources below establish some of the premises of this distinction independently, but not an explicit one-star-per-Kalpa appointment.
+
+### 27.1 New direct Purāṇic evidence: stations and their occupants separate at dissolution
+
+**Vāyu Purāṇa, Uttarārdha 38.122–123** (chapter 38 in this edition):
+
+> ततः स्थानानि शून्यानि स्थानिनां तानि वै द्विजाः ।
+> प्रभ्रश्यन्ति विमुक्तानि ताराऋक्षग्रहैस्तथा ॥ ३८.१२३ ॥
+
+Own translation: thereafter, the stations of their occupants are vacant, and fall away, released from (or along with) the stars, asterisms and planets. The first line unambiguously distinguishes *sthāna* (station) from *sthānin* (one occupying a station); the instrumental construction in the second admits a translation difference concerning the luminaries. The immediately preceding verse says the three worlds have become unsupported at the expiry of the Manvantara. Verses 124–131 proceed to the withdrawal of the gods, ascent to Mahar/Jana and the thousand-Caturyuga day/night boundary. This is not a routine modern precessional handover description.
+
+**Brahmāṇḍa Purāṇa, Uttarabhāga 3.1.117–131**, particularly 120–121, has the corresponding material: *sthānāni śubhrāṇi sthāninām* and *tārā ṛkṣa grahaiḥ*. Unlike Vāyu's śūnyāni (vacant) this electronic witness has śubhrāṇi (bright/pure); both describe removal/falling away in the context of the inhabitants and celestial order. These texts are literary parallels, not two independent observations. Vāyu's explicit station/occupant distinction is particularly informative; neither root passage expressly identifies the station being vacated as the specific Dhruvaloka.
+
+Sources: [Vāyu Sanskrit 38.122–131](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३८); [Brahmāṇḍa Sanskrit 3.1.117–131](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_१); [Vāyu Tagare rendering, chapter 38](https://www.scribd.com/document/467920842/Vayu-Purana-2-AITM-pdf) (secondary, digitization quality limited). The Sanskrit electronic transcriptions were directly examined rather than relying solely on the English.
+
+### 27.2 Recurrent forms and names are explicitly attested at each Kalpa
+
+**Viṣṇu Purāṇa 1.5.62–66** (1.5.61–65 in a variant numbering): the creator assigns diversity and functions (viniyoga), names and forms, and names suited to the appointed tasks (*niyogayogyāni*, 64). The analogy of seasonal recurrence in 65 precedes the explicit repeat-at-Kalpa-opening rule in 66:
+
+> करोत्येवंविधां सृष्टिं कल्पादौ स पुनःपुनः ।
+
+Own translation: he creates in this manner, repeatedly at the beginning of a Kalpa. It supports preservation of the naming/function pattern; it does not specify that each celestial body is materially identical or materially new. [Sanskrit](https://sa.wikisource.org/wiki/श्रीविष्णुपुराणम्-प्रथमांशः/अध्यायः_५); [alternate Sanskrit PDF and English, p.61](https://vedicreserve.miu.edu/puranas/vishnu_purana01.pdf#page=61).
+
+**Mārkaṇḍeya Purāṇa 48.43–45** similarly describes the bestowal of names at the end of the night, the signs of the seasons recurring, and explicitly *kalpe kalpe*:
+
+> शर्वर्यन्ते प्रबुद्धस्य कल्पे कल्पे भवन्ति वै ।
+
+Own translation: these creations take place in each Kalpa when he awakens at the end of the night. These are affirmative general recurrence statements, not a Dhruva-specific appointment. [Sanskrit 48.43](https://enjoylearningsanskrit.com/scriptures/markandeya-purana/chapter-48/verse-43/); [48.43–45](https://eternalraga.com/en/scriptures/puranas/markandeya-purana/1/48).
+
+**Mahābhārata, Śānti-parvan 12.238.93–95 (vulgate); compare 12.224.56 in another numbering**: the names of the seers and the forms/functions of beings originate in the Vedic vocabulary. The vulgate expressly has *śarvaryanteṣu jātānām anyebhyo vidadhāty ajaḥ*, at the ends of the nights the Unborn assigns [the names, etc.] to others born. The alternate reading *tān y evai bhyo dadāti saḥ* (normalized as tāny evaibhyo dadāti saḥ) expresses bestowal of the same names on these newly born ones. Both support recurring appellations; the former more explicitly says others. Verify the edition rather than merging the readings into one verse. [Vulgate Sanskrit](https://sa.wikisource.org/wiki/महाभारतम्-12-शांतिपर्व-238); [alternate 12.224.56](https://sanskritvidya.com/read/mahabharata/1552/56).
+
+These passages provide the missing *general* principle for a stable designation and a changing referent across cycles. They do not say “the next Dhruva is another star.” Compare the explicit naming of successive Manus and Indras in §16: the corresponding Dhruva-specific succession roster remains absent from the surveyed passages.
+
+### 27.3 Original Sanskrit Vedānta commentaries explicitly allow recurring deity names and forms
+
+Brahmasūtra 1.3.30:
+
+> समाननामरूपत्वाच्चावृत्तावप्यविरोधो दर्शनात्स्मृतेश्च ।
+
+Own translation: because names and forms are the same, there is no contradiction even in recurrence, as revealed and remembered texts show.
+
+**Śaṅkara's bhāṣya** argues that the dissolving world retains its causal potency, that order is reinstated even after interrupted manifestation, and that like names/forms appear in each renewed creation. The substantive point is *samānanāmarūpā eva pratisargaṃ viśeṣāḥ prādurbhavanti* (like-named and like-formed particulars manifest at each renewed creation). The discussion uses the Vedic Agni rite and cites Ṛgveda 10.190.3 and the Mahābhārata's recurring names. The context is the validity of the Vedic word across cosmic cycles, not an astronomical catalog.
+
+**Madhva's Brahmasūtrabhāṣya**, at the same sūtra, states that past and future deities have the same names and forms even when those who attain the station are liberated and recurrence ensues; his proof includes the Mahābhārata 12.238.93–95. This is particularly important as a classical general doctrine compatible with different individuals and preserved titles. It is not a specific claim that a different Uttānapāda's son takes Viṣṇupada every ordinary Brahmā-day.
+
+Sources: [IIT Kanpur, Brahmasūtra 1.3.30 with Śaṅkara and Madhva Sanskrit](https://heritage.iitk.ac.in/BRS/1.3.30) (indexed Sanskrit text retrieved; the direct page exposes only the heading to this retrieval interface); [Madhva Sanskrit witness](https://indike.org/pramana/in.darsana.vedanta.brahmasutra-works.brahmasutra%21madhva.1.3) (indexed text; full direct page could not be opened). Rāmānuja's same-sūtra entry was located but its exact gloss was not retrieved; no attribution of a particular interpretation to him here.
+
+**Ṛgveda 10.190.3 and Sāyaṇa's bhāṣya** supply the earlier scriptural basis for the same doctrine. The root says *sūryācandramasau dhātā yathāpūrvam akalpayat* (the Ordainer fashioned Sun and Moon as before), continuing with heaven, Earth and the intervening region. Sāyaṇa explicitly interprets yathāpūrvam as the former Kalpa and applies the same pattern to the coming Kalpa. His reading is a genuine cycle-based commentary, not an assumed modern astronomical interpretation. No physical coordinates or identical celestial phases are specified. [Root and Sāyaṇa Sanskrit](https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९०); [parallel text and bhāṣya](https://vedshala.org/rigveda/10/190/3?b=sayana-rv).
+
+### 27.4 Specific Dhruva exception: what survives?
+
+Read the above general doctrine alongside the exceptional station described in Bhāgavata 4.9.20–21. Verse 21 has *sthāsnu parastāt kalpavāsinām*: the station is enduring beyond Kalpa-dwellers. Gaṅgāsahāya's Anvitārthaprakāśikā, directly re-opened in this round, explicitly glosses its enduring quality as remaining even during the destruction of the three worlds (*lokatrayanāśe'pi sthitiśīlam*). [Root Sanskrit](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1243297.html); [Sanskrit commentary index 81.24, offset alignment](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.81). The Geeta Press Hindi rendering independently expresses the same survival interpretation, but is not another original Sanskrit commentary.
+
+Preserve the specific original commentary audit already in §§9, 10 and 17:
+
+- Śrīdhara on Viṣṇu 1.12: residence up to Kalpa-end, followed by liberation. Thus the individual's grant is temporally bounded in this reading.
+- Viśvanātha on Bhāgavata 4.9.21: one interpretation extends the station through Mahākalpa, followed by ascent at Mahāpralaya; another understands it as eternal Bhagavalloka. Neither is a recurring daily succession.
+- Jīva's 4.12.25 gloss distinguishes the station's independence of the celestial wheel's motion. Madhva's Bhāgavata commentary describes Dhruva and Śiśumāra as ever situated in the abode. These are original-language excerpts preserved in the preceding audit; the associated complete printed/handwritten editions were not freshly collated here.
+- Root Bhāgavata 4.9.20 and 4.12.26 expressly deny prior occupation of the granted station by others. This cannot be ignored. It applies to the narrative/spiritual station, not an astronomical claim that other stars had never been close to Earth's north celestial pole.
+- Viṣṇu 2.8.97 gives a dissolution boundary up to the region occupied by Dhruva. The inclusion of the endpoint is grammatically not resolved by that verse alone (§9.3).
+
+Consequently, one may combine ordinary celestial order being withdrawn and the exceptional station surviving without asserting that every luminary, planetary orbit or material marker remains unchanged. The specific textual distinction is stronger than mere inference from the generic word dhruva.
+
+### 27.5 A necessary philological negative control: not every occurrence of dhruva refers to a pole star
+
+Vāyu 2.38.204–206 and Brahmāṇḍa 3.1.201–203 speak of successive Kalpas and of *gatimanti dhruvāṇi ca* (moving and stationary things). Brahmāṇḍa 3.1.236–237 also applies the phrase to the beings of the three worlds in the context of their dissolution. In both cases dhruvāṇi is neuter plural, matched with gatimanti and the generic beings/things (sattvāni), not the masculine proper name Dhruva or an enumerated set of pole stars. A keyword-only search could falsely turn this into a text about destruction or succession of several Dhruvas. Likewise Vāyu 38.19 lists a deity named Dhruva among a future Manu's group; this does not identify Uttānapāda's celestial station. [Vāyu 38](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३८); [Brahmāṇḍa 3.1](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_१).
+
+### 27.6 The physical realization: a pole exists even when there is no near-polar star
+
+Let n(t) be the unit spin-axis vector of rotating Earth, and s_i(t) the unit inertial direction to candidate star i. The northern and southern geometric poles are +n(t) and -n(t). The angular separation of star i from the north pole is arccos(n(t)·s_i(t)). A visible proxy is the nearest qualifying star, if any, within an independently chosen angular radius. The role exists at every time that the spin is nonzero; a particular star may qualify, cease to qualify, or no star may qualify. A handover is a change of the selected index, not a discontinuity of n. Even the word "permanent" in this geometric sense means continuity of the definition, not constancy of the inertial coordinates of n.
+
+NASA's precession explanation independently establishes that Thuban was near the pole about 3000 BCE, Polaris is the current marker, and the pole will move into the vicinity of Vega in roughly 13,000 years. Vega need not be as close to the pole as Polaris. [NASA GSFC precession](https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm); [NASA StarChild](https://starchild.gsfc.nasa.gov/docs/StarChild/question.html). Iyengar (2011) makes the independently published historical argument that the Vedic Abhaya/Dhruva at Śiśumāra's tail corresponds to Thuban around 2800 BCE; his reconstruction is scholarly evidence, not an explicit ancient modern-coordinate label. The later Padmanābha polar fish, two-star Dhruva designations and Kamalākara ritual Dhruva (§25.5) indicate the later observational convention. [Iyengar, IJHS 46.1, 2011, pp.23–39](https://cahc.jainuniversity.ac.in/assets/ijhs/Vol46_1_2_RNIyenger.pdf); [2018 paper](https://cahc.jainuniversity.ac.in/assets/cached_papers/rni/rni-ichr-archaeo-astronomy-2018.pdf); [Sarma, instrument catalogue](https://srsarma.in/catalogue/docs/A_Descriptive_Catalogue_of_Indian_Astronomical_%20Instruments_Abridged_Version.pdf).
+
+An instructive independent limit comes from §25.3's existing 200,001 samples: under the arbitrary 5° cutoff and 15-star census the pole had a candidate during 47.21% of samples, and 66 empty runs. Under 1° only 2.82% qualified. The physical pole was defined throughout by the precession model. A material star can cease to serve as a visible marker long before another meets the criterion. This is an illustration of function versus occupant, not a calibrated historical star list, new calculation, or the discovery of a classical cutoff. Changing the candidate list changes the count. The shift is normally gradual and arises without a Pralaya event, magnetic reversal or change of terrestrial spin sense.
+
+### 27.7 Evidence verdict and falsification gates
+
+| Proposition | Verdict |
+|---|---|
+| Root texts distinguish celestial stations and their inhabitants during dissolution | Explicit in Vāyu/Brahmāṇḍa, general rather than Dhruva-specific |
+| Names/functions recur at each Kalpa after the night | Explicit in Viṣṇu, Mārkaṇḍeya, Mahābhārata and the Vedānta commentarial doctrine |
+| The particular Dhruva domain remains beyond the dissolution of the three worlds | Explicit interpretation in Gaṅgāsahāya; supported by Bhāgavata root and other commentators |
+| Every Kalpa has a different person as Dhruva | Not established; specific prior-nonoccupancy and Mahākalpa/eternity readings are counterevidence |
+| Different stars successively act as visible north-pole markers | Established astronomical phenomenon; classical Indian Thuban identification is a supported scholarly reconstruction, not an exact ancient coordinate record |
+| A star ceasing to qualify means the station has been annihilated | False in the geometric model |
+| A special material reconfiguration of Earth's sky occurred at a Kalpa boundary | Not demonstrated; the Purāṇic descriptions are not observational datasets or dated positions |
+| A Dhruva-star succession occurs precisely at each 4.32-billion-year Kalpa boundary | No explicit Dhruva-specific Sanskrit statement or physical evidence retrieved; modern precession is far shorter and variable |
+| Dhruva's station = modern spin-axis direction = spiritual abode | A proposed analogy only, not an established identity |
+
+**Strongest new result:** the combination of recurrent names/forms and the explicit distinction between celestial places and their inhabitants gives a genuine classical textual basis for testing the role-versus-material-marker interpretation. It complements, but does not replace, the specific Dhruvaloka commentary. The permanent reference with successive visible stars resolves the apparent logical contradiction between a relatively fixed Dhruva and a changing sky; it does not resolve the causal, temporal or geological questions of Kalpa transition. No physical event is asserted at the frozen A/B dates, no changes made to the 3030/9090 analysis, and no new astronomical simulation is claimed. For a direct association require a named earlier/later Dhruva in the same intended sense, a specific placement or temporal relationship, and independent evidence of its astronomical identity. Further manuscript collation should target the Vāyu/Brahmāṇḍa variants, Śāntiparvan variants, and the Sanskrit commentaries on Bhāgavata 4.9.20–21 and Viṣṇu 1.5.63–66. The original electronic Sanskrit texts and available original-language bhāṣya excerpts have been compared; no handwritten folio or complete commentary edition has been newly collated.
