@@ -1432,3 +1432,96 @@ The synonymous use of lunar/sidereal time should also be avoided: Sūryasiddhān
 
 Next priority is direct retrieval and collation of the Jones witness and the Śivatoṣiṇī gloss, then investigate whether early source traditions distinguish chronological yuga from metrological vatsara. The 101-fold Vedic year is a substantially better motivated structural lead than arbitrary modern numerical coincidences, but the missing equal-duration assignment and factor three are not filled in by this audit. No modification to geological bounds, Kalpa chronology or the PDF. No claim of exhaustive Sanskrit manuscript/commentary coverage.
 
+
+## 23. Saptarṣi-yuga versus Saptarṣi-vatsara: direct Śivatoṣiṇī audit, Jones witness identity and an independent threefold astronomical construction
+
+**20 December 2026 — source-authentication follow-up to §22.** Evidence grades: direct printed Sanskrit facsimile; edition/apparatus report of a manuscript; independent astronomical construction; conditional numerical comparison. These grades must not be conflated.
+
+### 23.1 Direct verification of Gaṇeśa Ballāla Nātū's Śivatoṣiṇī
+
+The pending commentary retrieval in §22.3 is now partly resolved. The printed Liṅgapurāṇa with Gaṇeśa Ballāla Nātū's Śivatoṣiṇī, Bombay, Śrī Veṅkaṭeśvara Steam Press (Khemraj ShriKrishna Das), was inspected visually at [Internet Archive scan n20](https://archive.org/details/lingapurana/page/n20/mode/1up). This is a printed Sanskrit commentary facsimile, NOT an inspected handwritten manuscript. The OCR is too corrupt to establish readings independently.
+
+In the root text of Liṅga 1.4.19–21 the 3030 and 9090 definitions are present. The lower commentary register passes through the verse numbers 18, 19, 20, 21 and 22 without a substantive explanation of the Saptarṣi/Dhruva figures. The following gloss resumes with the number of divine years associated with 300,000 plus 60,000 human years. Thus the directly inspected commentary does not supply an alternative reading, a derivation of the 101/303 divine months, a threefold celestial motion or a folding rule. This is evidence about this printed page, not proof that no other commentator ever explained the pair.
+
+The unit distinction in the received root passages remains:
+
+| Expression | Local definition | Human years | Divine months |
+|---|---|---:|---:|
+| Saptarṣi-yuga (Brahmāṇḍa 2.74, chronological passage) | 7 divine years + 6 months | 2700 | 90 |
+| Saptarṣi-vatsara (Liṅga 1.4, cosmological time units) | 3000 + 30 years | 3030 | 101 |
+| Dhrauva-vatsara (Liṅga 1.4) | 9000 + 90 years | 9090 | 303 |
+
+The ratio 9090/3030 is exact in the source's own time scheme. Commentary silence does not authenticate a proposed physical interpretation.
+
+### 23.2 Jones witness: important correction to its textual identity
+
+Pargiter (1913), p.xxxiii and p.60 n.66, calls the undated Jones manuscript W 6b / T 38 his eVā witness. Christophe Vielle, “From the Vāyuprokta to the Vāyu and Brahmāṇḍa Purāṇas” (2005), p.541 nn.19–20, identifies this same manuscript, on the basis of descriptions and colophons, as a Vāyuprokta Brahmāṇḍapurāṇa. It belongs to the Royal Society collection deposited in the India Office Library, now British Library. Accordingly §22.2's shorthand “one Vāyu manuscript” should be understood as Pargiter's editorial grouping, not a secure finding about the manuscript's title or affiliation.
+
+Pargiter's description gives folio 198a line 11 as the start of the account, not necessarily the location of the two disputed lines. No new photograph of the actual target folio has been obtained. The apparatus supplies a replacement reading containing divine-yuga terminology, thirty additional years and the expression saptarṣi-vatsaraḥ. The first half remains difficult, including its syntax and units; 3000 must not be reconstructed simply to obtain 3030. The ending is noteworthy: **a witness calls the chronological quantity Saptarṣi-vatsara where the surrounding reconstructed recension treats the cycle as Saptarṣi-yuga.** This weakens any assertion that the two nouns always carry different fixed durations in every recension.
+
+The printed Vāyu chronological parallel (37.413–416 in one numbering; compare 99.419–422) also preserves difficult sixty/day readings in the seven-year/six-month passage. The clean 2700 equation is supported by the Brahmāṇḍa reading and Pargiter's reconstruction, not a license to normalize every divergent witness. No additional number can responsibly be derived from the corrupted line without collation.
+
+Sources: [Pargiter, printed p.60 n.66](https://griet.ac.in/images/rare/The%20Purana%20Text%20of%20the%20Dynasties%20of%20the%20Kali%20Age.pdf#page=97); Vielle (2005), p.541 nn.19–20, in the Third Dubrovnik International Conference on the Sanskrit Epics and Purāṇas proceedings; [Vāyu text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/vaayup_u.htm) (edition numbering varies). Retrieval target remains W 6b / T 38, with the appropriate catalogue concordance and photographs of the relevant folio and its neighbours, not merely folio 198a.
+
+### 23.3 What Sanskrit usage independently allows
+
+Viṣṇupurāṇa 2.8.71–72 describes a five-year yuga and enumerates year names including saṃvatsara and vatsara. Here a yuga is an aggregate, and vatsara can name an individual year within it. This establishes that the terms can be functionally distinct in the same text, but not that Saptarṣi-yuga and Saptarṣi-vatsara always denote 2700 and 3030. The compounds, local units, context and transmission decide the meaning.
+
+Historical Saptarṣi/Laukika calendrical usage likewise supports a 2700-year schematic cycle with a recurring 100-year counting convention (Richard Salomon, *Indian Epigraphy*, 1998, p.219). This is chronological usage, not an observed orbit of the seven stars or automatic validation of a physical period.
+
+Sources: [Viṣṇupurāṇa 2.8](https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115955.html); Salomon, *Indian Epigraphy*, Oxford University Press, 1998, p.219. The historical era, the named cosmological year and an actual celestial motion must be treated separately.
+
+### 23.4 Independently derive a threefold relation from the classical celestial grid
+
+An independently stated threefold astronomical organization is found in Varāhamihira's Bṛhatsaṃhitā 9.1–5 (*Śukracāra*), rather than inferred from the target numbers. Verse 9.4 distributes the vīthis three at a time over the northern, middle and southern paths. The scheme in 9.1–5 uses nine vīthis, generally three nakṣatras each in the first enumeration; alternate authorities are also given.
+
+The independent count is:
+
+    27 nakṣatras = 9 vīthis × 3 nakṣatras
+    9 vīthis = 3 paths × 3 vīthis
+    1 path = 9 nakṣatras in the equal-group schematic
+    1 path : all 3 paths = 9 : 27 = 1 : 3.
+
+Combining this count with the separately attested Purāṇic convention of 100 years per mansion produces a conditional chronological comparison, without using either 3030 or 9090 as input:
+
+    900 years : 2700 years = 1 : 3.
+
+This establishes a threefold architecture in classical astronomical classification and a mathematically independent 1:3 construction. It does NOT establish that the northern/middle/southern planetary paths are successive time intervals. Nor does it establish a time for Dhruva. The vīthis are classifications of planetary courses and nakṣatra groups, not three successive eras of the Saptarṣis. Alternate divisions in the same chapter are a further caution against imposing uniform angular geometry on the verses.
+
+In an idealized 27 equal-sector longitude grid alone, a group of nine sectors spans 120°, and all sectors span 360°. This angular relation is a mathematical property of the idealized grid, not a claim that Varāhamihira's three paths are contiguous 120° sectors or a recovery of a polar-wander trajectory.
+
+Source: [Bṛhatsaṃhitā, Sanskrit chapter 9](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_९), 9.1–5; [GRETIL Sanskrit edition](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/5_jyot/varbsa_u.htm). Viṣṇucitta's commentary on Viṣṇupurāṇa 2.8.85 is an additional lead for vīthi grouping; no new Sanskrit commentary facsimile collation is claimed here.
+
+### 23.5 Independent construction versus numerical reconciliation
+
+| Construction | Lesser unit | Greater unit | Ratio | Evidential status |
+|---|---:|---:|---:|---|
+| Equal-group vīthi/mansion model, combined with 100-year convention | 900 | 2700 | 1:3 | Independently derived count, conditional temporal mapping |
+| Three complete 2700-year circuits | 2700 | 8100 | 1:3 | Hypothetical multiplication; no recovered source assigns 8100 to Dhruva |
+| Liṅga named-year pair | 3030 | 9090 | 1:3 | Explicit Sanskrit numbers; origin of their assignment unexplained |
+
+The last two rows differ by 330 and 990 respectively. No unit conversion can explain why three was selected, since the same conversion cancels in the ratio.
+
+Another precisely reproducible arithmetic relation is the least common multiple:
+
+    gcd(2700,3030) = 30
+    lcm(2700,3030,9090) = 272700
+    101 × 2700 = 90 × 3030 = 30 × 9090 = 272700.
+
+This is the first simultaneous integer recurrence of three idealized clocks sharing an initial epoch. It is not a period stated in the consulted texts or an independently observed geological recurrence. It cannot authenticate the cycles as physical. Likewise, interpreting 9090 as one-third of axial precession forces 27270 years, rather than independently predicting that precession period. No geological parameter or earlier palaeomagnetic calculation has been changed.
+
+### 23.6 Findings ledger and stopping conditions
+
+| Question | Status |
+|---|---|
+| Are 2700, 3030 and 9090 distinct attested values? | Yes, within their respective received passages. |
+| Is the 1:3 ratio between the named cosmological years exact? | Yes. |
+| Has Śivatoṣiṇī on the relevant verse interval been directly inspected? | Yes, printed scan; no explanatory gloss for the ratio there. |
+| Has the Jones manuscript identity been checked against scholarship? | Yes, Vielle identifies W 6b as Vāyuprokta Brahmāṇḍapurāṇa. |
+| Has the actual Jones manuscript folio been freshly collated? | No; only the published apparatus and catalogue scholarship. |
+| Is a universal distinction between yuga and vatsara established? | No; the Jones variant is counterevidence to universal terminology. |
+| Can a classical threefold astronomical organization be derived without 3030 or 9090? | Yes, the equal-group 9/27 mansion construction. |
+| Does that construction independently derive the exact 3030 and 9090 durations? | No. |
+| Is a geometrical folding or worldwide planetary reorientation demonstrated? | No. |
+
+The decisive next evidence is a legible target-folio image of W 6b with adjacent context, comparison with independently catalogued Brahmāṇḍa and Liṅga witnesses, and an explicit bridge assigning 101 divine months to a Saptarṣi cycle and three such units to Dhruva. Until recovered, retain 1:3 as a verified textual ratio with an independently attested threefold astronomical analogy, and keep the folding interpretation separate from the geological evidence. No PDF changes, no new calibration, no claim of exhaustive manuscript coverage.
