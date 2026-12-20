@@ -2,7 +2,7 @@
 
 ## Kakudmī and the 233.28-Million-Year Galactic Cycle
 
-**[Read the primary PDF (67 pages)](Kakudmi_233_28_Myr/Kakudmi_233_28_Myr_Research_Paper.pdf)**
+**[Read the primary PDF (57 pages)](Kakudmi_233_28_Myr/Kakudmi_233_28_Myr_Research_Paper.pdf)**
 
 Jaya Kumar Pommala | Research manuscript, 19 November 2026
 
