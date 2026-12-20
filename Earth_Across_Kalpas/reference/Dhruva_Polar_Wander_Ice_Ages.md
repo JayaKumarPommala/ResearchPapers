@@ -293,3 +293,72 @@ Reproduction (Python standard library):
 | Synchronous global ice age | Independently dated glacial facies within target, not chosen post hoc | Not supported by surveyed chronology (§6) |
 
 The additional Sanskrit evidence strengthens the research question concerning persistence and displacement of the celestial reference, but weakens a literal mandatory replacement at every Kalpa because a documented commentary explicitly allows station survival. Do not retroactively shift A or B, assume an angle (including 180°), infer a physical celestial direction from magnetization, or claim that the modern geological evidence validates the textual cosmology. A positive test of a common TPW event requires balanced sampling across A and B and matched controls, multiple cratons with structural/tectonic constraints and age posteriors, as defined in §7; a second or third independently documented Kalpa boundary would be needed to test recurrence. The Earth age itself permits only a limited sample under the proposed 4.32-Gyr daytime and equal night timescale. The present investigation used publicly retrievable Sanskrit digital witnesses and selected translations; original scans for missing commentaries, a complete Purāṇa concordance, raw palaeomagnetic data analysis, and an independently established celestial star identity remain outstanding.
+
+
+## 11. Mahābhārata and Harivaṃśa: Dhruva's anomalous motion, polar station and Kalpa dissolution (2026-12-20)
+
+### 11.1 Critical Edition, Bhīṣmaparvan 6.3.16 — an anomalously moving Dhruva
+
+> ध्रुवः प्रज्वलितो घोरमपसव्यं प्रवर्तते ।  
+> चित्रास्वात्यन्तरे चैव धिष्ठितः परुषो ग्रहः ॥ १६ ॥
+
+IAST: dhruvaḥ prajvalito ghoram apasavyaṃ pravartate / citrāsvātyantare caiva dhiṣṭhitaḥ paruṣo grahaḥ //
+
+Own translation: Dhruva, blazing terribly, proceeds in an adverse direction; a fierce celestial body is situated between Citrā and Svātī.
+
+The nominative dhruvaḥ and finite verb pravartate make Dhruva the natural grammatical subject of the first pāda in this recension. Apasavyam indicates adverse/leftward motion (directional conventions vary); neither angular displacement nor physical reversal of Earth is specified. The surrounding chapter is Vyāsa's portent narrative before the Kurukṣetra conflict, not a statement of a Kalpa boundary. Verse 6.3.11 describes recurrent shaking of the Earth; the chapter also describes abnormal vegetation and celestial appearances. Co-occurrence within a portent narrative is not evidence of a single physical mechanism or a geological event.
+
+Primary digital witness: [BORI Critical Edition, Bhīṣmaparvan, Tokunaga transcription](https://sanskritdocuments.org/mirrors/mahabharata/unic/mbh06_sa.html) (chapter 3, verses 11, 16–18).
+
+### 11.2 Recensional variant and Nīlakaṇṭha's Bhāratabhāvadīpa
+
+The vulgate at 6.3.17 reads dhruvaṃ rather than dhruvaḥ, adds a line about the Sun and Moon and Rohiṇī, and joins paruṣagrahaḥ. Dhruvam admits different grammatical analyses (including an adverbial use); the Critical Edition's nominative must not simply be substituted into the commentator's recension.
+
+Nīlakaṇṭha's commentary begins *dhruvam iti* and explicitly identifies the fierce graha with Rāhu. Key phrases, transcribed from the digital Sanskrit witness with sandhi separated where necessary:
+
+> परुषग्रहो राहुः … अपसव्यं प्रवर्तते सर्वदा वक्री सन्
+
+*paruṣagraho rāhuḥ … apasavyaṃ pravartate sarvadā vakrī san*.
+
+He explains the affliction of the Sun and Moon and Rohiṇī through Rāhu's retrograde motion and the Sarvatobhadra-cakra vedha from Svātī. Thus the commentary does not give independent support for a terrestrial rotation-axis change. It also does not settle how a reader of the Critical Edition should understand its distinct nominative reading. No manuscript stemma or facsimile comparison was performed here.
+
+Witnesses: [vulgate chapter 6.3](https://indike.org/pramana/in.lit.mahabharata.vyasa*vulgate.6.3); [Nīlakaṇṭha on vulgate 6.3.17](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.6.3.17). Do not combine the two recensions into a single synthetic verse.
+
+### 11.3 Independent Mahābhārata references to the polar region
+
+- Anuśāsanaparvan 13.3.15: *dhruvasyauttānapādasya brahmarṣīṇāṃ tathaiva ca / madhye jvalati yo nityam udīcīm āśrito diśam //* (Viśvāmitra is described in the northern region between the sages and Dhruva, son of Uttānapāda). This independently locates the named mythic Dhruva in the northern stellar region; it does not name a replacement or state a term of office. [Sanskrit witness](https://indike.org/pramana/in.lit.mahabharata.vyasa.13.3.15).
+- Śāntiparvan 12.326.53: **ध्रुवं च ज्योतिषां श्रेष्ठं पश्य नारद खेचरम्** (*dhruvaṃ ca jyotiṣāṃ śreṣṭhaṃ paśya nārada khecaram*). Nārada is directed to behold Dhruva, pre-eminent among the luminaries and sky-going. Khecara is not a numerical angular-motion parameter and does not specify a change of celestial pole. [GRETIL Sanskrit text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b12/b12c326.htm).
+
+### 11.4 Harivaṃśa Critical Edition 2.11 — the station granted by Brahmā
+
+The Harivaṃśa is a supplement to the Mahābhārata and is distinguished here from its eighteen parvans.
+
+> तस्मै ब्रह्मा ददौ प्रीतः स्थानमात्मसमं प्रभुः ।  
+> अचलञ्चैव पुरतः सप्तर्षीणां प्रजापतिः ॥
+
+*tasmai brahmā dadau prītaḥ sthānam ātmasamaṃ prabhuḥ / acalaṃ caiva purataḥ saptarṣīṇāṃ prajāpatiḥ //*
+
+Own translation: Pleased, Brahmā, lord of creatures, gave him a station comparable to his own and immovable, before the seven sages. The Sanskrit *acalam* qualifies the station; *ātmasamam* does not quantitatively state its duration. The grantor is Brahmā in this witness. No different holder for every Kalpa is named, no fixed-star catalogue is supplied, and the distinction between an office and its occupant remains viable. [Harivaṃśa Critical Edition 2.11](https://indike.org/pramana/in.lit.mahabharata.harivamsa*crit.2.11).
+
+### 11.5 Vanaparvan 3.186 — separate Kalpa-scale environmental descriptions
+
+Mārkaṇḍeya's account refers to the thousand-yuga interval (3.186.23, 56). At its end, the passage states:
+
+> तस्मिन्युगसहस्रान्ते संप्राप्ते चायुषः क्षये ।  
+> अनावृष्टिर्महाराज जायते बहुवार्षिकी ॥ ५६ ॥
+
+Own translation: At the close of that thousand-yuga interval, when the allotted lifespan has ended, a drought lasting many years occurs.
+
+Verses 57–64 describe widespread biological loss, seven blazing suns, desiccation, and destructive fire; 65–74 describe great clouds, flooding, prolonged rain, and disintegration of mountains and Earth. They are not a description specifically of glaciation; the text presents drought and heat before inundation. The episode does not state that Dhruva changes, Earth continues spinning, or the magnetic field reverses at this time. [Vanaparvan 3.186 Sanskrit](https://www.sanskritsahitya.org/mahabharatam/3.186).
+
+### 11.6 Comparison and physical adjudication
+
+| Observation in text | What it supports | What it does not establish |
+|---|---|---|
+| Critical Edition 6.3.16 | A literary description of anomalous Dhruva motion | A measured terrestrial pole displacement, new star or Kalpa transition |
+| Vulgate and Nīlakaṇṭha 6.3.17 | A traditional interpretation involving Rāhu's retrograde motion | A geophysical observation |
+| 13.3.15 and 12.326.53 | Named Dhruva and association with northern celestial region/luminaries | Identification with modern Polaris for all ages |
+| Harivaṃśa 2.11 | An explicitly immovable granted station | Named replacements at Kalpa boundaries |
+| 3.186.56–74 | Literary description of environmental upheaval at thousand-yuga end | A specific ice age, measured polar wander or magnetic reversal |
+
+This strengthens the comparative philological question (especially when compared with Maitrī Upaniṣad's reference to Dhruva's displacement) without demonstrating that the accounts describe the same event. The Bhīṣmaparvan portent and Vanaparvan cosmic dissolution are separate narrative settings. No astronomical date, absolute pole direction, motion amplitude, or physical relation between geographically true polar wander, axial precession and geomagnetic reversal is supplied. These mechanisms remain distinct. The 30.205° Karelian apparent-polar-wander target, A/B chronology and geological controls in earlier sections remain unchanged; no new palaeomagnetic calculation or correlation is asserted. A hypothesis of continued rotation with reorientation is physically possible but a common Earth-wide event requires independent geological testing. Neither this surveyed epic material nor the Harivaṃśa supplies an explicit rule appointing a new Dhruva each Kalpa. Further manuscript collation and a complete concordance of dhruva-, kalpa-, pralaya- and directional terms in the epic remain outstanding.
