@@ -111,7 +111,7 @@ for area,age,error,note,url in [
  ('Russia · Kondopoga',1967.6,3.5,'Ru1106 youngest detrital zircon above Zaonega. Conditional younger constraint.',martin),
  ('Russia · Zaonega intrusion',1956,5,'Dolerite cutting the formation. The sediment was already present.',martin),
  ('India · Cuddapah',1950,None,'Assigned Vempalle sulfate age. Includes seven previously assigned to Tadpatri.','#sulfate'),
- ('Russia · Pechenga',1922.6,1.1,'Ru5610 tuff above carbon-rich shale at Pilgujärvi.',martin),
+ ('Russia · Pechenga',1919.2,1.3,'Ru5610 tuff above carbon-rich shale at Pilgujärvi.',martin),
  ('India · Tadpatri',1890,None,'Earlier assignment of the same seven measurements. Comparison only.','#sulfate'),
  ('India · Cuddapah sill',1885.4,3.1,'Intrusion gives a minimum age for the beds it cuts.',india),
  ('Australia · Pine Creek',1863,2,'Gerowie Tuff above the Koolpin Formation.',martin)]:
