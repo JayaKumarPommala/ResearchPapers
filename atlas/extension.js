@@ -1,10 +1,10 @@
 (()=>{
  const g=id=>document.getElementById(id),set=(id,s)=>g(id).innerHTML=s,db=k=>DB['clean-'+k],esc=t=>String(t??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
  const span=r=>r[1]+(r[1]===r[2]?'':'–'+r[2].split('.').pop()),num=n=>n==null?'—':Number(n.toFixed(3)),guide=r=>span(r)+' · '+r[3];
- const excerpts=Array.from(g('passages').querySelectorAll('.verse')).map(x=>[x.id,x.dataset.book,x.querySelector('a').textContent,x.querySelector('.sa').textContent,x.querySelector('.en').textContent+' '+x.querySelector('small').textContent,x.querySelectorAll('a')[1].href]);
+ const excerpts=Array.from(g('passages').querySelectorAll('.verse')).map(x=>[x.id,x.dataset.book,x.querySelector('a').textContent,x.querySelector('.sa').textContent,x.querySelector('.en').textContent,x.querySelector('small').textContent,x.querySelectorAll('a')[1].href]);
  set('fulltext',corpus.map(([id,b,n,t,k])=>{
  let r=ranges[k],isPaper=id.startsWith('paper');
- return '<div class="verse" data-book="'+b+'" id="'+id+'"><a href="#'+id+'">'+b+' '+n+'</a> · <a href="'+esc(r[4])+'">'+(isPaper?'Branch witness':'Edition')+' ↗</a><p class="sa" lang="sa">'+esc(t).replaceAll(' । ',' ।\n')+(isPaper||id==='ts-5'?'':' ॥')+'</p><p class="en entryguide">'+(id===k?'':'<a href="#'+k+'">↖</a> ')+esc(guide(r))+'</p></div>'
+ return '<div class="verse" data-book="'+b+'" id="'+id+'"><a href="#'+id+'">'+b+' '+n+'</a> · <a href="'+esc(r[4])+'">'+(isPaper?'Branch witness':'Edition')+' ↗</a><p class="sa" lang="sa">'+esc(t).replaceAll(' । ',' ।\n')+(isPaper||id==='ts-5'?'':' ॥')+'</p><p class="en translation">'+esc(english[id])+'</p><details class="en entryguide"><summary>Context · '+esc(span(r))+'</summary>'+(id===k?'':'<a href="#'+k+'">↖</a> ')+esc(r[3])+'</details></div>'
  }).join(''))
  const sheet=(titles,rows)=>'<div class="table sheet" tabindex="0"><table><thead><tr>'+titles.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(t=>'<td'+(String(t).startsWith('§')?' lang="sa"':String(t).startsWith('~')?' class="wide"':String(t).startsWith('!')?' class="hitcell"':'')+'>'+String(t).replace(/^[§~!]/,'')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
  const bar=(label,v,total,dark=v)=>'<div class="metricbar"><span>'+label+'</span><div class="trackx"><i style="width:'+v/total*100+'%"><b style="width:'+(v?dark/v*100:0)+'%"></b></i></div><strong>'+v+' / '+total+'</strong></div>';
@@ -26,10 +26,10 @@
  const delta=(r,l)=>(r['in'+l]?'!':'')+num(r['delta'+l])+(r['in'+l]?' · in':' · out')+(r['covers'+l]==null?' · error unknown':r['covers'+l]?' · covers':' · misses');
  let mt=sheet(['Setting and source','Clock','Ma ± quoted','Δ A','Δ B','What was measured'],m.map((r,i)=>['<a href="'+esc(r.url)+'">'+(i+1)+' · '+esc(r.region)+' ↗</a>',r.clock,r.Ma+(r.error?' ± '+r.error:' approx.'),delta(r,'A'),delta(r,'B'),'~'+esc(r.interpretation)]));
  set('minTable',mt);set('minFinal',mt)
- let X=n=>208+(2260-n)*.99,Y=i=>56+i*33;
- let svg='<svg viewBox="0 0 760 455" role="img" aria-label="Reported mineral ages from 2260 to 1720 million years ago. Values tabulated below." font-family="system-ui" font-size="12" fill="#173d34">';
- for(let t=2250;t>=1750;t-=50)svg+='<path d="M'+X(t)+' 32v385" stroke="#e2e7df"/><text x="'+X(t)+'" y="438" text-anchor="middle">'+t+'</text>';
- for(let [t,l,c] of [[1972.949127,'A','#00776a'],[1955.885127,'B','#b45417']])svg+='<path d="M'+X(t)+' 28v389" stroke="'+c+'" stroke-width="2"/><text x="'+X(t)+'" y="19" fill="'+c+'" text-anchor="middle">'+l+'</text>';
+ let X=n=>208+(2260-n)*.93,Y=i=>56+i*29;
+ let svg='<svg viewBox="0 0 760 1190" role="img" aria-label="Reported mineral ages from 2260 to 1680 million years ago. Values tabulated below." font-family="system-ui" font-size="12" fill="#173d34">';
+ for(let t=2250;t>=1700;t-=50)svg+='<path d="M'+X(t)+' 32v1140" stroke="#e2e7df"/><text x="'+X(t)+'" y="1186" text-anchor="middle">'+t+'</text>';
+ for(let [t,l,c] of [[1972.949127,'A','#00776a'],[1955.885127,'B','#b45417']])svg+='<path d="M'+X(t)+' 28v1144" stroke="'+c+'" stroke-width="2"/><text x="'+X(t)+'" y="19" fill="'+c+'" text-anchor="middle">'+l+'</text>';
  m.forEach((r,i)=>{let y=Y(i),c=r.clock.startsWith('Rutile')?'#994315':'#183d42';
  svg+='<g><title>'+esc(r.region+' · '+r.Ma+' ± '+(r.error??'?'))+'</title><text x="4" y="'+(y+4)+'">'+(i+1)+' · '+esc(r.clock)+'</text><path stroke="'+c+'" stroke-width="2" d="M'+X(r.Ma+r.error)+' '+y+'H'+X(r.Ma-r.error)+'"/><circle cx="'+X(r.Ma)+'" cy="'+y+'" r="4" stroke="'+c+'" fill="'+(r.error?c:'white')+'"/></g>'})
  set('agePlot',svg+'</svg>')
@@ -65,6 +65,7 @@
  }}}
  set('localBars',ob);set('localStats',sheet(['Family','Centre','Myr','Intersects','Controls ≥','Covers centre','Fully inside','Controls ≥ inside'],occStats));
  set('occFinal',sheet(['Family','Species','Mindat ID','Locality','Age code','Range Ma','Intersects A','Intersects B','Both centres'],occ.map(x=>[x.family,x.mineral_name,x.mindat_id,'~'+esc(x.locality_longname),x.age_type,x.lo+'–'+x.hi,...[x.A,x.B,x.both].map(a=>a?'Yes':'—')])));
- const register=corpus.map(([id,b,n,t,k])=>[id,b,n,t,guide(ranges[k]),ranges[k][4]]).concat(excerpts);
- set('textsFinal',sheet(['Order','Source','Passage','Sanskrit or extract','English reading unit','Source link'],register.map(([id,b,n,t,note,url],i)=>[i+1,b,'<a href="#'+id+'">'+esc(n)+'</a>','§'+esc(t),'~'+esc(note),'<a href="'+esc(url)+'">Witness ↗</a>'])))
+ /*FIELD_TABLES*/
+ const register=corpus.map(([id,b,n,t,k])=>[id,b,n,t,english[id],guide(ranges[k]),ranges[k][4]]).concat(excerpts);
+ set('textsFinal',sheet(['Order','Source','Passage','Sanskrit or extract','English translation','Reading notes','Source link'],register.map(([id,b,n,t,en,note,url],i)=>[i+1,b,'<a href="#'+id+'">'+esc(n)+'</a>','§'+esc(t),'~'+esc(en),'~'+esc(note),'<a href="'+esc(url)+'">Witness ↗</a>'])))
 })();

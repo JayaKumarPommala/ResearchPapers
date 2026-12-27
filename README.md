@@ -65,3 +65,22 @@ python analysis/refresh.py
 ```
 
 Clean tables use the unchanged A and B and exclude DS24 throughout trace calculations. The Hf sample metadata permit a conservative geographic exclusion only. All 114 Hasterok features are retained by file order, including two identically named Kibaran entries. Missing records are separate from negative results. Craton polygons cannot locate the sources of transported sediment. The [MED cache in DRAGON](https://doi.org/10.3389/feart.2020.585087) records occurrence ranges without coordinates. It is tested independently of the direct dates in atlas/minerals.csv. Repeated ages and localities are correlated. The direct chronometers are selected case studies, with no claim of a complete mineral chronology for every craton.
+
+## Frozen eight-field scope · 26 December 2026
+
+[Fields and controls](https://jayakumarpommala.github.io/ResearchPapers/#fields) · [Direct age audit](https://jayakumarpommala.github.io/ResearchPapers/#direct) · [Full translation table](docs/data/passages.csv)
+
+The English column covers 542 source units, 39 manuscript quotations and 19 earlier selections. They overlap. Each entry has an English rendering, distinct from the contextual guide. These are working translations based on the displayed digital readings, with tentative readings marked. The textual scope is the atlas corpus.
+
+The frozen specification in atlas/freeze.json retains both target values and the original widths, chemical screen and controls. This is a retrospective scope freeze. Source tables and formulas stay available for future studies. Use a new revision for changes. After the input preparation above, run
+
+```sh
+python analysis/frozen.py cache
+python analysis/refresh.py
+python analysis/verify_scope.py
+sha256sum -c frozen.sha256
+```
+
+The published archive contains a static snapshot of the Onega evidence and the three searches per polygon in docs/data/onega.csv and search-audit.csv. Search counts are records returned in a limited search, including duplicates and irrelevant results. They are not counts of unique studies. Direct ages are listed by field setting. A shared belt or a hit in a regional search does not assign an age to a craton interior. The 38 entries include 35 in the comparison domain and three younger records. Control counts for them describe the curated register only. The comparison is affected by literature selection.
+
+Derived P–T data credit Brown and Johnson, 2019, [EarthChem 1316](https://doi.org/10.1594/IEDA/111316), CC BY-SA 4.0. The compiled sulfate, sulfur, soil and preserved volume series retain the prior study's temporal resolution. The worldwide height model has no specimen labels. A conservative regional omission is documented in the fields chapter. The modelled heights are not measurements of summits.
