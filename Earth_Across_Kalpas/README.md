@@ -4,9 +4,9 @@
 
 ## Interactive companion
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=664e05f#sequence) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/664e05ff18b0df4925d28fec548cccd7c52ec406)
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=07e7758#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/07e77582eb4cb956f0c0345a7474b0cf0959da62)
 
-Read the Sanskrit passages in sequence and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
+Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 
 ## Primary paper
 

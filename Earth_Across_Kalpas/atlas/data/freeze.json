@@ -1,0 +1,35 @@
+{
+  "scope": [
+    "Oceanology",
+    "Crustal reworking",
+    "Mountain-root mineralogy",
+    "Oxygenation",
+    "Mountain building",
+    "Sedimentology",
+    "Geochemistry",
+    "Geological evidence"
+  ],
+  "targets_Ma": [
+    1972.949127,
+    1955.885127
+  ],
+  "primary_half_width_Myr": 10,
+  "sensitivity": [
+    5,
+    20
+  ],
+  "domain": [
+    1800,
+    2500
+  ],
+  "window": "lower inclusive, upper exclusive",
+  "grid": "2w blocks starting at 1800, no overlap with either target",
+  "exclude": "DS24",
+  "Lu_ppm_lt": 20,
+  "normalized_Lu_Dy_lt": 3.5,
+  "normalization": [
+    0.0254,
+    0.254
+  ],
+  "input_baseline": "664e05ff18b0df4925d28fec548cccd7c52ec406"
+}
