@@ -15,7 +15,7 @@ python analysis/precession.py
 python analysis/test_dates.py
 ```
 
-The second script retrieves four SHA-256-pinned public inputs in cache/ or accepts an existing directory containing heights.csv, samples.gz, grains.gz and prior.csv. It writes CSV results to docs/data. The comparison application embeds a copy of summary.csv as a JSON array for offline use. After regenerating tables, run python analysis/refresh.py to update the page. Each control file is named for the integer part of the target and the half-width in Myr. Row zero is the target. Ages decrease forward in time. All controls are translated pairs with the same separation. Directional changes are younger minus older.
+The second script retrieves four SHA-256-pinned public inputs in cache/ or accepts an existing directory containing heights.csv, samples.gz, grains.gz and prior.csv. It writes CSV results to docs/data. The comparison application embeds a copy of summary.csv as a JSON array for offline use. Refresh the page after running the mineral tests below. Each control file is named for the integer part of the target and the half-width in Myr. Row zero is the target. Ages decrease forward in time. All controls are translated pairs with the same separation. Directional changes are younger minus older.
 
 The two dynamical calculations use different methods. The script implements Waltham equations 13–15 with stated physical constants and a solar-day conversion. Lantink et al. interpolated a Waltham grid and used Berger et al. for day length. The independent code checks the central values and does not claim to reproduce every uncertainty. See the report for numerical differences.
 
@@ -25,3 +25,23 @@ The two dynamical calculations use different methods. The script implements Walt
 - [Terrain reconstruction](https://github.com/EarthByte/Paleo-topography-in-deep-time/tree/9ffd37bfc7cb5f36da16d62f583f509418161141). Modern 5° cells reduce locality duplication. They do not reconstruct ancient positions.
 - [Prior study and credits](https://github.com/JayaKumarPommala/ResearchPapers/tree/fba736dfb0651d89122051286ca1aa0de775a7db/Earth_Across_Kalpas/evidence/Earth_Record_Audit/data). Regional Macrostrat volume and geochemical context are retained at native temporal resolution. The sulfate samples cannot resolve these two epochs.
 - [Lantink et al.](https://doi.org/10.1073/pnas.2117146119) and [supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC9546617.1/pnas.2117146119.sapp.pdf). The text and controls are exploratory. The research question and prior highland results were known before these checks.
+
+## Research atlas update · 26 December 2026
+
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/) · [Sanskrit reader](https://jayakumarpommala.github.io/ResearchPapers/#reader) · [Independent tests](https://jayakumarpommala.github.io/ResearchPapers/#explorer)
+
+After running test_dates.py, use the same input cache for the new analyses.
+
+```sh
+python analysis/roots.py
+python analysis/refresh.py
+```
+
+The atlas/ directory contains source fragments, translations, styles and interactive behavior. refresh.py builds docs/index.html with embedded summary tables. Preserve the complete docs/data directory for linked downloads. The page keeps the original paired comparison alongside three independent single-date tests (half-width 5, 10 and 20 Myr). New controls are non-overlapping full blocks counted from 1800 Ma, excluding any overlap with either target. A and B share the same reference distribution, so their statistics are correlated. Tables contain estimates and exploratory frequencies with no adjustment for multiple comparisons.
+
+The trace source is [C. Verdel's compilation](https://github.com/cverdel/zircon_petrochronology/tree/dd7da35e477fee208fa1b04e0d023e107b5e42c8). Only derived summaries are redistributed. The readings in atlas/verses.txt are selected digital Sanskrit excerpts with links assembled by refresh.py. They are not a complete critical edition.
+
+- epochs and ranks give window statistics and tail counts. blocks holds the unrelated comparisons. profile uses the entire grid, including intervals near the dates.
+- studies, sensitivity and ds24 document study balance, leave-one-out comparisons and the shared Mongolian granite gneiss. The 14 DS24 labels in the two primary windows were checked against Bold et al., Lithosphere, Fig. 6A.
+- halves and contrasts compare younger and older observations. The source archives contain unmatched grains, so the findings apply to population statistics. We make no inference that a low-Lu spot and a negative εHf grain occurred in the same zircon.
+- The earlier shifted-date analysis and Earth–Moon checks are unchanged. The atlas adapts the navigation and reading workflow of the Lagadha reference. The calendar-specific day, tithi and observational tools are represented here by interval, proxy and sensitivity controls.
