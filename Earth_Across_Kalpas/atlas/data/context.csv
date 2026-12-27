@@ -1,0 +1,209 @@
+age,y,id,dt,N,description,transform
+1821.0,0.785,Pressure,25,557,GPa all P-T classes,plain
+1832.5,1.075,Pressure,25,557,GPa all P-T classes,plain
+1860.0,1.4,Pressure,25,557,GPa all P-T classes,plain
+1896.0,1.25,Pressure,25,557,GPa all P-T classes,plain
+1910.0,1.05,Pressure,25,557,GPa all P-T classes,plain
+1930.0,0.8875,Pressure,25,557,GPa all P-T classes,plain
+1958.0,1.15,Pressure,25,557,GPa all P-T classes,plain
+1994.5,1.26,Pressure,25,557,GPa all P-T classes,plain
+2002.0,0.9,Pressure,25,557,GPa all P-T classes,plain
+2040.0,0.8,Pressure,25,557,GPa all P-T classes,plain
+2071.0,0.76,Pressure,25,557,GPa all P-T classes,plain
+2088.0,1.325,Pressure,25,557,GPa all P-T classes,plain
+2134.0,0.8250000000000001,Pressure,25,557,GPa all P-T classes,plain
+2150.5,0.95,Pressure,25,557,GPa all P-T classes,plain
+2350.0,0.615,Pressure,25,557,GPa all P-T classes,plain
+2457.5,0.8,Pressure,25,557,GPa all P-T classes,plain
+2485.0,1.25,Pressure,25,557,GPa all P-T classes,plain
+2500.0,0.84,Pressure,25,557,GPa all P-T classes,plain
+1800.0,9060888.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+1850.0,8267261.5,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+1900.0,6110833.5,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+1950.0,6760212.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2000.0,9095575.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2050.0,8134050.5,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2100.0,5192054.5,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2150.0,2168881.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2200.0,585600.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2250.0,384823.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2300.0,1713633.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2350.0,1699210.5,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2400.0,1808318.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2450.0,889293.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+2500.0,0.0,Collision,50,978,"mapped km2 in phase, includes fragments",sqrt
+1805.0,36639.390625,Volume3000,10,3000,North American preserved sediment Volume,log
+1815.0,30642.1279296875,Volume3000,10,3000,North American preserved sediment Volume,log
+1825.0,43909.5189453125,Volume3000,10,3000,North American preserved sediment Volume,log
+1835.0,52978.378125,Volume3000,10,3000,North American preserved sediment Volume,log
+1845.0,57182.45,Volume3000,10,3000,North American preserved sediment Volume,log
+1855.0,58434.5453125,Volume3000,10,3000,North American preserved sediment Volume,log
+1865.0,51101.975,Volume3000,10,3000,North American preserved sediment Volume,log
+1875.0,48986.38671875,Volume3000,10,3000,North American preserved sediment Volume,log
+1885.0,48545.823828125,Volume3000,10,3000,North American preserved sediment Volume,log
+1895.0,62013.8359375,Volume3000,10,3000,North American preserved sediment Volume,log
+1905.0,53944.7234375,Volume3000,10,3000,North American preserved sediment Volume,log
+1915.0,41135.41015625,Volume3000,10,3000,North American preserved sediment Volume,log
+1925.0,38154.798046875,Volume3000,10,3000,North American preserved sediment Volume,log
+1935.0,34409.6009765625,Volume3000,10,3000,North American preserved sediment Volume,log
+1945.0,34275.74375,Volume3000,10,3000,North American preserved sediment Volume,log
+1955.0,25138.4376953125,Volume3000,10,3000,North American preserved sediment Volume,log
+1965.0,24125.8814453125,Volume3000,10,3000,North American preserved sediment Volume,log
+1975.0,23799.8794921875,Volume3000,10,3000,North American preserved sediment Volume,log
+1985.0,23592.614453125,Volume3000,10,3000,North American preserved sediment Volume,log
+1995.0,28942.0248046875,Volume3000,10,3000,North American preserved sediment Volume,log
+2005.0,35435.2625,Volume3000,10,3000,North American preserved sediment Volume,log
+2015.0,28701.4619140625,Volume3000,10,3000,North American preserved sediment Volume,log
+2025.0,18368.35419921875,Volume3000,10,3000,North American preserved sediment Volume,log
+2035.0,14076.846875,Volume3000,10,3000,North American preserved sediment Volume,log
+2045.0,14013.93154296875,Volume3000,10,3000,North American preserved sediment Volume,log
+2055.0,18475.8951171875,Volume3000,10,3000,North American preserved sediment Volume,log
+2065.0,16836.965625,Volume3000,10,3000,North American preserved sediment Volume,log
+2075.0,16832.5498046875,Volume3000,10,3000,North American preserved sediment Volume,log
+2085.0,14904.01953125,Volume3000,10,3000,North American preserved sediment Volume,log
+2095.0,13493.54599609375,Volume3000,10,3000,North American preserved sediment Volume,log
+2105.0,13526.44599609375,Volume3000,10,3000,North American preserved sediment Volume,log
+2115.0,14431.05361328125,Volume3000,10,3000,North American preserved sediment Volume,log
+2125.0,13524.8515625,Volume3000,10,3000,North American preserved sediment Volume,log
+2135.0,9763.63154296875,Volume3000,10,3000,North American preserved sediment Volume,log
+2145.0,9893.826171875,Volume3000,10,3000,North American preserved sediment Volume,log
+2155.0,9850.1037109375,Volume3000,10,3000,North American preserved sediment Volume,log
+2165.0,10744.746875,Volume3000,10,3000,North American preserved sediment Volume,log
+2175.0,8473.662890625,Volume3000,10,3000,North American preserved sediment Volume,log
+2185.0,8027.1056640625,Volume3000,10,3000,North American preserved sediment Volume,log
+2195.0,8006.529345703125,Volume3000,10,3000,North American preserved sediment Volume,log
+2205.0,14523.925390625,Volume3000,10,3000,North American preserved sediment Volume,log
+2215.0,15597.41923828125,Volume3000,10,3000,North American preserved sediment Volume,log
+2225.0,21097.6732421875,Volume3000,10,3000,North American preserved sediment Volume,log
+2235.0,15450.1220703125,Volume3000,10,3000,North American preserved sediment Volume,log
+2245.0,16414.90615234375,Volume3000,10,3000,North American preserved sediment Volume,log
+2255.0,15106.315625,Volume3000,10,3000,North American preserved sediment Volume,log
+2265.0,17480.96806640625,Volume3000,10,3000,North American preserved sediment Volume,log
+2275.0,17290.3376953125,Volume3000,10,3000,North American preserved sediment Volume,log
+2285.0,15534.96806640625,Volume3000,10,3000,North American preserved sediment Volume,log
+2295.0,15087.49921875,Volume3000,10,3000,North American preserved sediment Volume,log
+2305.0,15365.88173828125,Volume3000,10,3000,North American preserved sediment Volume,log
+2315.0,15158.2984375,Volume3000,10,3000,North American preserved sediment Volume,log
+2325.0,14824.23818359375,Volume3000,10,3000,North American preserved sediment Volume,log
+2335.0,14651.13037109375,Volume3000,10,3000,North American preserved sediment Volume,log
+2345.0,14493.0537109375,Volume3000,10,3000,North American preserved sediment Volume,log
+2355.0,8414.90224609375,Volume3000,10,3000,North American preserved sediment Volume,log
+2365.0,8267.1001953125,Volume3000,10,3000,North American preserved sediment Volume,log
+2375.0,8186.991552734375,Volume3000,10,3000,North American preserved sediment Volume,log
+2385.0,7710.917724609375,Volume3000,10,3000,North American preserved sediment Volume,log
+2395.0,6288.83779296875,Volume3000,10,3000,North American preserved sediment Volume,log
+2405.0,6260.1904296875,Volume3000,10,3000,North American preserved sediment Volume,log
+2415.0,6165.88662109375,Volume3000,10,3000,North American preserved sediment Volume,log
+2425.0,6020.03994140625,Volume3000,10,3000,North American preserved sediment Volume,log
+2435.0,5876.133056640625,Volume3000,10,3000,North American preserved sediment Volume,log
+2445.0,5719.818359375,Volume3000,10,3000,North American preserved sediment Volume,log
+2455.0,5482.1412109375,Volume3000,10,3000,North American preserved sediment Volume,log
+2465.0,5279.093212890625,Volume3000,10,3000,North American preserved sediment Volume,log
+2475.0,6564.570361328125,Volume3000,10,3000,North American preserved sediment Volume,log
+2485.0,3691.591235351562,Volume3000,10,3000,North American preserved sediment Volume,log
+2495.0,3118.869091796874,Volume3000,10,3000,North American preserved sediment Volume,log
+1800.0,74.29908893094779,Soil,50,1042,paleosol chemical index of alteration,plain
+1850.0,72.02883992847248,Soil,50,1042,paleosol chemical index of alteration,plain
+1900.0,68.81269707931138,Soil,50,1042,paleosol chemical index of alteration,plain
+2000.0,57.00134098974953,Soil,50,1042,paleosol chemical index of alteration,plain
+2219.0,59.94882405881943,Soil,50,1042,paleosol chemical index of alteration,plain
+2250.0,82.40826982003315,Soil,50,1042,paleosol chemical index of alteration,plain
+2300.0,60.26350166524894,Soil,50,1042,paleosol chemical index of alteration,plain
+2400.0,58.41480224666034,Soil,50,1042,paleosol chemical index of alteration,plain
+2450.0,71.9285118038535,Soil,50,1042,paleosol chemical index of alteration,plain
+2500.0,66.61153794596157,Soil,50,1042,paleosol chemical index of alteration,plain
+1950.0,-0.2801664671943005,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2017.0,-0.2416539929476115,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2090.0,-0.1659242361509274,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2100.0,-0.1433681505437601,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2150.0,-0.2131201303071529,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2250.0,-0.1753038735970292,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2308.0,-0.1775476384007067,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+2400.0,-0.1245741947684809,Sulfate,25,1614,sulfate delta prime 17O per mil,plain
+1805.0,-2.345,Hf,10,152340,median initial epsilon Hf,plain
+1815.0,-2.33,Hf,10,152340,median initial epsilon Hf,plain
+1825.0,-3.04,Hf,10,152340,median initial epsilon Hf,plain
+1835.0,-3.42,Hf,10,152340,median initial epsilon Hf,plain
+1845.0,-3.26,Hf,10,152340,median initial epsilon Hf,plain
+1855.0,-3.175,Hf,10,152340,median initial epsilon Hf,plain
+1865.0,-2.91,Hf,10,152340,median initial epsilon Hf,plain
+1875.0,-2.76,Hf,10,152340,median initial epsilon Hf,plain
+1885.0,-2.24,Hf,10,152340,median initial epsilon Hf,plain
+1895.0,-2.62,Hf,10,152340,median initial epsilon Hf,plain
+1905.0,-2.805,Hf,10,152340,median initial epsilon Hf,plain
+1915.0,-3.07,Hf,10,152340,median initial epsilon Hf,plain
+1925.0,-2.74,Hf,10,152340,median initial epsilon Hf,plain
+1935.0,-2.74,Hf,10,152340,median initial epsilon Hf,plain
+1945.0,-3.495,Hf,10,152340,median initial epsilon Hf,plain
+1955.0,-3.14,Hf,10,152340,median initial epsilon Hf,plain
+1965.0,-3.69,Hf,10,152340,median initial epsilon Hf,plain
+1975.0,-4.05,Hf,10,152340,median initial epsilon Hf,plain
+1985.0,-3.78,Hf,10,152340,median initial epsilon Hf,plain
+1995.0,-3.58,Hf,10,152340,median initial epsilon Hf,plain
+2005.0,-3.95,Hf,10,152340,median initial epsilon Hf,plain
+2015.0,-4.22,Hf,10,152340,median initial epsilon Hf,plain
+2025.0,-3.69,Hf,10,152340,median initial epsilon Hf,plain
+2035.0,-4.130000000000001,Hf,10,152340,median initial epsilon Hf,plain
+2045.0,-3.13,Hf,10,152340,median initial epsilon Hf,plain
+2055.0,-2.71,Hf,10,152340,median initial epsilon Hf,plain
+2065.0,-2.21,Hf,10,152340,median initial epsilon Hf,plain
+2075.0,-2.51,Hf,10,152340,median initial epsilon Hf,plain
+2085.0,-1.47,Hf,10,152340,median initial epsilon Hf,plain
+2095.0,-1.01,Hf,10,152340,median initial epsilon Hf,plain
+2105.0,-1.39,Hf,10,152340,median initial epsilon Hf,plain
+2115.0,-0.91,Hf,10,152340,median initial epsilon Hf,plain
+2125.0,-0.215,Hf,10,152340,median initial epsilon Hf,plain
+2135.0,0.505,Hf,10,152340,median initial epsilon Hf,plain
+2145.0,1.01,Hf,10,152340,median initial epsilon Hf,plain
+2155.0,0.79,Hf,10,152340,median initial epsilon Hf,plain
+2165.0,0.98,Hf,10,152340,median initial epsilon Hf,plain
+2175.0,1.1,Hf,10,152340,median initial epsilon Hf,plain
+2185.0,0.97,Hf,10,152340,median initial epsilon Hf,plain
+2195.0,0.925,Hf,10,152340,median initial epsilon Hf,plain
+2205.0,-0.02,Hf,10,152340,median initial epsilon Hf,plain
+2215.0,0.11,Hf,10,152340,median initial epsilon Hf,plain
+2225.0,-0.495,Hf,10,152340,median initial epsilon Hf,plain
+2235.0,-2.68,Hf,10,152340,median initial epsilon Hf,plain
+2245.0,-2.87,Hf,10,152340,median initial epsilon Hf,plain
+2255.0,-3.225,Hf,10,152340,median initial epsilon Hf,plain
+2265.0,-2.545,Hf,10,152340,median initial epsilon Hf,plain
+2275.0,-2.37,Hf,10,152340,median initial epsilon Hf,plain
+2285.0,-2.055,Hf,10,152340,median initial epsilon Hf,plain
+2295.0,-1.47,Hf,10,152340,median initial epsilon Hf,plain
+2305.0,-1.55,Hf,10,152340,median initial epsilon Hf,plain
+2315.0,-1.61,Hf,10,152340,median initial epsilon Hf,plain
+2325.0,-3.05,Hf,10,152340,median initial epsilon Hf,plain
+2335.0,-2.06,Hf,10,152340,median initial epsilon Hf,plain
+2345.0,-2.89,Hf,10,152340,median initial epsilon Hf,plain
+2355.0,-1.835,Hf,10,152340,median initial epsilon Hf,plain
+2365.0,-3.04,Hf,10,152340,median initial epsilon Hf,plain
+2375.0,-1.77,Hf,10,152340,median initial epsilon Hf,plain
+2385.0,-0.94,Hf,10,152340,median initial epsilon Hf,plain
+2395.0,-1.885,Hf,10,152340,median initial epsilon Hf,plain
+2405.0,-2.035,Hf,10,152340,median initial epsilon Hf,plain
+2415.0,-1.58,Hf,10,152340,median initial epsilon Hf,plain
+2425.0,-1.545,Hf,10,152340,median initial epsilon Hf,plain
+2435.0,-1.22,Hf,10,152340,median initial epsilon Hf,plain
+2445.0,-0.84,Hf,10,152340,median initial epsilon Hf,plain
+2455.0,-0.54,Hf,10,152340,median initial epsilon Hf,plain
+2465.0,-0.39,Hf,10,152340,median initial epsilon Hf,plain
+2475.0,-0.0,Hf,10,152340,median initial epsilon Hf,plain
+2485.0,0.44,Hf,10,152340,median initial epsilon Hf,plain
+2495.0,1.26,Hf,10,152340,median initial epsilon Hf,plain
+1810.0,16.05,S34_long,20,4403,COPSE median d34s,plain
+1890.0,22.073754159045667,S34_long,20,4403,COPSE median d34s,plain
+1910.0,25.9,S34_long,20,4403,COPSE median d34s,plain
+2010.0,5.88049302837742,S34_long,20,4403,COPSE median d34s,plain
+2090.0,5.396379034202425,S34_long,20,4403,COPSE median d34s,plain
+2110.0,10.3,S34_long,20,4403,COPSE median d34s,plain
+2150.0,12.75,S34_long,20,4403,COPSE median d34s,plain
+2170.0,14.736,S34_long,20,4403,COPSE median d34s,plain
+2210.0,23.747,S34_long,20,4403,COPSE median d34s,plain
+2270.0,6.268793380679982,S34_long,20,4403,COPSE median d34s,plain
+2310.0,14.1969877471102,S34_long,20,4403,COPSE median d34s,plain
+2330.0,22.722,S34_long,20,4403,COPSE median d34s,plain
+2350.0,27.576,S34_long,20,4403,COPSE median d34s,plain
+2370.0,19.4,S34_long,20,4403,COPSE median d34s,plain
+2390.0,8.072,S34_long,20,4403,COPSE median d34s,plain
+2410.0,18.229599146017183,S34_long,20,4403,COPSE median d34s,plain
+2430.0,18.584,S34_long,20,4403,COPSE median d34s,plain

@@ -2,6 +2,12 @@
 
 **Planetory Software | Research paper | Revised 20 December 2026**
 
+## Interactive companion
+
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=664e05f#sequence) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/664e05ff18b0df4925d28fec548cccd7c52ec406)
+
+Read the Sanskrit passages in sequence and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
+
 ## Primary paper
 
 - [Read the revised PDF (19 pages)](Earth_Across_Kalpas_Revised.pdf)

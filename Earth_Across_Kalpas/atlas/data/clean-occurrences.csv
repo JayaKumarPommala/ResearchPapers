@@ -1,0 +1,273 @@
+family,mineral_name,mindat_id,country,locality_longname,age_type,lo,hi,A,B,both
+Garnet,Almandine,66720,Algeria,"Gour Oumelalen, Ahaggar Mtn (Hoggar Mtn), Tamanghasset Province, Algeria",O,1901.0,1907.0,False,False,False
+Garnet,Almandine,231988,Angola,"Type I Pegmatites, Giraul Pegmatite Field, Namibe Province, Angola",O,2182.0,2278.0,False,False,False
+Garnet,Almandine,231991,Angola,"Type IV Pegmatites, Giraul Pegmatite Field, Namibe Province, Angola",O,2182.0,2278.0,False,False,False
+Garnet,Almandine,125896,Antarctica,"Christmas Point Pegmatite, Khmara Bay, Casey Bay, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Garnet,Almandine,125924,Antarctica,"Zircon Point Pegmatite, Khmara Bay, Casey Bay, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Garnet,Almandine,246983,Antarctica,"Gage Ridge, Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Garnet,Almandine,122909,Australia,"Sally Malay Ni Mine (Savannah), Mabel Downs Station, Halls Creek Shire, Western Australia, Australia",O,1830.0,1847.0,False,False,False
+Garnet,Almandine,107864,Canada,"Red Cross Lake Pegmatites, Red Cross Lake, Manitoba, Canada",O,2180.0,2660.0,False,False,False
+Garnet,Almandine,10058,Canada,"Chisel Lake Mine, Snow Lake District, Manitoba, Canada",O,1800.0,1800.0,False,False,False
+Garnet,Almandine,310229,Canada,"Lalor Deposit, Snow Lake District, Manitoba, Canada",O,1830.0,1925.0,False,False,False
+Garnet,Almandine,17460,Canada,"Osborne Lake Mine, Snow Lake District, Manitoba, Canada",O,1800.0,1800.0,False,False,False
+Garnet,Almandine,252865,Canada,"Photo Lake Mine, Snow Lake, Snow Lake District, Manitoba, Canada",O,541.0,2500.0,True,True,True
+Garnet,Almandine,15219,Canada,"Manibridge Mine, Thompson Nickel Belt, Manitoba, Canada",O,1878.0,1882.0,False,False,False
+Garnet,Almandine,253382,Canada,"Elizabeth Mine, Dill Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Garnet,Almandine,253384,Canada,"Wanup Quarry, Dill Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Garnet,Almandine,11253,Canada,"Frood Mine, McKim Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Garnet,Almandine,73006,Canada,"Gneiss And Clinopyroxenite Outcrops, Honsvall Lake, Athabasca Basin, Saskatchewan, Canada",O,1808.0,1814.0,False,False,False
+Garnet,Almandine,21838,Canada,"Yukon, Canada",O,70.79,2500.0,True,True,True
+Garnet,Almandine,143816,China,"Huogeqi Mine (Hegeqi Mine), Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,213.0,1824.0,False,False,False
+Garnet,Almandine,123470,China,"Lalachang Cu Deposit (Lala Cu Deposit), Huili Co., Liangshan, Sichuan, China",O,1850.0,1850.0,False,False,False
+Garnet,Almandine,144548,China,"Yinachang Fe-Cu-REE Deposit, Wuding Co., Chuxiong, Yunnan, China",O,541.0,2500.0,True,True,True
+Garnet,Almandine,20936,Finland,"Kouvervaara, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Garnet,Almandine,26315,Finland,"Meurastuksenaho, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Garnet,Almandine,13126,Finland,"Pyhäsalmi Mine, Pyhäjärvi, North Ostrobothnia, Finland",O,541.0,2500.0,True,True,True
+Garnet,Almandine,1650,Finland,"Viitaniemi Pegmatite, Eräjärvi Area, Orivesi, Pirkanmaa, Finland",O,1800.0,1800.0,False,False,False
+Garnet,Almandine,9528,Finland,"Eurajoki, Satakunta, Finland",O,1849.0,1873.0,False,False,False
+Garnet,Almandine,1657,Finland,"Kaatiala Pegmatite, Kuortane, South Ostrobothnia, Finland",O,1800.0,1806.0,False,False,False
+Garnet,Almandine,245604,Finland,"Kuortaneentie Quarry, Seinäjoki, South Ostrobothnia, Finland",O,1800.0,1804.0,False,False,False
+Garnet,Almandine,217578,Finland,"SP Minerals Feldspar Quarry, Ala-Aulis, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1804.1,1809.9,False,False,False
+Garnet,Almandine,193595,Finland,"Brokärr, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1804.1,1809.9,False,False,False
+Garnet,Almandine,13147,Finland,"Rosendal Pegmatite, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1805.0,1805.0,False,False,False
+Garnet,Almandine,1655,Finland,"Skogsböle (Skogböle), Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1802.0,1804.0,False,False,False
+Garnet,Almandine,193053,India,"Saladipura Cu-Zn Deposit, Jaipur Division, Rajasthan, India",O,1780.0,1800.0,False,False,False
+Garnet,Almandine,192174,India,"Deri-Ambaji Zn-Pb-Cu Deposit, Sirohi District, Udaipur Division, Rajasthan, India",O,821.0,1800.0,False,False,False
+Garnet,Almandine,296264,Russia,"Kitelskoe Almandine Deposit (Kitelya), Sortavala, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Garnet,Almandine,11611,Russia,"Kitelskoe Sn-Zn Deposit (Kitelsk; Kitelskoye), Sortavala, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Garnet,Almandine,20057,Russia,"Olenchik Island Pegmatite, Chupa Bay, Chupa Pegmatite Field, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Garnet,Almandine,246912,Russia,"Krivoe Ozero (Kartesh), Chupa Pegmatite Field, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Garnet,Almandine,179967,Russia,"Elet'ozerskii Massif, Northern Karelia, Republic Of Karelia, Russia",O,1620.0,2260.0,True,True,True
+Garnet,Almandine,188842,Russia,"Dyadina Gora, Dyadino Lake, Tedino, Loukhi, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Garnet,Almandine,300347,Russia,"Varatskoe Occurrence, Loukhi, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Garnet,Almandine,250846,Russia,"Nadezhda PGM Deposit, Lukkulaisvaara Ultrabasic Massif (Lukkulaisvaara Pluton; Lukkulaisvaara Layered Intrusion), Olanga River (Oulanka River), Oulanka Plutonic Complex, Northern Karelia, Republic Of Karelia, Russia",O,2440.1,2443.9,False,False,False
+Garnet,Almandine,2642,Russia,"Aldan Shield, Sakha Republic (Yakutia), Russia",O,110.0,2038.0,True,True,True
+Garnet,Almandine,10672,Sweden,"Mårtanberg, Rättvik, Dalarna County, Sweden",O,1700.0,1800.0,False,False,False
+Garnet,Almandine,258024,Sweden,"Mansjöberg Fe Mine, Los, Ljusdal, Gävleborg County, Sweden",O,1870.0,1900.0,False,False,False
+Garnet,Almandine,10591,Sweden,"Aitik Mine, Aitik, Gällivare, Norrbotten County, Sweden",O,15.7,1856.0,False,False,False
+Garnet,Almandine,21856,Sweden,"Stora Uttersvik, Tunaberg, Nyköping, Södermanland County, Sweden",O,1827.0,1878.0,False,False,False
+Garnet,Almandine,21857,Sweden,"Strömshult Mines, Tunaberg, Nyköping, Södermanland County, Sweden",O,1827.0,1878.0,False,False,False
+Garnet,Almandine,21979,Sweden,"Gåsgruvan Quarry, Persberg Ore District, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Almandine,3182,Sweden,"Harstigen Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1825.0,1825.0,False,False,False
+Garnet,Almandine,17055,Sweden,"Storliden Mine, Malå, Västerbotten County, Sweden",O,1950.0,1950.0,False,True,False
+Garnet,Almandine,3162,Sweden,"Kolsva, Köping, Västmanland County, Sweden",O,1797.3,1804.9,False,False,False
+Garnet,Almandine,18208,Ukraine,"Klyntsi, Kirovohrad Oblast, Ukraine",O,1800.0,2000.0,True,True,True
+Garnet,Almandine,6282,USA,"Schwartzwalder Mine (Ralston Creek Mine), Ralston Buttes District, Jefferson Co., Colorado, USA",O,48.0,1860.0,False,False,False
+Garnet,Almandine,11628,USA,"Groveland Mine, Randville, Menominee Iron Range, Dickinson Co., Michigan, USA",O,1677.02,1977.38,True,True,True
+Garnet,Almandine,163486,USA,"Mouat Ni-Cu Verdegris Creek Prospect (Mountain View; Mouat-Sampson; Stillwater Copper-Nickel), Stillwater Complex, Stillwater Co., Montana, USA",O,1667.7,2661.1,True,True,True
+Garnet,Almandine,13724,USA,"Harding Mine (Harding Pegmatite), Picuris District, Taos Co., New Mexico, USA",O,861.9,1899.0,False,False,False
+Garnet,Almandine,51676,USA,"Big Falls, Eau Claire Co., Wisconsin, USA",O,1835.0,1835.0,False,False,False
+Garnet,Andradite,72,Australia,"Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Andradite,289781,Australia,"Sandiego Prospect (Gordon Downs 2), Koongie Park Community, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Garnet,Andradite,16580,Canada,"Morrison Mine, Nicol Township, Gowganda Area, Cobalt-Gowganda Region, Timiskaming District, Ontario, Canada",O,2215.9,2222.9,False,False,False
+Garnet,Andradite,720,China,"Bayan Obo Deposit (Bayun-Obo Deposit; Baiyunebo Deposit), Bayan Obo, Bayan Obo Mining District, Baotou League (Baotou Prefecture), Inner Mongolia, China",O,427.7,2070.0,True,True,True
+Garnet,Andradite,253736,Finland,"Kotalahti, Leppävirta, Northern Savonia, Finland",O,1860.0,1883.0,False,False,False
+Garnet,Andradite,12048,Finland,"Aijala, Kisko, Salo, Southwest Finland, Finland",O,1800.0,1800.0,False,False,False
+Garnet,Andradite,265732,Russia,"Omeljanoff Mine, Old Mining Field, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Garnet,Andradite,25333,Russia,"Toivo Mine (Usko-Toivo-Rakkaus), Old Mining Field, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Garnet,Andradite,11611,Russia,"Kitelskoe Sn-Zn Deposit (Kitelsk; Kitelskoye), Sortavala, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Garnet,Andradite,2642,Russia,"Aldan Shield, Sakha Republic (Yakutia), Russia",O,110.0,2038.0,True,True,True
+Garnet,Andradite,3065,South Africa,"Black Rock Mine, Black Rock, Kalahari Manganese Field, Northern Cape, South Africa",O,1010.0,2400.0,True,True,True
+Garnet,Andradite,3068,South Africa,"N'Chwaning I Mine, N'Chwaning Mines, Kuruman, Kalahari Manganese Field, Northern Cape, South Africa",O,1010.0,2400.0,True,True,True
+Garnet,Andradite,3067,South Africa,"N'Chwaning II Mine, N'Chwaning Mines, Kuruman, Kalahari Manganese Field, Northern Cape, South Africa",O,1010.0,2400.0,True,True,True
+Garnet,Andradite,133369,South Africa,"N'Chwaning III Mine, N'Chwaning Mines, Kuruman, Kalahari Manganese Field, Northern Cape, South Africa",O,1010.0,2400.0,True,True,True
+Garnet,Andradite,306649,Sweden,"Anrikningsverk Dump, Långban, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Andradite,57291,Sweden,"Stor Mine, Persberg, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Andradite,21979,Sweden,"Gåsgruvan Quarry, Persberg Ore District, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Andradite,10598,Sweden,"Gruvåsen Mines, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1715.0,1860.0,False,False,False
+Garnet,Andradite,3182,Sweden,"Harstigen Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1825.0,1825.0,False,False,False
+Garnet,Andradite,3181,Sweden,"Stora Pajsberg Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Andradite,3170,Sweden,"Sala Silver Mine, Sala, Västmanland County, Sweden",O,1800.0,1890.0,False,False,False
+Garnet,Andradite,271948,Ukraine,"Zhovta Richka Deposit, Central Ukrainian Uranium Province, Kirovohrad Oblast, Ukraine",O,1800.0,2000.0,True,True,True
+Garnet,Andradite,11628,USA,"Groveland Mine, Randville, Menominee Iron Range, Dickinson Co., Michigan, USA",O,1677.02,1977.38,True,True,True
+Garnet,Grossular,72,Australia,"Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Grossular,12565,Australia,"Wodgina Tantalite Mine (Wodgina Pegmatite; Main Tantalite Dyke), Wodgina, Abydos Station, Port Hedland Shire, Western Australia, Australia",O,2220.0,2918.0,False,False,False
+Garnet,Grossular,107864,Canada,"Red Cross Lake Pegmatites, Red Cross Lake, Manitoba, Canada",O,2180.0,2660.0,False,False,False
+Garnet,Grossular,310229,Canada,"Lalor Deposit, Snow Lake District, Manitoba, Canada",O,1830.0,1925.0,False,False,False
+Garnet,Grossular,143816,China,"Huogeqi Mine (Hegeqi Mine), Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,213.0,1824.0,False,False,False
+Garnet,Grossular,252356,Finland,"Illo Marble Quarry, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1804.1,1809.9,False,False,False
+Garnet,Grossular,193596,Finland,"Kulla, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1804.1,1809.9,False,False,False
+Garnet,Grossular,193599,Finland,"Norrsundvik, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1804.1,1809.9,False,False,False
+Garnet,Grossular,203745,India,"Ambaji Deposit, Deri-Ambaji Zn-Pb-Cu Deposit, Sirohi District, Udaipur Division, Rajasthan, India",O,821.0,1800.0,False,False,False
+Garnet,Grossular,2642,Russia,"Aldan Shield, Sakha Republic (Yakutia), Russia",O,110.0,2038.0,True,True,True
+Garnet,Grossular,307431,South Africa,"Akanani Prospects, Mokopane (Potgietersrus), Mogalakwena, Waterberg District, Limpopo, South Africa",O,2050.0,2050.0,False,False,False
+Garnet,Grossular,56205,South Africa,"Zaaiplaats Tin Field, Mokopane (Potgietersrus), Mogalakwena, Waterberg District, Limpopo, South Africa",O,2050.0,2050.0,False,False,False
+Garnet,Grossular,3067,South Africa,"N'Chwaning II Mine, N'Chwaning Mines, Kuruman, Kalahari Manganese Field, Northern Cape, South Africa",O,1010.0,2400.0,True,True,True
+Garnet,Grossular,3168,Sweden,"Mansjöberg Limestone Quarries, Los, Ljusdal, Gävleborg County, Sweden",O,1870.0,1900.0,False,False,False
+Garnet,Grossular,3167,Sweden,"Långban, Filipstad, Värmland County, Sweden",O,1000.0,1898.0,False,False,False
+Garnet,Grossular,9602,Sweden,"Persberg, Filipstad, Värmland County, Sweden",O,1850.0,1890.0,False,False,False
+Garnet,Grossular,21981,Sweden,"Gåsgruvan, Gåsgruvan Ore Field, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1850.0,1890.0,False,False,False
+Garnet,Grossular,21982,Sweden,"Igeltjärn Mine, Gåsgruvan Ore Field, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1850.0,1890.0,False,False,False
+Garnet,Grossular,21979,Sweden,"Gåsgruvan Quarry, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1850.0,1890.0,False,False,False
+Garnet,Grossular,3182,Sweden,"Harstigen Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1825.0,1825.0,False,False,False
+Garnet,Grossular,17055,Sweden,"Storliden Mine, Malå, Västerbotten County, Sweden",O,1950.0,1950.0,False,True,False
+Garnet,Grossular,3170,Sweden,"Sala Silver Mine, Sala, Västmanland County, Sweden",O,1800.0,1890.0,False,False,False
+Garnet,Grossular,271944,Ukraine,"Central Ukrainian Uranium Province, Kirovohrad Oblast, Ukraine",O,1800.0,2000.0,True,True,True
+Garnet,Grossular,51825,USA,"Pelican River Massive Sulfide Deposit, Ladysmith-Rhinelander Metavolcanic Complex, Oneida Co., Wisconsin, USA",O,1835.0,1835.0,False,False,False
+Garnet,Pyrope,246982,Antarctica,"Hardy Mt., Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Garnet,Pyrope,73006,Canada,"Gneiss And Clinopyroxenite Outcrops, Honsvall Lake, Athabasca Basin, Saskatchewan, Canada",O,1808.0,1814.0,False,False,False
+Garnet,Pyrope,21142,China,"Pipe No. 50, Toudaogou (incl. Pipes No. 51; 68 & 74), Fuxian Kimberlite Field, Wafangdian Co., Dalian, Liaodong Peninsula, Liaoning, China",O,0.0,2605.0,True,True,True
+Garnet,Pyrope,302885,Finland,"Foriet Property (Timantti Project), Kuusamo Kimberlites, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Garnet,Pyrope,24153,India,"Madhya Pradesh, India",O,850.0,2499.0,True,True,True
+Garnet,Pyrope,188842,Russia,"Dyadina Gora, Dyadino Lake, Tedino, Loukhi, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Garnet,Pyrope,2642,Russia,"Aldan Shield, Sakha Republic (Yakutia), Russia",O,110.0,2038.0,True,True,True
+Garnet,Pyrope,18208,Ukraine,"Klyntsi, Kirovohrad Oblast, Ukraine",O,1800.0,2000.0,True,True,True
+Garnet,Pyrope,33147,USA,"Willow Creek District, San Miguel Co., New Mexico, USA",O,541.0,2500.0,True,True,True
+Rutile,Rutile,66720,Algeria,"Gour Oumelalen, Ahaggar Mtn (Hoggar Mtn), Tamanghasset Province, Algeria",O,1901.0,1907.0,False,False,False
+Rutile,Rutile,54764,Algeria,"Khanfous, In Ouzzal, Ahaggar Mtn (Hoggar Mtn), Tamanghasset Province, Algeria",O,1974.0,2014.0,True,False,False
+Rutile,Rutile,125924,Antarctica,"Zircon Point Pegmatite, Khmara Bay, Casey Bay, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,246979,Antarctica,"Brusilov Nunataks, Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,246981,Antarctica,"Dungey Mt., Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,246983,Antarctica,"Gage Ridge, Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,246982,Antarctica,"Hardy Mt., Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,30983,Antarctica,"Reference Peak, Tula Mts, Napier Complex, Enderby Land, Eastern Antarctica, Antarctica",O,2448.0,2464.0,False,False,False
+Rutile,Rutile,257597,Australia,"Saunders Creek, Alice Downs Station, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Rutile,Rutile,289815,Australia,"Puseye Prospect (Atlantis), Koongie Park Community, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Rutile,Rutile,191822,Brazil,"Fazenda Brasileiro Mine, Barrocas, Bahia, Brazil",O,2046.0,2056.0,False,False,False
+Rutile,Rutile,210148,Brazil,"Canavieiras Mine, Jacobina, Serra De Jacobina, Bahia, Brazil",O,1903.0,1988.0,True,True,True
+Rutile,Rutile,12060,Brazil,"Itapicuru Mine, Jacobina, Serra De Jacobina, Bahia, Brazil",O,1903.0,1988.0,True,True,True
+Rutile,Rutile,210149,Brazil,"João Belo Mine, Jacobina, Serra De Jacobina, Bahia, Brazil",O,1903.0,1988.0,True,True,True
+Rutile,Rutile,210259,Brazil,"Serra Branca Au Deposit, Jacobina, Serra De Jacobina, Bahia, Brazil",O,1903.0,1988.0,True,True,True
+Rutile,Rutile,403,Brazil,"Itabira, Minas Gerais, Brazil",O,463.0,2660.9,True,True,True
+Rutile,Rutile,21632,Brazil,"Serra Pelada Claims, Curionópolis, Carajás Mineral Province, Pará, Brazil",O,1878.0,1885.0,False,False,False
+Rutile,Rutile,11221,Canada,"Fox Lake Mine, Lynn Lake District, Manitoba, Canada",O,1800.0,1800.0,False,False,False
+Rutile,Rutile,107864,Canada,"Red Cross Lake Pegmatites, Red Cross Lake, Manitoba, Canada",O,2180.0,2660.0,False,False,False
+Rutile,Rutile,19966,Canada,"Ruttan Mine, Ruttan Lake, Rusty Lake District, Manitoba, Canada",O,1800.0,1800.0,False,False,False
+Rutile,Rutile,17460,Canada,"Osborne Lake Mine, Snow Lake District, Manitoba, Canada",O,1800.0,1800.0,False,False,False
+Rutile,Rutile,18762,Canada,"Pipe Lake Mine, Ospwagan Lake & Paint Lake Area, Thompson Nickel Belt, Manitoba, Canada",O,1880.0,1880.0,False,False,False
+Rutile,Rutile,171345,Canada,"Denison Mine, Bouck Township, Elliot Lake Area, Algoma District, Ontario, Canada",O,1600.0,2500.0,True,True,True
+Rutile,Rutile,10383,Canada,"Creighton Mine, Creighton-Davies Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Rutile,Rutile,11302,Canada,"Garson Mine, Garson Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Rutile,Rutile,135257,Canada,"McCreedy West Mine (Levack West Mine), Levack Township, Sudbury District, Ontario, Canada",O,1780.0,1900.0,False,False,False
+Rutile,Rutile,222788,Canada,"Maclennan Mine, Maclennan Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Rutile,Rutile,11253,Canada,"Frood Mine, McKim Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Rutile,Rutile,8049,Canada,"Copper Cliff South Mine, Snider Township, Sudbury District, Ontario, Canada",O,1670.0,1900.0,False,False,False
+Rutile,Rutile,8250,Canada,"Christopher Mine (Columbus Mine), Coleman Township, Cobalt Area, Cobalt-Gowganda Region, Timiskaming District, Ontario, Canada",G,2217.0,2217.5,False,False,False
+Rutile,Rutile,206837,Canada,"Bousquet No. 1 & No. 2 Mines, Preissac, Abitibi RCM, Abitibi-Témiscamingue, Québec, Canada",O,1363.0,3026.0,True,True,True
+Rutile,Rutile,73006,Canada,"Gneiss And Clinopyroxenite Outcrops, Honsvall Lake, Athabasca Basin, Saskatchewan, Canada",O,1808.0,1814.0,False,False,False
+Rutile,Rutile,29649,Canada,"McArthur River Mine, Athabasca Basin, Saskatchewan, Canada",O,1808.0,1814.0,False,False,False
+Rutile,Rutile,305846,Canada,"Roughrider Deposit, Athabasca Basin, Saskatchewan, Canada",O,1808.0,1814.0,False,False,False
+Rutile,Rutile,297784,Canada,"Hab Deposit, Eldorado Mining & Refining Ltd. Mines, Beaverlodge Lake Area, Saskatchewan, Canada",O,1850.0,1850.0,False,False,False
+Rutile,Rutile,310272,Chile,"Pampa Escondida Deposit (Carmen Propect), La Escondida Mine, Escondida, El Loa Province, Antofagasta, Chile",O,34.49,1880.0,False,False,False
+Rutile,Rutile,720,China,"Bayan Obo Deposit (Bayun-Obo Deposit; Baiyunebo Deposit), Bayan Obo, Bayan Obo Mining District, Baotou League (Baotou Prefecture), Inner Mongolia, China",O,427.7,2070.0,True,True,True
+Rutile,Rutile,143885,China,"Jiashengpan Pb-Zn Deposit, Urad Middle Banner (Wulate Zhongqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,1000.0,1824.0,False,False,False
+Rutile,Rutile,143819,China,"Dongshengmiao Mine, Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,1491.0,2500.0,True,True,True
+Rutile,Rutile,143816,China,"Huogeqi Mine (Hegeqi Mine), Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,213.0,1824.0,False,False,False
+Rutile,Rutile,143822,China,"Tanyaokou Fe-Cu-Zn Deposit, Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,1000.0,1824.0,False,False,False
+Rutile,Rutile,64203,China,"Fuxian Kimberlite Field, Wafangdian Co., Dalian, Liaodong Peninsula, Liaoning, China",O,0.0,2605.0,True,True,True
+Rutile,Rutile,156132,China,"Bizigou Cu Deposit (Bizhigou Cu Deposit), Zhongtiaoshan Ore Field, Yuanqu Co., Yuncheng, Shanxi, China",B,2100.0,2200.0,False,False,False
+Rutile,Rutile,156131,China,"Hujiayu Cu Deposit, Zhongtiaoshan Ore Field, Yuanqu Co., Yuncheng, Shanxi, China",B,2100.0,2200.0,False,False,False
+Rutile,Rutile,142700,China,"Tongkuangyu Cu Deposit, Zhongtiaoshan Ore Field, Yuanqu Co., Yuncheng, Shanxi, China",B,2100.0,2200.0,False,False,False
+Rutile,Rutile,243253,China,"Luodang Mine, Lalachang Cu Deposit (Lala Cu Deposit), Huili Co., Liangshan, Sichuan, China",O,1500.0,1850.0,False,False,False
+Rutile,Rutile,8712,Denmark,"Black Angel Mine, Maarmorilik, Avannaata, Greenland, Denmark",O,1600.0,2500.0,True,True,True
+Rutile,Rutile,4328,DR Congo,"Shinkolobwe Mine (Kasolo Mine), Shinkolobwe, Kambove District, Haut-Katanga, DR Congo",O,64.0,1800.0,False,False,False
+Rutile,Rutile,13132,Finland,"Hammaslahti Deposit (Lähdekorpi Deposit), Joensuu, North Karelia, Finland",O,2150.0,2150.0,False,False,False
+Rutile,Rutile,193054,Finland,"Kylylahti Mine, Outokumpu Cu-Co-Zn-Ni-Ag-Au Ore Field, North Karelia, Finland",O,1884.0,1959.0,False,True,False
+Rutile,Rutile,12054,Finland,"Kopsa, Haapajärvi, North Ostrobothnia, Finland",O,1850.0,1850.0,False,False,False
+Rutile,Rutile,26316,Finland,"Hangaslampi, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,9701,Finland,"Juomasuo, Kuusamo, North Ostrobothnia, Finland",O,1900.0,2100.0,True,True,True
+Rutile,Rutile,10244,Finland,"Kitka River Valley, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,26317,Finland,"Konttiaho, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,20936,Finland,"Kouvervaara, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,26315,Finland,"Meurastuksenaho, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,250912,Finland,"Murronmaa, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,18662,Finland,"Säynäjävaara, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,18667,Finland,"Sivakkaharju, Kuusamo, North Ostrobothnia, Finland",O,1800.0,2100.0,True,True,True
+Rutile,Rutile,9702,Finland,"Vihanti Deposit (Lampinsaari Deposit; Isoaho Deposit), Raahe, North Ostrobothnia, Finland",O,541.0,2500.0,True,True,True
+Rutile,Rutile,9697,Finland,"Rauhala Deposit, Ylivieska, North Ostrobothnia, Finland",O,1880.0,1880.0,False,False,False
+Rutile,Rutile,1650,Finland,"Viitaniemi Pegmatite, Eräjärvi Area, Orivesi, Pirkanmaa, Finland",O,1800.0,1800.0,False,False,False
+Rutile,Rutile,9699,Finland,"Kutemajärvi Mine, Orivesi, Pirkanmaa, Finland",O,1848.0,1906.0,False,False,False
+Rutile,Rutile,263228,Finland,"Olkiluoto, Eurajoki, Satakunta, Finland",O,1849.0,1873.0,False,False,False
+Rutile,Rutile,61485,Finland,"Routakallio Quarry (Satamo Quarry), Seinäjoki, South Ostrobothnia, Finland",O,1800.0,1804.0,False,False,False
+Rutile,Rutile,20268,Finland,"Liipola-N, Kisko, Salo, Southwest Finland, Finland",O,541.0,2500.0,True,True,True
+Rutile,Rutile,9696,Finland,"Metsämonttu Mine, Kisko, Salo, Southwest Finland, Finland",O,541.0,2500.0,True,True,True
+Rutile,Rutile,65283,Finland,"Orijärvi, Kisko, Salo, Southwest Finland, Finland",O,541.0,2500.0,True,True,True
+Rutile,Rutile,254859,Finland,"Riukka Prospect, Somero, Southwest Finland, Finland",O,1790.0,1820.0,False,False,False
+Rutile,Rutile,18990,Ghana,"Prestea Mine, Bogoso-Prestea Area, Ashanti Gold Belt, Western Region, Ghana",G,2091.0,2105.0,False,False,False
+Rutile,Rutile,9929,Ghana,"Ashanti Mine, Obuasi, Ashanti Gold Belt, Western Region, Ghana",G,2091.0,2105.0,False,False,False
+Rutile,Rutile,25020,Ghana,"Tarkwa Mine, Tarkwa, Ashanti Gold Belt, Western Region, Ghana",G,2091.0,2105.0,False,False,False
+Rutile,Rutile,17129,Ghana,"Nsuta Mine (Insuta Mine; Nsuta-Gaywin Manganese Concession; Nsuta-Wassaw), Tarkwa, Western Region, Ghana",O,2200.0,2200.0,False,False,False
+Rutile,Rutile,204524,Guyana,"Fennell Pit, Omai Gold Mine, Omai, Upper Takutu-Upper Essequibo Region, Guyana",O,1997.0,2095.0,False,False,False
+Rutile,Rutile,10221,India,"Kajlidongri Mine, Jhabua District, Madhya Pradesh, India",O,1700.0,2000.0,True,True,True
+Rutile,Rutile,192173,India,"Rampura-Agucha Zn-(Pb) Deposit, Bhilwara District, Ajmer Division, Rajasthan, India",O,1800.0,1800.0,False,False,False
+Rutile,Rutile,203745,India,"Ambaji Deposit, Deri-Ambaji Zn-Pb-Cu Deposit, Sirohi District, Udaipur Division, Rajasthan, India",O,821.0,1800.0,False,False,False
+Rutile,Rutile,206333,Namibia,"Haib River Cu Deposit, Tsams Farm 685, Karasburg West, Karas Region, Namibia",B,1800.0,1800.0,False,False,False
+Rutile,Rutile,2461,Norway,"Bidjovagge Gold-copper Deposit, Kautokeino, Finnmark, Norway",O,541.0,2500.0,True,True,True
+Rutile,Rutile,195389,Norway,"Biggejavri, Kautokeino, Finnmark, Norway",O,541.0,2500.0,True,True,True
+Rutile,Rutile,48414,Russia,"Sopcheozerskoe Deposit (Sopcheozero), Monchegorsk, Monche-Tundra, Murmansk Oblast, Russia",O,2490.0,2490.0,False,False,False
+Rutile,Rutile,253785,Russia,"Roikonkoski, Pitkyaranta District (Pitkäranta District), Ladoga Region, Republic Of Karelia, Russia",O,1974.0,2058.0,True,False,False
+Rutile,Rutile,188842,Russia,"Dyadina Gora, Dyadino Lake, Tedino, Loukhi, Northern Karelia, Republic Of Karelia, Russia",O,1870.0,1880.0,False,False,False
+Rutile,Rutile,4432,Russia,"Lukkulaisvaara Ultrabasic Massif (Lukkulaisvaara Pluton; Lukkulaisvaara Layered Intrusion), Olanga River (Oulanka River), Oulanka Plutonic Complex, Northern Karelia, Republic Of Karelia, Russia",O,2440.1,2443.9,False,False,False
+Rutile,Rutile,18604,Russia,"Katugin Ta-­Nb Deposit (Katuginskoye Deposit), Chitinskaya Oblast, Zabaykalsky Krai, Russia",O,2048.0,2072.0,False,False,False
+Rutile,Rutile,26589,South Africa,"Bushveld Complex, South Africa",O,2058.0,2058.0,False,False,False
+Rutile,Rutile,195446,South Africa,"Klipspringer Mine, Mokopane (Potgietersrus), Mogalakwena, Waterberg District, Limpopo, South Africa",O,2050.0,2050.0,False,False,False
+Rutile,Rutile,259315,South Africa,"Sandsloot Mine, Mokopane (Potgietersrus), Mogalakwena, Waterberg District, Limpopo, South Africa",O,2050.0,2050.0,False,False,False
+Rutile,Rutile,25532,South Africa,"Tweefontein Farm, Mokopane (Potgietersrus), Mogalakwena, Waterberg District, Limpopo, South Africa",O,2050.0,2050.0,False,False,False
+Rutile,Rutile,31394,South Africa,"Waterberg Deposit, Naboomspruit (Mookgophong), Waterberg District, Limpopo, South Africa",O,2058.0,2058.0,False,False,False
+Rutile,Rutile,27328,South Africa,"Pilanesberg Mtn, Pilanesberg Alkaline Complex, Bojanala Platinum District, North West, South Africa",O,541.0,2500.0,True,True,True
+Rutile,Rutile,23708,Suriname,"Bakhuis Mts., Sipaliwini District, Suriname",O,2000.0,2600.0,False,False,False
+Rutile,Rutile,10582,Sweden,"Enåsen Mine, Ljusdal, Gävleborg County, Sweden",O,1800.0,1900.0,False,False,False
+Rutile,Rutile,10591,Sweden,"Aitik Mine, Aitik, Gällivare, Norrbotten County, Sweden",O,15.7,1856.0,False,False,False
+Rutile,Rutile,10617,Sweden,"Pahtohavare Cu-Au Deposit, Kiruna District, Kiruna, Norrbotten County, Sweden",O,1930.0,1930.0,False,False,False
+Rutile,Rutile,10737,Sweden,"Högmon Mine, Åmmeberg, Askersund, Örebro County, Sweden",O,1865.0,2881.0,True,True,True
+Rutile,Rutile,10005,Sweden,"Zinkgruvan Mine (Åmmeberg Mines), Zinkgruvan, Askersund, Örebro County, Sweden",O,1865.0,1924.0,False,False,False
+Rutile,Rutile,10604,Sweden,"Hultebo Mine, Tunaberg, Nyköping, Södermanland County, Sweden",O,1827.0,1878.0,False,False,False
+Rutile,Rutile,9480,Sweden,"Norrö Mica Quarry, Norrö, Nynäshamn, Stockholm County, Sweden",O,1820.0,1820.0,False,False,False
+Rutile,Rutile,3167,Sweden,"Långban, Filipstad, Värmland County, Sweden",O,1000.0,1898.0,False,False,False
+Rutile,Rutile,9602,Sweden,"Persberg, Filipstad, Värmland County, Sweden",O,1850.0,1890.0,False,False,False
+Rutile,Rutile,12001,Sweden,"Lång Mines, Gruvåsen Mines, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1715.0,1890.0,False,False,False
+Rutile,Rutile,3182,Sweden,"Harstigen Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1825.0,1825.0,False,False,False
+Rutile,Rutile,13955,Sweden,"Kristineberg Mine, Malå, Västerbotten County, Sweden",O,1890.0,1950.0,False,True,False
+Rutile,Rutile,10619,Sweden,"Lainijaur Mine (Lainejaur), Malå, Västerbotten County, Sweden",O,1890.0,1890.0,False,False,False
+Rutile,Rutile,10734,Sweden,"Holmtjärn Mine, Norsjö, Västerbotten County, Sweden",O,1844.0,1890.0,False,False,False
+Rutile,Rutile,9496,Sweden,"Boliden Mine (Skellefteå Mine), Boliden, Skellefte Mining District, Skellefteå, Västerbotten County, Sweden",O,541.0,2500.0,True,True,True
+Rutile,Rutile,18583,Sweden,"Kankberg Mine, Boliden, Skellefte Mining District, Skellefteå, Västerbotten County, Sweden",O,1950.0,1950.0,False,True,False
+Rutile,Rutile,10666,Sweden,"Innansjön, Burträsk, Skellefte Mining District, Skellefteå, Västerbotten County, Sweden",O,1794.0,1902.0,False,False,False
+Rutile,Rutile,134472,Sweden,"Hebbersfors (Häbbersfors), Sandfors, Skellefte Mining District, Skellefteå, Västerbotten County, Sweden",O,1794.0,1902.0,False,False,False
+Rutile,Rutile,3170,Sweden,"Sala Silver Mine, Sala, Västmanland County, Sweden",O,1800.0,1890.0,False,False,False
+Rutile,Rutile,271944,Ukraine,"Central Ukrainian Uranium Province, Kirovohrad Oblast, Ukraine",O,1800.0,2000.0,True,True,True
+Rutile,Rutile,3346,USA,"United Verde Mine (The Big Hole; Big Hole Property; Hull Mine; Hopewell Tunnel; Patented Claim 3480; Patented Claim 2812; Patented Claims 3348), Jerome, Verde District, Black Hills (Black Hill Range), Yavapai Co., Arizona, USA",O,541.0,2500.0,True,True,True
+Rutile,Rutile,49331,USA,"Pajarito Mountain, Otero Co., New Mexico, USA",O,541.0,2500.0,True,True,True
+Rutile,Rutile,33147,USA,"Willow Creek District, San Miguel Co., New Mexico, USA",O,541.0,2500.0,True,True,True
+Rutile,Rutile,13724,USA,"Harding Mine (Harding Pegmatite), Picuris District, Taos Co., New Mexico, USA",O,861.9,1899.0,False,False,False
+Rutile,Rutile,122087,USA,"Little Elk Creek, Nemo, Lawrence Co., South Dakota, USA",O,1731.18,1871.18,False,False,False
+Rutile,Rutile,53978,USA,"Eau Claire Co., Wisconsin, USA",O,1700.0,1842.0,False,False,False
+Rutile,Rutile,4496,USA,"Flambeau Mine, Ladysmith, Ladysmith-Rhinelander Metavolcanic Complex, Rusk Co., Wisconsin, USA",O,1820.0,1820.0,False,False,False
+Garnet,Spessartine,6765,Australia,"Broken Hill Proprietary Mine (Proprietary Mine; BHP Mine), Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Spessartine,228674,Australia,"No. 3 Lens (No. 3 Lead Lens), Kintore Opencut, Broken Hill South Mine (BHS Mine; South Mine), Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Spessartine,134789,Australia,"Blackwood Opencut, MMM Mine, Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Spessartine,69533,Australia,"North Mine (North Broken Hill Mine; NBH Mine), Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Spessartine,105886,Australia,"Zinc Corporation Mine (ZC Mine), Southern Operations Mine (Pasminco Mine; Perilya Mine; Consolidated Zinc Mine; CRA Mine; New Broken Hill Consolidated Mine; NBHC Mine), Broken Hill, Broken Hill District, Yancowinna Co., New South Wales, Australia",O,5.0,1861.0,False,False,False
+Garnet,Spessartine,250986,Australia,"Columbium Creek, Mount Dockrell Pegmatites (Mount Dockerell), Lamboo Station, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Garnet,Spessartine,250990,Australia,"Junda 3, Mount Dockrell Pegmatites (Mount Dockerell), Lamboo Station, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Garnet,Spessartine,250984,Australia,"Mount Heartbreak, Mount Dockrell Pegmatites (Mount Dockerell), Lamboo Station, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Garnet,Spessartine,250989,Australia,"Taylor's Lookout (Mount Heartbreak East), Mount Dockrell Pegmatites (Mount Dockerell), Lamboo Station, Halls Creek Shire, Western Australia, Australia",O,1850.0,1850.0,False,False,False
+Garnet,Spessartine,12565,Australia,"Wodgina Tantalite Mine (Wodgina Pegmatite; Main Tantalite Dyke), Wodgina, Abydos Station, Port Hedland Shire, Western Australia, Australia",O,2220.0,2918.0,False,False,False
+Garnet,Spessartine,106461,Brazil,"Serra Do Navio Mine, Serra Do Navio, Amapá, Brazil",O,1900.0,2100.0,True,True,True
+Garnet,Spessartine,21632,Brazil,"Serra Pelada Claims, Curionópolis, Carajás Mineral Province, Pará, Brazil",O,1878.0,1885.0,False,False,False
+Garnet,Spessartine,10127,Canada,"Pegmatite No. 22 (Gottcha Claim), North Group, Cross Lake, Manitoba, Canada",O,2450.0,2772.0,False,False,False
+Garnet,Spessartine,107864,Canada,"Red Cross Lake Pegmatites, Red Cross Lake, Manitoba, Canada",O,2180.0,2660.0,False,False,False
+Garnet,Spessartine,8082,Canada,"Strathcona Mine, Levack Township, Sudbury District, Ontario, Canada",O,1710.0,1830.0,False,False,False
+Garnet,Spessartine,206837,Canada,"Bousquet No. 1 & No. 2 Mines, Preissac, Abitibi RCM, Abitibi-Témiscamingue, Québec, Canada",O,1363.0,3026.0,True,True,True
+Garnet,Spessartine,143816,China,"Huogeqi Mine (Hegeqi Mine), Urad Rear Banner (Wulate Houqi), Bayan Nur League (Bayannao'er Prefecture), Inner Mongolia, China",O,213.0,1824.0,False,False,False
+Garnet,Spessartine,11332,Egypt,"Samiuki Mine, Um Samiuki, Eastern Desert, Red Sea, Egypt",O,541.0,2500.0,True,True,True
+Garnet,Spessartine,1650,Finland,"Viitaniemi Pegmatite, Eräjärvi Area, Orivesi, Pirkanmaa, Finland",O,1800.0,1800.0,False,False,False
+Garnet,Spessartine,1657,Finland,"Kaatiala Pegmatite, Kuortane, South Ostrobothnia, Finland",O,1800.0,1806.0,False,False,False
+Garnet,Spessartine,13147,Finland,"Rosendal Pegmatite, Kimitoön (Kemiönsaari), Southwest Finland, Finland",O,1805.0,1805.0,False,False,False
+Garnet,Spessartine,17129,Ghana,"Nsuta Mine (Insuta Mine; Nsuta-Gaywin Manganese Concession; Nsuta-Wassaw), Tarkwa, Western Region, Ghana",Y,2200.0,2200.0,False,False,False
+Garnet,Spessartine,10221,India,"Kajlidongri Mine, Jhabua District, Madhya Pradesh, India",B,1700.0,1800.0,False,False,False
+Garnet,Spessartine,258024,Sweden,"Mansjöberg Fe Mine, Los, Ljusdal, Gävleborg County, Sweden",O,1870.0,1900.0,False,False,False
+Garnet,Spessartine,10591,Sweden,"Aitik Mine, Aitik, Gällivare, Norrbotten County, Sweden",O,15.7,1856.0,False,False,False
+Garnet,Spessartine,233643,Sweden,"Skottland Stope, Långban, Filipstad, Värmland County, Sweden",Y,1850.0,1890.0,False,False,False
+Garnet,Spessartine,3182,Sweden,"Harstigen Mine, Pajsberg, Persberg Ore District, Filipstad, Värmland County, Sweden",O,1825.0,1825.0,False,False,False
+Garnet,Spessartine,6282,USA,"Schwartzwalder Mine (Ralston Creek Mine), Ralston Buttes District, Jefferson Co., Colorado, USA",O,48.0,1860.0,False,False,False
+Garnet,Spessartine,33147,USA,"Willow Creek District, San Miguel Co., New Mexico, USA",O,541.0,2500.0,True,True,True
+Garnet,Spessartine,13724,USA,"Harding Mine (Harding Pegmatite), Picuris District, Taos Co., New Mexico, USA",O,861.9,1899.0,False,False,False
+Garnet,Spessartine,4496,USA,"Flambeau Mine, Ladysmith, Ladysmith-Rhinelander Metavolcanic Complex, Rusk Co., Wisconsin, USA",O,1820.0,1820.0,False,False,False
+Garnet,Uvarovite,40035,Finland,"Luikonlahti Mine, Outokumpu Cu-Co-Zn-Ni-Ag-Au Ore Field, North Karelia, Finland",O,1800.0,1800.0,False,False,False
+Garnet,Uvarovite,5428,Finland,"Keretti Mine, Outokumpu Cu-Zn Deposit, Outokumpu Cu-Co-Zn-Ni-Ag-Au Ore Field, North Karelia, Finland",B,1884.0,1908.0,False,False,False
+Garnet,Uvarovite,193064,Finland,"Mokkivaara Mine, Outokumpu Cu-Zn Deposit, Outokumpu Cu-Co-Zn-Ni-Ag-Au Ore Field, North Karelia, Finland",B,1884.0,1908.0,False,False,False
+Garnet,Uvarovite,1666,Finland,"Vuonos Mine, Outokumpu Cu-Co-Zn-Ni-Ag-Au Ore Field, North Karelia, Finland",O,1800.0,1800.0,False,False,False
+Garnet,Uvarovite,253736,Finland,"Kotalahti, Leppävirta, Northern Savonia, Finland",O,1860.0,1883.0,False,False,False
+Garnet,Uvarovite,123410,Morocco,"Inguijem, Agoudal, Bou Azzer District (Bou Azer District), Tazenakht, Ouarzazate Province, Drâa-Tafilalet Region, Morocco",O,230.0,2046.0,True,True,True
+Garnet,Uvarovite,11595,Morocco,"Aït Ahmane, Bou Azzer District (Bou Azer District), Tazenakht, Ouarzazate Province, Drâa-Tafilalet Region, Morocco",O,230.0,2046.0,True,True,True

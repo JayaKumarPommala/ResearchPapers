@@ -1,0 +1,147 @@
+label,width,metric,excluded,removed,value
+A,5,dual,Bold et al 2016 Lith,5,0.04347826
+A,5,dual,Zhu et al 2020,10,0.22222222
+A,5,dual,Iizuka et al 2013,5,0.21739130
+A,5,dual,Armandola et al 2018,2,0.19230769
+A,5,dual,Shaanan et al 2018,1,0.18518519
+A,5,dual,Keeman et al 2020,2,0.19230769
+A,5,dual,Campbell et al 2018,1,0.18518519
+A,5,dual,Balica et al 2020,1,0.18518519
+A,5,dual,Bold et al 2016 AJS,1,0.18518519
+A,5,sample,N_America,54,-3.81500000
+A,5,sample,S_America,46,-3.15000000
+A,5,sample,Asia,213,-3.73500000
+A,5,sample,Africa,69,-3.13750000
+A,5,sample,Europe,45,-3.42000000
+A,5,sample,Australia_Papua,28,-3.73500000
+A,5,sample,Antarctica,3,-3.37500000
+A,5,sample,N_American shelves,3,-3.63000000
+A,5,sample,Asian shelves,2,-3.37500000
+A,5,sample,European shelves,2,-3.60000000
+A,5,sample,Australian shelves,1,-3.42000000
+B,5,dual,Zhu et al 2020,18,0.22222222
+B,5,dual,Iizuka et al 2013,6,0.20000000
+B,5,dual,Bold et al 2016 Lith,4,0.12500000
+B,5,dual,Smith et al 2015,2,0.20588235
+B,5,dual,Reno et al 2018,1,0.20000000
+B,5,dual,Lu et al 2016,1,0.20000000
+B,5,dual,Balica et al 2020,2,0.20588235
+B,5,dual,McKenzie et al 2018,1,0.20000000
+B,5,dual,Keeman et al 2020,1,0.20000000
+B,5,sample,N_America,45,-3.10000000
+B,5,sample,Asia,161,-3.98000000
+B,5,sample,S_America,28,-3.25750000
+B,5,sample,Africa,72,-2.70000000
+B,5,sample,Europe,29,-3.25750000
+B,5,sample,Australia_Papua,20,-3.28000000
+B,5,sample,Asian shelves,1,-3.27000000
+B,5,sample,N_American shelves,4,-3.28500000
+A,10,dual,Zhu et al 2020,27,0.14285714
+A,10,dual,Armandola et al 2018,4,0.10344828
+A,10,dual,Smith et al 2015,1,0.09836066
+A,10,dual,Attia et al 2020,1,0.09836066
+A,10,dual,Manchee et al 2019,1,0.09836066
+A,10,dual,Bold et al 2016 AJS,3,0.10169492
+A,10,dual,Balica et al 2020,3,0.10169492
+A,10,dual,Iizuka et al 2013,7,0.10909091
+A,10,dual,Bold et al 2016 Lith,7,0.01818182
+A,10,dual,Shaanan et al 2018,1,0.09836066
+A,10,dual,Keeman et al 2020,4,0.10344828
+A,10,dual,Campbell et al 2018,2,0.10000000
+A,10,dual,Neupane et al 2020,1,0.09836066
+A,10,sample,Asia,394,-3.74000000
+A,10,sample,N_America,93,-3.96000000
+A,10,sample,S_America,75,-3.45000000
+A,10,sample,Africa,137,-3.41000000
+A,10,sample,Europe,84,-3.63000000
+A,10,sample,Australia_Papua,63,-3.91000000
+A,10,sample,Antarctica,4,-3.63000000
+A,10,sample,Asian shelves,3,-3.63000000
+A,10,sample,N_American shelves,8,-3.72500000
+A,10,sample,European shelves,2,-3.69000000
+A,10,sample,Australian shelves,1,-3.63000000
+B,10,dual,Zhu et al 2020,29,0.19444444
+B,10,dual,Iizuka et al 2013,8,0.15789474
+B,10,dual,Balica et al 2020,5,0.15000000
+B,10,dual,Bold et al 2016 AJS,1,0.15625000
+B,10,dual,Bold et al 2016 Lith,7,0.08620690
+B,10,dual,Armandola et al 2018,3,0.16129032
+B,10,dual,Verbaas et al 2018,1,0.15625000
+B,10,dual,Smith et al 2015,3,0.16129032
+B,10,dual,Reno et al 2018,1,0.15625000
+B,10,dual,Lu et al 2016,1,0.15625000
+B,10,dual,McKenzie et al 2018,1,0.15625000
+B,10,dual,Keeman et al 2020,1,0.15625000
+B,10,dual,Campbell et al 2018,1,0.15625000
+B,10,dual,Verdel et al (this study),1,0.15625000
+B,10,dual,Attia et al 2020,1,0.15625000
+B,10,dual,Manchee et al 2019,1,0.15625000
+B,10,sample,Asia,369,-3.76000000
+B,10,sample,N_America,80,-3.55750000
+B,10,sample,S_America,51,-3.49500000
+B,10,sample,Africa,132,-3.24500000
+B,10,sample,Europe,65,-3.55500000
+B,10,sample,Australia_Papua,52,-3.75000000
+B,10,sample,Antarctica,3,-3.60000000
+B,10,sample,Asian shelves,3,-3.60000000
+B,10,sample,Australian shelves,1,-3.55750000
+B,10,sample,N_American shelves,7,-3.63000000
+A,20,dual,Bold et al 2016 Lith,15,0.05600000
+A,20,dual,Iizuka et al 2013,22,0.15254237
+A,20,dual,Zhu et al 2020,58,0.17073171
+A,20,dual,Smith et al 2015,4,0.13970588
+A,20,dual,Reno et al 2018,2,0.13768116
+A,20,dual,Lu et al 2016,1,0.13669065
+A,20,dual,Balica et al 2020,7,0.14285714
+A,20,dual,McKenzie et al 2018,2,0.13768116
+A,20,dual,Keeman et al 2020,5,0.14074074
+A,20,dual,Campbell et al 2018,4,0.13970588
+A,20,dual,Verdel et al (this study),2,0.13768116
+A,20,dual,Armandola et al 2018,6,0.14179104
+A,20,dual,Attia et al 2020,1,0.13669065
+A,20,dual,Manchee et al 2019,1,0.13669065
+A,20,dual,Bold et al 2016 AJS,7,0.13533835
+A,20,dual,Shaanan et al 2018,1,0.13669065
+A,20,dual,Neupane et al 2020,1,0.13669065
+A,20,dual,Anfinson et al 2020,1,0.13669065
+A,20,sample,Asia,753,-4.02000000
+A,20,sample,N_America,181,-3.82750000
+A,20,sample,S_America,136,-3.48000000
+A,20,sample,Africa,301,-3.34000000
+A,20,sample,Europe,155,-3.62500000
+A,20,sample,Australia_Papua,115,-3.77000000
+A,20,sample,Antarctica,6,-3.69250000
+A,20,sample,Asian shelves,7,-3.71000000
+A,20,sample,N_American shelves,16,-3.75500000
+A,20,sample,European shelves,4,-3.71000000
+A,20,sample,Australian shelves,2,-3.69250000
+B,20,dual,Reno et al 2018,2,0.13636364
+B,20,dual,Zhu et al 2020,60,0.16216216
+B,20,dual,Verdel et al (this study),3,0.13740458
+B,20,dual,Shaanan et al 2018,2,0.13636364
+B,20,dual,Smith et al 2015,5,0.13953488
+B,20,dual,Iizuka et al 2013,20,0.14035088
+B,20,dual,Balica et al 2020,11,0.13821138
+B,20,dual,Neupane et al 2020,1,0.13533835
+B,20,dual,Bold et al 2016 Lith,13,0.07438017
+B,20,dual,McKenzie et al 2018,2,0.13636364
+B,20,dual,Bold et al 2016 AJS,2,0.13636364
+B,20,dual,Armandola et al 2018,5,0.13953488
+B,20,dual,Verbaas et al 2018,1,0.13533835
+B,20,dual,Lu et al 2016,1,0.13533835
+B,20,dual,Keeman et al 2020,2,0.13636364
+B,20,dual,Campbell et al 2018,2,0.13636364
+B,20,dual,Attia et al 2020,1,0.13533835
+B,20,dual,Manchee et al 2019,1,0.13533835
+B,20,sample,Asia,763,-3.73000000
+B,20,sample,N_America,171,-3.60000000
+B,20,sample,S_America,107,-3.42500000
+B,20,sample,Africa,256,-3.16500000
+B,20,sample,Europe,144,-3.51500000
+B,20,sample,Australia_Papua,108,-3.64500000
+B,20,sample,Antarctica,9,-3.51500000
+B,20,sample,Antarctica shelves,1,-3.55500000
+B,20,sample,Australian shelves,3,-3.55000000
+B,20,sample,Asian shelves,6,-3.56750000
+B,20,sample,N_American shelves,12,-3.60000000
+B,20,sample,European shelves,2,-3.56750000
