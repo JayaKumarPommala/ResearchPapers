@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[Upper Victor Bay](docs/atlas.html#ice) · [Snow and omens](docs/atlas.html#omens) · [Six junctions](docs/atlas.html#icecheck) · [Age comparisons](docs/ice/comparison.csv)
+
+Run `python docs/ice/test.py` to reproduce the comparison using the frozen six-junction table.
+
 [Victor Bay chronology](docs/atlas.html#victor) · [Independent transgressions](docs/atlas.html#seaways) · [Off-island inventory](docs/atlas.html#offisland)
 
 After bangiomorpha.py run `python analysis/victor.py` before atlas.py. It uses the checked-in samples, date register and contact links. Optional upstream check with pandas, pyshp and Shapely 2 via `python analysis/victor_snapshot.py CACHE`. CACHE holds the two [pinned files](docs/victor/sources.csv) and the extracted Natural Earth 5.1.1 land shapefile. Retain the source hashes when checking the snapshot against changing services.
