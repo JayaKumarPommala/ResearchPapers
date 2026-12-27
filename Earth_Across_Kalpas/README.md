@@ -4,6 +4,8 @@
 
 ## Interactive companion
 
+**[Frozen research methodology](atlas/METHODOLOGY.md)** · Apply all eight questions before any geological comparison. Record unresolved points explicitly.
+
 [Upper Victor Bay](atlas/atlas.html#ice) · [Snow and omens](atlas/atlas.html#omens) · [Six junctions](atlas/atlas.html#icecheck) · [Age comparisons](atlas/ice/comparison.csv)
 
 Run `python atlas/ice/test.py` to reproduce the comparison using the frozen six-junction table.
