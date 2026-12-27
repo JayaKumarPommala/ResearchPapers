@@ -1,0 +1,12 @@
+input,sha256,url
+nasaCMR,2e4cb98b59cc6a48ae35bf11e1af189ae4ff2a19c788b293bdda81ad24c8982f,https://cmr.earthdata.nasa.gov/search/collections.json?keyword=global%20mean%20sea%20level&page_size=100
+anc,5b22d5040fcd0615a32ff84354c478c36191d4caa9c3fcd3b2a51d8b965534bf,"https://paleobiodb.org/data1.2/colls/list.csv?min_ma=540&max_ma=2100&show=coords,loc,lith,env,strat"
+old.csv,7fcead43708b4c08f53f58758f293e11f8993a0ca908cd5d5651adfc6ec28a71,"https://paleobiodb.org/data1.2/occs/list.csv?min_ma=540&max_ma=2100&show=class,genus,coords"
+sil,fd8c759c78e4ee490b562b572000f6fe0a3aab762d634c53540688d6976448af,"https://paleobiodb.org/data1.2/colls/list.csv?min_ma=427&max_ma=433&show=coords,loc,lith,env,strat"
+mid,6c982c28d6ea6b1a3e24ee9484754df9f79dc36eebe95524d1efdb0df795edcf,"https://paleobiodb.org/data1.2/occs/list.csv?min_ma=427&max_ma=433&show=class,genus,coords"
+apt,2c00e2f29f1ae7d3ebcdc1fd97c1c2695bac10b80793a86c833bde56cbc1db25,"https://paleobiodb.org/data1.2/colls/list.csv?min_ma=119&max_ma=125&show=coords,loc,lith,env,strat"
+young,8406f2ff0c60b75acd3ff68991c2aecb339d9f171a4b3e684cee8f506b4c594f,"https://paleobiodb.org/data1.2/occs/list.csv?min_ma=119&max_ma=125&show=class,genus,coords"
+o2.xlsx,873a445a3a3068126fe3658b1248ead5bb3c7fc28fd65859fd572bd1b3410a7b,https://raw.githubusercontent.com/bjwmills/AREPS_2023_O2_estimate/5311dbfb6800ffff53b4fb4fc5169efa6d8ac95d/Mills_etal_2023_AREPS_O2.xlsx
+macrostrat.csv,16050e78f58a73e084a0e42f57fa643aa8f57cc7228bbaa405068f63b77af30d,https://raw.githubusercontent.com/brenhinkeller/GreatUnconformity/3cd5f8cd01d3b0923d7336865d224bf62b6def67/macrostrat/macrostrat.csv
+sedflux_vs_marinebio.csv,42a49169291796c4bd6b8923a93732050d164e7b36fa54b7ea8a2fede42e22c4,https://raw.githubusercontent.com/Geodels/paleoPhysiography/43c1f193477b90d64b732ec8beaa7c698b39b397/biodiversity/sedflux_vs_marinebio.csv
+series.csv,db753b9176b284df02ec8f7d5fbc6fa0b996b34b2cde948a7f4881b1c5f8cf26,"Vedic Discovery geology archive, 25 Myr sulfate medians from Wang et al. 2025"
