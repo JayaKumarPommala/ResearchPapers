@@ -1,0 +1,7 @@
+id,overlap,country_codes,median_span_Myr,contained,occurrences,genus_labels,contained_occurrences,contained_genus_labels,modal_lithology,modal_environment,unmatched_collections
+1,67,4,200.0,0,288,72,0,0,shale (28),basinal (siliciclastic) (27),0
+2,21,4,200.0,0,56,25,0,0,dolomite (12),peritidal (18),0
+3,20,3,200.0,0,120,52,0,0,dolomite (15),lagoonal/restricted shallow subtidal (8),0
+4,153,15,280.0,0,913,164,0,0,shale (64),marine indet. (63),1
+5,2168,36,3.9,5,18792,1547,275,76,limestone (634),marine indet. (500),15
+6,2416,68,4.37,0,13966,2949,0,0,limestone (698),marine indet. (580),9
