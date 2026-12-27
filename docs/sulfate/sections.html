@@ -1,0 +1,82 @@
+<section id="sulfate">
+<style>
+#sulfate{overflow-wrap:anywhere}
+#sulfate .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:14px;margin:1.4em 0}
+#sulfate article{background:#f2f7f3;padding:16px;border:1px solid #c6dacf;border-radius:10px}
+#sulfate article h3{font-size:1.37rem;margin:6px 0}
+#sulfate .ratio{display:flex;overflow:hidden;border-radius:5px;background:#dcebe4;margin:14px 0;font-variant-numeric:tabular-nums}
+#sulfate .ratio span{color:white;text-align:center;padding:6px 0;background:#16574e;font-weight:bold}
+#sulfate .ratio span+span{background:#90532e}
+#sulfate .call{background:#fff5df;border-left:4px solid #a5682d;padding:14px}
+#sulfate summary{font-weight:650;cursor:pointer;color:#154d45}
+#sulfate details{margin:16px 0}
+#sulfate .ledger{max-height:530px;overflow:auto}
+#sulfate .ledger th{position:sticky;top:0;z-index:1}
+#sulfate .ledger tr.middle td{background:#f9e6b8;font-weight:650}
+#sulfate .ledger td:nth-child(4){white-space:nowrap}
+#sulfate .ledger td:nth-child(6){text-align:right;white-space:nowrap}
+#sulfate .ledger caption{text-align:left;padding:10px}
+#sulfate .dot{display:inline-block;vertical-align:middle;height:9px;background:#23685d;border-radius:3px}
+</style>
+<div class="k">Geochemistry · sulfate provenance</div>
+<h2>Which rocks set the two medians?</h2>
+<p><strong>The 2,017 Ma label and its isotope value come from different rocks.</strong> Sorting ages and sorting isotope measurements independently gives two different middle rows. The 1,950 Ma value traces to one Indian sample. Neither median dates oxygenation in the Zaonega Formation.</p>
+<div class="subbar"><a href="#basins">Zaonega and other basins</a><a href="#oformula">Oxygen equations</a><a href="sulfate/samples.csv" download>44 analyses ↓</a><a href="sulfate/windows.csv" download>Six tests ↓</a><a href="sulfate/controls.csv" download>114 control windows ↓</a></div>
+<div class="cases">
+<article><div class="k">2,000 ≤ age &lt; 2,025 Ma</div><h3>2,017 Ma · −0.241654‰</h3>
+<div class="ratio" aria-label="8 Onega, 9 Belcher"><span style="flex:8">8</span><span style="flex:9">9</span></div>
+<b>8 Onega CaSO₄ + 9 Belcher BaSO₄</b>
+<p>The ninth age is 2,017 Ma. In order of anomaly, eight Canadian values fall below the lowest Russian value and the ninth Canadian value falls above it. The ninth anomaly therefore comes from <strong>OPH 4240</strong>, assigned 2,000 Ma.</p>
+<p>Wang C806 → Crockford S3 C222 → Blättler Data S2 I23. The Onega Parametric Hole records 2,514.1 m depth, Tulomozero Unit 2 and δ³⁴S of +6.346‰. The mineral table at 2,514.09 m gives 50.7 wt% magnesite, 42.2 wt% anhydrite and 6.6 wt% quartz.</p></article>
+<article><div class="k">1,950 ≤ age &lt; 1,975 Ma</div><h3>1,950 Ma · −0.280166‰</h3>
+<div class="ratio" aria-label="20 Crockford 2025, 7 Crockford 2019"><span style="flex:20">20</span><span style="flex:7">7</span></div>
+<b>20 newer + 7 earlier CaSO₄ analyses</b>
+<p>All 27 entries have the same assigned age. The fourteenth anomaly is <strong>TPL 93 483.3B</strong>, Vempalle Formation, Cuddapah Basin, India. Crockford S4 and S6 row 43 identify this restricted setting and δ¹⁸O of +11.53‰.</p>
+<p>Wang K481 supplies −0.20016647‰. The authors’ published interlaboratory adjustment of −0.08‰ gives J481, −0.28016647‰. The frozen extractor reads J directly. There is no second correction. The similar ID TPL93 483.3 belongs to a different row.</p></article>
+</div>
+<h3>What the source comparison changed</h3>
+<p><b>Age and formation conflict.</b> Seven values match the 2019 workbook, sheet 2 rows 216–222. It lists Tadpatri gypsum at 1,890 Ma. The 2025 compilation S4 rows 3–9 lists the same measurements under Vempalle at 1,950 Ma. Six also match δ¹⁸O and one lacks that value in both. We retain the published Wang assignments, count the seven once and leave the reason for reassignment open. The 2025 row TPL 91 579 has no Δ′¹⁷O and contributes no value.</p>
+<p><b>Isotope convention.</b> The source compilation identifies θ = 0.5305. Blättler S2 also prints a separate 0.52 column. OPH 4240 gives −0.07601734‰ in that column, compared with −0.24165399‰ at 0.5305. The 0.528 equation in the tutorial illustrates a different reference line. No values were converted to that convention.</p>
+<p><b>Canadian provenance.</b> Eight barite values match Crockford S3 rows 657–664 and fall within the reported Costello macrobarite range of −0.78 to −0.55‰. Wang C822, −0.16‰, is outside that range. Hodgskiss also studied Kasegalik microbarite. We retain C822 without assigning a specimen or a particular bed to it. The authors discuss remobilized older sulfate and a younger seawater source. Barite growth, the source sulfate and deposition of the host sediment can have different ages.</p>
+<h3>How much does pooling matter?</h3>
+<p>Bar length shows the magnitude of the negative anomaly on a common 0–0.8‰ scale. These group medians describe sample composition only.</p>
+<table><thead><tr><th>Source group</th><th>Rows</th><th>Median Δ′¹⁷O</th><th>Magnitude</th></tr></thead><tbody>
+<tr><td>Belcher · 2,017 Ma</td><td>9</td><td>−0.700000‰</td><td><span class="dot" style="width:87.5%"></span></td></tr>
+<tr><td>Onega · 2,000 Ma</td><td>8</td><td>−0.192515‰</td><td><span class="dot" style="width:24.06%"></span></td></tr>
+<tr><td>Cuddapah · 2019 group</td><td>7</td><td>−0.334029‰</td><td><span class="dot" style="width:41.75%"></span></td></tr>
+<tr><td>Cuddapah · 2025 group</td><td>20</td><td>−0.268616‰</td><td><span class="dot" style="width:33.58%"></span></td></tr>
+</tbody></table>
+<p>As a check on weighting, the earlier archive also gives one vote per distinct age. This produces 2,008.5 Ma and −0.44625748‰ for the older group. Both are midpoints. The frozen 25 Myr record still uses all analyses. A difference between the two pooled medians cannot establish a trend in atmospheric oxygen.</p>
+<h3>All 44 contributing measurements</h3>
+<p>Rows are sorted by the value Wang used within each bin. Highlighting marks the median. Cell addresses refer to the third worksheet. The CSV includes source rows, unadjusted anomalies, available sulfur isotopes, core depths and mineral abundances. A missing field identifier is shown as “Unverified”.</p>
+SAMPLE_TABLES
+<h3>Testing the two fixed dates</h3>
+<p>The original rule includes the lower limit and excludes the upper limit. The primary half-width is 10 Myr. The control grid uses disjoint blocks from 1,800 to 2,500 Ma and excludes blocks overlapping either target. The counts indicate data coverage. Missing observations carry no oxygen estimate.</p>
+<table><thead><tr><th>Target</th><th>Half-width</th><th>Age interval in Ma</th><th>Bins</th><th>Analyses</th><th>Mean Δ′¹⁷O</th><th>Populated controls</th></tr></thead><tbody>TEST_TABLE</tbody></table>
+<p class="call"><b>A · 1,972.949127 Ma</b> has no sulfate record at any tested width. <b>B · 1,955.885127 Ma</b> includes 1,950 Ma at ±10 and ±20 Myr only. It misses the ±5 window by 0.885127 Myr. Excluding the Cuddapah Basin leaves zero analyses for either date at all three widths. B has no independent second basin in the sulfate sample set.</p>
+<p>Only seven of 32 primary control blocks contain sulfate. The comparison reuses the same control grid for both targets. The 114 rows across three widths are not 114 independent events. The original protocol treats sulfate as context only. There is no significance ranking or interpolation.</p>
+<details><summary>Data sources and reproduction</summary>
+<ol>
+<li><a href="https://doi.org/10.1038/s41586-025-09471-4">Wang et al. 2025, Supplementary Table 1</a> · <a href="https://web.archive.org/web/20250827173650id_/https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09471-4/MediaObjects/41586_2025_9471_MOESM1_ESM.xlsx">archived XLSX</a>. The recovered workbook matches the <a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/fba736dfb0651d89122051286ca1aa0de775a7db/Earth_Across_Kalpas/evidence/Earth_Record_Audit/data/sources.json">original SHA-256</a>. Select sheet 1 A/F, sheet 3 A/C and H/J for CaSO₄, BaSO₄ or CAS in the reference blocks. Exclude the excursion sheet. The resulting 1,614 entries reproduce all eight frozen sulfate points in the study interval.</li>
+<li><a href="https://doi.org/10.17632/rwr75f68jc.1">Crockford 2025 data</a> · worksheet S3 compilation and S4/S6 sample records. See <a href="https://doi.org/10.1029/2024GL114184">depositional controls</a>.</li>
+<li><a href="https://ars.els-cdn.com/content/image/1-s2.0-S0009254119300804-mmc1.xlsx">Crockford 2019 workbook</a> · <a href="https://doi.org/10.1016/j.chemgeo.2019.02.030">Claypool continued</a>.</li>
+<li><a href="https://doi.org/10.1126/science.aar2687">Blättler et al. 2018</a> · <a href="https://web.archive.org/web/20211201id_/https://science.sciencemag.org/highwire/filestream/707413/field_highwire_adjunct_files/2/aar2687_Blattel_SM_data_S2.xlsx">Data S2 geochemistry</a> and <a href="https://web.archive.org/web/20200901id_/https://science.sciencemag.org/highwire/filestream/707413/field_highwire_adjunct_files/1/aar2687_Blattel_SM_data_S1.xlsx">Data S1 mineralogy</a>. No S1 sample-number match for OPH 4738. No neighbouring sample substituted.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6717284/">Hodgskiss et al. 2019</a> · Canadian sulfate history. Specimen labels in Table S1 could not be independently verified.</li>
+</ol><p><a href="sulfate/reproduce.py" download>Reproduction script</a> checks the five source workbook hashes, matches values within 10⁻¹²‰ and checks the controls against the frozen files. Run it beside the atlas data with the five workbooks in the order specified in its header. No source files are overwritten.</p></details>
+</section>
+<section id="basins"><div class="k">Paleoproterozoic geochemistry · regional checks</div>
+<h2>Zaonega and the global comparison</h2>
+<p><b>Onega contains two different archives.</b> The sulfate comes from the Tulomozero evaporites. The overlying Zaonega succession supplies independent information on metal supply, water chemistry and organic burial. Its shale chemistry cannot be assigned to OPH 4240.</p>
+<div class="subbar"><a href="#sulfate">Sulfate samples</a><a href="#fields">Eight evidence fields</a><a href="sulfate/basins.csv" download>Basin age tests ↓</a></div>
+<h3>Which part of the ocean was oxygenated?</h3>
+<p><a href="https://www.nature.com/articles/s41561-020-0558-5">Mänd et al. (2020)</a> report peak Mo, U and Re across two shale sections of 1,009 μg/g, 238 μg/g and 516 ng/g, respectively. Oxidative weathering can supply these elements to seawater while reducing, organic-rich mud concentrates them. Those maxima need not come from the same sample.</p>
+<p><a href="https://www.sciencedirect.com/science/article/abs/pii/S0301926819306734">Kreitsmann et al.</a> found negative cerium anomalies in screened carbonates alongside positive europium anomalies. These permit oxygenated seawater and hydrothermal input in the same basin. <a href="https://www.mdpi.com/2075-163X/11/4/368">Iron isotopes and Fe/Al</a> indicate transport of reactive iron from shallower sediments to a deeper, partly restricted depocentre. Water exchange could replenish metals even when deep waters were sulfidic. <a href="https://www.sciencedirect.com/science/article/pii/S0016703722002563">Sulfur isotopes in individual grains</a> provide a check on local sulfur cycling and alteration.</p>
+<h3>Which ages actually bracket Zaonega?</h3>
+<p>In the <a href="https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf#page=16">Martin et al. chronology</a> the organic burial episode lies between a 1,975.3 Ma underlying lava and a 1,967.6 Ma youngest zircon in an overlying unit. A falls between those central ages. A detrital zircon may be older than the sediment that contains it, so the younger limit depends on their stratigraphic interpretation. B overlaps an intrusive dolerite dated at 1,956 ± 5 Ma. The intrusion postdates the beds it cuts.</p>
+<p>A competing chronology includes Re–Os ages near 2,050 Ma from upper mudstones and a single lower zircon at 1,982 ± 4.5 Ma. Their apparent reversal prevents simply averaging the dates. We retain the alternatives described in the <a href="https://www.mdpi.com/2075-163X/11/4/368">age review</a>. The <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13006/Blattler_2018_Science_GreatOxidation_AAM.pdf?sequence=1">evaporite paper</a> uses approximately 2,000 Ma given uncertain constraints on Tulomozero.</p>
+<h3>Regional ages tested against A and B</h3>
+<p>Each cell lists the smallest frozen half-width containing the central age. A dash means outside ±20 Myr. “Within error” separately flags a target inside the reported age interval. An age overlap only dates the object in that row. The table combines the sulfate sources with selected regional comparisons, without pooling different proxies.</p>
+<table><thead><tr><th>Region and record</th><th>Age (Ma)</th><th>A</th><th>B</th><th>What was dated or assigned</th></tr></thead><tbody>BASIN_TABLE</tbody></table>
+<p>In northern Australia and Gabon the dated organic-rich successions belong to different episodes. Pechenga and Onega share a craton. The two Cuddapah publications reuse seven analyses. Counting each of these as an independent global oxygenation event would overstate the evidence. The comparison covers selected published successions, with no assumption that unsampled basins lacked oxygen.</p>
+<p><strong>Conclusion.</strong> A has a conditional local association with organic burial. B has a restricted-basin sulfate observation at the primary resolution and a separate intrusive age. The evidence does not identify a synchronous global oxygenation pulse at either target.</p>
+</section>

@@ -1,0 +1,15 @@
+region,age_Ma,reported_plus_minus_Myr,note,url,A_age_minus_target_Myr,A_min_window_Myr,A_within_error,B_age_minus_target_Myr,B_min_window_Myr,B_within_error
+Gabon · Francevillian FD,2083,6,Volcanic horizon in the Francevillian succession.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,110.050873,,False,127.114873,,False
+Australia · Pine Creek,2021,10,Older volcanic constraint on the Whites Formation.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,48.050873,,False,65.114873,,False
+Australia · Pine Creek,2019,4,Younger constraint on the Whites Formation.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,46.050873,,False,63.114873,,False
+Canada · Belcher Islands,2017,,Barite compilation age. Remobilization complicates the link to deposition.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6717284/,44.050873,,,61.114873,,
+Russia · Tulomozero,2000,,Approximate age assigned to the OPH sulfate series.,https://doi.org/10.1126/science.aar2687,27.050873,,,44.114873,,
+Russia · lower Zaonega,1982,4.5,Ru1112 single zircon. Its age may predate sedimentation.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,9.050873,10,False,26.114873,,False
+Russia · Jangozero,1975.3,2.8,Ru1104 lava beneath the organic-rich sequence.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,2.350873,5,True,19.414873,20,False
+Russia · Kondopoga,1967.6,3.5,Ru1106 youngest detrital zircon above Zaonega. Conditional younger constraint.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,-5.349127,10,False,11.714873,20,False
+Russia · Zaonega intrusion,1956,5,Dolerite cutting the formation. The sediment was already present.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,-16.949127,20,False,0.114873,5,True
+India · Cuddapah,1950,,Assigned Vempalle sulfate age. Includes seven previously assigned to Tadpatri.,#sulfate,-22.949127,,,-5.885127,10,
+Russia · Pechenga,1922.6,1.1,Ru5610 tuff above carbon-rich shale at Pilgujärvi.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,-50.349127,,False,-33.285127,,False
+India · Tadpatri,1890,,Earlier assignment of the same seven measurements. Comparison only.,#sulfate,-82.949127,,,-65.885127,,
+India · Cuddapah sill,1885.4,3.1,Intrusion gives a minimum age for the beds it cuts.,https://digital.library.adelaide.edu.au/server/api/core/bitstreams/107d9c77-34a5-409b-9199-27575d5b8b5d/content#page=8,-87.549127,,False,-70.485127,,False
+Australia · Pine Creek,1863,2,Gerowie Tuff above the Koolpin Formation.,https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf,-109.949127,,False,-92.885127,,False
