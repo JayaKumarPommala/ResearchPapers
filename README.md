@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+[1,974 Ma • interactive mineral comparison](docs/coincidence/index.html) · [Live addendum](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · Rebuild with `python analysis/coincidence.py .. --clean` using the pinned cache. The original atlas and all 75 frozen files remain unchanged. The published landing page adds a navigation link.
+
 An exploratory comparison of two fixed traditional epochs with geological records from 2,500 to 1,800 Ma. The [interactive report](docs/index.html) includes Sanskrit passages, the Joffre Earth–Moon reconstruction, sampling limits, alternative widths and full references. Open docs/index.html in a browser. The gh-pages branch mirrors the contents of docs at its root.
 
 ## Results
