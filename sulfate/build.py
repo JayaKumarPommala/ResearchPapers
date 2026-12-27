@@ -35,3 +35,18 @@ for x in read('basins'):
     error=x['reported_plus_minus_Myr']
     basins+=tr(f'<a href="{escape(x["url"])}">{escape(x["region"])}</a>',x['age_Ma']+(' ± '+error if error else ''),hit(x,'A'),hit(x,'B'),escape(x['note']))
 html=(base/'sections.html').read_text().replace('SAMPLE_TABLES',tables).replace('TEST_TABLE',tests).replace('BASIN_TABLE',basins)
+
+import runpy
+z=runpy.run_path(str(base/'redox.py'))
+ages=z['ages']
+tests=z['tests']
+assert all(read(key)==[{k:str(v) if v!=None else '' for k,v in row.items()} for row in src] for key,src in [('dates',ages),('exclusion',tests)])
+labels=['Upper Zaonega','Upper Zaonega','Sengoma','Timeball Hill']
+core_rows=''
+for name,r in zip(labels,z['stats']):
+    count=f"{r['passes']} / {r['n']}"+f"""<span class="zb"><i style="width:{100*r['passes']/r['n']:.2f}%"></i></span>"""
+    core_rows+=tr(name+' · '+r['core'],count,f"{r['Mo']:.1f}",f"{r['delta']:+.2f}".replace('-','−'))
+age_rows=''.join(tr(r['record'],f"{r['age_Ma']} ± {r['error_Myr']}",*[f"{r[k+'_offset']:+.6f}".replace('-','−') for k in 'AB'],', '.join(k for k in 'AB' if r[k+'_reported_interval']) or 'Neither') for r in ages[:5])
+window_rows=''.join(tr(r['target'],f"±{r['width']} Myr",f"[{r['low']}, {r['high']})",str(r['pair']),str(r['sulfate']),f"{r['grids_with_remaining_sulfate']} / {r['grids']}") for r in tests)
+shale_rows=''.join(tr(*(escape(v) for v in list(x.values())[1:-1]),'Yes' if x['passes']=='1' else 'No') for x in z['samples'])
+html+=(base/'zaonega.html').read_text().replace('AGE_ROWS',age_rows).replace('CORE_ROWS',core_rows).replace('WINDOW_ROWS',window_rows).replace('SHALE_ROWS',shale_rows)
