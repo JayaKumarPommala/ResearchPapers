@@ -40,7 +40,10 @@ origins=origins.replace('Reading verse 31 alone', 'Viśvanātha reads the night 
 newitems+=''.join(entry('Start here',k,v) for k,v in [('wenlock','430 Ma highstand'),('six','Six Manu junctions'),('nasasea','NASA and oxygen')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#wenlock">430 Ma and the six junctions</a>')
 origins+=(docs/'flood/sections.html').read_text().replace('<a href="flood/windows.csv"', '<a href="#wenlock">430 Ma detail</a><a href="#six">All six tests</a><a href="flood/windows.csv"')
-origins+=(docs/'six/sections.html').read_text()
+newitems+=''.join(entry('Start here',k,v) for k,v in [('bangiomorpha','1,047 Ma fossil age'),('borden','Borden Basin flood'),('craton1047','Cratons at 1,047 Ma')])
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#bangiomorpha">1,047 Ma · Bangiomorpha</a>')
+origins+=(docs/'six/sections.html').read_text().replace('An independent 1,047 Ma fossil coincidence</summary>','The 1,047 Ma fossil coincidence</summary><p><a href="#bangiomorpha">Isotope dating, regional flooding and the craton inventory</a></p>')
+origins+=(docs/'bangiomorpha/sections.html').read_text()
 mark0='<div class="entry" data-key="fields">'
 s=s.replace(mark0,newitems+mark0,1)
 s=s.replace('<section id="fields">',origins+'<section id="fields">',1)

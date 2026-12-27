@@ -86,3 +86,18 @@ el('oldEvent').onchange=locateEvent;locateEvent()
  }
  choice.value=String(rows.findIndex(r=>r[3]));choice.onchange=describeBoundary;describeBoundary();
 }
+
+{
+ const query=el('baffinFind'),hits=el('baffinHits'),records=[...el('baffinGrid').tBodies[0].rows];
+ function filterBaffin(){
+  let shown=0;
+  for(const row of records){
+   const fields=[...row.cells].map(c=>c.textContent);
+   const visible=fields.slice(0,4).join(' ').toLowerCase().includes(query.value.trim().toLowerCase())&&(!hits.checked||[4,5,7].some(i=>Number(fields[i])>0));
+   row.hidden=!visible;
+   if(visible)shown++;
+  }
+  el('baffinCount').textContent=shown+' of '+records.length+' rows · 114 mapped polygons and 3 location checks';
+ }
+ query.oninput=hits.onchange=filterBaffin;filterBaffin();
+}

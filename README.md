@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[Bangiomorpha and 1,047 Ma](docs/atlas.html#bangiomorpha) · [Borden Basin](docs/atlas.html#borden) · [Craton coverage](docs/atlas.html#craton1047)
+
+Run `python analysis/bangiomorpha.py` (NumPy and SciPy) after six.py and before atlas.py. It uses the checked-in snapshot and recomputes the correlated Re–Os regressions from [Table DR1](https://doi.org/10.1130/2018030). For a separate upstream data check, run `python analysis/baffin_snapshot.py CACHE SIX_CACHE GLOBAL_TECTONICS` with pandas, pyshp and Shapely 2. CACHE holds ml, dmnew and su. SIX_CACHE holds anc and old.csv from the pinned six-junction export. GLOBAL_TECTONICS is the Hasterok repository at 6cdcbf021178e9adf65e7f9c3d77c5497a976bf4. [Source URLs and checksums](docs/bangiomorpha/sources.csv) identify the inputs. Dynamic exports can change.
+
 [430 Ma highstand](docs/atlas.html#wenlock) · [Six fixed junctions](docs/atlas.html#six) · [NASA and oxygen](docs/atlas.html#nasasea)
 
 Rebuild the six-junction comparison with `python analysis/six.py` after flood.py and before atlas.py. The checked-in samples and tables suffice. For a separate upstream refresh, `python analysis/snapshot_six.py CACHE SERIES_CSV SOURCES_JSON` takes the raw files named in docs/six/sources.csv and the geology archive’s data/series.csv and sources.json. The PBDB collection exports include two header preamble rows. Refreshing a dynamic database can change counts. Preserve the pinned inputs when reproducing this edition.
