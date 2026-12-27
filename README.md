@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+[Frozen textual coverage](docs/texts/index.html#coverage) · [92 supplementary readings](docs/texts/clues.csv) · [Combined register](docs/texts/combined.csv). Verify with `sha256sum -c texts-frozen.sha256`. The six selected rows and original 690 records are frozen separately from later findings.
+
 [Sanskrit concordance](docs/texts/index.html) · [Live reader](https://jayakumarpommala.github.io/ResearchPapers/texts/) · 690 records including 90 additions. Rebuild with `python analysis/texts.py`.
 
 [1,974 Ma • interactive mineral comparison](docs/coincidence/index.html) · [Live addendum](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · Rebuild with `python analysis/coincidence.py .. --clean` using the pinned cache. The original atlas and all 75 frozen files remain unchanged. The published landing page adds a navigation link.
