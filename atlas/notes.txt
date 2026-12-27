@@ -1,0 +1,163 @@
+rv3 2 Indra steadies the shaking Earth, stills agitated mountains, measures space and props up heaven. Compare the verbs of restraint with the later verb for piling.
+rv2 1 The hymn suspends familiar oppositions, including being and non-being. Its questions about the first condition precede any named Varāha narrative.
+rv2 6 The voice asks who could know the origin, even questioning the reach of the highest observer. No elapsed years are supplied.
+rv 1 Heat, order, truth, night and waters occur in a sequence of emergence.
+rv 2 The year emerges from the ocean. Days and nights are ordered within it.
+rv 3 Yathāpūrvam qualifies the ordering of Sun and Moon. Recurrence of an arrangement leaves the identity of its physical constituents open.
+ts 5 Opening prose unit. Prajāpati moves as wind and sees Earth. As a boar he brings her up. As Viśvakarman he works on her surface. The ensuing expansion motivates the name Pṛthivī.
+bg 17 Day and night are each measured in a thousand yugas.
+bg 18 Manifest beings emerge from the unmanifest at dawn and return to it at nightfall.
+bg 19 Sa eva, “that very same”, qualifies the host of beings. Recurrence alone supplies no rotational history.
+vp1.3 1 Maitreya asks how creative agency belongs to the unconditioned. Parāśara shifts the discussion to powers, time and the creator’s lifespan.
+vp1.3 8 Build the time scale from short human measures through day, month and year. The identity of the observer matters when the unit changes.
+vp1.3 13 Durations and their junctions define the four ages. Verse 15 groups them and counts a thousand cycles to a day.
+vp1.3 16 Manu, sages, deities and their periods organize the day. Keep the reign separate from adjacent junctions.
+vp1.3 22 The account shifts from the fourteen reigns to burning, migration, the ocean and rest. These changes are ordered within a larger clock.
+vp1.3 26 Years and half-lifetimes locate the cycle. The name Vārāha occurs at the end of the chapter.
+vp1.4 1 Maitreya asks about creation at the opening. The answer goes back to the end of the previous kalpa and the deity’s awakening.
+vp1.4 5 Nārāyaṇa is explained through the waters and their relation to his resting place.
+vp1.4 7 Earth is already within the waters. The object is identified before the form for retrieving her is chosen.
+vp1.4 8 The chosen body is a boar. Vedic sacrifice and the witnessing sages frame the descent.
+vp1.4 11 Vasundharā sees the approaching figure and bows. Earth becomes the speaker.
+vp1.4 12 “Lift me out of this today.” The request is present. The closing clause looks back to her origin from him. Compare the variant in the annotated excerpts.
+vp1.4 13 “You raised me before, Janārdana. I consist of you.” Tvayā marks the agent, aham the speaker, uddhṛtā the completed raising and pūrvam its priority. The second half extends dependence to the other elements. No number of cycles intervening is specified.
+vp1.4 14 Earth praises the source of creation, preservation and destruction. In verse 16 the single ocean and the remaining deity explain the setting of her appeal.
+vp1.4 21 The praise reaches Veda, sacrifice and manifested forms. The theological register belongs to the same speech as the rescue claim.
+vp1.4 25 Parāśara resumes narration. The roar, rising body and disturbed water describe retrieval in action.
+vp1.4 30 The sages respond. Sacrificial correspondences locate ritual implements and powers in Varāha’s body.
+vp1.4 38 The hymn turns to knowledge, appearances and divine agency, then asks for creative activity.
+vp1.4 45 He raises Earth and sets her upon the great water. Lifting and placing are successive predicates.
+vp1.4 46 Earth rests like a boat. The image explains her position on the water. It supplies no mass or density measurement.
+vp1.4 47 Samāṃ kṛtvā places levelling before acinod girīn, “he heaped up mountains”. The locative pṛthivyām supplies the surface already there.
+vp1.4 48 The mountains are described as burned in a prior creation. This is the strongest local indication of replacement of earlier relief.
+vp1.4 49 Subdivision of Earth follows the mountains. The closing discussion distinguishes the creator’s agency and the powers of beings.
+vp6.3 1 A threefold division frames this account. Compare the explicit four terms in Bhāgavata 12.4.38 before harmonizing them.
+vp6.3 5 A ladder of time units leads back to the kalpa. Read the small units in this chapter’s own system.
+vp6.3 13 Drought and the exhaustion of waters lead to solar heating. The destructive phase develops through several actions.
+vp6.3 20 Fire extends through the worlds. Separate the locations reached by heat from those occupied by departing inhabitants.
+vp6.3 28 Heat displaces residents. The subsequent appearance of great clouds reverses the movement from drying to flooding.
+vp6.3 31 Colours and shapes distinguish the clouds. Thunder and rain prepare the transition to one body of water.
+vp6.3 38 Fire subsides under rainfall. Darkness and continued water introduce the next chapter.
+vp6.4 1 The waters, wind and reclining deity mark the end of the flood sequence.
+vp6.4 7 The account names periodic dissolution and associates waking with activity. Compare day, sleep and renewed creation.
+vp6.4 11 The argument changes scale to dissolution of the elements. Do not transfer every subsequent effect to each night.
+bp1.3 15 This short catalogue places the fish and the rescue of Vaivasvata Manu at the Cākṣuṣa inundation. Keep that setting beside the night language of 8.24.
+bp3.8 10 The deity rests in water. Verse 11 places subtle constituents within him and compares their condition to fire in wood. Latency leaves open the fate of ordinary ecosystems.
+bp3.11 22 Brahmā’s day, its night and the succession of Manus introduce repeated creation. These numbers define a duration.
+bp3.11 27 Darkness and withdrawal affect the three worlds. Check the neighboring lines before assigning the scope of the event.
+bp3.11 29 Heat drives Bhṛgu and others from Mahar to Jana. This is 3.11.30 in the reference paper. Survival here involves departure.
+bp3.11 30 Wind-driven waves flood the three worlds in the GRETIL sequence.
+bp3.11 31 Hari rests on Ananta in yogic sleep while inhabitants of Jana praise him.
+bp3.11 32 Days and nights accumulate into a lifetime. The subsequent account names successive kalpas, including Vārāha at 36.
+bp3.13 1 Vidura’s renewed question and Maitreya’s response introduce Manu as an agent charged with governing creation.
+bp3.13 6 Manu asks for direction. Brahmā’s injunctions concern offspring, righteous rule and sacrifice.
+bp3.13 14 Manu accepts the charge and asks for a place for himself and his subjects.
+bp3.13 15 Earth is the dwelling of beings and is submerged. Uddharaṇe names the requested raising as the object of effort.
+bp3.13 16 Brahmā sees Earth amid the waters and considers how to bring her up.
+bp3.13 17 Sṛjato me means “while I was creating”. The flooding happens during that activity. Brahmā appeals to the one from whom he came.
+bp3.13 18 The small boar appears and grows. The witnesses question its identity before hearing its roar.
+bp3.13 23 The roar prompts the sages’ response. Varāha prepares to enter the water.
+bp3.13 28 Smell leads the search. The impact disturbs the sea.
+bp3.13 30 He sees Earth, the receptacle of life that he previously placed there. Identifying a habitat does not enumerate surviving organisms.
+bp3.13 31 This witness inserts a benedictory picture of the bearer. The paper’s next quoted action follows in GRETIL 32.
+bp3.13 32 Raising submerged Earth on his tusk, he emerges. The intervening combat belongs to the narrative of this witness.
+bp3.13 34 Earth is visible on the tusk. The sages read Varāha’s body through sacrificial forms, implements and rites.
+bp3.13 41 The hymn returns to Earth on the tusk. Verse 43 requests establishment. Praise precedes the narrated act of placement.
+bp3.13 47 The protector sets Earth on the water. Compare Viṣṇu 1.4.45–46. No dated mountain pulse is specified here.
+bp3.13 48 The closing verses give the religious benefit of hearing the account.
+bp8.24 1 The king asks why the deity assumed a fish form. The answer frames embodiment as divine action.
+bp8.24 7 The former kalpa, Brahmā’s sleep, loss of the Vedas and fish form frame the subsequent account of Satyavrata.
+bp8.24 10 The king’s identity is connected with Manu. Keep the setting of 1.3.15 in view.
+bp8.24 12 The king encounters a small fish. Its need for protection sets off successive changes of container.
+bp8.24 20 Each larger habitat proves inadequate. The fish’s response at the ocean provokes recognition.
+bp8.24 26 The king recognizes extraordinary agency and asks the purpose of this form.
+bp8.24 31 The reply places the coming inundation in a narrative of ending.
+bp8.24 32 The warning specifies the seventh day. This is a wait until flooding, distinct from the voyage.
+bp8.24 33 A vessel is promised when the three worlds are submerged.
+bp8.24 34 Plants, diverse seeds, the seven sages and associated beings define the protected company.
+bp8.24 35 The great boat travels on a dark single ocean by the radiance of the sages.
+bp8.24 36 The vessel is to be tied to the horn with a serpent.
+bp8.24 37 The fish promises to tow the boat for the duration expressed as brāhmī niśā. Viśvanātha distinguishes two manifestations of the fish and takes the shorter sleep as analogous.
+bp8.24 38 Teaching is promised. The king awaits fulfillment.
+bp8.24 41 The sea rises under heavy rains. Jīva’s gloss treats this as exceptional periodic dissolution with secondary use of night.
+bp8.24 42 Boarding, recognition and fastening to the horn carry out the earlier instructions.
+bp8.24 46 The king’s prayer turns to ignorance and guidance. Śrīdhara compares the exceptional scene to a disclosure like Mārkaṇḍeya’s vision.
+bp8.24 54 Instruction, recovery of Vedic knowledge and Satyavrata’s later identity close the episode.
+bp12.4 1 Time scales introduce day and night. Verses 2–4 describe dissolution of three worlds while Brahmā sleeps.
+bp12.4 5 The lifetime boundary opens a different sequence of drought, heating and dissolution.
+bp12.4 12 Rain and the single ocean lead into the loss of elemental properties. Physical analogies cannot establish a geological date for this metaphysics.
+bp12.4 18 The account follows the constituents back toward their unmanifest condition.
+bp12.4 23 Attention shifts to cognition, appearance and its ground. The analogy of worked gold comes in verse 31.
+bp12.4 32 Cloud and Sun illustrate obscuration. Verse 34 concerns the severing of bondage through knowledge.
+bp12.4 35 Continuous transformation can escape direct perception. This is the immediate context of nitya.
+bp12.4 38 Four names close the classification. Continuous transformation, periodic dissolution, elemental dissolution and liberation have different subjects.
+mat 1 Arjuna asks about the boar manifestation, including its form and purpose.
+mat 5 The answer introduces Nārāyaṇa raising Earth with the tusk before expanding the cosmological setting.
+mat 9 The account lists divine powers and living categories. Their enumeration sets up their withdrawal.
+mat 14 A completed cycle introduces destruction, heat and the reaction of the inhabitants.
+mat 21 The world is withdrawn. A sequence of absences describes the changed scene.
+mat 27 The figure who remains is described amid the waters. Sleeping and the passage of cosmic time frame renewal.
+vayu 1 The flood conceals distinctions. The thousand-headed being sleeps in water and wakes to an empty world.
+vayu 5 The name Nārāyaṇa is related to the waters. A thousand yugas of night precede the creative role.
+vayu 7 Movement as wind leads to recognition of submerged Earth. The choice of a body follows the search.
+vayu 11 Scale and anatomy establish the boar’s fitness for the water. Mountain imagery here describes the body.
+vayu 15 Parts of the boar correspond to sacrifice. The identification includes temporal and ritual terms. Compare Brahmāṇḍa 1.5.15–23 in a different order.
+vayu 23 Prajāpati approaches the water-covered Earth, raises her and arranges the waters.
+vayu 24 Ocean water goes to oceans and river water to rivers. The tusk raises Earth from Rasātala for the worlds’ welfare.
+vayu 25 The destination is her own place, svasthāna. The next verse tests how she stays there.
+vayu 26 Earth rests like a great boat. The simile concerns support on the water.
+vayu 27 Raising precedes the resolve to divide. Samīkṛtya supplies levelling before the finite verb acinot, with mountains as object.
+vayu 28 The narration looks back. Fire had broken apart the previous mountains, viśīrṇāḥ. The order of telling reverses the order of events.
+vayu 29 This reading has śaityāt, cold, with wind, gathered waters and localized pouring. Compare the uncertain first word in Brahmāṇḍa 1.5.26.
+vayu 30 The verse gives word explanations for acala, parvata, giri and śiloccaya. Cayana expresses accumulation within this etymological exercise.
+vayu 31 Viśvakarman repeatedly divides at kalpa openings. Punaḥ punaḥ establishes recurrence without naming a particular mountain range.
+vayu 32 Oceans, seven divisions, mountains and worlds form an ordered setting before renewed population.
+bra 1 Water pervades Earth. Sleep, awakening and the explanation of Nārāyaṇa parallel Vāyu 6.1–5.
+bra 6 The duration of rest precedes the search over the water and choice of form.
+bra 11 The boar’s dimensions and appearance lead into ritual anatomy.
+bra 15 The correspondences map sacrifice onto the body. Shared wording with Vāyu limits any claim of independent testimony.
+bra 24 The latter clauses separate ocean and river waters and describe piling mountains. The opening is difficult in this transcription. Do not import Vāyu’s missing wording silently.
+bra 25 Vilīnāḥ describes the former mountains’ disappearance in fire. Vāyu instead reads viśīrṇāḥ, broken apart. Neither word specifies a melt fraction.
+bra 26 The displayed witness reads satyād, where Vāyu has śaityād. The second half associates places of pouring with the emergence of mountains. A precise cooling mechanism depends on a disputed reading.
+bra 27 Repeated division by Viśvakarman leads to the ordered inhabited world.
+bra 29 World formation passes into the next creation sequence.
+li 1 The opening defines the use of day and night for creation and rest, then turns to the scale of the ages.
+li 50 The account of transformation, equilibrium and repeated creators prepares the shift in scale.
+li 57 Sleep and the inundated worlds set the conditions for creative intent.
+li 60 The intention to create is followed by taking up the flooded Earth. Read across the verse break.
+li 61 In boar form he sets Earth as before. Pūrvavat recurs for rivers and oceans. The comparison is one of arrangement.
+li 62 Removing hollows and heights precedes piling all the formerly burned mountains. The action sequence is explicit.
+li 63 The description widens to the worlds and renewed creation.
+ss1 15 The four-age cycle and the shares of the ages supply the units for the following arithmetic.
+ss1 18 Seventy-one cycles constitute a Manu period. A flood junction of Kṛta duration follows.
+ss1 19 Fourteen Manus with junctions and a fifteenth initial junction close the day. 14 × 71 + 15 × 0.4 = 1,000.
+ss1 20 The day is scaled to a thousand cycles. The night and lifespan give the enclosing chronology.
+ss1 22 Count six completed Manus and the completed ages of the seventh. The elapsed part of the present cycle is distinct from the creation allowance.
+ss1 24 Read kṛta, adri and veda as 4, 7, 4 with the hundred multiplier. 47,400 divine years × 360 = 17.064 Myr. This is a duration, not an independently dated end of mountain building.
+ss1 45 Gather the first six Manus, their junctions and the opening junction, then the elapsed part of Vaivasvata.
+ss1 46 Trighana is 3 cubed. Add 27 cycles and Kṛta, then projjhya, subtract the creation time. The subtraction establishes an origin for calculation.
+ss1 47 The stated total ends at Kṛta. To reach the working present, add Tretā, Dvāpara and the fixed elapsed Kali count. A and B remain separated by 17.064 Myr.
+ss3 9 The computation of the displacement of the stellar circle belongs to the text’s own model. A model for changing positions cannot by itself show continuous rotation through a cosmic night.
+ss12 14 Aniruddha manifests in the egg. Verses 15–18 develop the solar names and the relation to time.
+ss12 19 Eṣa looks back to the preceding solar subject. The chariot wheel is the year. Paryaṭati and sarvadā describe continual travel, with no explicit night boundary or terrestrial angular rate.
+ss12 20 The account shifts from the divine source to Brahmā’s creative activity.
+ss12 23 The elements and luminaries enter the creation sequence. This is a different predicate from travelling in verse 19.
+ss12 32 The terrestrial sphere is situated centrally. A position alone cannot decide a spin rate.
+ss12 43 The two polar stars and their apparent elevations belong to observational geometry.
+ab3 5 Solar, lunar and sidereal units are defined by revolutions and conjunctions. Read with the boat analogy in the next entry. The transcription separates grammatical components.
+ab4 9 A passenger sees stationary objects move in reverse. The westward appearance of stars at Laṅkā is explained through relative motion. It does not quantify a palaeorotation rate.
+vp1.12 90 Dhruva’s promised position is compared with other celestial stations.
+vp1.12 93 Tenures of a four-age cycle and a Manu period lead to a kalpa grant. Verse 94 links Sunīti’s residence to that span. No next incumbent is named.
+vp2.8 39 The wheel and hub model compares circular movement at differing distances.
+vp2.8 95 Read the spatial language with the limit ābhūtasaṃplava. The extent of a region and the tenure of a person are distinct questions.
+vp2.12 24 The connected luminaries, Dhruva and the rotating apparatus explain apparent circuits. They supply no dated change of the terrestrial axis.
+bp4.9 20 The divine grant describes a previously unoccupied position and endurance beyond kalpa residents. This complicates an automatic succession model.
+bp5.23 1 Uttānapāda’s son supports those who live for a kalpa. The following post and tether analogy describes coordinated circulation.
+db 2 The pole, its occupant and surrounding circuit appear together. Separate the stated duration of travel from any proposed succession to office.
+bra22 6 Dhruva at the tail of Śiśumāra is the pivot. Verse 11 extends the account to seasons, weather and human welfare.
+bra23 104 The closing account relates luminary motion to Dhruva. Compare Vāyu 52 for the recurrence of this scheme.
+mat125 5 The son of Uttānapāda functions as a post. His motion and the motion of dependent lights are linked.
+li54 26 A potter’s wheel provides the analogy. The text associates the attainment of Dhruva’s position with divine favour.
+li54 54 Kalpa-end rain and flooding introduce another context. Neither verse names a replacement pole star.
+v51 6 The pivot, rays and moving lights form a parallel to Brahmāṇḍa 1.22. Keep the different chapter numbers visible.
+v52 95 The closing verses return to Dhruva and the connected celestial system. No succession timetable follows.

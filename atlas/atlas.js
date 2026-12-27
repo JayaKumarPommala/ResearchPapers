@@ -34,7 +34,7 @@ function txt(x,y,text,anchor='middle',fill='#425c50'){return '<text x="'+x+'" y=
 function line(x,y,X,Y,c,d=''){return '<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-dasharray="'+d+'"/>'}
 function dot(x,y,c,r=4){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
 function graph(id,m){
-let d=DB.profile,vs=d.map(r=>r[m]),lo=Math.min(...vs,0),hi=Math.max(...vs,0),X=a=>76+(2500-a)*.94,Y=n=>220-168*(n-lo)/(hi-lo),s='';
+let d=id==='profile'?DB['clean-profile']:DB.profile,vs=d.map(r=>r[m]),lo=Math.min(...vs,0),hi=Math.max(...vs,0),X=a=>76+(2500-a)*.94,Y=n=>220-168*(n-lo)/(hi-lo),s='';
 for(let j=0;j<=4;j++){let v=lo+j*(hi-lo)/4;s+=line(76,Y(v),734,Y(v),'#dce5df')+txt(65,Y(v)+5,fmt(v,m),'end')}
 for(let a=2500;a>=1800;a-=100)s+=txt(X(a),245,a);
 s+=txt(405,268,'Million years ago · older to younger');
@@ -43,14 +43,14 @@ s+='<polyline points="'+d.map(v=>X(v.age)+','+Y(v[m])).join(' ')+'" fill="none" 
 d.forEach((v,i)=>s+=dot(X(v.age),Y(v[m]),id==='profile'&&i===+el('band').value?rust:green,id==='profile'&&i===+el('band').value?7:3));
 svg(id,'20 Myr profile · '+m,s,276)}
 function compare(){
-let m=el('measure').value,w=+el('window').value,rs=DB.ranks.filter(v=>v.width===w&&v.metric===m),low=['det','sample','ign','ratio','lu'].includes(m);
-let values=DB.blocks.filter(v=>v.width===w&&v[m]!==null).map(v=>v[m]).sort((a,b)=>a-b),total=[...values,...rs.map(r=>r.value)],min=Math.min(...total),max=Math.max(...total),X=n=>45+685*(n-min)/(max-min);
+let m=el('measure').value,w=+el('window').value,rs=DB['clean-ranks'].filter(v=>v.width===w&&v.metric===m),low=['det','sample','ign','ratio','lu'].includes(m);
+let values=DB['clean-blocks'].filter(v=>v.width===w&&v[m]!==null).map(v=>v[m]).sort((a,b)=>a-b),total=[...values,...rs.map(r=>r.value)],min=Math.min(...total),max=Math.max(...total),X=n=>45+685*(n-min)/(max-min);
 el('comparison').innerHTML='<div class="grid2">'+rs.map(r=>'<article><strong>'+r.label+' · '+fmt(r.value,m)+'</strong><br>'+(low?r.at_most:r.at_least)+' / '+r.controls+' controls as '+(low?'low':'high')+'</article>').join('')+'</div>';
 let s=line(45,64,730,64,'#a4b7af');values.forEach((v,i)=>s+=dot(X(v),64+(i%3-1)*8,'#859e95'));
 rs.forEach((v,i)=>{let x=X(v.value),c=i?rust:green;s+=line(x,28,x,88,c)+txt(x,i?110:20,v.label,'middle',c)+dot(x,64,c,6)});
 s+=txt(45,133,fmt(min,m),'start')+txt(730,133,fmt(max,m),'end')+txt(390,133,'Control median '+fmt(rs[0].median,m));svg('strip','Target positions among unrelated time blocks',s,150);
 inspect()}
-function inspect(){let m=el('measure').value,r=DB.profile[el('band').value];graph('profile',m);el('inspect').textContent=(r.age+10)+'–'+(r.age-10)+' Ma · '+fmt(r[m],m)+' · '+r.n+' trace analyses · '+r.sample_n+' detrital samples · '+r.ign_n+' igneous analyses'}
+function inspect(){let m=el('measure').value,r=DB['clean-profile'][el('band').value];graph('profile',m);el('inspect').textContent=(r.age+10)+'–'+(r.age-10)+' Ma · '+fmt(r[m],m)+' · '+r.n+' trace analyses · '+r.sample_n+' detrital samples · '+r.ign_n+' igneous analyses'}
 el('measure').onchange=el('window').onchange=compare;el('band').oninput=inspect;
 graph('hfplot','sample');graph('rootplot','dual');compare();
 function filterVerses(){let q=norm(el('query').value),src=el('source').value,n=0;

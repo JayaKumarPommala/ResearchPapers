@@ -45,3 +45,23 @@ The trace source is [C. Verdel's compilation](https://github.com/cverdel/zircon_
 - studies, sensitivity and ds24 document study balance, leave-one-out comparisons and the shared Mongolian granite gneiss. The 14 DS24 labels in the two primary windows were checked against Bold et al., Lithosphere, Fig. 6A.
 - halves and contrasts compare younger and older observations. The source archives contain unmatched grains, so the findings apply to population statistics. We make no inference that a low-Lu spot and a negative εHf grain occurred in the same zircon.
 - The earlier shifted-date analysis and Earth–Moon checks are unchanged. The atlas adapts the navigation and reading workflow of the Lagadha reference. The calendar-specific day, tithi and observational tools are represented here by interval, proxy and sensitivity controls.
+
+## Verse alignment and craton audit
+
+[Aligned readings](https://jayakumarpommala.github.io/ResearchPapers/#sequence) · [Spatial tests](https://jayakumarpommala.github.io/ResearchPapers/#cratons) · [Age register](https://jayakumarpommala.github.io/ResearchPapers/#minerals) · [Final tables](https://jayakumarpommala.github.io/ResearchPapers/#register)
+
+The reader has 542 numbered source entries, 39 quotation blocks from the two [reference manuscripts](https://github.com/JayaKumarPommala/ResearchPapers/tree/fba736dfb0651d89122051286ca1aa0de775a7db/Earth_Across_Kalpas/reference) and 19 earlier annotated selections. Overlap is deliberate. Source links and English guides by range are in docs/data/passages.csv. GRETIL texts are transliterated, Wikisource transcriptions normalized, and the manuscripts retain their own numbering. Wikisource contributors are credited via the edition links and page histories, subject to [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) where applicable.
+
+For the expanded comparison install pyreadr, openpyxl, shapely 2 and pyshp in addition to the dependencies above. Keep the raw files from test_dates.py and roots.py. Download the [EarthChem workbook](https://ecl.earthchem.org/view.php?id=1316) as cache/brown.xlsx. In the repository root run
+
+```sh
+git clone https://github.com/dhasterok/global_tectonics cache/prov
+git -C cache/prov checkout 6cdcbf021178e9adf65e7f9c3d77c5497a976bf4
+git clone https://github.com/spielmanlab/dragon cache/dragon
+git -C cache/dragon checkout 00cd07f4e807e5814b1a94cd7a9a2b3c4752b2ec
+python analysis/cratons.py cache --clean
+python analysis/occurrences.py cache
+python analysis/refresh.py
+```
+
+Clean tables use the unchanged A and B and exclude DS24 throughout trace calculations. The Hf sample metadata permit a conservative geographic exclusion only. All 114 Hasterok features are retained by file order, including two identically named Kibaran entries. Missing records are separate from negative results. Craton polygons cannot locate the sources of transported sediment. The [MED cache in DRAGON](https://doi.org/10.3389/feart.2020.585087) records occurrence ranges without coordinates. It is tested independently of the direct dates in atlas/minerals.csv. Repeated ages and localities are correlated. The direct chronometers are selected case studies, with no claim of a complete mineral chronology for every craton.

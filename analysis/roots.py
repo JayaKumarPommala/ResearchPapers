@@ -14,6 +14,9 @@ if not (cache/'trace.csv').exists():
  urllib.request.urlretrieve('https://raw.githubusercontent.com/cverdel/zircon_petrochronology/dd7da35e477fee208fa1b04e0d023e107b5e42c8/zircon_data_table_v0.csv',cache/'trace.csv')
 r=read('trace.csv','393d92d0961d062e3ed53ca0ac9692da3f6e3e94992b4771b4687557f939fd98',encoding='latin1')
 r=r[(r.Lu>0)&(r.Dy>0)&r.Selected_age.between(1800,2500)].copy()
+clean='--clean' in sys.argv
+if clean:
+ r=r[~r.Analysis.fillna('').str.contains('DS24',case=False)&~r.Sample.fillna('').astype(str).str.contains('DS24',case=False)].copy()
 r['ratio']=(r.Lu/r.Dy)/(.0254/.254)
 r['low']=(r.Lu<20)&(r.ratio<3.5)
 r['strict']=(r.Lu<10)&(r.ratio<3.5)
@@ -21,6 +24,8 @@ r['age']=r.Selected_age
 g=read('grains.gz','96dc1d6de622f2043b336a5ea1a5c555c80c58cf5941da90da5cb3cbfdbd4b25',skiprows=3)
 s=read('samples.gz','19183f450a9caf39d0d3fdf9551063819819be7c01551acb0e59dfdd26aa5fd7',skiprows=3)
 g=g[g.age_ma.between(1800,2500)&g.eps_hf_t.notna()].merge(s[['sample_key','continent']],on='sample_key',validate='many_to_one')
+if clean:
+ g=g[~g.sample_key.isin(s.loc[s.country.str.contains('Mongol',case=False,na=False)|s.geol_subunit.str.contains('Khavchig|DS24',case=False,na=False),'sample_key'])].copy()
 g['age']=g.age_ma
 A,B=1972.949127,1955.885127
 def choose(d,t,w):
@@ -33,7 +38,7 @@ def calc(t,w):
  sample=det.groupby('sample_key').eps_hf_t.median()
  return dict(age=t,width=w,n=len(z),hits=z.low.sum(),dual=z.low.mean(),strict=z.strict.mean(),lu=z.Lu.median(),ratio=z.ratio.median(),balanced=z.groupby('Reference').low.mean().mean(),uncertainty=z.Age_2s_error.median(),studies=z.Reference.nunique(),det_n=len(det),det=det.eps_hf_t.median(),sample_n=len(sample),sample=sample.median(),negative=(sample<0).mean(),ign_n=len(ig),ign=ig.groupby('sample_key').eps_hf_t.median().median())
 def save(rows,name):
- pd.DataFrame(rows).to_csv(out/(name+'.csv'),index=False,float_format='%.8f')
+ pd.DataFrame(rows).to_csv(out/(('clean-' if clean else '')+name+'.csv'),index=False,float_format='%.8f')
 trials=[];loo=[];results=[];summary=[];changes=[]
 for w in (5,10,20):
  # Non-overlapping, floor-aligned control blocks, excluding windows overlapping either target.
@@ -78,4 +83,4 @@ audit=[]
 for t in [A,B]+[q['age'] for q in trials if q['width']==10]:
  z=choose(r,t,10);d=z[~ds.loc[z.index]]
  audit.append(dict(age=t,without=len(d),remaining_hits=d.low.sum(),share=d.low.mean(),removed=len(z)-len(d),removed_hits=z.low.sum()-d.low.sum()))
-save(audit,'ds24')
+if not clean: save(audit,'ds24')
