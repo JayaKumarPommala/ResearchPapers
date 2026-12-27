@@ -4,15 +4,17 @@
 
 ## Interactive companion
 
-[Tsuchiya et al. · figure audit](https://jayakumarpommala.github.io/ResearchPapers/#tsuchiya) · [Independent calculation](atlas/atlas.html#solver) · [One-yojana cycle test](atlas/atlas.html#cyclecheck) · [Numerical profiles](atlas/tsuchiya/profiles.csv) · [Source](https://github.com/JayaKumarPommala/ResearchPapers/blob/0bd15f20d40b23c0cf4366aa905a6eaeba24a58f/analysis/tsuchiya.py)
+[Big Bang and Earth](https://jayakumarpommala.github.io/ResearchPapers/#cosmos) · [Kalpa arithmetic](atlas/atlas.html#kalpatime) · [Three and four dissolutions](atlas/atlas.html#pralaya) · [Before this kalpa](atlas/atlas.html#beforekalpa) · [Sanskrit and English](atlas/origins/readings.csv)
+
+[Tsuchiya et al. · figure audit](https://jayakumarpommala.github.io/ResearchPapers/#tsuchiya) · [Independent calculation](atlas/atlas.html#solver) · [One-yojana cycle test](atlas/atlas.html#cyclecheck) · [Numerical profiles](atlas/tsuchiya/profiles.csv) · [Source](https://github.com/JayaKumarPommala/ResearchPapers/blob/689c4b5165bd88454ce16b0bd9320fdbbb7522ed/analysis/tsuchiya.py)
 
 [Unified atlas](https://jayakumarpommala.github.io/ResearchPapers/) · [Portable HTML](atlas/atlas.html) · [Thermal history](https://jayakumarpommala.github.io/ResearchPapers/#thermal) · [Planetary radius](https://jayakumarpommala.github.io/ResearchPapers/#radius) · [Calculated results](atlas/thermal/results.json)
 
-[Deep Earth · one yojana, crust and water](https://jayakumarpommala.github.io/ResearchPapers/mantle/) · [Local study](atlas/mantle/index.html) · [Results](atlas/mantle/results.json) · [Calculation](https://github.com/JayaKumarPommala/ResearchPapers/blob/0bd15f20d40b23c0cf4366aa905a6eaeba24a58f/analysis/mantle.py)
+[Deep Earth · one yojana, crust and water](https://jayakumarpommala.github.io/ResearchPapers/mantle/) · [Local study](atlas/mantle/index.html) · [Results](atlas/mantle/results.json) · [Calculation](https://github.com/JayaKumarPommala/ResearchPapers/blob/689c4b5165bd88454ce16b0bd9320fdbbb7522ed/analysis/mantle.py)
 
 [Nīlakaṇṭha · sediment packing and lithification](https://jayakumarpommala.github.io/ResearchPapers/packing/) · [Local HTML](atlas/packing/index.html) · [17 curves](atlas/packing/lithologies.csv) · [Regional volumes](atlas/packing/regions.csv)
 
-[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/0bd15f20d40b23c0cf4366aa905a6eaeba24a58f/analysis/gola8.py)
+[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/689c4b5165bd88454ce16b0bd9320fdbbb7522ed/analysis/gola8.py)
 
 The commentary study compares one yojana of radial change with the LR04 marine series, cosmogenic basin measurements and geodetic uncertainty. The native result is one dhanus per 544,320 solar years averaged over a phase.
 
@@ -26,7 +28,7 @@ The concordance adds 90 readings and glosses to the original 600 entries, includ
 
 [1,974 Ma · Congo rutile and Limpopo garnet](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · [Local comparison and regional controls](atlas/coincidence/index.html)
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=0bd15f2#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/0bd15f20d40b23c0cf4366aa905a6eaeba24a58f)
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=689c4b5#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/689c4b5165bd88454ce16b0bd9320fdbbb7522ed)
 
 Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 
