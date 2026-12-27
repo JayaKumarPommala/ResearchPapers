@@ -1,0 +1,21 @@
+collection_no,cc,collection_name,formation,polygon,records,land_mask,treatment
+192009,IN,Dehri,Rampur Shale,-1,1,False,Other basins
+221355,CA,15RAT-T17,Nelson Head,65,42,False,Other basins
+224782,IN,"Lodhwara Hill, Karwi",,78,1,False,Other basins
+225847,IN,Rampura (Kaimur Group),,78,5,False,Other basins
+227542,CA,"GSC 84 JDL 66/4, Bylot Island",Angmaat,70,1,False,Related succession
+227543,CA,"GSC 84 JDI 100/2, Bylot Island",Angmaat,70,5,False,Related succession
+227544,CA,"GSC 79 JDL 97/A, Bylot Island",Victor Bay,70,4,False,Related succession
+227545,CA,"GSC 79 JD 285/2, Bylot Island",Angmaat,70,2,False,Related succession
+227546,CA,"GSC 77 JDP 32/4, Borden Peninsula",Nanisivik,70,2,True,Baffin excluded
+227547,CA,"GSC 77 JDM 73/1A, Borden Peninsula",Nanisivik,70,1,True,Baffin excluded
+227548,CA,"GSC 79 JD 96/5, Milne Inlet",Victor Bay,70,24,True,Baffin excluded
+227549,CA,"GSC 79 JD 105/1, Milne Inlet",Angmaat,70,4,True,Baffin excluded
+227550,CA,"GSC 79 JD 100/2, Milne Inlet",Angmaat,70,1,True,Baffin excluded
+227551,CA,"GSC 79 JD 100/3, Milne Inlet",Angmaat,70,5,True,Baffin excluded
+227552,CA,"GSC 68 JD 197/2, Milne Inlet",Angmaat,70,2,True,Baffin excluded
+227553,CA,"GSC 79 JDT 34/6A, Milne Inlet",Angmaat,70,6,False,Baffin excluded
+227554,CA,"GSC 68 JD 205/3, Milne Inlet",Angmaat,70,5,True,Baffin excluded
+227555,CA,"GSC 78 JDI 256T/1, Milne Inlet",Angmaat,70,2,False,Baffin excluded
+227556,CA,"87-HUST, Somerset Island",Hunting,-1,6,False,Related succession
+230319,CN,Shileicun,Nanfen,-1,1,False,Other basins

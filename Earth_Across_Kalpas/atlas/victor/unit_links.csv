@@ -1,0 +1,25 @@
+unit_id,col_id,unit_name,clat,clng,t_age,b_age,units_above,units_below,environ,setting
+42897,1503,unnamed,72.086,-121.068,720.0,1200.0,0,0,inferred marine  marine ,marine
+38310,1663,unnamed,65.053,-125.65,923.1318,1150.0,38311,0,inferred marine  marine ,marine
+38124,1655,Lower Tindir Gp,65.829,-138.751,953.88,1100.002,38125,38123,inferred marine  marine ,marine
+42695,441,Middle Run,41.041,-83.613,969.2,1100.0,0,0,fluvial indet. fluvial non-marine |alluvial fan landscape non-marine ,non-marine
+6207,195,Jacobsville Sandstone,46.578,-87.64,972.0,1090.0,0,6208,fluvial-lacustrine indet. fluvial non-marine ,non-marine
+6194,193,Jacobsville Sandstone,46.207,-89.039,972.0,1090.0,0,6195,fluvial-lacustrine indet. fluvial non-marine ,non-marine
+11241,427,Jacobsville Sandstone,46.373,-85.766,972.0,1090.0,0,0,fluvial indet. fluvial non-marine ,non-marine
+42694,442,Middle Run,40.45,-84.278,972.0,1100.0,0,0,fluvial indet. fluvial non-marine |alluvial fan landscape non-marine ,non-marine
+42693,443,Middle Run,39.433,-84.116,986.0,1100.0,0,0,fluvial indet. fluvial non-marine |alluvial fan landscape non-marine ,non-marine
+38093,1653,Shaler Gp,68.317,-126.655,1000.0,1100.002,38094,38092,inferred marine  marine ,marine
+3007,80,Red Clastics,42.511,-94.241,1000.0,1140.0,0,0,non-marine  non-marine ,non-marine
+6154,191,Orienta Sandstone,46.408,-90.74,1020.0,1046.0,6153,"6155,6157",fluvial braided fluvial non-marine ,non-marine
+5533,158,Tillman Metasediments,34.261,-97.495,1020.0,1180.0,0,0,inferred marine  marine ,marine
+5999,185,Chengwatana Volcanic Gp,43.7,-92.85,1030.0,1080.0,6000,0,non-marine  non-marine ,non-marine
+21942,753,Coppermine River,67.538,-113.812,1030.0,1090.0,0,21943,inferred marine  marine ,marine
+1940,54,Lanoria Quartzite,31.909,-106.502,1034.0,1101.0,1939,1941,inferred marine  marine ,marine
+2077,57,Allamoore Fm,31.377,-105.046,1034.0,1101.0,2076,"2078,2080",inferred marine  marine ,marine
+21924,752,Coppermine River,67.053,-118.455,1037.5,1054.0,0,21925,inferred marine  marine ,marine
+3011,81,Red Clastics,42.751,-92.798,1040.0,1120.0,0,0,non-marine  non-marine ,non-marine
+3345,89,Red Clastics,41.543,-94.031,1040.0,1060.0,0,3346,non-marine  non-marine ,non-marine
+3228,87,Keweenawan Red Clastics,41.123,-96.095,1040.0,1076.666,0,3229,inferred marine  marine ,marine
+38116,1654,Rae Gp,68.64,-123.42,1040.02,1084.0,38117,0,marine  marine ,marine
+6186,192,Unnamed,46.366,-89.682,1041.666,1045.0,6185,0,inferred marine  marine ,marine
+6157,191,Freda Sandstone,46.408,-90.74,1046.0,1062.0,"6154,6155",6158,fluvial indet. fluvial non-marine ,non-marine
