@@ -1,0 +1,67 @@
+junction,older_Ma,younger_Ma,marker,kind,published_old_Ma,published_young_Ma,point_inside,overlap_Myr,gap_Myr,source
+1,1664.501127,1662.773127,Victor Bay lower shale,deposition,1062,1030,False,0,600.773127,Gibson et al. 2018
+1,1664.501127,1662.773127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,930.573127,Rooney et al. 2015
+1,1664.501127,1662.773127,Sturtian older bound,onset bracket,717.6,717.2,False,0,945.173127,Science Advances adc9430
+1,1664.501127,1662.773127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,945.473127,Science Advances adc9430
+1,1664.501127,1662.773127,Sturtian extent,"episode, rounded endpoints",717,660,,0,945.773127,Rooney et al. 2015
+1,1664.501127,1662.773127,Marinoan termination,rounded end,635,635,False,0,1027.773127,Rooney et al. 2015
+1,1664.501127,1662.773127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,1230.273127,Wenlock U-Pb
+1,1664.501127,1662.773127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0,1233.593127,Wenlock U-Pb
+1,1664.501127,1662.773127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,1234.053127,Wenlock U-Pb
+1,1664.501127,1662.773127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,1234.203127,Wenlock U-Pb
+1,1664.501127,1662.773127,OAE1a,anoxia onset,119.622,119.471,False,0,1543.151127,Science Advances adn8365
+2,1356.053127,1354.325127,Victor Bay lower shale,deposition,1062,1030,False,0,292.325127,Gibson et al. 2018
+2,1356.053127,1354.325127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,622.125127,Rooney et al. 2015
+2,1356.053127,1354.325127,Sturtian older bound,onset bracket,717.6,717.2,False,0,636.725127,Science Advances adc9430
+2,1356.053127,1354.325127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,637.025127,Science Advances adc9430
+2,1356.053127,1354.325127,Sturtian extent,"episode, rounded endpoints",717,660,,0,637.325127,Rooney et al. 2015
+2,1356.053127,1354.325127,Marinoan termination,rounded end,635,635,False,0,719.325127,Rooney et al. 2015
+2,1356.053127,1354.325127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,921.825127,Wenlock U-Pb
+2,1356.053127,1354.325127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0,925.145127,Wenlock U-Pb
+2,1356.053127,1354.325127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,925.605127,Wenlock U-Pb
+2,1356.053127,1354.325127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,925.755127,Wenlock U-Pb
+2,1356.053127,1354.325127,OAE1a,anoxia onset,119.622,119.471,False,0,1234.703127,Science Advances adn8365
+3,1047.605127,1045.877127,Victor Bay lower shale,deposition,1062,1030,True,1.728000,0,Gibson et al. 2018
+3,1047.605127,1045.877127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,313.677127,Rooney et al. 2015
+3,1047.605127,1045.877127,Sturtian older bound,onset bracket,717.6,717.2,False,0,328.277127,Science Advances adc9430
+3,1047.605127,1045.877127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,328.577127,Science Advances adc9430
+3,1047.605127,1045.877127,Sturtian extent,"episode, rounded endpoints",717,660,,0,328.877127,Rooney et al. 2015
+3,1047.605127,1045.877127,Marinoan termination,rounded end,635,635,False,0,410.877127,Rooney et al. 2015
+3,1047.605127,1045.877127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,613.377127,Wenlock U-Pb
+3,1047.605127,1045.877127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0,616.697127,Wenlock U-Pb
+3,1047.605127,1045.877127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,617.157127,Wenlock U-Pb
+3,1047.605127,1045.877127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,617.307127,Wenlock U-Pb
+3,1047.605127,1045.877127,OAE1a,anoxia onset,119.622,119.471,False,0,926.255127,Science Advances adn8365
+4,739.157127,737.429127,Victor Bay lower shale,deposition,1062,1030,False,0,290.842873,Gibson et al. 2018
+4,739.157127,737.429127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,5.229127,Rooney et al. 2015
+4,739.157127,737.429127,Sturtian older bound,onset bracket,717.6,717.2,False,0,19.829127,Science Advances adc9430
+4,739.157127,737.429127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,20.129127,Science Advances adc9430
+4,739.157127,737.429127,Sturtian extent,"episode, rounded endpoints",717,660,,0,20.429127,Rooney et al. 2015
+4,739.157127,737.429127,Marinoan termination,rounded end,635,635,False,0,102.429127,Rooney et al. 2015
+4,739.157127,737.429127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,304.929127,Wenlock U-Pb
+4,739.157127,737.429127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0,308.249127,Wenlock U-Pb
+4,739.157127,737.429127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,308.709127,Wenlock U-Pb
+4,739.157127,737.429127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,308.859127,Wenlock U-Pb
+4,739.157127,737.429127,OAE1a,anoxia onset,119.622,119.471,False,0,617.807127,Science Advances adn8365
+5,430.709127,428.981127,Victor Bay lower shale,deposition,1062,1030,False,0,599.290873,Gibson et al. 2018
+5,430.709127,428.981127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,291.690873,Rooney et al. 2015
+5,430.709127,428.981127,Sturtian older bound,onset bracket,717.6,717.2,False,0,286.490873,Science Advances adc9430
+5,430.709127,428.981127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,285.790873,Science Advances adc9430
+5,430.709127,428.981127,Sturtian extent,"episode, rounded endpoints",717,660,,0,229.290873,Rooney et al. 2015
+5,430.709127,428.981127,Marinoan termination,rounded end,635,635,False,0,204.290873,Rooney et al. 2015
+5,430.709127,428.981127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,0.450873,Wenlock U-Pb
+5,430.709127,428.981127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0.198873,0,Wenlock U-Pb
+5,430.709127,428.981127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,0.261127,Wenlock U-Pb
+5,430.709127,428.981127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,0.411127,Wenlock U-Pb
+5,430.709127,428.981127,OAE1a,anoxia onset,119.622,119.471,False,0,309.359127,Science Advances adn8365
+6,122.261127,120.533127,Victor Bay lower shale,deposition,1062,1030,False,0,907.738873,Gibson et al. 2018
+6,122.261127,120.533127,Congo preglacial horizon,underlies glacial unit,732.2,722.4,False,0,600.138873,Rooney et al. 2015
+6,122.261127,120.533127,Sturtian older bound,onset bracket,717.6,717.2,False,0,594.938873,Science Advances adc9430
+6,122.261127,120.533127,Sturtian younger bound,onset bracket,717.3,716.5,False,0,594.238873,Science Advances adc9430
+6,122.261127,120.533127,Sturtian extent,"episode, rounded endpoints",717,660,,0,537.738873,Rooney et al. 2015
+6,122.261127,120.533127,Marinoan termination,rounded end,635,635,False,0,512.738873,Rooney et al. 2015
+6,122.261127,120.533127,Ireviken,"volcanic ash, total uncertainty",432.50,431.16,False,0,308.898873,Wenlock U-Pb
+6,122.261127,120.533127,Grötlingbo,"volcanic ash, total uncertainty",429.18,427.72,False,0,305.458873,Wenlock U-Pb
+6,122.261127,120.533127,Djupvik,"volcanic ash, total uncertainty",428.72,427.40,False,0,305.138873,Wenlock U-Pb
+6,122.261127,120.533127,Wren’s Nest Hill-15,"volcanic ash, total uncertainty",428.57,427.15,False,0,304.888873,Wenlock U-Pb
+6,122.261127,120.533127,OAE1a,anoxia onset,119.622,119.471,False,0,0.911127,Science Advances adn8365

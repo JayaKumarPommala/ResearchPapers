@@ -4,6 +4,10 @@
 
 ## Interactive companion
 
+[Upper Victor Bay](atlas/atlas.html#ice) · [Snow and omens](atlas/atlas.html#omens) · [Six junctions](atlas/atlas.html#icecheck) · [Age comparisons](atlas/ice/comparison.csv)
+
+Run `python atlas/ice/test.py` to reproduce the comparison using the frozen six-junction table.
+
 [Victor Bay and Escape Rapids](https://jayakumarpommala.github.io/ResearchPapers/#victor) · [Independent marine dates](atlas/atlas.html#seaways) · [Off-island inventory](atlas/atlas.html#offisland) · [Date comparisons](atlas/victor/ages.csv)
 
 [Bangiomorpha and 1,047 Ma](https://jayakumarpommala.github.io/ResearchPapers/#bangiomorpha) · [Borden Basin](atlas/atlas.html#borden) · [Craton inventory](atlas/atlas.html#craton1047) · [Isotope refits](atlas/bangiomorpha/fits.csv)
