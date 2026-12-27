@@ -31,6 +31,13 @@ def insert(i,e):
     k=f'<div class="links" hidden id="group{i}">'
     assert k in s
     s=s.replace(k,k+e,1)
+pin,origins=(docs/'origins/sections.html').read_text().split('<!--split-->')
+s=s.replace("<small>VARĀHA · EARTH HISTORY</small>",'<small><a href="#overview">BIG BANG · KALPA</a></small>')
+newitems=''.join(entry('Start here',k,v) for k,v in [('cosmos','Big Bang and Earth'),('kalpatime','Kalpa arithmetic'),('pralaya','Three or four pralayas'),('beforekalpa','Before this kalpa')])
+mark0='<div class="entry" data-key="fields">'
+s=s.replace(mark0,newitems+mark0,1)
+s=s.replace('<section id="fields">',origins+'<section id="fields">',1)
+s=s.replace('</style>',Path('analysis/origins.css').read_text()+'</style>',1)
 insert(1,mod('text','Sanskrit & sources'))
 insert(3,mod('pair','Independent tests'))
 g='One yojana'
@@ -56,7 +63,9 @@ if(innerWidth>820)requestAnimationFrame(()=>{const n=el('atlas-nav'),a=wrap.quer
 el('active').textContent=link.dataset.group""")
 s=s.replace("all('.child',g).forEach(b=>toggle(b,false))","all('.child',g).forEach(b=>toggle(b,!!q&&!b.closest('.entry').hidden))")
 s=s.replace('showTable();route();','showTable();\nconst books='+json.dumps(templates,ensure_ascii=False).replace('</','<\\/')+';\nconst routes='+json.dumps({v[0]:k for k,v in modules.items()})+';\nconst heat='+ (docs/'thermal/results.json').read_text()+';\n'+'const tsuRows='+(docs/'tsuchiya/chart.json').read_text()+';\n'+Path('analysis/atlas.js').read_text()+'\nroute();')
-assert 'const books=' in s
+s=s.replace('<div class="subbar jumpbar">',pin+'<div class="subbar jumpbar">',1)
+s=s.replace('Two accounts of Earth’s restoration meet a test in ancient rocks. Explore how isotope measurements, mineral chemistry and Sanskrit verbs change the interpretation of two fixed dates.', 'Follow the universe from the Big Bang to Earth’s formation. Compare that history with the cycles of creation, dissolution and renewal in Sanskrit texts.')
+assert 'const books=' in s and 'id="pralaya"' in s
 (docs/'atlas.html').write_text(s)
 # Preserve existing standalone studies in the source tree. Pages redirects are generated for all old entry points.
 for k,(folder,_,_) in modules.items():

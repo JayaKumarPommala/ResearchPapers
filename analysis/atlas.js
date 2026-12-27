@@ -68,3 +68,10 @@ function tsuPlot(){
  el('tsuDetail').textContent=row[0]+' Ga　·　'+series.map(([k,n])=>n+' '+(row[k]===''?'unavailable':row[k].toFixed(unit==='K'?0:2)+' '+unit)).join('　·　');
 }
 el('tsuView').onchange=el('tsuAge').oninput=tsuPlot;tsuPlot()
+function locateEvent(){
+ const ageGa=Number(el('oldEvent').value),A=1.972949127,step=4.32;
+ const i=ageGa<A?0:1+Math.floor((ageGa-A)/step);
+ const label=['Current daytime','Previous night','Previous daytime','Earlier night','Earlier daytime'][i];
+ el('eventResult').textContent=label+' · '+(A+i*step-ageGa).toFixed(5)+' billion years into this interval. '+(i?'The interval ends '+(ageGa-A-(i-1)*step).toFixed(5)+' billion years after this marker.':'The interval continues today.');
+}
+el('oldEvent').onchange=locateEvent;locateEvent()
