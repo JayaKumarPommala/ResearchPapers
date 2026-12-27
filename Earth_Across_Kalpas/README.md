@@ -1,5 +1,9 @@
 # Earth across kalpas — Does its rotation continue through Brahmā’s night?
 
+[Chapter findings](https://jayakumarpommala.github.io/ResearchPapers/index.html#findings) · [782 reviews](https://jayakumarpommala.github.io/ResearchPapers/index.html#review) · [Eight-question CSV](atlas/review/assessment.csv)
+
+Join by ID to [atlas/texts/combined.csv](atlas/texts/combined.csv). Shared chapter answers cover passage groups. Twelve records retain partial context. Commentary coverage is reported by unit and does not certify independent witnesses for each verse.
+
 **Planetory Software | Research paper | Revised 20 December 2026**
 
 ## Interactive companion
