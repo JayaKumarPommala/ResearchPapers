@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+[One yojana · the deep Earth](docs/mantle/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/mantle/). Run `python analysis/mantle.py` from the repository root with NumPy. A CRUST1.0 archive may be passed as the first argument. The atlas reads the earlier studies and preserves the frozen inputs.
+
 [Nīlakaṇṭha · compaction, lithification and volume](docs/packing/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/packing/). Run `python analysis/packing.py` with NumPy and the existing Gola 8 outputs. Pass a local CRUST1.0 tarball as the first argument for an offline build. The verified boundary grid and published coefficients are held fixed.
 
 [Āryabhaṭīya 4.8 · global rate study](docs/gola8/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/gola8/). Rebuild from the repository root with `python analysis/gola8.py`. Source files are retrieved into ../rate and verified before use.
