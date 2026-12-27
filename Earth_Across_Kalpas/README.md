@@ -4,9 +4,13 @@
 
 ## Interactive companion
 
+[Sanskrit concordance · 690 records](https://jayakumarpommala.github.io/ResearchPapers/texts/) · [Local reader](atlas/texts/index.html) · [Register](atlas/texts/register.csv)
+
+The concordance adds 90 readings and glosses to the original 600 entries, including material from the Brāhmaṇas, Atharvaveda, Manu, two parallel Purāṇic accounts, Sūrya Siddhānta and Sanskrit commentaries.
+
 [1,974 Ma · Congo rutile and Limpopo garnet](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · [Local comparison and regional controls](atlas/coincidence/index.html)
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=f4a1eea#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/f4a1eeae7a71f39da06bdbb8d5ab282e89a4c3d9)
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=f67be83#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/f67be8301ab4ddd2640e5aa5ecbd0a06b8faaaad)
 
 Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 
