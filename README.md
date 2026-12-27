@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+[Āryabhaṭīya 4.8 · global rate study](docs/gola8/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/gola8/). Rebuild from the repository root with `python analysis/gola8.py`. Source files are retrieved into ../rate and verified before use.
+
 [Frozen textual coverage](docs/texts/index.html#coverage) · [92 supplementary readings](docs/texts/clues.csv) · [Combined register](docs/texts/combined.csv). Verify with `sha256sum -c texts-frozen.sha256`. The six selected rows and original 690 records are frozen separately from later findings.
 
 [Sanskrit concordance](docs/texts/index.html) · [Live reader](https://jayakumarpommala.github.io/ResearchPapers/texts/) · 690 records including 90 additions. Rebuild with `python analysis/texts.py`.
