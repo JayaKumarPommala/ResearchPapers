@@ -64,6 +64,11 @@ newitems+=entry('Start here','review','782 context reviews')+entry('Start here',
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#review">782 reviews</a><a href="#findings">Context findings</a>')
 origins=origins.replace('<a href="METHODOLOGY.md"', '<a href="#review">All 782 records</a><a href="#findings">Context findings</a><a href="METHODOLOGY.md"')
 origins+=runpy.run_path(str(docs/'review/build.py'))['html']
+newitems+=entry('Start here','cold','Cold and mountain texts')+entry('Start here','oformula','Oxygen equations')
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#cold">Mountain manuscripts</a><a href="#oformula">Oxygen equations</a>')
+origins=origins.replace('<a href="#review">Record browser','<a href="#cold">Manuscript evidence</a><a href="#review">Record browser')
+origins+=(docs/'cold/sections.html').read_text()
+s=s.replace('<h3 id="oxygen">04 · Oxygenation</h3>','<h3 id="oxygen">04 · Oxygenation</h3><a href="#oformula">Formula and frozen windows →</a>')
 newitems+=entry('Start here','ice','Ice ages &amp; omens','<a data-section="omens" data-group="Ice ages" href="#omens">Snow in Sanskrit</a><a data-section="icecheck" data-group="Ice ages" href="#icecheck">Six glacial tests</a>')
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#ice">Ice ages &amp; omens</a>')
 origins+=(docs/'victor/sections.html').read_text().replace('<a href="#seaways">Basin comparisons','<a href="#ice">Upper carbonates &amp; ice</a><a href="#seaways">Basin comparisons')
