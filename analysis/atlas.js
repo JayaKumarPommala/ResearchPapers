@@ -75,3 +75,14 @@ function locateEvent(){
  el('eventResult').textContent=label+' · '+(A+i*step-ageGa).toFixed(5)+' billion years into this interval. '+(i?'The interval ends '+(ageGa-A-(i-1)*step).toFixed(5)+' billion years after this marker.':'The interval continues today.');
 }
 el('oldEvent').onchange=locateEvent;locateEvent()
+
+{
+ const choice=el('boundChoice'), rows=JSON.parse(el('boundData').textContent);
+ function describeBoundary(){
+  const [,old,young,inside,near,land,sea]=rows[Number(choice.value)];
+  const time=old===young?old+' Ma':old+' to '+young+' Ma';
+  const result=inside?'Map inside this interval. ':near?'No map at this boundary or inside this interval. Nearest to midpoint, for context only. ':'Outside the 0–520 Ma map series.';
+  el('boundReport').textContent=time+' · '+result+(near?Number(near)+' Ma · '+land+' million km² exposed and '+sea+' million km² flooded.':'');
+ }
+ choice.value=String(rows.findIndex(r=>r[3]));choice.onchange=describeBoundary;describeBoundary();
+}

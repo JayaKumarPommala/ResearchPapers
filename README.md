@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[Light, water and grahas](docs/atlas.html#flood) · [Mahāyuga and Manvantara endings](docs/atlas.html#transitions) · [Global flooding](docs/atlas.html#floodtest) · [Readings](docs/flood/readings.csv) · [Boundary register](docs/flood/windows.csv)
+
+Run `python analysis/flood.py` before `python analysis/atlas.py`. The added Sanskrit transcriptions and translations are in `analysis/junctions.csv`. Exposed and flooded continental areas in `analysis/land.csv` follow Marcilly et al. (2022), [Table 1](https://doi.org/10.1016/j.gr.2022.05.011). The generator checks every completed junction against the original map grid and keeps nearest snapshots separate.
+
 [Opening comparison](docs/atlas.html#overview) · [Three and four dissolutions](docs/atlas.html#pralaya) · [Before this kalpa](docs/atlas.html#beforekalpa). Run `python analysis/origins.py` before rebuilding the atlas. The aligned readings supplement the frozen register.
 
 [Tsuchiya et al. · figure audit and independent mantle solver](docs/atlas.html#tsuchiya) · [Live study](https://jayakumarpommala.github.io/ResearchPapers/#tsuchiya). Rebuild in order with `python analysis/thermal.py`, `python analysis/tsuchiya.py`, then `python analysis/atlas.py`. NumPy is required. For offline use pass the ObsPy prem.nd file as the solver’s first argument. The solver checks its hash. The two input tables are manual figure readings and eight reference endmembers from BurnMan SLB_2011.py (SHA-256 b49fc45779a6f35f22a90131fbf8a110abf44ef83cf438a7f391340d6191241f). Figures 2 and 3 are held out of the physics calculation. The reconstruction is approximate and does not recover the published amplitudes.

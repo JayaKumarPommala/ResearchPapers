@@ -34,6 +34,10 @@ def insert(i,e):
 pin,origins=(docs/'origins/sections.html').read_text().split('<!--split-->')
 s=s.replace("<small>VARĀHA · EARTH HISTORY</small>",'<small><a href="#overview">BIG BANG · KALPA</a></small>')
 newitems=''.join(entry('Start here',k,v) for k,v in [('cosmos','Big Bang and Earth'),('kalpatime','Kalpa arithmetic'),('pralaya','Three or four pralayas'),('beforekalpa','Before this kalpa')])
+newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
+origins=origins.replace('Reading verse 31 alone', 'Viśvanātha reads the night figuratively in a sudden daytime flood. <a href="#transitions">Compare the Cākṣuṣa accounts</a>. Reading verse 31 alone')
+origins+=(docs/'flood/sections.html').read_text()
 mark0='<div class="entry" data-key="fields">'
 s=s.replace(mark0,newitems+mark0,1)
 s=s.replace('<section id="fields">',origins+'<section id="fields">',1)
