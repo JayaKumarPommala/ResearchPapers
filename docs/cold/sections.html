@@ -33,6 +33,11 @@
 #oformula th:nth-child(2){width:28%}
 #oformula .reaction{font-size:clamp(14px,5cqw,18px)}
 }
+#oformula .photo{white-space:normal;display:flex;justify-content:center;flex-wrap:wrap;gap:.4em}
+#oformula .photo span{white-space:nowrap}
+#oformula .expanded{row-gap:.6em}
+#oformula .formulae,#oformula .reaction{max-width:100%;box-sizing:border-box}
+#oformula .math .frac{font-size:.97em}
 </style>
 <div class="k">Textual apparatus · 3 chapters · 2 manuscript passages</div>
 <h2>Was cold involved in rebuilding mountains?</h2>
@@ -79,6 +84,10 @@
 <p>The atlas reports a sulfate isotope anomaly in per mil (‰). Atmospheric oxygen abundance, net oxygen production and oxygen dissolved in seawater require different measurements.</p>
 <article><strong>1 · Sulfate isotope anomaly</strong>
 <p>Use <i>i</i> = 17 or 18. The mass number appears above the oxygen symbol. Each isotope ratio is measured relative to a common standard.</p><div class="math formulae"><span><i>R</i><sub><i>i</i></sub></span><span>=</span><span><span class="frac"><span><sup><i>i</i></sup>O</span><span><sup>16</sup>O</span></span></span><span>δ<sup><i>i</i></sup>O</span><span>=</span><span>1000 ( <span class="frac"><span><i>R</i><sub><i>i</i></sub></span><span><i>R</i><sub><i>i</i>, std</sub></span></span> − 1 )</span><span>δ′<sup><i>i</i></sup>O</span><span>=</span><span>1000 ln ( 1 + <span class="frac"><span>δ<sup><i>i</i></sup>O</span><span>1000</span></span> )</span><span>Δ′<sup>17</sup>O</span><span>=</span><span>δ′<sup>17</sup>O − λ δ′<sup>18</sup>O</span></div><div class="reaction math result">Δ′<sup>17</sup>O = δ′<sup>17</sup>O − 0.528 δ′<sup>18</sup>O</div>
+<p><b>Expanded formula for λ = 0.528</b></p>
+<div class="math formulae expanded" aria-label="Delta prime oxygen seventeen equals one thousand times the natural logarithm of one plus delta oxygen seventeen over one thousand, minus five hundred twenty-eight times the natural logarithm of one plus delta oxygen eighteen over one thousand">
+<span>Δ′<sup>17</sup>O</span><span>=</span><span>1000 ln ( 1 + <span class="frac"><span>δ<sup>17</sup>O</span><span>1000</span></span> )</span>
+<span></span><span>−</span><span>528 ln ( 1 + <span class="frac"><span>δ<sup>18</sup>O</span><span>1000</span></span> )</span></div>
 <p>Use the same isotope reference scale for both ratios. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13019427/">0.528 convention</a> sets λ = 0.528. The result above is in ‰. Multiply by 1,000 for per meg. A negative result means the measured ¹⁷O ratio falls below that reference relation. It does not imply a negative amount of oxygen. The archived series supplies Δ′¹⁷O directly. The atlas does not refit λ or recompute the source values from raw ratios.</p></article>
 <article><strong>2 · Exact calculation used by the frozen atlas</strong>
 <p>For target age <i>t</i> and half-width <i>w</i>, include each sulfate observation whose age falls in this interval.</p><div class="reaction math"><i>t</i> − <i>w</i> ≤ age<sub><i>i</i></sub> &lt; <i>t</i> + <i>w</i></div><div class="math formulae"><span>Mean anomaly</span><span>=</span><span><span class="frac"><span>∑<sub><i>i</i> ∈ <i>S</i></sub> Δ′<sup>17</sup>O<sub><i>i</i></sub></span><span><i>n</i></span></span></span></div><p><i>S</i> is the set of included observations. Its size is <i>n</i>.</p>
@@ -89,6 +98,8 @@
 <p>The 1,950 Ma point is 5.885127 Myr younger than B and 22.949127 Myr younger than A. The adjacent older point at 2,017 Ma is −0.24165399‰. The 67 Myr gap spans both targets. The two populated windows reuse a single point. No oxygenation pulse or ranking follows.</p></article>
 <article><strong>3 · Atmospheric oxygen through time</strong>
 <p>Net change in the oxygen inventory over time</p><div class="math formulae"><span><span class="frac"><span>d<i>N</i>(O<sub>2</sub>)</span><span>d<i>t</i></span></span></span><span>=</span><span>∑<i>F</i><sub>sources</sub> − ∑<i>F</i><sub>sinks</sub></span></div><p>Oxygen as a percentage of dry air</p><div class="math formulae"><span>O<sub>2</sub> (%)</span><span>=</span><span>100 × <span class="frac"><span><i>p</i>(O<sub>2</sub>)</span><span><i>P</i><sub>dry air</sub></span></span></span></div>
-<p>For a long-term surface oxygen budget, count burial of reduced organic carbon and pyrite as sources in oxygen equivalents. Oxidative weathering and reactions with reduced gases consume oxygen. Use consistent moles of O₂ equivalent per year, specify the reservoir and account for ocean exchange when tracking the atmosphere alone. </p><strong>Net photosynthesis</strong><div class="math reaction">CO<sub>2</sub> + H<sub>2</sub>O → CH<sub>2</sub>O + O<sub>2</sub></div><p>Here CH₂O stands for organic matter. Respiration reverses this gain. A time series of fluxes and an initial inventory are needed to integrate the budget.</p>
+<p>For a long-term surface oxygen budget, count burial of reduced organic carbon and pyrite as sources in oxygen equivalents. Oxidative weathering and reactions with reduced gases, including volcanic gases, consume oxygen. Use consistent moles of O₂ equivalent per year, specify the reservoir and account for ocean exchange when tracking the atmosphere alone. </p><strong>Oxygen generation by photosynthesis</strong>
+<div class="math reaction photo"><span>6CO<sub>2</sub> + 6H<sub>2</sub>O + light</span> <span>→ C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></span></div>
+<p>In this simplified reaction, six molecules of oxygen are released for each molecule of glucose formed. The same balance per carbon atom can be written as</p><div class="math reaction">CO<sub>2</sub> + H<sub>2</sub>O → CH<sub>2</sub>O + O<sub>2</sub></div><p>Here CH₂O stands for organic matter. Respiration reverses this gain. A time series of fluxes and an initial inventory are needed to integrate the budget.</p>
 <p>The <a href="https://www.nature.com/articles/s41586-025-09471-4">sulfate study</a> uses a coupled model. One sulfate anomaly cannot determine p(O₂), seawater oxygen or ice cover. See the <a href="https://faculty.washington.edu/stn/ess_501/reading/Catling_Claire_Atm_O2_EPSL_2005.pdf#page=4">oxygen budget discussion</a>.</p></article>
 <div class="subbar"><a href="data/context.csv">Archived values</a><a href="data/clean-fields.csv">Window results</a><a href="#fields">Evidence fields</a><a href="#cold">Cold and mountains</a></div></section>

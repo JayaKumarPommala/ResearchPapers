@@ -1,5 +1,6 @@
 """Generate a portable single-document research atlas without editing the frozen entry page."""
 from pathlib import Path
+from presentation import format_reader
 import re,json
 docs=Path('docs')
 s=(docs/'index.html').read_text()
@@ -21,7 +22,7 @@ def mod(key,g):
     html=(docs/folder/'index.html').read_text()
     html=html.replace('location.hash','window.atlasHash')
     html=html.replace('</style>','</style><style>html,body{height:auto!important;min-height:0!important;margin:0!important;overflow:visible!important;background:#fbf9f2!important}body{display:flow-root!important}nav,header nav,#menu,#focus,#pager,#progress{display:none!important}.layout{display:block!important}main,header,footer{max-width:100%!important;width:100%!important;margin:auto!important;padding:16px!important}header,footer{border-radius:10px}header h1{font-size:clamp(28px,4vw,45px)!important}.tools{position:static!important}section{scroll-margin-top:0!important}@media(max-width:600px){main{padding:6px!important}}</style>')
-    templates[key]=html
+    templates[key]=format_reader(html)
     panels+=f'<section id="{key}" class="embedded" hidden><div class="k">{g}</div><div class="subbar">'+''.join(f'<a href="#{key}-{i}">{v}</a>' for i,v in items.items())+f'</div><div class="mount"></div></section>'
     return entry(g,key,title,''.join(f'<a href="#{key}-{i}">{v}</a>' for i,v in items.items()))
 def group(n,g,entries):
@@ -101,6 +102,7 @@ all('.group,.child').forEach(x=>toggle(x,x===wrap.querySelector('.group')||x===b
 if(innerWidth>820)requestAnimationFrame(()=>{const n=el('atlas-nav'),a=wrap.querySelector('.subs a[aria-current]')||link;if(a.getBoundingClientRect().bottom>innerHeight-20||a.getBoundingClientRect().top<80)n.scrollTop+=a.getBoundingClientRect().top-150});
 el('active').textContent=link.dataset.group""")
 s=s.replace("all('.child',g).forEach(b=>toggle(b,false))","all('.child',g).forEach(b=>toggle(b,!!q&&!b.closest('.entry').hidden))")
+s=format_reader(s)
 s=s.replace('showTable();route();','showTable();\nconst books='+json.dumps(templates,ensure_ascii=False).replace('</','<\\/')+';\nconst routes='+json.dumps({v[0]:k for k,v in modules.items()})+';\nconst heat='+ (docs/'thermal/results.json').read_text()+';\n'+'const tsuRows='+(docs/'tsuchiya/chart.json').read_text()+';\n'+Path('analysis/atlas.js').read_text()+'\nroute();')
 s=s.replace('<div class="subbar jumpbar">',pin+'<div class="subbar jumpbar">',1)
 s=s.replace('Two accounts of Earth’s restoration meet a test in ancient rocks. Explore how isotope measurements, mineral chemistry and Sanskrit verbs change the interpretation of two fixed dates.', 'Follow the universe from the Big Bang to Earth’s formation. Compare that history with the cycles of creation, dissolution and renewal in Sanskrit texts.')
