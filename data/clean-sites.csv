@@ -1,0 +1,101 @@
+age,site,stage,C,GPa,lat,lon,cite,unit,polygon,NCC
+2500.00000000,"Charnockite, Madras block, southern India",P-T,860.00000000,0.85000000,11.41000000,78.00000000,Pattison et al. (2003); Santosh et al. (2003),39,Southern Granulite Terrane,False
+2500.00000000,"Mt Riiser–Larsen, Napier Complex, E Antarctica",P-T,1050.00000000,0.80000000,-66.77000000,50.67000000,Hokada et al. (2008; 2004; 2003),18,Napier Complex,False
+2500.00000000,"Vestfold Hills, E Antarctica",P-T,850.00000000,0.81000000,-68.65000000,77.90000000,Clark et al. (2012); Zulbati & Harley (2007),113,Vestfold Craton,False
+2500.00000000,"Kasai Craton, Zaire (average 6 samples)",P-T,810.00000000,0.72000000,-7.75000000,22.50000000,"Pattison et al., 2003",12,Kasai Craton,False
+2500.00000000,"Andriamena Mafic Unit, north-central Madagascar",P-T,1000.00000000,1.05000000,-17.44900000,47.51700000,Goncalves et al. (2004); Paquette et al. (2004),111,Antenanarivo Block,False
+2500.00000000,"Linjiaguanzhuang, Yishui terrane, Eastern block, North China craton",P-T,810.00000000,0.83000000,35.70100000,118.68800000,"Wu et al. (2013, 2012)",29,Longgang Block,True
+2498.00000000,"Taipingzhai, Eastern Hebei, north China craton",P-T,1000.00000000,0.95000000,40.23900000,117.43000000,Yang and Wei (2017); Duan et al. (2017); Yang et al. (2008),29,Longgang Block,True
+2479.00000000,"Northern Liaoning complex, eastern block, north China craton",P-T,800.00000000,0.81000000,42.25000000,125.00000000,Wu et al. (2013); Wan et al. (2005),29,Longgang Block,True
+2500.00000000,"Scourie–Achiltibuie (Strathan), Central Region, Lewisian Complex, NW Scotland",P-T,980.00000000,1.00000000,58.14000000,-5.26000000,Feisel et al. (2018); Crowley et al. (2015),89,Laurentia Province,False
+2460.00000000,"Mulgathing complex, Christie domain, N Gawler craton, South Australia",P-T,850.00000000,0.70000000,-30.33100000,133.53700000,"Halpin and Reid (2016); McFarlane, 2006; Tomkins and Mavrogenes, 2002",34,Gawler Craton,False
+2455.00000000,"Shoal Point, S Gawler craton, South Australia",P-T,800.00000000,0.65000000,-34.77600000,135.49900000,"Dutch et al., 2010",34,Gawler Craton,False
+2450.00000000,"Terre Adélie, E Antarctica",P-T,800.00000000,0.90000000,-67.00000000,144.00000000,Duclaux et al. (2008); Ménot et al. (2005),102,Mawson Craton,False
+2350.00000000,"Southern Boothia Peninsula, northern Rae craton, Canada",P-T,718.00000000,0.56000000,69.50000000,-91.15000000,Berman et al. (2013a),70,Rae Province,False
+2350.00000000,"McCann Lake, southern Rae craton, Canada",P-T,850.00000000,0.67000000,61.30000000,-106.60000000,Berman et al. (2013a),70,Rae Province,False
+2151.00000000,"Tidjenouine area, Central Hoggar, Algeria",P-T,860.00000000,0.80000000,22.15000000,5.25000000,Bendaoud et al. (2008),85,LATEA Metacraton,False
+2130.00000000,"0108, El Cristo Hill-San Veran Hill, southeastern Tandilia belt, Rio de la Plata craton, Argentina ",P-T,630.00000000,0.55000000,-37.77400000,-58.57000000,Martinez et al. (2017),77,Rio de la Plata Craton,False
+2070.00000000,"Metapelite, Cinco Cerros area, southeastern Tandilia belt, Rio de la Plata craton, Argentina  ",P-T,670.00000000,0.67000000,-37.73000000,-58.25000000,Massonne et al. (2012),77,Rio de la Plata Craton,False
+2072.00000000,"Bakhuis granulite belt, western Suriname",P-T,950.00000000,0.85000000,4.75300000,-56.88000000,Klaver et al. (2015); de Roever et al. (2003),-1,Outside / unlocated,False
+2086.00000000,"Itabuna-Salvador-Curaçá Block, São Francisco craton, Brazil",Peak T,925.00000000,0.75000000,-11.29500000,-40.00000000,Peucat et al. (2011); Leite et al. (2009),75,Saõ Francisco Craton,False
+2045.00000000,"Jequié Block, São Francisco craton, Brazil",P-T,980.00000000,0.78000000,-13.10000000,-39.80000000,"Barbosa et al. (2006, 2004)",75,Saõ Francisco Craton,False
+2040.00000000,"Mahalapye Complex, Central Zone, Limpopo Belt, southern Africa",Peak T,800.00000000,0.50000000,-22.95000000,26.90000000,"Millonig et al., 2010",0,Limpopo Belt,False
+2025.00000000,"Beit Bridge Complex, Musina, Central Zone, Limpopo Belt, southern Africa",Peak T,820.00000000,0.80000000,-22.41500000,30.12000000,"Zeh et al., 2010; Van Reenen et al., 2008; Zeh et al., 2004",0,Limpopo Belt,False
+2002.00000000,"In Roccan, In Ouzzal Terrain, NW Hoggar, Algeria",Peak T,1000.00000000,1.00000000,23.41700000,2.83300000,Ouzegane et al. (2003); Ouzegane and Boumaza (1996); Peucat et al. (1996) ,104,Pharusian Belt,False
+2002.00000000,"Ihouhaouene, In Ouzzal Terrain, NW Hoggar, Algeria",Peak T,1000.00000000,0.90000000,23.59700000,3.21200000,Aït-Djafer et al. (2009); Peucat et al. (1996);,104,Pharusian Belt,False
+2002.00000000,"Khanfous, In Ouzzal Terrain, NW Hoggar, Algeria",Peak T,950.00000000,0.90000000,22.89500000,2.80000000,Adjerid et al. (2013); Peucat et al. (1996),104,Pharusian Belt,False
+2000.00000000,"Amessmessa, In Ouzzal Terrain, NW Hoggar, Algeria",P-T,875.00000000,0.80000000,21.00000000,2.45000000,Ouzegane et al. (1996); Peucat et al. (1996),104,Pharusian Belt,False
+1990.00000000,"Glenburgh gold deposit, Glenburgh Terrane, southern Gascoyne Province, Western Australia",P-T,875.00000000,0.72000000,-25.36700000,116.15200000,Roche et al. (2017),-1,Outside / unlocated,False
+1960.00000000,"Katuma Block, Ubendian Belt, Tanzania",P-T,770.00000000,0.71000000,-4.66700000,31.61700000,"Kazimoto et al. (2015, 2014)",1,Tanzania Craton,False
+1958.00000000,"Hujigou, Daqingshan, Khondalite Belt, North China Craton",P-T,860.00000000,1.05000000,40.78400000,110.08000000,"Cai et al. (2015, 2014); Dong et al. (2013)",-1,Outside / unlocated,True
+1950.00000000,"Qitan1 borehole, Ordos Basin, North China Craton",Peak P,770.00000000,0.88000000,38.91900000,107.26100000,Gou et al. (2016),-1,Outside / unlocated,True
+1925.00000000,"Liangcheng, Jining Complex, Khondalite Belt, North China Craton",Peak-T,1050.00000000,0.60000000,40.54900000,112.36800000,Lobjoie et al. (2018),-1,Outside / unlocated,True
+1924.00000000,"Zhaojiayao, Jining Complex, Khondalite Belt, North China craton",Peak T,985.00000000,0.85000000,40.24400000,113.23000000,Li and Wei (2016) ,86,Yanshan Fold Belt,True
+1930.00000000,"Tuguiwula, Jining Complex, Khondalite Belt, North China craton",Peak-T,1000.00000000,0.85000000,40.74000000,113.30000000,Li and Wei (2018); Santosh et al. (2009),-1,Outside / unlocated,True
+1915.00000000,"Xiaoshizi, Jining Complex, Khondalite Belt, North China craton",Peak-T,950.00000000,0.91000000,40.84000000,112.23880000,"Jiao et al. (2013a, 2013b)",-1,Outside / unlocated,True
+1910.00000000,"Heling'er, Jining Complex, Khondalite Belt, North China craton",Peak-T,1000.00000000,0.70000000,40.35000000,111.88000000,Santosh et al. (2013); Liu et al. (2012),-1,Outside / unlocated,True
+1860.00000000,"Shaerqin, Khondalite Belt, North China Craton",Peak-T,870.00000000,0.80000000,40.73700000,111.17100000,Jiao et al. (2015),-1,Outside / unlocated,True
+1940.00000000,"Luoning terrane, TNCO, North China Craton",P-T,743.00000000,0.92500000,34.24200000,111.59800000,Chen et al. (2015),86,Yanshan Fold Belt,True
+1930.00000000,"Southeastern Luliang complex, TNCO, North China Craton",P-T,825.00000000,0.90000000,37.57900000,111.92400000,Zhao et al. (2017); Xiao et al. (2017),86,Yanshan Fold Belt,True
+1830.00000000,"North of Fuping, Fuping Complex, TNCO, North China Craton",P-T,875.00000000,1.00000000,38.95500000,114.12200000,Tang et al. (2017),86,Yanshan Fold Belt,True
+1826.00000000,"Lujiaying, TNCO, North China Craton",Peak-T,930.00000000,0.50000000,40.63400000,113.84400000,Yang et al. (2014),86,Yanshan Fold Belt,True
+1896.00000000,"Chipman domain, Snowbird tectonic zone, Canada",P-T,850.00000000,1.00000000,59.42300000,-105.41300000,Mahan et al. (2008); Flowers et al. (2006),67,Snowbird Tectonic Zone,False
+1940.00000000,"Taltson Magmatic Zone, Canada (average 15 samples)",P-T,930.00000000,0.67000000,60.03000000,-111.86000000,"Card et al. (2014); Pattison et al., 2003",-1,Outside / unlocated,False
+1925.00000000,"Uweinat-Kamil basement inlier, east Sahara ghost craton, SW Egypt",Peak P,975.00000000,0.87500000,22.08100000,25.85700000,Karmaker and Schenk (2015a),15,Al Kufrah Craton,False
+1910.00000000,"Lapland granulite belt, Finland",P-T,850.00000000,0.80000000,68.75000000,27.88000000,Tuisku et al. (2006); Tuisku and Huhma (2007),36,Kola Craton,False
+1910.00000000,"Umba granulite belt, Russian Federation",P-T,900.00000000,1.05000000,66.68000000,33.88000000,Aranovich et al. (2010); Daly et al. (2001),36,Kola Craton,False
+1861.00000000,"Bell Peninsula, Southampton Island, Nunavut",P-T,770.00000000,0.74000000,63.77700000,-80.25000000,Berman et al. (2013b),70,Rae Province,False
+1848.00000000,"Duke of York Bay, Southampton Island, Nunavut",P-T,780.00000000,0.71000000,65.05000000,-84.20000000,Berman et al. (2013b),70,Rae Province,False
+1870.00000000,"Mollendo-Camana Block, Arequipa-Antofalla Basement, central Andean Margin",Peak T,1000.00000000,1.15000000,-16.68300000,-72.33500000,Casquet et al. (2010); Martingole and Martelat (2003),-1,Outside / unlocated,False
+1854.00000000,"Weihai, northern Sulu belt, China",Peak T,950.00000000,1.20000000,37.43900000,121.99700000,Xiang et al. (2014),-1,Outside / unlocated,False
+1823.00000000,"Tiahua metamorphic complex, Mt Huashan area, TNCO, North China Craton",P-T,800.00000000,0.77000000,34.24000000,110.46000000,Wang et al. (2017),86,Yanshan Fold Belt,True
+1852.00000000,"MP metapelite, Nanshu, Jiaobei massif, Jiao-Liao-Ji belt, North China Craton",P-T,885.00000000,0.97000000,37.00000000,120.33000000,Zhao et al. (2015); Tam et al. (2012c),-1,Outside / unlocated,True
+1850.00000000,"Sherdarwaza Formation, Kabul Block, Afghanistan",P-T,860.00000000,0.70000000,34.58400000,69.10400000,Faryad et al. (2015); Collett et al. (2015),-1,Outside / unlocated,False
+1850.00000000,"Tasiuyak gneiss, Makhavinekh Lake, northern Labrador, Canada",P-T,900.00000000,0.80000000,56.60000000,-62.35000000,Mitchell et al. (2014); McFarlane et al. (2005),-1,Outside / unlocated,False
+1824.00000000,"Turku, southern Finland",Peak T,830.00000000,0.60000000,60.46100000,22.17800000,Johannes et al. (2003); Väisänen et al. (2002),-1,Outside / unlocated,False
+1800.00000000,"Zone 4, Mount Stafford, central Australia",P-T,800.00000000,0.40000000,-22.00000000,132.70000000,Rubatto et al. (2006); White et al. (2003),-1,Outside / unlocated,False
+1814.00000000,"Fraser Lakes (zone B), Wollaston domain, northern Saskatchewan, Canada",Peak P,780.00000000,0.80000000,57.04400000,-104.92000000,McKechnie et al. (2012); Annesley et al. (2005),51,Hearne Province,False
+2490.00000000,"Kanjamalai, Salem Block, PCSZ, southern India",P-T,840.00000000,1.50000000,11.62670000,78.05000000,Anderson et al. (2012),39,Southern Granulite Terrane,False
+2499.00000000,"Quarry, Louzishan village, Jidong terrane, eastern North China Craton",P-T,850.00000000,1.30000000,40.22500000,118.65000000,Lu et al. (2017),29,Longgang Block,True
+2485.00000000,"Jianping Complex, Eastern Block, North China Craton",P-T,800.00000000,1.10000000,41.50000000,119.66700000,Liu et al. (2011); Wei et al. (2001),29,Longgang Block,True
+2480.00000000,"Taipingzhai, Qianxi complex, Eastern Hebei, North China craton",P-T,890.00000000,1.25000000,40.23620000,118.51340000,Yang et al. (2016),29,Longgang Block,True
+2477.00000000,"Qixia, Jiaodong terrain, Eastern Block, North China craton",P-T,845.00000000,1.65000000,37.25900000,120.04300000,Liu et al. (2015),-1,Outside / unlocated,True
+2461.00000000,"Anorthosite, Sittampundi, Tamil Nadu, India",P-T,725.00000000,1.10000000,11.25000000,77.96700000,Chowdhury et al. (2013); Mohan et al. (2013),39,Southern Granulite Terrane,False
+2138.00000000,"Bole-Bulenga domain, NW Ghana",P-T,715.00000000,1.10000000,8.92000000,-2.43000000,Block et al. (2015),17,Leo Rise,False
+2090.00000000,"Eclogite, Nyong complex, Eburnian orogen, ",P-T @ max P,800.00000000,1.90000000,3.25000000,10.50000000,Loose and Schenk (2018),7,Gabon Belt,False
+2042.00000000,"Huangtuling granulite, North Dabie complex, China",P-T,950.00000000,1.35000000,31.00000000,115.28100000,Jian et al. (2012); Chen et al. (2006),-1,Outside / unlocated,False
+2030.00000000,"Man Rise, Ivory Coast",P-T,850.00000000,1.30000000,7.24700000,-7.16700000,Pitra et al. (2010),16,Kenema-Man Craton,False
+2009.00000000,"Kongling complex, Yangtze Block, China",P-T,910.00000000,1.40000000,30.50000000,112.00000000,Yin et al. (2013),79,Eastern Yangtze Craton,False
+1999.00000000,"Eclogite, Usagaran Belt, Tanzania",P-T,750.00000000,1.80000000,-7.13000000,36.07000000,Möller et al. (1995); Collins et al. (2004),1,Tanzania Craton,False
+1972.00000000,"Huangtuyao, Huai'an Complex, TNCO, North China Craton",P-T,885.00000000,1.20000000,40.57000000,113.97000000,Wang et al. (2016),86,Yanshan Fold Belt,True
+1960.00000000,"Guifengsi, Wutai complex, TNCO, North China Craton ",Peak P,670.00000000,1.15000000,39.29580000,113.12560000,Qian and Wei (2016),86,Yanshan Fold Belt,True
+1964.00000000,"Liujiagou, South Hengshan,TNCO, North China Craton",P-T,660.00000000,1.20000000,39.22900000,113.12900000,Qian et al. (2015),86,Yanshan Fold Belt,True
+1922.00000000,"Fengshuiling, South Hengshan,TNCO, North China Craton",Peak P,800.00000000,1.30000000,39.30000000,113.10000000,Qian and Wei (2016),86,Yanshan Fold Belt,True
+1870.00000000,"Dashiyu River, North Hengshan, TNCO, North China Craton",P-T @ max P,800.00000000,1.50000000,39.45000000,113.38000000,Qian et al. (2017); Zhao et al. (2001),86,Yanshan Fold Belt,True
+1956.00000000,"Helanshan, Khondalite Belt, North China Craton",P-T,800.00000000,1.10000000,39.16700000,106.08000000,"Yin et al. (2015, 2011)",-1,Outside / unlocated,True
+1950.00000000,"Qianlishan, Khondalite Belt, North China Craton",P-T,840.00000000,1.15000000,39.83300000,106.95000000,"Yin et al. (2014, 2009)",-1,Outside / unlocated,True
+1950.00000000,"Datong, boundary zone, Jining and Huai'an Complexes, North China craton",P-T,825.00000000,1.20000000,40.23500000,113.32400000,Wu et al. (2017),86,Yanshan Fold Belt,True
+1946.00000000,"Manjinggou, Huai'an, Khondalite Belt, North China Craton",Peak P,820.00000000,1.45000000,40.33300000,114.56700000,Wu et al. (2016); Zhao et al. (2010),86,Yanshan Fold Belt,True
+1911.00000000,"Uzkaya-(Shirokaya-)Salma, Belomorian province, Russian Federation",P-T,750.00000000,1.80000000,67.47170000,32.37330000,"Yu et al. (2018); Li et al. (2018, 2017a, 2017b)",36,Kola Craton,False
+1896.00000000,"Kuru-Vara quarry, Belomorian province, Russian Federation",P-T,770.00000000,1.85000000,67.62220000,31.48820000,Liu et al. (2017),36,Kola Craton,False
+1902.00000000,"Stolbikha Island, Gridino complex, Belomorian province, Russian Federation",P-T,730.00000000,1.90000000,65.87950000,34.84900000,Yu et al. (2017),36,Kola Craton,False
+1904.00000000,"Eclogite, Athabasca granulite terrane,Snowbird tectonic zone, Canada",P-T,800.00000000,1.60000000,59.38300000,-105.96800000,"Baldwin et al. (2004, 2007)",67,Snowbird Tectonic Zone,False
+1899.00000000,"South Harris, Lewisian Complex, Scotland",Peak-P,895.00000000,1.25000000,57.76700000,-7.00000000,Baba et al. (2012); Hollis et al. (2006),89,Laurentia Province,False
+1870.00000000,"Kuummiut Terrane, Nagssugtoqidian Orogen, Southeast Greenland",Peak P,780.00000000,1.80000000,65.92770000,37.31340000,Müller et al. (2018); Nutman et al. (2008),36,Kola Craton,False
+1870.00000000,"Eclogite, Ubendian Belt, Tanzania",P-T,700.00000000,1.50000000,-6.80000000,30.50000000,Boniface et al. (2012a),-1,Outside / unlocated,False
+1930.00000000,"Pingdu-Anqiu area, Jiaobei massif, Jiao-Liao-Ji belt, North China Craton ",P-T,775.00000000,1.36000000,36.82000000,120.00000000,Liu et al. (2017),-1,Outside / unlocated,True
+1870.00000000,"Mafic granulite, Laiyang, Jiaobei massif, Jiao-Liao-Ji belt, North China Craton",P-T,825.00000000,1.40000000,37.00000000,120.56900000,Liu et al. (2013); Tam et al. (2012a),-1,Outside / unlocated,True
+1860.00000000,"HP metapelite, Taipingzhuang, Jiaobei massif, Jiao-Liao-Ji belt, North China Craton",P-T,870.00000000,1.55000000,37.05000000,120.85000000,Liu et al. (2014); Tam et al. (2012b),-1,Outside / unlocated,True
+1860.00000000,"Mafic enclaves, Pingyang trondhjemite, Fuping terrane, TNCO, North china Craton",P-T,810.00000000,1.31000000,38.84700000,114.43800000,Meng et al. (2017),86,Yanshan Fold Belt,True
+1848.00000000,"Manjinggou, Huai'an Complex, North China Craton",P-T,820.00000000,1.48000000,40.37600000,114.47000000,Wu et al. (2016); Zhao et al. (2008),86,Yanshan Fold Belt,True
+1835.00000000,"Xiwangshan area, Xuanhua Complex, TNCO, North China Craton",P-T,880.00000000,1.15000000,40.75000000,115.00500000,Huang et al. (2018),86,Yanshan Fold Belt,True
+1839.00000000,"Zanhuang, TNCO, North China Craton",P-T,780.00000000,1.15000000,37.08000000,114.00000000,Xiao et al. (2014),86,Yanshan Fold Belt,True
+1855.00000000,"Garnet websterite, Sharyzhalgai complex, southwestern Siberian craton",P-T,990.00000000,2.50000000,52.16700000,102.75800000,Turkina et al. (2011); Poller et al. (2005); Ota et al. (2004),-1,Outside / unlocated,False
+1822.00000000,"Alxa area, northern North China craton",P-T,934.00000000,2.37000000,40.53900000,106.10800000,Wan et al. (2015),23,Yinshan Block,True
+1820.00000000,"Mafic granulite, Qianxi, Eastern Hebei, North China craton",P-T,815.00000000,1.15000000,40.32700000,118.19400000,Duan et al. (2018; 2015),29,Longgang Block,True
+1830.00000000,"Eastern Mahakoshal Belt, Central Indian Tectonic Zone",P-T,520.00000000,0.85000000,23.35200000,83.42500000,Deshmukh et al. (2017),-1,Outside / unlocated,False
+2150.00000000,"Fada N'Gourma region, Burkina Faso",P-T @ max P,425.00000000,1.10000000,12.53000000,0.71000000,Ganne et al. (2012),17,Leo Rise,False
+1850.00000000,"Sample 123220, north side of Nordre Stromfjord, Nagssugtoqidian orogen, West Greenland",Peak P,975.00000000,7.00000000,67.79100000,-53.05000000,Glassley et al. (2014); Willigers et al. (2001),108,Nagssugtoqidian Mobile Belt,False
+1850.00000000,"Sample 159966, north side of Nordre Stromfjord, Nagssugtoqidian orogen, West Greenland",Peak P,985.00000000,6.90000000,67.81700000,-52.83300000,Glassley et al. (2014); Willigers et al. (2001),108,Nagssugtoqidian Mobile Belt,False
+1850.00000000,"Eclogite xenoliths, east of Fengzhen, TNCO, North China Craton",P-T @ max P,660.00000000,2.70000000,40.48000000,113.70000000,Xu et al. (2018),86,Yanshan Fold Belt,True
+1830.00000000,"Eclogite, Kovik tectonic window, Trans-Hudson orogen, Canada",P-T @ max P,735.00000000,2.50000000,61.73500000,-76.70400000,Weller and St-Onge (2017),-1,Outside / unlocated,False
