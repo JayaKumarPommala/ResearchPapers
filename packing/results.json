@@ -1,0 +1,20 @@
+{
+  "crust_sha256": "77ea8ef6407643944aea4a7ba2e839ae302aa319227361572ca8af11cbe8b2cf",
+  "sediment_km3": 513966718.918967,
+  "crystalline_km3": 9167241686.010511,
+  "stock_pct": 8.287679337207905,
+  "expansion_phi_min": 0.9234660915449109,
+  "crystalline_dilation": 0.6764931094572628,
+  "marine_km3": 99788225.10852087,
+  "rate": 2.786792258055485,
+  "target_km3": 6201575833.315492,
+  "years": 4354560000,
+  "annual": 1.4241567077535944,
+  "stack_m": 198.91110000000003,
+  "span_Myr": 5.286,
+  "above": [
+    12,
+    12
+  ],
+  "both": 12
+}
