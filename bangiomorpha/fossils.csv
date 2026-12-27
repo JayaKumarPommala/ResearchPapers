@@ -1,0 +1,21 @@
+collection_no,cc,formation,collection_name,min_ma,max_ma,lithology1,environment,lat,lng,polygon,records,reference_no
+192009,IN,Rampur Shale,Dehri,1000.0,1600,"""shale""",marine indet.,24.905035,84.182892,-1,1,64867
+221355,CA,Nelson Head,15RAT-T17,1000.0,1200,"""shale""",marginal marine indet.,69.0075,-122.675278,65,42,75730
+224782,IN,,"Lodhwara Hill, Karwi",1000.0,1600,"""limestone""",carbonate indet.,25.247778,80.915558,78,1,80975
+225847,IN,,Rampura (Kaimur Group),1000.0,1600,"""shale""",marine indet.,24.467222,75.440559,78,5,80975
+227542,CA,Angmaat,"GSC 84 JDL 66/4, Bylot Island",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,73.480003,-80.760002,70,1,82873
+227543,CA,Angmaat,"GSC 84 JDI 100/2, Bylot Island",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,73.379997,-80.389999,70,5,82873
+227544,CA,Victor Bay,"GSC 79 JDL 97/A, Bylot Island",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,73.309998,-80.470001,70,4,82873
+227545,CA,Angmaat,"GSC 79 JD 285/2, Bylot Island",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,73.550003,-78.870003,70,2,82873
+227546,CA,Nanisivik,"GSC 77 JDP 32/4, Borden Peninsula",1000.0,1200,dolomite,open shallow subtidal,72.760002,-83.559998,70,2,82873
+227547,CA,Nanisivik,"GSC 77 JDM 73/1A, Borden Peninsula",1000.0,1200,dolomite,open shallow subtidal,72.669998,-82.029999,70,1,82873
+227548,CA,Victor Bay,"GSC 79 JD 96/5, Milne Inlet",1000.0,1200,dolomite,open shallow subtidal,72.330002,-79.779999,70,24,82873
+227549,CA,Angmaat,"GSC 79 JD 105/1, Milne Inlet",1000.0,1200,dolomite,open shallow subtidal,72.269997,-79.82,70,4,82873
+227550,CA,Angmaat,"GSC 79 JD 100/2, Milne Inlet",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,72.25,-79.970001,70,1,82873
+227551,CA,Angmaat,"GSC 79 JD 100/3, Milne Inlet",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,72.25,-79.970001,70,5,82873
+227552,CA,Angmaat,"GSC 68 JD 197/2, Milne Inlet",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,72.239998,-79.809998,70,2,82873
+227553,CA,Angmaat,"GSC 79 JDT 34/6A, Milne Inlet",1000.0,1200,dolomite,open shallow subtidal,72.239998,-79.489998,70,6,82873
+227554,CA,Angmaat,"GSC 68 JD 205/3, Milne Inlet",1000.0,1200,dolomite,lagoonal/restricted shallow subtidal,72.129997,-79.400002,70,5,82873
+227555,CA,Angmaat,"GSC 78 JDI 256T/1, Milne Inlet",1000.0,1200,dolomite,open shallow subtidal,72.139999,-79.010002,70,2,82873
+227556,CA,Hunting,"87-HUST, Somerset Island",1000.0,1200,dolomite,peritidal,73.591667,-94.76667,-1,6,82874
+230319,CN,Nanfen,Shileicun,720.0,1200,"""shale""",marine indet.,39.594444,121.597221,-1,1,85018
