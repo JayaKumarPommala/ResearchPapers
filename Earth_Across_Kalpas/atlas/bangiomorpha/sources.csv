@@ -1,0 +1,9 @@
+file,sha256,source
+ml,36a09f2becabd2b98c4b67e3e4123472a23fffc548b139fc09887db96ea9de70,https://macrostrat.org/api/v2/units?age_top=1045.877127&age_bottom=1047.605127&response=long&format=csv
+dmnew,e2b65139614b427027c4da565349ce842843f0ef831004ecba910c2fc6b16516,https://zenodo.org/records/14771859/files/DM-SED%200.0.1.csv?download=1
+su,af82dc1536c6c3f7e657af2ca2a998dd01e4f9d659f1f92e0cd3c8f378de81fc,https://ndownloader.figshare.com/files/23306768
+anc,5b22d5040fcd0615a32ff84354c478c36191d4caa9c3fcd3b2a51d8b965534bf,"https://paleobiodb.org/data1.2/colls/list.csv?min_ma=540&max_ma=2100&show=coords,loc,lith,env,strat"
+old.csv,7fcead43708b4c08f53f58758f293e11f8993a0ca908cd5d5651adfc6ec28a71,"https://paleobiodb.org/data1.2/occs/list.csv?min_ma=540&max_ma=2100&show=class,genus,coords"
+cratons.shp,071ebcb51ca1ceef444f03059ff7c43531acd83338cd197b09f31612485b4845,https://github.com/dhasterok/global_tectonics/tree/6cdcbf021178e9adf65e7f9c3d77c5497a976bf4
+cratons.shx,983f700efaee160d14ec09b851d27c48d5b4344af9450f3f6be97d70600401fd,https://github.com/dhasterok/global_tectonics/tree/6cdcbf021178e9adf65e7f9c3d77c5497a976bf4
+cratons.dbf,b51842e381de12792d450b2e5c44d013ca883d32e7d7f1033f5bf407899fed81,https://github.com/dhasterok/global_tectonics/tree/6cdcbf021178e9adf65e7f9c3d77c5497a976bf4

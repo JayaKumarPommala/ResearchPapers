@@ -1,0 +1,10 @@
+SampleID,SampleName,SiteName,ModLat,ModLon,age,inside,Formation,Facies,polygon,Al (wt%),Fe(wt%),Mo (ppm),U (ppm),V (ppm)
+SGP-73670,SW1604-3.2A,SW1604,72.5127067,-82.751451,1047.8,False,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,7.79,4.16,0.3,2.2,77.0
+SGP-73671,SW1604-6A,SW1604,72.5127067,-82.751451,1047.75,False,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.12,3.8,0.1,2.5,83.0
+SGP-73672,SW1604-16.0,SW1604,72.5127067,-82.751451,1047.69,False,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.44,4.01,0.2,1.9,80.0
+SGP-73673,SW1604-23.5B,SW1604,72.5127067,-82.751451,1047.64,False,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,6.72,3.64,0.3,2.7,55.0
+SGP-73674,SW1604-145.1,SW1604,72.5127067,-82.751451,1047.53,True,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,7.83,3.41,0.4,2.2,91.0
+SGP-73675,SW1604-149.6,SW1604,72.5127067,-82.751451,1047.47,True,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.39,2.36,0.2,1.4,73.0
+SGP-73676,SW1604-176.4,SW1604,72.5127067,-82.751451,1047.47,True,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.5,4.32,0.3,2.3,110.0
+SGP-73677,SW1604-181.0,SW1604,72.5127067,-82.751451,1047.42,True,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.14,4.08,0.3,2.3,85.0
+SGP-73678,SW1604-221.6,SW1604,72.5127067,-82.751451,1047.35,True,Iqqittuq Formation,"near shore, developing mixed carbonate-siliciclastic ramp",70,8.41,3.94,0.2,2.1,99.0

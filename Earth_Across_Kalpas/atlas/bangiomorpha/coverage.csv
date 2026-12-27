@@ -1,0 +1,118 @@
+id,province,group,continent,PBDB_overlap,Macrostrat_overlap,DM_SED_1000_1200,DM_SED_inside
+0,Limpopo Belt,Kalahari Craton,Africa,0,0,0,0
+1,Tanzania Craton,Congo Craton,Africa,0,0,0,0
+2,Eglab Shield,West African Craton,Africa,0,0,33,0
+3,Uganda Craton,Congo Craton,Africa,0,0,0,0
+4,Rwenzori Block,Congo Craton,Africa,0,0,0,0
+5,Gabon Craton,Congo Craton,Africa,0,0,0,0
+6,West Congo and Kimezian Belts,Congo Craton,Africa,0,0,0,0
+7,Gabon Belt,Congo Craton,Africa,0,0,0,0
+8,East Congo Mobile Belt,Congo Craton,Africa,0,0,0,0
+9,Antongil Block,,Africa,0,0,0,0
+10,Reguibat Rise,West African Craton,Africa,0,0,0,0
+11,Angolan Shield,Congo Craton,Africa,0,0,0,0
+12,Kasai Craton,Congo Craton,Africa,0,0,0,0
+13,Kibaran Belt,Congo Craton,Africa,0,0,0,0
+14,Cuvette Centrale,Congo Craton,Africa,0,0,0,0
+15,Al Kufrah Craton,Sahara Metacraton,Africa,0,0,0,0
+16,Kenema-Man Craton,West African Craton,Africa,0,0,0,0
+17,Leo Rise,West African Craton,Africa,0,0,0,0
+18,Napier Complex,,Antarctica,0,0,0,0
+19,Tarim Basin,,Asia,0,0,0,0
+20,Tungus Province,Siberian Craton,Asia,0,0,0,0
+21,Anabar Shield,Siberian Craton,Asia,0,0,0,0
+22,Olenek Province,Siberian Craton,Asia,0,0,0,0
+23,Yinshan Block,North China Craton,Asia,0,0,0,0
+24,Sichuan Basin,,Asia,0,0,0,0
+25,Magan Terrane,Siberian Craton,Asia,0,0,0,0
+26,Aldan Shield,Siberian Craton,Asia,0,0,81,0
+27,Stanovoi Belt,Siberian Craton,Asia,0,0,0,0
+28,Nangrim Block,North China Craton,Asia,0,0,0,0
+29,Longgang Block,North China Craton,Asia,0,0,121,0
+30,Pilbara Craton,West Australian Craton,Australia,0,0,0,0
+31,Pine Creek Inlier,North Australian Craton,Australia,0,0,0,0
+32,Eastern Yilgarn Craton,West Australian Craton,Australia,0,0,0,0
+33,Western Yilgarn Craton,West Australian Craton,Australia,0,0,0,0
+34,Gawler Craton,South Australian Craton,Australia,0,0,0,0
+35,Karelia Craton,Baltic Shield,Europe,0,0,0,0
+36,Kola Craton,Baltic Shield,Europe,0,0,0,0
+37,Volgo-Uralia Craton,Baltic Shield,Europe,0,0,0,0
+38,Ukranian Craton,Baltic Shield,Europe,0,0,0,0
+39,Southern Granulite Terrane,,India and Middle East,0,0,0,0
+40,Singhbhum Craton,East Indian Shield,India and Middle East,0,0,0,0
+41,Bastar Craton,East Indian Shield,India and Middle East,0,0,9,0
+42,Chuddapah Basin,Dharwar Craton,India and Middle East,0,0,0,0
+43,Closepet Batholith,Dharwar Craton,India and Middle East,0,0,0,0
+44,Wanni Complex,Sri Lanka,India and Middle East,0,0,0,0
+45,Highland Complex,Sri Lanka,India and Middle East,0,0,0,0
+46,Western Dharwar Craton,Dharwar Craton,India and Middle East,0,0,0,0
+47,Eastern Dharwar Craton,Dharwar Craton,India and Middle East,0,0,0,0
+48,Trivandrum-Nagercoil Block,Southern Granulite Terrane,India and Middle East,0,0,0,0
+49,Slave Craton,Slave Craton,North America,0,0,0,0
+50,North Atlantic Craton,,North America,0,0,0,0
+51,Hearne Province,Hearne Craton,North America,0,0,0,0
+52,Foxe Orogen,Rae Craton,North America,0,0,0,0
+53,Riviere-Arnauld Terrane,Superior Craton,North America,0,0,0,0
+54,Hudson Bay Terrane,Superior Craton,North America,0,0,0,0
+55,North Caribou Terrane,Superior Craton,North America,0,0,0,0
+56,Winnipeg River Terrane,Superior Craton,North America,0,0,0,0
+57,Western Wabigoon Terrane,Superior Craton,North America,0,0,0,0
+58,Marmion Terrane,Superior Craton,North America,0,0,0,0
+59,Quetico-Opatica Metasedimentary Belt,Superior Craton,North America,0,0,0,0
+60,Minnesota River Valley Terrane,Superior Craton,North America,0,0,0,0
+61,Eastern Wabigoon Terrane,Superior Craton,North America,0,0,0,0
+62,Ashuanipi Metasedimentary Belt,Superior Craton,North America,0,0,0,0
+63,English River-Opinaca Metasedimentary Belt,Superior Craton,North America,0,0,0,0
+64,Chesterfield Block,Hearne Craton,North America,0,0,0,0
+65,Slave Platform,Slave Craton,North America,1,1,0,0
+66,Queen Maude Block,Rae Craton,North America,0,0,0,0
+67,Snowbird Tectonic Zone,Rae Craton,North America,0,0,0,0
+68,Penokean Orogen,Superior Craton,North America,0,2,0,0
+69,Wawa-Abitibi Terrane,Superior Craton,North America,0,0,0,0
+70,Rae Province,Rae Craton,North America,14,0,95,5
+71,Saõ Luís Craton,,South America,0,0,0,0
+72,Media Coreau Domain,,South America,0,0,0,0
+73,Borborema Province,,South America,0,0,0,0
+74,Parnaiba Block,,South America,0,0,0,0
+75,Saõ Francisco Craton,,South America,0,0,0,0
+76,Tocantins Province,,South America,0,0,0,0
+77,Rio de la Plata Craton,Rio de la Plata Craton,South America,0,0,0,0
+78,Bundelkhand Craton,,India and Middle East,2,0,0,0
+79,Eastern Yangtze Craton,South China Craton,Asia,0,0,0,0
+80,Zimbabwe Craton,Kalahari Craton,Africa,0,0,0,0
+81,Araçuaí Belt (north),Mantiqueira Province,South America,0,0,0,0
+82,Grunehogna,,Antarctica,0,0,0,0
+83,Ruker Craton,,Antarctica,0,0,0,0
+84,Kaapvaal Craton,Kalahari Craton,Africa,0,0,0,0
+85,LATEA Metacraton,Tuareg Shield,Africa,0,0,0,0
+86,Yanshan Fold Belt,North China Craton,Asia,0,0,0,0
+87,Nain Province,,North America,0,0,0,0
+88,Central Amazonian Belt,Brazil Shield,South America,0,0,0,0
+89,Laurentia Province,Europe,Europe,0,0,0,0
+90,Naryn Sedimentary Basin,,Asia,0,0,0,0
+91,Napier Complex (reworked),,Antarctica,0,0,0,0
+92,Embomou Craton,Congo Craton,Africa,0,0,0,0
+93,Kibaran Belt,Congo Craton,Africa,0,0,0,0
+94,Wyoming Craton,,North America,0,0,0,0
+95,Pend Oreille Block,,North America,0,0,0,0
+96,Medicine Hat Terrane,,North America,0,0,0,0
+97,Grouse Creek Terrane,,North America,0,0,0,0
+98,Mojavia,,North America,0,0,10,0
+99,Himalayan Foreland Basin,Himalayan Foreland Basin,India and Middle East,0,0,0,0
+100,Farewell-Innoko-Idono,,North America,0,0,0,0
+101,Farewell-Kilbuck,,North America,0,0,0,0
+102,Mawson Craton,Mawson Craton,Antarctica,0,0,0,0
+103,Central Transantarctic Mountains,Ross Orogen,Antarctica,0,0,0,0
+104,Pharusian Belt,Tuareg Shield,Africa,0,0,0,0
+105,Murzuq Craton,Sahara Metacraton,Africa,0,0,0,0
+106,Rinkinian Orogen,,North America,0,0,0,0
+107,East Rae,,North America,0,0,0,0
+108,Nagssugtoqidian Mobile Belt,,North America,0,0,0,0
+109,Voronezh Massif,Baltic Shield,Europe,0,0,0,0
+110,Itremo Block,,Africa,0,0,0,0
+111,Antenanarivo Block,,Africa,0,0,0,0
+112,Kirgiz-Terskey Arc,Kazakh Orocline,Asia,0,0,0,0
+113,Vestfold Craton,,Antarctica,0,0,0,0
+-1,Outside polygons,,,3,20,167,0
+-2,Multiple polygons,,,0,0,0,0
+-3,Missing coordinates,,,0,0,0,0
