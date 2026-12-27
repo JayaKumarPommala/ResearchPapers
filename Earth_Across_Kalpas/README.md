@@ -4,7 +4,9 @@
 
 ## Interactive companion
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=07e7758#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/07e77582eb4cb956f0c0345a7474b0cf0959da62)
+[1,974 Ma · Congo rutile and Limpopo garnet](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · [Local comparison and regional controls](atlas/coincidence/index.html)
+
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=f4a1eea#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/f4a1eeae7a71f39da06bdbb8d5ab282e89a4c3d9)
 
 Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 

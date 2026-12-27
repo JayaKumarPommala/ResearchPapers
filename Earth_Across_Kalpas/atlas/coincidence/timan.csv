@@ -1,0 +1,10 @@
+sample,clock,Ma,error_2s,A5,A10,A20,B5,B10,B20,R5,R10,R20,A_interval,B_interval,R_interval
+SM-215/10/19,206Pb/238U,1907,50,False,False,False,False,False,False,False,False,False,False,True,False
+SM-215/10/19,207Pb/235U,1941,35,False,False,False,False,False,True,False,False,False,True,True,True
+SM-215/10/19,207Pb/206Pb,1978,49,False,True,True,False,False,False,True,True,True,True,True,True
+MU-08/4/2/1,206Pb/238U,1794,40,False,False,False,False,False,False,False,False,False,False,False,False
+MU-08/4/2/1,207Pb/235U,1795,25,False,False,False,False,False,False,False,False,False,False,False,False
+MU-08/4/2/1,207Pb/206Pb,1796,28,False,False,False,False,False,False,False,False,False,False,False,False
+MU-08/4/2/20,206Pb/238U,1837,47,False,False,False,False,False,False,False,False,False,False,False,False
+MU-08/4/2/20,207Pb/235U,1845,27,False,False,False,False,False,False,False,False,False,False,False,False
+MU-08/4/2/20,207Pb/206Pb,1855,22,False,False,False,False,False,False,False,False,False,False,False,False
