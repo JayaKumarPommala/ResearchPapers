@@ -394,7 +394,35 @@ filter();jump();window.addEventListener('hashchange',jump)
 #cold article,#oformula article{border-left:3px solid #347866;background:#f1f6f2;color:#193937;padding:13px 17px;margin:16px 0}
 #cold figure{margin:1.3em 0}#cold figure div{overflow:auto}#cold img{display:block;width:100%;min-width:870px;height:auto}#cold figcaption{font-size:.92rem;margin:6px 0}
 #cold [lang=sa]{font-size:1.13em;line-height:1.8}#cold summary{cursor:pointer;font-weight:650}
-#oformula .eq{font:1.1em Georgia,serif;line-height:1.7}#oformula td,#oformula th{padding:7px}
+
+#oformula{container-type:inline-size}
+#oformula article{padding:clamp(12px,2.4cqw,24px);margin:24px 0;background:#f7faf7}
+#oformula article>strong{font-size:1.15rem;line-height:1.4}
+#oformula .math{font:clamp(1.05rem,3cqw,1.4rem)/1.4 Georgia,"Times New Roman",serif;color:#103d37;white-space:nowrap}
+#oformula .math sup,#oformula .math sub{font-size:.69em;line-height:0}
+#oformula .formulae{display:grid;grid-template-columns:max-content max-content max-content;column-gap:.5em;row-gap:1em;align-items:center;justify-content:center;padding:1em 0;background:#fff;border:1px solid #d3e2db;border-radius:9px;margin:16px 0}
+#oformula .formulae>span:nth-child(3n+1){text-align:right}
+#oformula .frac{display:inline-grid;vertical-align:middle;text-align:center;line-height:1.2}
+#oformula .frac>span{padding:.18em .24em}
+#oformula .frac>span:first-child{border-bottom:1px solid currentColor}
+#oformula .result{color:#07634f;font-weight:bold}
+#oformula .reaction{text-align:center;background:#e6f1e9;border-radius:8px;padding:.65em 0;margin:.65em 0}
+#oformula table{width:100%;display:table;min-width:0;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:collapse}
+#oformula td,#oformula th{padding:10px 8px;text-align:right;vertical-align:middle;white-space:normal}
+#oformula th:first-child{width:20%;text-align:left}
+#oformula tbody th{background:transparent;color:inherit;font-weight:600}
+#oformula td small,#oformula th span{display:block;font-weight:400}
+#oformula .datekey{display:none}
+@container(max-width:560px){
+#oformula .formulae{column-gap:.32em;font-size:clamp(14px,5cqw,18px)}
+#oformula .datekey{display:block;font-size:.92rem;font-variant-numeric:tabular-nums}
+#oformula thead span{display:none}
+#oformula table{font-size:clamp(12px,3.9cqw,15px)}
+#oformula td,#oformula th{padding:9px 3px;letter-spacing:0}
+#oformula th:first-child{width:24%}
+#oformula th:nth-child(2){width:28%}
+#oformula .reaction{font-size:clamp(14px,5cqw,18px)}
+}
 </style>
 <div class="k">Textual apparatus · 3 chapters · 2 manuscript passages</div>
 <h2>Was cold involved in rebuilding mountains?</h2>
@@ -437,22 +465,21 @@ filter();jump();window.addEventListener('hashchange',jump)
 <div class="subbar"><a href="#icecheck">Six fixed junctions</a><a href="#roots">Mountain roots</a><a href="#oformula">Oxygen proxy</a></div>
 </section>
 <section id="oformula"><div class="k">Geochemistry · frozen inputs</div>
-<h2>What the oxygen numbers measure</h2>
+<h2>Oxygenation formulas</h2>
 <p>The atlas reports a sulfate isotope anomaly in per mil (‰). Atmospheric oxygen abundance, net oxygen production and oxygen dissolved in seawater require different measurements.</p>
-<article><strong>1 · Isotope anomaly</strong>
-<p class="eq">Rᵢ = ᶦO / ¹⁶O &nbsp; (i = 17 or 18)<br>δᶦO = 1000 (Rᵢ / Rᵢ,standard − 1)<br>δ′ᶦO = 1000 ln(1 + δᶦO / 1000)<br>Δ′¹⁷O = δ′¹⁷O − λ δ′¹⁸O</p>
+<article><strong>1 · Sulfate isotope anomaly</strong>
+<p>Use <i>i</i> = 17 or 18. The mass number appears above the oxygen symbol. Each isotope ratio is measured relative to a common standard.</p><div class="math formulae"><span><i>R</i><sub><i>i</i></sub></span><span>=</span><span><span class="frac"><span><sup><i>i</i></sup>O</span><span><sup>16</sup>O</span></span></span><span>δ<sup><i>i</i></sup>O</span><span>=</span><span>1000 ( <span class="frac"><span><i>R</i><sub><i>i</i></sub></span><span><i>R</i><sub><i>i</i>, std</sub></span></span> − 1 )</span><span>δ′<sup><i>i</i></sup>O</span><span>=</span><span>1000 ln ( 1 + <span class="frac"><span>δ<sup><i>i</i></sup>O</span><span>1000</span></span> )</span><span>Δ′<sup>17</sup>O</span><span>=</span><span>δ′<sup>17</sup>O − λ δ′<sup>18</sup>O</span></div><div class="reaction math result">Δ′<sup>17</sup>O = δ′<sup>17</sup>O − 0.528 δ′<sup>18</sup>O</div>
 <p>Use the same isotope reference scale for both ratios. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13019427/">0.528 convention</a> sets λ = 0.528. The result above is in ‰. Multiply by 1,000 for per meg. A negative result means the measured ¹⁷O ratio falls below that reference relation. It does not imply a negative amount of oxygen. The archived series supplies Δ′¹⁷O directly. The atlas does not refit λ or recompute the source values from raw ratios.</p></article>
 <article><strong>2 · Exact calculation used by the frozen atlas</strong>
-<p class="eq">S(t,w) = {i | t − w ≤ ageᵢ &lt; t + w}<br>Mean anomaly = Σᵢ∈S Δ′¹⁷Oᵢ / |S|</p>
+<p>For target age <i>t</i> and half-width <i>w</i>, include each sulfate observation whose age falls in this interval.</p><div class="reaction math"><i>t</i> − <i>w</i> ≤ age<sub><i>i</i></sub> &lt; <i>t</i> + <i>w</i></div><div class="math formulae"><span>Mean anomaly</span><span>=</span><span><span class="frac"><span>∑<sub><i>i</i> ∈ <i>S</i></sub> Δ′<sup>17</sup>O<sub><i>i</i></sub></span><span><i>n</i></span></span></span></div><p><i>S</i> is the set of included observations. Its size is <i>n</i>.</p>
 <p>Only sulfate rows enter the average. Empty windows remain missing. The lower bound is included and the upper excluded. Ages and half-widths are in Ma and Myr respectively.</p>
-<table><thead><tr><th>Half-width</th><th>A · 1,972.949127 Ma</th><th>B · 1,955.885127 Ma</th></tr></thead><tbody>
-<tr><td>5 Myr</td><td>No point</td><td>No point</td></tr>
-<tr><td>10 Myr</td><td>No point</td><td>−0.28016647‰ · n = 1</td></tr>
-<tr><td>20 Myr</td><td>No point</td><td>−0.28016647‰ · n = 1</td></tr></tbody></table>
+<div class="datekey"><b>A</b> · 1,972.949127 Ma<br><b>B</b> · 1,955.885127 Ma</div>
+<table aria-label="Mean sulfate anomaly by target and half-width"><thead><tr><th scope="col">Half-width</th><th scope="col">A<span>1,972.949127 Ma</span></th><th scope="col">B<span>1,955.885127 Ma</span></th></tr></thead><tbody>
+<tr><th scope="row">±5 Myr</th><td>No data</td><td>No data</td></tr><tr><th scope="row">±10 Myr</th><td>No data</td><td>−0.28016647‰<small>n = 1</small></td></tr><tr><th scope="row">±20 Myr</th><td>No data</td><td>−0.28016647‰<small>n = 1</small></td></tr></tbody></table>
 <p>The 1,950 Ma point is 5.885127 Myr younger than B and 22.949127 Myr younger than A. The adjacent older point at 2,017 Ma is −0.24165399‰. The 67 Myr gap spans both targets. The two populated windows reuse a single point. No oxygenation pulse or ranking follows.</p></article>
 <article><strong>3 · Atmospheric oxygen through time</strong>
-<p class="eq">dN(O₂)/dt = ΣF(sources) − ΣF(sinks)<br>Dry atmospheric O₂ (%) = 100 p(O₂) / P(dry air)</p>
-<p>For a long-term surface oxygen budget, count burial of reduced organic carbon and pyrite as sources in oxygen equivalents. Oxidative weathering and reactions with reduced gases consume oxygen. Use consistent moles of O₂ equivalent per year, specify the reservoir and account for ocean exchange when tracking the atmosphere alone. Net photosynthesis can be written CO₂ + H₂O → CH₂O + O₂, where CH₂O stands for organic matter. Respiration reverses this gain. A time series of fluxes and an initial inventory are needed to integrate the budget.</p>
+<p>Net change in the oxygen inventory over time</p><div class="math formulae"><span><span class="frac"><span>d<i>N</i>(O<sub>2</sub>)</span><span>d<i>t</i></span></span></span><span>=</span><span>∑<i>F</i><sub>sources</sub> − ∑<i>F</i><sub>sinks</sub></span></div><p>Oxygen as a percentage of dry air</p><div class="math formulae"><span>O<sub>2</sub> (%)</span><span>=</span><span>100 × <span class="frac"><span><i>p</i>(O<sub>2</sub>)</span><span><i>P</i><sub>dry air</sub></span></span></span></div>
+<p>For a long-term surface oxygen budget, count burial of reduced organic carbon and pyrite as sources in oxygen equivalents. Oxidative weathering and reactions with reduced gases consume oxygen. Use consistent moles of O₂ equivalent per year, specify the reservoir and account for ocean exchange when tracking the atmosphere alone. </p><strong>Net photosynthesis</strong><div class="math reaction">CO<sub>2</sub> + H<sub>2</sub>O → CH<sub>2</sub>O + O<sub>2</sub></div><p>Here CH₂O stands for organic matter. Respiration reverses this gain. A time series of fluxes and an initial inventory are needed to integrate the budget.</p>
 <p>The <a href="https://www.nature.com/articles/s41586-025-09471-4">sulfate study</a> uses a coupled model. One sulfate anomaly cannot determine p(O₂), seawater oxygen or ice cover. See the <a href="https://faculty.washington.edu/stn/ess_501/reading/Catling_Claire_Atm_O2_EPSL_2005.pdf#page=4">oxygen budget discussion</a>.</p></article>
 <div class="subbar"><a href="data/context.csv">Archived values</a><a href="data/clean-fields.csv">Window results</a><a href="#fields">Evidence fields</a><a href="#cold">Cold and mountains</a></div></section>
 <section id="victor"><div class="k">Marine flooding　 /　 01</div><h2>Did the sea advance elsewhere at 1,046 Ma?</h2>
