@@ -1,0 +1,24 @@
+{
+  "target_km": 12.135254095238095,
+  "volume_km3": 6201575833.315492,
+  "phase_Gyr": 4.35456,
+  "phase_rate": 2.786792258055485,
+  "abstract_gain_pct": 90.62885026798448,
+  "later_loss_pct": 98.88334693215964,
+  "published_11_at_offset_pct": 90.91333163842131,
+  "abstract_rounding_residual_km": 1,
+  "late_rate": 4.285714285714286,
+  "rate_factor": 1.5378664388513443,
+  "max_grid_error_km": 0.0003396644052102715,
+  "max_F2_layer_residual_km": 0.8960573476702507,
+  "max_gap_K": 1028.3687943262414,
+  "one_pixel_late_km": [
+    23.65701381977834,
+    25.093895858760924
+  ],
+  "one_pixel_early_km": [
+    22.41812700317893,
+    22.48959876829293
+  ],
+  "full_span_all_contract": true
+}

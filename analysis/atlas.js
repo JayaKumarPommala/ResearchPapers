@@ -43,3 +43,28 @@ el('thermoCase').value=5;
 el('thermoCase').onchange=()=>{const r=heat.thermal[el('thermoCase').value];el('thermoPlot').innerHTML=drawMagnitude('One yojana',100,110)+drawMagnitude(r[4].toFixed(3)+' km equivalent',r[5],110)};
 el('thermoCase').onchange();
 el('stagePlot').innerHTML=heat.stages.map(r=>drawMagnitude(r[0],r[1],110,true)).join('');
+// Figure 1 is a boundary condition. Figures 2 and 3 are comparisons only.
+function tsuPlot(){
+ const choices=[
+ [[5,'Figure 2'],[9,'−2.6 MPa/K'],[13,'−2.9 MPa/K']],
+ [[3,'Upper'],[4,'Lower'],[5,'Whole']],
+ [[1,'Upper K'],[2,'Lower K']],
+ [[6,'Figure 3'],[10,'−2.6 MPa/K'],[14,'−2.9 MPa/K']],
+ [[5,'Figure 2'],[15,'Zero slope'],[16,'Fixed split'],[17,'Fixed pressure']]
+ ];
+ const view=el('tsuView').selectedIndex,series=choices[view],color=['#124e51','#b34c1c','#55409a','#417c2c'];
+ const [lo,hi,unit]=[[0,35,'km'],[-5,25,'km'],[1500,2750,'K'],[5,10,'%'],[0,35,'km']][view];
+ const x=t=>60+(4.5-t)*145,y=v=>260-(v-lo)*230/(hi-lo),row=tsuRows[Number(el('tsuAge').value)];
+ let svg='<svg viewBox="0 0 740 315" role="img" aria-label="Time series, ancient Earth to present. Values below." style="width:100%;height:auto;min-width:510px;font-size:14px">';
+ svg+='<rect x="'+x(3.3)+'" y="30" width="72.5" height="230" fill="#f7e7cc"/>';
+ for(let i=0;i<=5;i++){let v=lo+i*(hi-lo)/5;svg+='<path stroke="#ccd6d0" d="M60 '+y(v)+' H713"/><text x="53" y="'+(y(v)+5)+'" text-anchor="end">'+v+'</text>'}
+ for(let t=0;t<=4.5;t+=.5)svg+='<text text-anchor="middle" x="'+x(t)+'" y="282">'+t+'</text>';
+ svg+='<text x="24" y="20">'+unit+'</text><text x="390" y="307" text-anchor="middle">Billions of years before present</text>';
+ series.forEach(([k],i)=>{svg+='<polyline fill="none" stroke="'+color[i]+'" stroke-width="3" '+(i===2?'stroke-dasharray="6 5"':'')+' points="'+tsuRows.filter(a=>a[k]!=='').map(a=>x(a[0])+','+y(a[k])).join(' ')+'"/>'});
+ svg+='<path stroke="#28362c" stroke-dasharray="3 3" d="M'+x(row[0])+' 30 V260"/>';
+ series.forEach(([k],i)=>{if(row[k]!=='')svg+='<circle cx="'+x(row[0])+'" cy="'+y(row[k])+'" r="4" fill="'+color[i]+'"/>'});
+ el('tsuChart').style.overflowX='auto';el('tsuChart').innerHTML=svg+'</svg>';
+ el('tsuLegend').innerHTML=series.map(([k,n],i)=>'<b style="color:'+color[i]+'">● '+n+'</b>').join('');
+ el('tsuDetail').textContent=row[0]+' Ga　·　'+series.map(([k,n])=>n+' '+(row[k]===''?'unavailable':row[k].toFixed(unit==='K'?0:2)+' '+unit)).join('　·　');
+}
+el('tsuView').onchange=el('tsuAge').oninput=tsuPlot;tsuPlot()

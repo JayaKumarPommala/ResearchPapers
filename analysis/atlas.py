@@ -36,13 +36,13 @@ insert(3,mod('pair','Independent tests'))
 g='One yojana'
 extra=group(6,g,''.join(mod(k,g) for k in ['gola','soil','deep']))
 g='Thermal history'
-extra+=group(7,g,''.join(entry(g,k,t) for k,t in [('thermal','Mantle expansion'),('cooling','Secular cooling'),('core','Core crystallization'),('radius','Planetary radius')]))
+extra+=group(7,g,''.join(entry(g,k,t) for k,t in [('thermal','Mantle expansion'),('cooling','Secular cooling'),('core','Core crystallization'),('radius','Planetary radius'),('tsuchiya','Tsuchiya · figures'),('solver','Independent solver'),('cyclecheck','One-yojana cycle test')]))
 mark='<div class="groupbox"><button class="group" aria-expanded="false" aria-controls="group4">'
 assert mark in s
 s=s.replace(mark,extra+mark)
-s=s.replace('<div class="pager">',panels+(docs/'thermal/sections.html').read_text()+'<div class="pager">')
+s=s.replace('<div class="pager">',panels+(docs/'thermal/sections.html').read_text()+(docs/'tsuchiya/sections.html').read_text()+'<div class="pager">')
 s=s.replace('<h1>Varāha and the record in stone</h1>','<h1>Earth across kalpas</h1>')
-s=s.replace('<div class="cards">','''<div class="subbar jumpbar"><a href="#fields">Eight evidence fields</a><a href="#text-coverage">Textual coverage</a><a href="#roots">Mountain roots</a><a href="#pair-ages">Congo and Limpopo</a><a href="#gola-witness">One yojana</a><a href="#soil">Sediments</a><a href="#deep">Mantle</a><a href="#thermal">Thermal expansion</a><a href="#radius">Radius history</a></div><div class="cards">''',1)
+s=s.replace('<div class="cards">','''<div class="subbar jumpbar"><a href="#fields">Eight evidence fields</a><a href="#text-coverage">Textual coverage</a><a href="#roots">Mountain roots</a><a href="#pair-ages">Congo and Limpopo</a><a href="#gola-witness">One yojana</a><a href="#soil">Sediments</a><a href="#deep">Mantle</a><a href="#thermal">Thermal expansion</a><a href="#radius">Radius history</a><a href="#tsuchiya">Tsuchiya model</a></div><div class="cards">''',1)
 s=s.replace('<a href="#reader"><strong>542</strong>Text entries</a>','<a href="#text-reader"><strong>782</strong>Combined records</a>')
 s=s.replace('</style>', '''.subbar{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 20px}.subbar a{display:inline-block;padding:6px 11px;background:#e5eee7;color:#124d47;border-radius:6px;text-decoration:none;font-size:.91rem}.subbar a:hover,.subbar a[aria-current]{background:#174d47;color:white}.mount iframe{width:100%;border:0;display:block}.embedded{padding-top:12px}#thermoCase{width:100%}.tmeter{position:relative;background:#edf0eb;height:16px;margin:6px 0 16px;border-radius:3px}.tmeter i{position:absolute;height:100%;background:#157063}.tmeter.mid:after{position:absolute;content:'';left:50%;height:24px;top:-4px;border-left:1px solid #183b37}.tmeter.mid i{min-width:2px}.tval{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.navrow a[aria-current],.subs a[aria-current]{font-weight:700}#thermal [lang=sa]{font-size:1.3rem;line-height:1.8;color:#834819}#atlas-nav .links{max-height:none}.embedded[hidden]{display:none!important}</style>''',1)
 s=s.replace("let target=el(location.hash.slice(1)),page=target?.closest('section')||el('overview');","""let hash=location.hash.slice(1),key=hash.split('-')[0],inside=Object.hasOwn(books,key);
@@ -55,7 +55,7 @@ all('.group,.child').forEach(x=>toggle(x,x===wrap.querySelector('.group')||x===b
 if(innerWidth>820)requestAnimationFrame(()=>{const n=el('atlas-nav'),a=wrap.querySelector('.subs a[aria-current]')||link;if(a.getBoundingClientRect().bottom>innerHeight-20||a.getBoundingClientRect().top<80)n.scrollTop+=a.getBoundingClientRect().top-150});
 el('active').textContent=link.dataset.group""")
 s=s.replace("all('.child',g).forEach(b=>toggle(b,false))","all('.child',g).forEach(b=>toggle(b,!!q&&!b.closest('.entry').hidden))")
-s=s.replace('showTable();route();','showTable();\nconst books='+json.dumps(templates,ensure_ascii=False).replace('</','<\\/')+';\nconst routes='+json.dumps({v[0]:k for k,v in modules.items()})+';\nconst heat='+ (docs/'thermal/results.json').read_text()+';\n'+Path('analysis/atlas.js').read_text()+'\nroute();')
+s=s.replace('showTable();route();','showTable();\nconst books='+json.dumps(templates,ensure_ascii=False).replace('</','<\\/')+';\nconst routes='+json.dumps({v[0]:k for k,v in modules.items()})+';\nconst heat='+ (docs/'thermal/results.json').read_text()+';\n'+'const tsuRows='+(docs/'tsuchiya/chart.json').read_text()+';\n'+Path('analysis/atlas.js').read_text()+'\nroute();')
 assert 'const books=' in s
 (docs/'atlas.html').write_text(s)
 # Preserve existing standalone studies in the source tree. Pages redirects are generated for all old entry points.
