@@ -59,6 +59,11 @@ pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#methodolog
 origins+=f'''<section id="methodology"><div class="k">Frozen · 27 December 2026</div><h2>{escape(heading[3:])}</h2>
 <p>{escape(lead)}</p><ol style="line-height:1.9">{items}</ol>
 <div class="subbar"><a href="METHODOLOGY.md" download>Original checklist ↓</a><a href="METHODOLOGY.sha256" download>SHA-256 ↓</a><a href="#omens">Chapter readings</a></div></section>'''
+import runpy
+newitems+=entry('Start here','review','782 context reviews')+entry('Start here','findings','Ice, omens &amp; pralaya')
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#review">782 reviews</a><a href="#findings">Context findings</a>')
+origins=origins.replace('<a href="METHODOLOGY.md"', '<a href="#review">All 782 records</a><a href="#findings">Context findings</a><a href="METHODOLOGY.md"')
+origins+=runpy.run_path(str(docs/'review/build.py'))['html']
 newitems+=entry('Start here','ice','Ice ages &amp; omens','<a data-section="omens" data-group="Ice ages" href="#omens">Snow in Sanskrit</a><a data-section="icecheck" data-group="Ice ages" href="#icecheck">Six glacial tests</a>')
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#ice">Ice ages &amp; omens</a>')
 origins+=(docs/'victor/sections.html').read_text().replace('<a href="#seaways">Basin comparisons','<a href="#ice">Upper carbonates &amp; ice</a><a href="#seaways">Basin comparisons')

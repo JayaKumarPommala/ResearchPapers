@@ -1,0 +1,77 @@
+<section id="review">
+<style>
+#review,#findings{overflow-wrap:anywhere}
+#review .rvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+#review label,#review dt{font-weight:650;color:#175852}
+#review select,#review input,#review button{background:white;color:#164b46;border:1px solid #9cbab4;border-radius:6px;font:inherit;padding:8px;box-sizing:border-box}
+#review select,#review input{width:100%;display:block;margin:4px 0;min-width:0}
+#review button{cursor:pointer}#review button:disabled{opacity:.45}
+#review dd{margin:4px 0 14px}#review dt{border-top:1px solid #d4deda;padding-top:12px}
+#rvText{font-size:1.22rem;line-height:1.85;white-space:pre-line}
+#rvSource,#findings article{background:#f4f7f4;padding:15px;border-left:3px solid #367b71;margin:16px 0;color:#1a3533}
+</style>
+<div class="k">Textual evidence · 64 reading units</div><h2>Read each passage in context</h2>
+<p>The 782 IDs include repeated extracts, variants and commentary. A chapter or hymn can supply the same answer to several records. Question 5 identifies the function of the passage or passage group. Initiating questions are paraphrased and sometimes inferred from the subject.</p>
+<p><strong>770 records</strong> have chapter or unit context. <strong>12 remain partial.</strong> Commentary coverage describes the enclosing unit. Multiple readings at cited passages (205 records) do not establish independent testimony for each verse. A single or indirect reading covers 241 records. Independent comparison remains open for 336.</p>
+<div class="subbar"><a href="#methodology">Eight questions</a><a href="#findings">Findings</a><a href="review/assessment.csv" download>Assessments CSV ↓</a><a href="texts/combined.csv" download>Frozen sources CSV ↓</a></div>
+<div class="rvgrid">
+<label>Search by ID, Sanskrit or English<input type="search" id="rvQuery" placeholder="382, शैत्याद, cold…"></label>
+<label>Chapter or unit<select id="rvUnit"><option value="">All units</option></select></label>
+<label>Evidence coverage<select id="rvStatus"><option value="">All records</option><option>Partial</option><option>Open</option><option>Single or indirect</option><option>Multiple at cited loci</option></select></label></div>
+<label>Matching records<select id="rvPick"></select></label>
+<div class="subbar"><button id="rvPrev">← Previous</button><button id="rvNext">Next →</button><button id="rvReset">Clear filters</button></div>
+<p id="rvCount" role="status"></p>
+<div id="rvCard"><h3 id="rvHeading"></h3><div id="rvSource"><div id="rvText" lang="sa"></div><p id="rvEnglish"></p><div class="subbar"><a id="rvEdition" target="_blank" rel="noopener">Cited edition ↗</a><a id="rvContext" target="_blank" rel="noopener">Context source ↗</a></div></div>
+<dl id="rvList"></dl></div>
+<script>
+(()=>{
+const [questions,pool,indices]=REVIEW_PAYLOAD;
+const rows=indices.map(row=>row.map(i=>pool[i])),get=k=>document.getElementById('rv'+k);
+const unit=get('Unit'),query=get('Query'),status=get('Status'),pick=get('Pick');
+for(const s of [...new Set(rows.map(r=>r[5]))].sort())unit.add(new Option(s,s));
+const norm=s=>s.normalize('NFC').toLowerCase(),search=rows.map(r=>norm(r.join(' ')));
+function draw(){
+ const i=pick.selectedIndex,n=pick.length;
+ get('Prev').disabled=i<=0;get('Next').disabled=i<0||i>=n-1;get('Card').hidden=i<0;
+ if(i<0){get('Count').textContent='No matches. Try fewer filters.';return}
+ const r=rows[+pick.value];
+ get('Count').textContent=(i+1)+' of '+n+' · Context — '+r[6]+' · Commentary — '+r[7];
+ get('Heading').textContent='#'+(+pick.value+1)+' · '+r[0]+' '+r[1]+' · '+r[5];
+ get('Text').textContent=r[2];get('English').textContent=r[3];
+ for(const [k,j] of [['Edition',4],['Context',8]]){get(k).hidden=!/^https?:/.test(r[j]);if(!get(k).hidden)get(k).href=r[j]}
+ const dl=get('List');dl.replaceChildren();
+ questions.forEach((q,j)=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=(j+1)+'. '+q;d.textContent=r[9+j];dl.append(t,d)})
+}
+function filter(){
+ const q=norm(query.value.trim()),f=document.createDocumentFragment();
+ rows.forEach((r,i)=>{if(unit.value&&unit.value!==r[5]||status.value&&![r[6],r[7]].includes(status.value))return;
+ if(/^#?\d+$/.test(q)?i+1!==Number(q.replace('#','')):!search[i].includes(q))return;
+ f.append(new Option((i+1)+' · '+r[0]+' '+r[1],i))});pick.replaceChildren(f);draw()
+}
+query.oninput=unit.onchange=status.onchange=filter;pick.onchange=draw;
+get('Prev').onclick=()=>{pick.selectedIndex--;draw()};get('Next').onclick=()=>{pick.selectedIndex++;draw()};
+function reset(){unit.value=status.value=query.value='';filter()}
+get('Reset').onclick=reset;
+function jump(){if(location.hash==='#review'){const id=new URLSearchParams(location.search).get('record');if(id&&rows[id-1]){reset();pick.value=id-1;draw()}}}
+filter();jump();window.addEventListener('hashchange',jump)
+})();
+</script></section>
+<section id="findings"><div class="k">Chapter readings · interpretive supplement</div><h2>Cold, omens and the scale of dissolution</h2>
+<p>Each question starts with the scene and follows its outcome. Linked passages outside the selection supply context only. The frozen dates, geological tests and 782 records are unchanged.</p>
+<div class="subbar"><a href="#review">Record browser</a><a href="#omens">Earlier readings</a><a href="#icecheck">Glacial evidence</a><a href="#pralaya">Cycle comparison</a></div>
+<h3>What does cold explain?</h3>
+<article><strong>Mountain formation after fire · <a href="?record=382#review">382</a> and 592</strong>
+<p>In the account of rebuilding the world, <a href="https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_६">Vāyu 6.27–32</a> looks back to burning. At 6.29, <span lang="sa">शैत्यादेकार्णवे तस्मिन्वायुनापस्तु संहृताः</span> gives cold a causal role as wind gathers waters in the single ocean. The account proceeds to mountain names and restoration at kalpa openings. <a href="https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_८">8.8–12</a> repeats the sequence. Repetition within this work gives no second date.</p>
+<p><a href="https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_७०">Liṅga 70.132–135</a> also has <span lang="sa">शैत्याद्</span>, with a different grammatical construction. The digital <a href="https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः_०५">Brahmāṇḍa 1.5.26</a> reads <span lang="sa">सत्याद्</span> (<a href="?record=412#review">412</a>). Restoring the additional sense of cold there requires textual justification. None specifies ice thickness, glacial advance, duration or latitude.</p></article>
+<article><strong>Shelter, seasons and crops</strong>
+<p>Later in Vāyu 8.88–96 and <a href="https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः_०७">Brahmāṇḍa 1.7.87–93</a>, the loss of wish-giving trees in Tretā exposes people to cold, wind and heat. The consequence is clothing and shelter. The narrative explains settlement.</p>
+<p><a href="https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_१२५">Matsya 125.1–27</a> moves from celestial motion and signs to cloud transport over Himavat and winter precipitation for crops. <a href="https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_५४">Liṅga 54.54–61</a> distinguishes destructive end-time clouds from ordinary agricultural rain. Compare the six seasons of <a href="?record=694#review">Atharvaveda 12.1.36</a> and offerings to frost, cold and heat in Taittirīya Saṃhitā 7.1.17. Seasonal recurrence and ritual enumeration cannot date an ice age.</p></article>
+<h3>Who thinks the world is ending?</h3>
+<p>In <a href="https://ambuda.org/texts/mahabharatam/6.3">Mahābhārata 6.2–4</a>, Vyāsa addresses Dhṛtarāṣṭra before war. Unseasonal flowers, a fierce planet (<a href="?record=559#review">6.3.16</a>), extraordinary showers and shaking accumulate until the appeal for action at 6.3.43 onward. Himavat in 35 is a place. Nīlakaṇṭha’s identification of the planet as Rāhu in <a href="?record=560#review">560</a> supplies no climate chronology.</p>
+<p>In <a href="https://vedabase.io/en/library/sb/3/17/15/">Bhāgavata 3.17.15</a>, <span lang="sa">मेनिरे</span> reports what frightened beings thought at the twins’ birth. In <a href="https://vedabase.io/en/library/sb/3/19/">3.19.17–24</a> apparent catastrophe belongs to a battle illusion. By contrast, <a href="?record=335#review">Matsya 247.14</a> explicitly places portents (<span lang="sa">सर्वोत्पातसमुद्भवे</span>) at a thousand-yuga boundary. <a href="https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२४७">Verses 15–44</a> supply drying, darkness and renewed creation. The verse names no specific glacial omen.</p>
+<h3>Which boundary does the text specify?</h3>
+<p><strong>Manu succession.</strong> <a href="?record=440#review">Sūrya Siddhānta 1.18–20</a> associates a water flood with the interval following a Manu. The interval has a numerical length. The rule gives no independent duration of maximum inundation, map of submerged land or glacial mechanism. The count of 71 great ages alone cannot establish a flood after each one.</p>
+<p><strong>End of the day.</strong> Read <a href="https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३८">Vāyu Uttarārdha 38.118–135</a> before interpreting <a href="?record=575#review">575</a>. The final Manu Bhautya completes the kalpa. The text specifies <span lang="sa">निःशेषेषु च सर्वेषु तदा मन्वन्तरेष्विह</span>, when all the manvantaras have elapsed. Departure and vacancy follow in 122–123. Fourteen groups and a thousand yugas in 125–131 confirm the scale. Extending that departure to each of the six earlier junctions would erase the opening condition.</p>
+<p><strong>Three or four kinds.</strong> <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm">Viṣṇu 1.7.41–43</a> includes continuous loss (nitya). Maitreya’s question at 6.2.40 leads Parāśara to a threefold account at <a href="?record=96#review">6.3.1–2</a>. Viṣṇucitta places dissolution into nature at the completion of Brahmā’s life. Śrīdhara follows the periodic three-world flood into <a href="?record=137#review">6.4.1</a>. The chapter proceeds to elemental dissolution and then to liberation. Counting categories does not establish four periodic catastrophes.</p>
+<p><strong>Check the order in each work.</strong> Viṣṇu 6.3.14 includes drought within the day-end sequence. <a href="?record=290#review">Bhāgavata 12.4.5–7</a> introduces the two halves of Brahmā’s lifespan before its drought. Verse 38 enumerates four kinds. A shared image cannot by itself synchronize these chronologies.</p>
+<p><strong>Result for the six fixed junctions.</strong> The passages support cold, winter precipitation, warnings and cycle-specific floods in distinct settings. None of these readings establishes a recurring continental ice sheet at the six dates. Matching a geological age cannot supply a missing textual prediction. See the <a href="#icecheck">unchanged geological tests</a>.</p></section>

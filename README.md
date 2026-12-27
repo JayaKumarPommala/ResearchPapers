@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[Chapter findings](https://jayakumarpommala.github.io/ResearchPapers/index.html#findings) · [782 reviews](https://jayakumarpommala.github.io/ResearchPapers/index.html#review) · [Eight-question CSV](docs/review/assessment.csv)
+
+Join by ID to [docs/texts/combined.csv](docs/texts/combined.csv). Shared chapter answers cover passage groups. Twelve records retain partial context. Commentary coverage is reported by unit and does not certify independent witnesses for each verse.
+
 **[Frozen research methodology](docs/METHODOLOGY.md)** · Apply all eight questions before any geological comparison. Record unresolved points explicitly.
 
 [Upper Victor Bay](docs/atlas.html#ice) · [Snow and omens](docs/atlas.html#omens) · [Six junctions](docs/atlas.html#icecheck) · [Age comparisons](docs/ice/comparison.csv)
