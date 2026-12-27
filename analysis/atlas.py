@@ -44,6 +44,10 @@ newitems+=''.join(entry('Start here',k,v) for k,v in [('bangiomorpha','1,047 Ma 
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#bangiomorpha">1,047 Ma · Bangiomorpha</a>')
 origins+=(docs/'six/sections.html').read_text().replace('An independent 1,047 Ma fossil coincidence</summary>','The 1,047 Ma fossil coincidence</summary><p><a href="#bangiomorpha">Isotope dating, regional flooding and the craton inventory</a></p>')
 origins+=(docs/'bangiomorpha/sections.html').read_text()
+newitems+=''.join(entry('Start here',k,v) for k,v in [('victor','1,046 Ma · Victor Bay'),('seaways','Independent marine dates'),('offisland','Exclude Baffin Island')])
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#victor">1,046 Ma · Beyond Baffin</a>')
+origins=origins.replace('<a href="#bangiomorpha">Age calculation</a>', '<a href="#victor">Test outside Baffin Island</a><a href="#bangiomorpha">Age calculation</a>')
+origins+=(docs/'victor/sections.html').read_text()
 mark0='<div class="entry" data-key="fields">'
 s=s.replace(mark0,newitems+mark0,1)
 s=s.replace('<section id="fields">',origins+'<section id="fields">',1)

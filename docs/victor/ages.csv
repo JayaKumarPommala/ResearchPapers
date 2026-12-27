@@ -1,0 +1,13 @@
+record,area,material,age_Ma,plusminus_Myr,role,url,young_Ma,old_Ma,central_in_window,overlap_Myr,gap_Myr,shared_with_Victor_range_Myr
+Escape Rapids,Amundsen Basin,Re–Os basal mudstone,1067.3,13.5,Transgressive succession,https://doi.org/10.1016/j.epsl.2020.116492,1053.800000,1080.800000,False,0.000000,6.194873,8.200000
+Nonesuch subset,Lake Superior,Re–Os shale · 11 points,1078,24,Marine interpretation disputed,https://durham-repository.worktribe.com/OutputFile/1483228,1054.000000,1102.000000,False,0.000000,6.394873,8.000000
+Nonesuch full,Lake Superior,Re–Os shale · 16 points,1040,78,Same dataset · high scatter,https://durham-repository.worktribe.com/OutputFile/1483228,962.000000,1118.000000,False,1.728000,0.000000,32.000000
+En Nesoar S2,Taoudeni,Re–Os organic-rich sediment,1109,22,Marine deposition,https://doi.org/10.1016/j.epsl.2009.11.039,1087.000000,1131.000000,False,0.000000,39.394873,0.000000
+Touirist S2,Taoudeni,Re–Os organic-rich sediment,1107,12,Marine deposition,https://doi.org/10.1016/j.epsl.2009.11.039,1095.000000,1119.000000,False,0.000000,47.394873,0.000000
+Touirist S1,Taoudeni,Re–Os organic-rich sediment,1105,37,Marine deposition,https://doi.org/10.1016/j.epsl.2009.11.039,1068.000000,1142.000000,False,0.000000,20.394873,0.000000
+Paracatu,Canastra,Re–Os slate,1002,45,Depositional age only,https://www.sciencedirect.com/science/article/abs/pii/S0301926814003659,957.000000,1047.000000,False,1.122873,0.000000,17.000000
+Paranoá,São Francisco margin,U–Pb xenotime,1042,22,Diagenesis,https://durham-repository.worktribe.com/previewfile/1447512/14420.pdf#page=18,1020.000000,1064.000000,False,1.728000,0.000000,32.000000
+Malgina,Siberia,Pb–Pb carbonate,1043,14,Early diagenesis,https://people.earth.yale.edu/sites/default/files/files/Evans/76-Siberia.pdf#page=14,1029.000000,1057.000000,False,1.728000,0.000000,27.000000
+Bijaigarh,Vindhyan,Re–Os shale,1210,52,Depositional age only,https://www.sciencedirect.com/science/article/pii/S0009254115300097,1158.000000,1262.000000,False,0.000000,110.394873,0.000000
+Bangemall,Western Australia,U–Pb dolerite,1070,6,Intrusion,https://people.earth.yale.edu/sites/default/files/files/Evans/12_02-AUSMEX.pdf#page=1,1064.000000,1076.000000,False,0.000000,16.394873,0.000000
+Ghanzi legacy constraint,Kalahari,Youngest detrital zircon,1047,24,Source grain · upper age bound,https://repository.biust.ac.bw/server/api/core/bitstreams/e394257e-3395-4914-9024-0c6be80f32a4/content#page=40,1023.000000,1071.000000,True,1.728000,0.000000,32.000000

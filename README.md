@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[Victor Bay chronology](docs/atlas.html#victor) · [Independent transgressions](docs/atlas.html#seaways) · [Off-island inventory](docs/atlas.html#offisland)
+
+After bangiomorpha.py run `python analysis/victor.py` before atlas.py. It uses the checked-in samples, date register and contact links. Optional upstream check with pandas, pyshp and Shapely 2 via `python analysis/victor_snapshot.py CACHE`. CACHE holds the two [pinned files](docs/victor/sources.csv) and the extracted Natural Earth 5.1.1 land shapefile. Retain the source hashes when checking the snapshot against changing services.
+
 [Bangiomorpha and 1,047 Ma](docs/atlas.html#bangiomorpha) · [Borden Basin](docs/atlas.html#borden) · [Craton coverage](docs/atlas.html#craton1047)
 
 Run `python analysis/bangiomorpha.py` (NumPy and SciPy) after six.py and before atlas.py. It uses the checked-in snapshot and recomputes the correlated Re–Os regressions from [Table DR1](https://doi.org/10.1130/2018030). For a separate upstream data check, run `python analysis/baffin_snapshot.py CACHE SIX_CACHE GLOBAL_TECTONICS` with pandas, pyshp and Shapely 2. CACHE holds ml, dmnew and su. SIX_CACHE holds anc and old.csv from the pinned six-junction export. GLOBAL_TECTONICS is the Hasterok repository at 6cdcbf021178e9adf65e7f9c3d77c5497a976bf4. [Source URLs and checksums](docs/bangiomorpha/sources.csv) identify the inputs. Dynamic exports can change.

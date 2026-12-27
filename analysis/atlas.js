@@ -101,3 +101,17 @@ el('oldEvent').onchange=locateEvent;locateEvent()
  }
  query.oninput=hits.onchange=filterBaffin;filterBaffin();
 }
+
+{
+ const q=el('victorFilter'),only=el('victorOnly'),rows=[...el('victorGrid').tBodies[0].rows];
+ function updateVictor(){
+  let n=0;
+  for(const row of rows){
+   const cells=[...row.cells].map(x=>x.textContent);
+   row.hidden=(!cells.slice(0,4).join(' ').toLowerCase().includes(q.value.toLowerCase().trim())||(only.checked&&!cells.slice(5).some(x=>Number(x)>0)));
+   if(!row.hidden)n++;
+  }
+  el('victorCount').textContent=n+' of '+rows.length+' rows · 114 mapped polygons and 3 location checks';
+ }
+ q.oninput=only.onchange=updateVictor;updateVictor();
+}
