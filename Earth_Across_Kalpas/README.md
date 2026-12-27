@@ -4,9 +4,11 @@
 
 ## Interactive companion
 
+[Deep Earth · one yojana, crust and water](https://jayakumarpommala.github.io/ResearchPapers/mantle/) · [Local study](atlas/mantle/index.html) · [Results](atlas/mantle/results.json) · [Calculation](https://github.com/JayaKumarPommala/ResearchPapers/blob/724f81be8a784a07d3152b733e56fbff334229ab/analysis/mantle.py)
+
 [Nīlakaṇṭha · sediment packing and lithification](https://jayakumarpommala.github.io/ResearchPapers/packing/) · [Local HTML](atlas/packing/index.html) · [17 curves](atlas/packing/lithologies.csv) · [Regional volumes](atlas/packing/regions.csv)
 
-[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/7f56498a5600ce385dbf853394c11669a5758fea/analysis/gola8.py)
+[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/724f81be8a784a07d3152b733e56fbff334229ab/analysis/gola8.py)
 
 The commentary study compares one yojana of radial change with the LR04 marine series, cosmogenic basin measurements and geodetic uncertainty. The native result is one dhanus per 544,320 solar years averaged over a phase.
 
@@ -20,7 +22,7 @@ The concordance adds 90 readings and glosses to the original 600 entries, includ
 
 [1,974 Ma · Congo rutile and Limpopo garnet](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · [Local comparison and regional controls](atlas/coincidence/index.html)
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=7f56498#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/7f56498a5600ce385dbf853394c11669a5758fea)
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=724f81b#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/724f81be8a784a07d3152b733e56fbff334229ab)
 
 Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 
