@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+**[Frozen research methodology](docs/METHODOLOGY.md)** · Apply all eight questions before any geological comparison. Record unresolved points explicitly.
+
 [Upper Victor Bay](docs/atlas.html#ice) · [Snow and omens](docs/atlas.html#omens) · [Six junctions](docs/atlas.html#icecheck) · [Age comparisons](docs/ice/comparison.csv)
 
 Run `python docs/ice/test.py` to reproduce the comparison using the frozen six-junction table.

@@ -47,6 +47,18 @@ origins+=(docs/'bangiomorpha/sections.html').read_text()
 newitems+=''.join(entry('Start here',k,v) for k,v in [('victor','1,046 Ma · Victor Bay'),('seaways','Independent marine dates'),('offisland','Exclude Baffin Island')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#victor">1,046 Ma · Beyond Baffin</a>')
 origins=origins.replace('<a href="#bangiomorpha">Age calculation</a>', '<a href="#victor">Test outside Baffin Island</a><a href="#bangiomorpha">Age calculation</a>')
+from hashlib import sha256
+from html import escape
+protocol=(docs/'METHODOLOGY.md').read_bytes()
+if sha256(protocol).hexdigest()+'  METHODOLOGY.md' != (docs/'METHODOLOGY.sha256').read_text().strip():
+    raise ValueError('Frozen research methodology has changed')
+heading,lead,questions=protocol.decode().strip().split('\n\n')
+items=''.join('<li>'+escape(line.split('. ',1)[1])+'</li>' for line in questions.splitlines())
+newitems+=entry('Start here','methodology','Research methodology')
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#methodology">Research methodology</a>')
+origins+=f'''<section id="methodology"><div class="k">Frozen · 27 December 2026</div><h2>{escape(heading[3:])}</h2>
+<p>{escape(lead)}</p><ol style="line-height:1.9">{items}</ol>
+<div class="subbar"><a href="METHODOLOGY.md" download>Original checklist ↓</a><a href="METHODOLOGY.sha256" download>SHA-256 ↓</a><a href="#omens">Chapter readings</a></div></section>'''
 newitems+=entry('Start here','ice','Ice ages &amp; omens','<a data-section="omens" data-group="Ice ages" href="#omens">Snow in Sanskrit</a><a data-section="icecheck" data-group="Ice ages" href="#icecheck">Six glacial tests</a>')
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#ice">Ice ages &amp; omens</a>')
 origins+=(docs/'victor/sections.html').read_text().replace('<a href="#seaways">Basin comparisons','<a href="#ice">Upper carbonates &amp; ice</a><a href="#seaways">Basin comparisons')
