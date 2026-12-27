@@ -1,0 +1,63 @@
+"""Generate a portable single-document research atlas without editing the frozen entry page."""
+from pathlib import Path
+import re,json
+docs=Path('docs')
+s=(docs/'index.html').read_text()
+modules={
+'text':('texts','Textual coverage',{'coverage':'Frozen coverage','clues':'Additional clues','reader':'Full verse reader','sequence':'Comparison table'}),
+'pair':('coincidence','Congo and Limpopo',{'rocks':'Mineral settings','ages':'1,974 Ma age pairs','other':'Other cratons','maps':'Regional tests','data':'Source tables'}),
+'gola':('gola8','Āryabhaṭīya 4.8',{'witness':'Four commentaries','rate':'One yojana','evidence':'Global rate tests','sources':'Evidence and sources'}),
+'soil':('packing','Sediment and porosity',{'reading':'Nīlakaṇṭha','stock':'Sediment inventory','rates':'17 compaction curves','data':'Sediment data'}),
+'deep':('mantle','Crust and mantle',{'overview':'Volume budget','verse':'Golapāda 4.6–10','commentary':'Commentary readings','restoration':'Varāha and mountains','scale':'Fixed geometry','crust':'Crustal redistribution','phase':'Phase transitions','reaction':'Hydration and dehydration','flux':'Deep water cycle','ledger':'Comparison table','sources':'Data and sources'})}
+templates={}
+panels=''
+def entry(group,key,title,subs=''):
+    child=f'<button class="child" aria-label="Subtopics for {title}" aria-expanded="false" aria-controls="sub{key}"></button>' if subs else ''
+    below=f'<div class="subs" id="sub{key}" hidden>{subs}</div>' if subs else ''
+    return f'<div class="entry" data-key="{key}"><div class="navrow"><a data-group="{group}" data-section="{key}" href="#{key}">{title}</a>{child}</div>{below}</div>'
+def mod(key,g):
+    global panels
+    folder,title,items=modules[key]
+    html=(docs/folder/'index.html').read_text()
+    html=html.replace('location.hash','window.atlasHash')
+    html=html.replace('</style>','</style><style>html,body{height:auto!important;min-height:0!important;margin:0!important;overflow:visible!important;background:#fbf9f2!important}body{display:flow-root!important}nav,header nav,#menu,#focus,#pager,#progress{display:none!important}.layout{display:block!important}main,header,footer{max-width:100%!important;width:100%!important;margin:auto!important;padding:16px!important}header,footer{border-radius:10px}header h1{font-size:clamp(28px,4vw,45px)!important}.tools{position:static!important}section{scroll-margin-top:0!important}@media(max-width:600px){main{padding:6px!important}}</style>')
+    templates[key]=html
+    panels+=f'<section id="{key}" class="embedded" hidden><div class="k">{g}</div><div class="subbar">'+''.join(f'<a href="#{key}-{i}">{v}</a>' for i,v in items.items())+f'</div><div class="mount"></div></section>'
+    return entry(g,key,title,''.join(f'<a href="#{key}-{i}">{v}</a>' for i,v in items.items()))
+def group(n,g,entries):
+    return f'<div class="groupbox"><button class="group" aria-expanded="false" aria-controls="group{n}">{g}</button><div class="links" hidden id="group{n}">{entries}</div></div>'
+def insert(i,e):
+    global s
+    k=f'<div class="links" hidden id="group{i}">'
+    assert k in s
+    s=s.replace(k,k+e,1)
+insert(1,mod('text','Sanskrit & sources'))
+insert(3,mod('pair','Independent tests'))
+g='One yojana'
+extra=group(6,g,''.join(mod(k,g) for k in ['gola','soil','deep']))
+g='Thermal history'
+extra+=group(7,g,''.join(entry(g,k,t) for k,t in [('thermal','Mantle expansion'),('cooling','Secular cooling'),('core','Core crystallization'),('radius','Planetary radius')]))
+mark='<div class="groupbox"><button class="group" aria-expanded="false" aria-controls="group4">'
+assert mark in s
+s=s.replace(mark,extra+mark)
+s=s.replace('<div class="pager">',panels+(docs/'thermal/sections.html').read_text()+'<div class="pager">')
+s=s.replace('<h1>Varāha and the record in stone</h1>','<h1>Earth across kalpas</h1>')
+s=s.replace('<div class="cards">','''<div class="subbar jumpbar"><a href="#fields">Eight evidence fields</a><a href="#text-coverage">Textual coverage</a><a href="#roots">Mountain roots</a><a href="#pair-ages">Congo and Limpopo</a><a href="#gola-witness">One yojana</a><a href="#soil">Sediments</a><a href="#deep">Mantle</a><a href="#thermal">Thermal expansion</a><a href="#radius">Radius history</a></div><div class="cards">''',1)
+s=s.replace('<a href="#reader"><strong>542</strong>Text entries</a>','<a href="#text-reader"><strong>782</strong>Combined records</a>')
+s=s.replace('</style>', '''.subbar{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 20px}.subbar a{display:inline-block;padding:6px 11px;background:#e5eee7;color:#124d47;border-radius:6px;text-decoration:none;font-size:.91rem}.subbar a:hover,.subbar a[aria-current]{background:#174d47;color:white}.mount iframe{width:100%;border:0;display:block}.embedded{padding-top:12px}#thermoCase{width:100%}.tmeter{position:relative;background:#edf0eb;height:16px;margin:6px 0 16px;border-radius:3px}.tmeter i{position:absolute;height:100%;background:#157063}.tmeter.mid:after{position:absolute;content:'';left:50%;height:24px;top:-4px;border-left:1px solid #183b37}.tmeter.mid i{min-width:2px}.tval{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.navrow a[aria-current],.subs a[aria-current]{font-weight:700}#thermal [lang=sa]{font-size:1.3rem;line-height:1.8;color:#834819}#atlas-nav .links{max-height:none}.embedded[hidden]{display:none!important}</style>''',1)
+s=s.replace("let target=el(location.hash.slice(1)),page=target?.closest('section')||el('overview');","""let hash=location.hash.slice(1),key=hash.split('-')[0],inside=Object.hasOwn(books,key);
+let target=el(inside?key:hash),page=target?.closest('section')||el('overview');""")
+s=s.replace("el('active').textContent=link.dataset.group", """if(inside)openStudy(page,hash.slice(key.length+1));
+const wrap=link.closest('.groupbox'),branch=link.closest('.entry').querySelector('.child');
+el('nav-search').value='';el('notice').hidden=true;
+all('.entry,.groupbox').forEach(x=>x.hidden=false);
+all('.group,.child').forEach(x=>toggle(x,x===wrap.querySelector('.group')||x===branch));
+if(innerWidth>820)requestAnimationFrame(()=>{const n=el('atlas-nav'),a=wrap.querySelector('.subs a[aria-current]')||link;if(a.getBoundingClientRect().bottom>innerHeight-20||a.getBoundingClientRect().top<80)n.scrollTop+=a.getBoundingClientRect().top-150});
+el('active').textContent=link.dataset.group""")
+s=s.replace("all('.child',g).forEach(b=>toggle(b,false))","all('.child',g).forEach(b=>toggle(b,!!q&&!b.closest('.entry').hidden))")
+s=s.replace('showTable();route();','showTable();\nconst books='+json.dumps(templates,ensure_ascii=False).replace('</','<\\/')+';\nconst routes='+json.dumps({v[0]:k for k,v in modules.items()})+';\nconst heat='+ (docs/'thermal/results.json').read_text()+';\n'+Path('analysis/atlas.js').read_text()+'\nroute();')
+assert 'const books=' in s
+(docs/'atlas.html').write_text(s)
+# Preserve existing standalone studies in the source tree. Pages redirects are generated for all old entry points.
+for k,(folder,_,_) in modules.items():
+    (docs/folder/'atlas-link.html').write_text(f'''<!doctype html><meta charset=utf-8><title>Earth across kalpas</title><a href="../index.html#{k}">Open the combined atlas</a><script>location.replace('../index.html#{k}'+(location.hash.length>1?'-'+location.hash.slice(1):''))</script>''')

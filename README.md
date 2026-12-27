@@ -1,5 +1,7 @@
 # Varāha and the record in stone
 
+[Unified research atlas](docs/atlas.html) · [Website](https://jayakumarpommala.github.io/ResearchPapers/) · [Thermal history](https://jayakumarpommala.github.io/ResearchPapers/#thermal). Start with the unified document for all eight menus and their subtopics. From this directory run `python analysis/thermal.py` followed by `python analysis/atlas.py`. The builder embeds all five earlier studies in the atlas. The frozen original remains at docs/index.html in the research tree. On Pages, use docs/atlas.html as index.html, the original as frozen.html and each atlas-link.html as its folder's index.html to preserve legacy bookmarks.
+
 [One yojana · the deep Earth](docs/mantle/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/mantle/). Run `python analysis/mantle.py` from the repository root with NumPy. A CRUST1.0 archive may be passed as the first argument. The atlas reads the earlier studies and preserves the frozen inputs.
 
 [Nīlakaṇṭha · compaction, lithification and volume](docs/packing/index.html) · [Published](https://jayakumarpommala.github.io/ResearchPapers/packing/). Run `python analysis/packing.py` with NumPy and the existing Gola 8 outputs. Pass a local CRUST1.0 tarball as the first argument for an offline build. The verified boundary grid and published coefficients are held fixed.
