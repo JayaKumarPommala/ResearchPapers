@@ -1,5 +1,9 @@
 # Varāha and the record in stone
 
+[430 Ma highstand](docs/atlas.html#wenlock) · [Six fixed junctions](docs/atlas.html#six) · [NASA and oxygen](docs/atlas.html#nasasea)
+
+Rebuild the six-junction comparison with `python analysis/six.py` after flood.py and before atlas.py. The checked-in samples and tables suffice. For a separate upstream refresh, `python analysis/snapshot_six.py CACHE SERIES_CSV SOURCES_JSON` takes the raw files named in docs/six/sources.csv and the geology archive’s data/series.csv and sources.json. The PBDB collection exports include two header preamble rows. Refreshing a dynamic database can change counts. Preserve the pinned inputs when reproducing this edition.
+
 [Light, water and grahas](docs/atlas.html#flood) · [Mahāyuga and Manvantara endings](docs/atlas.html#transitions) · [Global flooding](docs/atlas.html#floodtest) · [Readings](docs/flood/readings.csv) · [Boundary register](docs/flood/windows.csv)
 
 Run `python analysis/flood.py` before `python analysis/atlas.py`. The added Sanskrit transcriptions and translations are in `analysis/junctions.csv`. Exposed and flooded continental areas in `analysis/land.csv` follow Marcilly et al. (2022), [Table 1](https://doi.org/10.1016/j.gr.2022.05.011). The generator checks every completed junction against the original map grid and keeps nearest snapshots separate.

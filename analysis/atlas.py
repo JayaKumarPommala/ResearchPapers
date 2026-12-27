@@ -37,7 +37,10 @@ newitems=''.join(entry('Start here',k,v) for k,v in [('cosmos','Big Bang and Ear
 newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
 origins=origins.replace('Reading verse 31 alone', 'Viśvanātha reads the night figuratively in a sudden daytime flood. <a href="#transitions">Compare the Cākṣuṣa accounts</a>. Reading verse 31 alone')
-origins+=(docs/'flood/sections.html').read_text()
+newitems+=''.join(entry('Start here',k,v) for k,v in [('wenlock','430 Ma highstand'),('six','Six Manu junctions'),('nasasea','NASA and oxygen')])
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#wenlock">430 Ma and the six junctions</a>')
+origins+=(docs/'flood/sections.html').read_text().replace('<a href="flood/windows.csv"', '<a href="#wenlock">430 Ma detail</a><a href="#six">All six tests</a><a href="flood/windows.csv"')
+origins+=(docs/'six/sections.html').read_text()
 mark0='<div class="entry" data-key="fields">'
 s=s.replace(mark0,newitems+mark0,1)
 s=s.replace('<section id="fields">',origins+'<section id="fields">',1)
