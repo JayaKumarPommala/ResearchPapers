@@ -4,7 +4,9 @@
 
 ## Interactive companion
 
-[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/8cd09813fa4504fe64feb0779c3f329c58cc9d0e/analysis/gola8.py)
+[Nīlakaṇṭha · sediment packing and lithification](https://jayakumarpommala.github.io/ResearchPapers/packing/) · [Local HTML](atlas/packing/index.html) · [17 curves](atlas/packing/lithologies.csv) · [Regional volumes](atlas/packing/regions.csv)
+
+[Āryabhaṭīya 4.8 · global rate tests](https://jayakumarpommala.github.io/ResearchPapers/gola8/) · [Offline HTML](atlas/gola8/index.html) · [Results](atlas/gola8/comparison.csv) · [Reproduce](https://github.com/JayaKumarPommala/ResearchPapers/blob/7f56498a5600ce385dbf853394c11669a5758fea/analysis/gola8.py)
 
 The commentary study compares one yojana of radial change with the LR04 marine series, cosmogenic basin measurements and geodetic uncertainty. The native result is one dhanus per 544,320 solar years averaged over a phase.
 
@@ -18,7 +20,7 @@ The concordance adds 90 readings and glosses to the original 600 entries, includ
 
 [1,974 Ma · Congo rutile and Limpopo garnet](https://jayakumarpommala.github.io/ResearchPapers/coincidence/) · [Local comparison and regional controls](atlas/coincidence/index.html)
 
-[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=8cd0981#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/8cd09813fa4504fe64feb0779c3f329c58cc9d0e)
+[Published atlas](https://jayakumarpommala.github.io/ResearchPapers/?v=7f56498#fields) · [Local HTML](atlas/index.html) · [Evidence tables](atlas/data) · [Pinned analysis and reader sources](https://github.com/JayaKumarPommala/ResearchPapers/tree/7f56498a5600ce385dbf853394c11669a5758fea)
 
 Read individual English translations alongside all 600 Sanskrit entries, inspect the eight frozen research fields and compare both fixed epochs with DS24 excluded. The atlas retains the original comparisons under labelled baseline sections. The 114 map features describe sample coverage. Direct garnet and rutile chronologies remain geographically incomplete.
 
