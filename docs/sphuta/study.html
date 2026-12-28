@@ -1,0 +1,69 @@
+<section id="sphuta">
+<style>
+#sphuta{overflow-wrap:anywhere;min-width:0}
+#sphuta .tscroll{overflow:auto;max-width:100%;margin:1rem 0;border:1px solid #c4d6cd;border-radius:8px}
+#sphuta table{width:100%;min-width:0;margin:0;border-collapse:separate;border-spacing:0;font-size:.9rem;font-variant-numeric:tabular-nums}
+#sphuta tr>*{white-space:nowrap;padding:.55rem;text-align:right}
+#sphuta tr>*:first-child{position:sticky;left:0;z-index:1;text-align:left;color:#153d37;background:#eaf2ed}
+#sphuta .sbox,#sphuta details{padding:1rem;background:#eff6f1;border-radius:8px;margin:1rem 0}
+#sphuta summary{cursor:pointer;color:#174c43;font-weight:bold}
+#sphuta h3{margin-top:1.6rem}
+#sphuta [lang=sa]{font:1.12rem/1.8 'Noto Serif Devanagari','Nirmala UI',serif;color:#77411f}
+#sphuta .srow{display:grid;grid-template-columns:4.7em 1fr 8.3em;align-items:center;gap:.3rem;font-size:clamp(.75rem,1.3vw,1rem);font-variant-numeric:tabular-nums;text-align:right}
+#sphuta .srow b{text-align:left}
+#sphuta .axis{position:relative;height:2.2em;background:linear-gradient(to right,transparent 49.6%,#869e96 49.6% 50.4%,transparent 50.4%);border-bottom:1px solid #d1dfd7}
+#sphuta .axis i{position:absolute;width:.66em;height:.66em;background:#13675c;border-radius:50%;top:14%;transform:translateX(-50%)}
+#sphuta .axis i+i{top:57%;background:#ac4b14;border-radius:1px}
+</style>
+<div class="k">Origins / 08 · Sūrya Siddhānta II</div>
+<h2>Where are the grahas after correction?</h2>
+<p>The <a href="#turns">mean-motion study</a> found two conjunctions at the start of Aries. Applying the manda and śīghra equations separates the seven bodies at both boundaries. The smallest arc containing them spans <b>12.483° at Kṛta’s end</b> and <b>11.707° at Dvāpara’s end</b>.</p>
+<div class="subbar"><a href="#correctedages">16 pādas</a><a href="#sphutamethod">Sanskrit and method</a><a href="#correctednight">Night</a><a href="#restarttest">Continuity</a></div>
+<h3 id="correctedages">01 · Two mean conjunctions, two corrected skies</h3>
+<div class="sbox"><b>Displacement from 0° Aries</b><p><b style="color:#13675c">● Kṛta end</b> / <b style="color:#ac4b14">■ Dvāpara end</b> · degrees</p>
+@PLOT@
+<p>Scale from −8° to +8°. The centre line marks the common mean. Negative displacements lie in the last degrees of Pisces. Each row compares two instants, with no interpolation through time.</p></div>
+<p>At Kali’s opening Saturn is 5.987° west of Aries and Mars is 5.720° east. The Moon reverses its correction between the two conjunctions because its apogee moves from 270° to 90°. These are model longitudes. They do not date an observed alignment.</p>
+<h4>Corrected longitude from Aries · degrees</h4>
+<p>Each numbered row is the end of a quarter of that named age. The four step sizes are 432,000, 324,000, 216,000 and 108,000 solar years. The sixteen steps are an analytical grid within SS 1.16–17. Each fourth row closes one age. Swipe wide tables to see the remaining grahas.</p>
+@AGES@
+<p><a href="sphuta/ages.csv">Age table · CSV</a> · <a href="turns/ages.csv">Mean arguments</a></p>
+<p>After one Mahāyuga, all seven means return. Only the Moon’s corrected longitude returns at this boundary. The lunar apogee completes an integer number of turns per Mahāyuga. The other six apsides carry fractional turns into the next one. Mars shows the largest change here, +6.784°.</p>
+<h3 id="sphutamethod">02 · Reading the rules in sequence</h3>
+<p>In the <a href="https://surya-siddhanta.vidhyamitra.com/2/">Sūrya Siddhānta, chapter 2</a>, the Sun’s emissary continues answering Maya’s request for astronomical knowledge. Chapter 1 established the mean motions. Verses 2.1–14 explain why the grahas appear displaced and introduce correction to match sight. Verses 15–33 supply the sine table, quadrant rules and inverse interpolation. Verses 34–45 give the equations. Subsequent verses treat the solar time adjustment, speed, retrogression and latitude before chapter 3 turns to direction, place and time.</p>
+<p lang="sa">मान्दं कर्मैकमर्केन्दोर्भौमादीनामथोच्यते ।<br>शैघ्र्यं मान्दं पुनर्मान्दं शैघ्र्यं चत्वार्यनुक्रमात् ॥ २.४३ ॥<br>मध्ये शीघ्रफलस्यार्धं मान्दमर्धफलं तथा ।<br>मध्यग्रहे मन्दफलं सकलं शैघ्र्यमेव च ॥ २.४४ ॥</p>
+<p><b>2.43</b> The Sun and Moon take one manda operation. For Mars and the other planets the four operations in sequence are śīghra, manda, manda again and śīghra. <b>2.44</b> Apply half the fast result to the mean, then half the slow result likewise. Apply the complete slow result to the mean planet, followed by the complete fast result.</p>
+<p><a href="https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2">Raṅganātha’s gloss</a> distinguishes the position used to compute a correction from the position receiving it. The <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=92">printed commentary</a> supports this reading. These are witnesses to the same gloss. This computation does not claim independent agreement by a second commentator.</p>
+<div class="sbox"><b>Four operations for Mercury through Saturn</b>
+<p>L is the original mean, A the mandocca, H the śīghrocca. M and S return signed angles. Each result wraps to [0°, 360°).</p>
+<ol><li>X = L + ½ S(H − L)</li><li>Y = X + ½ M(A − X)</li><li>Z = L + M(A − Y)</li><li>True longitude = Z + S(H − Z)</li></ol>
+<p>For the Sun and Moon use L + M(A − L). Mercury and Venus share the Sun’s mean L. Mars, Jupiter and Saturn use the Sun’s mean for H.</p></div>
+<details><summary>Native jyā table, variable circumferences and signs</summary>
+<p>Radius R = 3,438. The successive jyās every 225 arcminutes from 0° to 90° are 0, 225, 449, 671, 890, 1105, 1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3179, 3256, 3321, 3372, 3409, 3431 and 3438. We use the <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=76">printed list</a> and linearly interpolate both ways. No modern sine function enters the results.</p>
+<p>For each operation take the signed sine B = J(θ), cosine C = J(90° + θ), and circumference P = E + (O − E)|B| / R. E and O are the even and odd quadrant-end values in degrees. These quadrants belong to the anomaly, independently of the age divisions.</p>
+<div class="tscroll" tabindex="0"><table><thead><tr><th>Graha</th><th>Manda E / O</th><th>Śīghra E / O</th></tr></thead><tbody>
+<tr><td>Sun</td><td>14 / 13⅔</td><td>—</td></tr><tr><td>Moon</td><td>32 / 31⅔</td><td>—</td></tr><tr><td>Mercury</td><td>30 / 28</td><td>133 / 132</td></tr><tr><td>Venus</td><td>12 / 11</td><td>262 / 260</td></tr><tr><td>Mars</td><td>75 / 72</td><td>235 / 232</td></tr><tr><td>Jupiter</td><td>33 / 32</td><td>70 / 72</td></tr><tr><td>Saturn</td><td>49 / 48</td><td>39 / 40</td></tr></tbody></table></div>
+<p>Venus uses 262 as given by the base verse 2.36 and <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=86">printed explanation</a>. The digital gloss has a divergent wording. No value was selected by fitting the output.</p>
+<p>Set b = PB / 360 and c = PC / 360. M = inverse jyā(b). For the fast operation the moving hypotenuse is √((R + c)² + b²), and S = inverse jyā(Rb / hypotenuse). Signed interpolation implements the two half-circle signs in 2.45.</p></details>
+<details><summary>Mars at Kali’s opening · worked calculation</summary>@WORK@
+<p>Adding the full manda to the mean gives 9.440063°. The final fast correction brings Mars back to 5.720413°. Values in the trace are rounded after computation.</p></details>
+<p><b>Scope.</b> “True” means the SS longitude through 2.45 at the specified uniform motion epoch. The separate bhujāntara time correction of 2.46, local observing time, latitude, parallax and modern ephemeris comparisons are outside this test. Pātas enter latitude separately. The formula does not supply geographical sightings or observations of Brahmā’s night.</p>
+<h3 id="correctednight">03 · If the same motions continue during night</h3>
+<p>Time starts at the preceding motion origin. Dusk occurs after K − T years, with K = 4,320,000,000 and T = 17,064,000. Each sample below advances 270,000,000 years. Dawn lies at 2K − T. The last row advances through the next creation interval as well.</p>
+@NIGHT@
+<p>Halfway through night, three corrected longitudes differ from dusk. The solar, Venus and Saturn apsides have reversed. The fourth reversed argument, the node of Venus, affects latitude and does not enter these longitude equations.</p>
+<h4>Check between regular samples</h4>
+<p>Mercury appears fixed because the sampling interval contains whole turns of its mean, fast apex and mandocca. Moving one solar year beyond dusk changes its longitude from 358.980° to 13.250°. The same result returns one year beyond dawn.</p>
+@PROBE@
+<p><a href="sphuta/night.csv">Night and offset samples · CSV</a></p>
+<h3 id="restarttest">04 · What the endpoint can establish</h3>
+<p>Changes below take the shortest signed arc from the second named position to the first. “Held” keeps the last dusk state unchanged through night and creation. “Fresh” starts all arguments at zero at the next motion origin.</p>
+@CHANGES@
+<ul><li><b>Continuous motion.</b> All twenty input angles return after K, so all seven outputs agree at dusk and dawn. Another T brings the system to 2K, where every correction is zero.</li>
+<li><b>Paused only during night.</b> Holding the dusk state for K and running for T also reaches zero. A dawn comparison cannot separate these paths.</li>
+<li><b>Paused through both intervals.</b> Resuming the old state leaves all seven corrected longitudes different from a fresh start.</li>
+<li><b>Withdrawal and fresh creation.</b> No intermediate planetary positions exist under this reading. Initializing anew reproduces the continuously extended model at the next motion origin.</li></ul>
+<p class="sbox">The recurrence follows from the integer revolution counts and deterministic corrections. It cannot establish physical survival. <a href="#objection">Raṅganātha on 1.45–47</a> expressly distinguishes absence of grahas from absence of motion. An extrapolated table cannot settle that textual objection.</p>
+<p>All 119 corrected age-boundary longitudes were checked again after shifts of K and 2K. The input phases use exact rational arithmetic, followed by floating-point interpolation and square roots. Six decimal places in the exports support reproducibility only. The two geological ages and all baseline rates remain unchanged.</p>
+<div class="subbar"><a href="sphuta/trace.csv">266 calculations</a><a href="sphuta/changes.csv">Signed changes</a><a href="sphuta/build.py">Source code</a><a href="#turns">Mean study</a></div>
+</section>
