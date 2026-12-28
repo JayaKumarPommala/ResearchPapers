@@ -1,0 +1,43 @@
+Case,Graha,Delta longitude deg,Delta latitude deg,Both identical
+One Y,Sun,3.8172065756,0.0000000000,False
+One Y,Moon,0.1276388837,0.0077664086,False
+One Y,Mercury,-5.9114164292,-0.0408198250,False
+One Y,Venus,3.7352668510,1.5624387134,False
+One Y,Mars,6.7907272441,1.5903052342,False
+One Y,Jupiter,1.9742974852,-0.2797463581,False
+One Y,Saturn,0.9522453294,0.2566052670,False
+Half night,Sun,-0.7967589100,0.0000000000,False
+Half night,Moon,-0.0305623494,0.0005440418,False
+Half night,Mercury,-0.0041491184,0.0000000000,False
+Half night,Venus,1.0244825176,-2.8345112690,False
+Half night,Mars,-0.0010837803,0.0000015374,False
+Half night,Jupiter,-0.0005209513,0.0000032138,False
+Half night,Saturn,-5.0776965851,-0.0255399937,False
+Whole night,Sun,0.0000000000,0.0000000000,True
+Whole night,Moon,0.0000000000,0.0000000000,True
+Whole night,Mercury,0.0000000000,0.0000000000,True
+Whole night,Venus,0.0000000000,0.0000000000,True
+Whole night,Mars,0.0000000000,0.0000000000,True
+Whole night,Jupiter,0.0000000000,0.0000000000,True
+Whole night,Saturn,0.0000000000,0.0000000000,True
+Continuous + T,Sun,0.0000000000,0.0000000000,True
+Continuous + T,Moon,0.0000000000,0.0000000000,True
+Continuous + T,Mercury,0.0000000000,0.0000000000,True
+Continuous + T,Venus,0.0000000000,0.0000000000,True
+Continuous + T,Mars,0.0000000000,0.0000000000,True
+Continuous + T,Jupiter,0.0000000000,0.0000000000,True
+Continuous + T,Saturn,0.0000000000,0.0000000000,True
+Pause night + run T,Sun,0.0000000000,0.0000000000,True
+Pause night + run T,Moon,0.0000000000,0.0000000000,True
+Pause night + run T,Mercury,0.0000000000,0.0000000000,True
+Pause night + run T,Venus,0.0000000000,0.0000000000,True
+Pause night + run T,Mars,0.0000000000,0.0000000000,True
+Pause night + run T,Jupiter,0.0000000000,0.0000000000,True
+Pause night + run T,Saturn,0.0000000000,0.0000000000,True
+Held through both,Sun,0.3984210125,0.0000000000,False
+Held through both,Moon,-67.8988151451,-4.3664608822,False
+Held through both,Mercury,-1.0180332390,0.6090696169,False
+Held through both,Venus,-29.8376346630,1.4081553801,False
+Held through both,Mars,-109.6542428897,-2.6103669868,False
+Held through both,Jupiter,1.5350039560,0.7623816569,False
+Held through both,Saturn,142.6505503906,-2.1208169923,False

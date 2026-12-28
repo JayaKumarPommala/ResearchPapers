@@ -55,6 +55,10 @@ splinks=[('correctedages','Corrected ages'),('sphutamethod','Four corrections'),
 newitems+=entry('Start here','sphuta','True longitudes', ''.join(f'<a data-section="{key}" data-group="Start here" href="#{key}">{title}</a>' for key,title in splinks))
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#sphuta">True longitudes</a>')
 origins=origins.replace('<a href="#turns">Return to the Mahāyuga','<a href="#sphuta">Apply the corrections →</a><a href="#turns">Return to the Mahāyuga')+runpy.run_path(str(docs/'sphuta/build.py'))['html']
+latlinks=[('latages','Sixteen pādas'),('lattext','Time and node rules'),('latnight','Night latitudes'),('latpaths','Paired returns')]
+newitems+=entry('Start here','latitude','Bhujāntara and latitude', ''.join(f'<a data-section="{key}" data-group="Start here" href="#{key}">{title}</a>' for key,title in latlinks))
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#latitude">Time and latitude</a>')
+origins=origins.replace('<a href="#turns">Mean study','<a href="#latitude">Add bhujāntara and latitude →</a><a href="#turns">Mean study')+runpy.run_path(str(docs/'latitude/build.py'))['html']
 s=s.replace('<h2>Who moves continually?</h2>','<h2>Who moves continually?</h2><p><a href="#objection">Read the objection and the reply →</a></p>')
 newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
