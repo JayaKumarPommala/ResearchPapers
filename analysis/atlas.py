@@ -35,6 +35,13 @@ def insert(i,e):
 pin,origins=(docs/'origins/sections.html').read_text().split('<!--split-->')
 s=s.replace("<small>VARĀHA · EARTH HISTORY</small>",'<small><a href="#overview">BIG BANG · KALPA</a></small>')
 newitems=''.join(entry('Start here',k,v) for k,v in [('cosmos','Big Bang and Earth'),('kalpatime','Kalpa arithmetic'),('pralaya','Three or four pralayas'),('beforekalpa','Before this kalpa')])
+import runpy
+night=runpy.run_path(str(docs/'night/build.py'))['html']
+nightlinks=[('phasechart','Two complete cycles'),('nighttexts','Vedic readings'),('sleep','What survives?'),('solarclock','Sūrya Siddhānta'),('verdict','Conclusions')]
+newitems+=entry('Start here','night','Creation during the night?', ''.join(f'<a data-section="{key}" data-group="Start here" href="#{key}">{title}</a>' for key,title in nightlinks))
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#night">Creation during the night?</a>')
+pin=pin.replace('<p><b>What preceded this kalpa?', '<p><a href="#phasechart">Why two cycles back?</a> The previous dawn was 10.613 billion years ago. The hot Big Bang predates that dawn by about 3.187 billion years.</p><p><b>What preceded this kalpa?')
+origins=origins.replace('<h2>What preceded the present kalpa?</h2>', '<h2>What preceded the present kalpa?</h2><p><a href="#night">Read the creation accounts and both full cycles →</a></p>')+night
 newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
 origins=origins.replace('Reading verse 31 alone', 'Viśvanātha reads the night figuratively in a sudden daytime flood. <a href="#transitions">Compare the Cākṣuṣa accounts</a>. Reading verse 31 alone')
@@ -60,7 +67,6 @@ pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#methodolog
 origins+=f'''<section id="methodology"><div class="k">Frozen · 27 December 2026</div><h2>{escape(heading[3:])}</h2>
 <p>{escape(lead)}</p><ol style="line-height:1.9">{items}</ol>
 <div class="subbar"><a href="METHODOLOGY.md" download>Original checklist ↓</a><a href="METHODOLOGY.sha256" download>SHA-256 ↓</a><a href="#omens">Chapter readings</a></div></section>'''
-import runpy
 newitems+=entry('Start here','review','782 context reviews')+entry('Start here','findings','Ice, omens &amp; pralaya')
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#review">782 reviews</a><a href="#findings">Context findings</a>')
 origins=origins.replace('<a href="METHODOLOGY.md"', '<a href="#review">All 782 records</a><a href="#findings">Context findings</a><a href="METHODOLOGY.md"')
