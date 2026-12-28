@@ -42,6 +42,12 @@ newitems+=entry('Start here','night','Creation during the night?', ''.join(f'<a 
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#night">Creation during the night?</a>')
 pin=pin.replace('<p><b>What preceded this kalpa?', '<p><a href="#phasechart">Why two cycles back?</a> The previous dawn was 10.613 billion years ago. The hot Big Bang predates that dawn by about 3.187 billion years.</p><p><b>What preceded this kalpa?')
 origins=origins.replace('<h2>What preceded the present kalpa?</h2>', '<h2>What preceded the present kalpa?</h2><p><a href="#night">Read the creation accounts and both full cycles →</a></p>')+night
+grahalinks=[('threeworlds','Bhū, Bhuvar and Svar'),('objection','Raṅganātha’s reply'),('otherclocks','Other Siddhāntas'),('survival','Purāṇic counterexamples'),('angletest','Nine mean angles'),('gresult','Evidence summary')]
+newitems+=entry('Start here','graha','Do grahas dissolve?', ''.join(f'<a data-section="{key}" data-group="Start here" href="#{key}">{title}</a>' for key,title in grahalinks))
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#graha">Three worlds and grahas</a>')
+origins=origins.replace('<h3 id="solarclock">','<p><a href="#graha">Does planetary motion stop? Compare the schools →</a></p><h3 id="solarclock">')
+origins+=runpy.run_path(str(docs/'graha/build.py'))['html']
+s=s.replace('<h2>Who moves continually?</h2>','<h2>Who moves continually?</h2><p><a href="#objection">Read the objection and the reply →</a></p>')
 newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
 origins=origins.replace('Reading verse 31 alone', 'Viśvanātha reads the night figuratively in a sudden daytime flood. <a href="#transitions">Compare the Cākṣuṣa accounts</a>. Reading verse 31 alone')
