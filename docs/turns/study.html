@@ -1,0 +1,79 @@
+<section id="turns">
+<style>
+#turns{min-width:0;overflow-wrap:anywhere}
+#turns .tscroll{overflow:auto;max-width:100%;margin:1rem 0;border:1px solid #ceded6;border-radius:8px}
+#turns table{width:100%;margin:0;min-width:0;font-variant-numeric:tabular-nums;font-size:.9rem;border-collapse:separate;border-spacing:0}
+#turns tr>*{text-align:right;padding:.58rem;white-space:nowrap}
+#turns tr>*:first-child{text-align:left;position:sticky;left:0;background:#eaf2ed;color:#153d37;z-index:1}
+#turns details,#turns .note{margin:1em 0;padding:1rem;background:#f1f6f2;border-radius:8px;min-width:0}
+#turns .note{border-left:4px solid #a1612b;background:#fff6e8}
+#turns summary{cursor:pointer;color:#134e46;font-weight:bold}
+#turns [lang=sa]{font:1.12rem/1.85 'Noto Serif Devanagari','Nirmala UI',serif;color:#76421c}
+#turns .tc{display:grid;grid-template-columns:minmax(6em,1fr) 2fr 3.5em;gap:.55rem;align-items:center;margin:.7em 0;font-size:.93em}
+#turns .track{background:#dce7e1}
+#turns .track i{height:.85rem;display:block;background:#226958}
+#turns h3{margin-top:1.6em}
+</style>
+<div class="k">Origins / 07 · Mean planetary motion</div>
+<h2>What returns after a Mahāyuga?</h2>
+<p>Follow the 28th Mahāyuga of Vaivasvata Manu from the opening of Kṛta through Kali. The seven mean grahas and the two inner śīghras coincide at both Kṛta’s end and Dvāpara’s end. The Moon’s apogee is on opposite sides of the circle at those two instants. Even a shared mean conjunction leaves the wider configuration unresolved.</p>
+<div class="subbar"><a href="#agegrid">16 pādas</a><a href="#slowprint">Print audit</a><a href="#otherturns">Other schools</a><a href="#fullnight">Night test</a></div>
+<h3 id="agegrid">01 · Four ages, each sampled in four parts</h3>
+<p>In <a href="https://surya-siddhanta.vidhyamitra.com/1/">Sūrya Siddhānta 1.1–24</a>, Maya seeks the science of time. The Sun’s emissary introduces time scales before giving revolution counts. The next chapter takes up true motion. The distinction matters here because Chapter 1 establishes a mean epoch.</p>
+<p lang="sa">सन्ध्यासन्ध्यांशसहितं विज्ञेयं तच्चतुर्युगम् ।<br>कृतादीनां व्यवस्थेयं धर्मपादव्यवस्थया ॥ १.१६ ॥<br>युगस्य दशमो भागश्चतुस्त्रिद्व्येकसङ्गुणः ।<br>क्रमात् कृतयुगादीनां षष्ठांशः सन्ध्ययोः स्वकः ॥ १.१७ ॥</p>
+<p><b>1.16</b> The fourfold age includes both twilight portions. The arrangement beginning with Kṛta follows the distribution of the feet of dharma. <b>1.17</b> Multiply one tenth by four, three, two and one respectively. The pair of twilights takes one sixth of each respective age.</p>
+<p>The four equal subdivisions <em>within</em> each age are our sampling rule. The units are 432,000, 324,000, 216,000 and 108,000 solar years respectively. The twilights are already included. These verses give no separate planetary restart at the sixteen cuts. Āryabhaṭa’s own four pādas divide the entire Mahāyuga equally.</p>
+<h4>Age boundaries · longitude east of the start of Aries</h4>
+<p>The Sun, Mercury and Venus means, all three outer śīghras, Mercury’s śīghra and Jupiter happen to be 0° at these five boundaries. The table shows the other fast arguments. Open the complete tables for every intermediate position.</p>
+@END@
+@AGES@
+<p><a href="turns/ages.csv">17 boundaries × 25 named positions · CSV</a> · Scroll wide tables horizontally. The five repeated solar arguments are explicit in the download.</p>
+<details><summary>How seven grahas yield twenty distinct arguments</summary>
+<p>SS 1.29–33 assigns the Sun’s rate to the means of Mercury and Venus and to the śīghroccas of Mars, Jupiter and Saturn. Each inner planet has its own śīghrocca. A śīghrocca supplies a moving reference for the fast correction. A mandocca supplies the apse for the slow correction. A pāta marks a crossing of the orbital and reference planes.</p>
+<p>Seven means + five śīghras + seven mandoccas + six pātas gives 25 names. Six names share one solar argument. The Sun has no separate node here. The point opposite each listed node is 180° away. The Moon’s opposite node, often called Ketu, adds no rate. Earth is the reference. These are mean arguments, before the equations of centre, latitude, local time or precession corrections. A common mean longitude alone cannot establish an observed conjunction.</p>
+<p lang="sa">एवं स्वशीघ्रमन्दोच्चा ये प्रोक्ताः पूर्वयायिनः ।<br>विलोमगतयः पातास्तद्वच्चक्राद्विशोधिताः ॥ १.५४ ॥</p>
+<p>1.53–54 · Scale the elapsed day count by the appropriate turns and days. Treat eastward fast and slow apices likewise. Subtract the reverse-moving nodes from a circle. For integral solar-year intervals we use the equivalent ratio of years within the same period, with no rounding to whole civil days.</p>
+<p>Y = 4,320,000 years. K = 1,000 Y. T = 47,400 × 360 = 17,064,000 years. Counting from the motion origin, the opening of this Y is (6 × 71 + 27)Y + 7 × 1,728,000 − T = 1,951,992,000 years. Add the elapsed years in each row. At Kṛta’s end the result is 452¼ Y, at Kali’s opening 452¾ Y.</p>
+<p><b>λ(t) = 360° × frac(Nt / K)</b>, where N is the signed number of turns per K and frac takes the nonnegative remainder modulo one. The code uses exact fractions. The frozen A and B ages, 1,972.949127 and 1,955.885127 Ma, differ by T just as before.</p></details>
+<h3 id="slowprint">02 · What Raṅganātha’s worked example checks</h3>
+<p lang="sa">अस्मिन् कृतयुगस्यान्ते सर्वे मध्यगता ग्रहाः ।<br>विना तु पातमन्दोच्चान् मेषादौ तुल्यतामिताः ॥ १.५७ ॥<br>मकरादौ शशाङ्कोच्चं तत्पातस्तु तुलादिगः ।<br>निरंशत्वं गताश्चान्ये नोक्तास्ते मन्दचारिणः ॥ १.५८ ॥</p>
+<p><b>1.57</b> At the end of <em>this</em> Kṛta the mean grahas agree at the beginning of Aries, with nodes and mandoccas excepted. <b>1.58</b> The lunar apogee is at the beginning of Capricorn and its node at Libra. Raṅganātha reads the final line with the preceding exception. The other slow arguments do not all have zero degrees and are left unstated in the verse. His numerical offsets make that reading testable.</p>
+<p>The <a href="#angletest">nine stated checks</a> all pass. The following audit compares the additional eleven with the <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=51">printed commentary, p. 36</a>. Each sign counts 30°. For the nodes we compare the printed accumulated westward magnitude before applying 1.54, then give the eastward longitude.</p>
+@CHECK@
+<p class="note"><b>Eight agree exactly.</b> The printed Saturn apse reads 140°13′12″ against 229°35′24″. Its printed value coincides with the calculated Saturn node magnitude. Mars and Saturn node magnitudes differ from print by 12″ and 10′ respectively. Column displacement or typesetting is possible. A second independent witness is needed to establish the cause. No number was replaced to improve agreement.</p>
+<details><summary>Which readings control the calculation?</summary>
+<p lang="sa">प्राग्गतेः सूर्यमन्दस्य कल्पे सप्ताष्टवह्नयः ।<br>कौजस्य वेदखयमा बौधस्याष्टर्तुवह्नयः ॥ १.४१ ॥<br>खखरन्ध्राणि जैवस्य शौक्रस्यार्थगुणेषवः ।<br>गोऽग्नयः शनिमन्दस्य पातानामथ वामतः ॥ १.४२ ॥<br>मनुदस्रास्तु कौजस्य बौधस्याष्टाष्टसागराः ।<br>कृताद्रिचन्द्रा जैवस्य त्रिखाङ्काश्च तथा भृगोः ॥ १.४३ ॥<br>शनिपातस्य भगणाः कल्पे यमरसर्तवः ।<br>भगणाः पूर्वमेवात्र प्रोक्ताश्चन्द्रोच्चपातयोः ॥ १.४४ ॥</p>
+<p>1.41 · Eastward apsidal turns per kalpa are 387 for the Sun, 204 for Mars and 368 for Mercury. 1.42 · Jupiter has 900, Venus 535 and Saturn 39. The nodes run westward. 1.43 · Mars has 214, Mercury 488, Jupiter 174 and Venus 903. 1.44 · Saturn has 662. The Moon’s pair was already specified in 1.33 per Y.</p>
+<p>The <a href="https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.1">digital prose</a> reads 68 and 525 at Mercury and Venus. We follow the base verse and the numerical explanation on <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=40">printed p. 25</a>. The worked 154.08° and 343.35° independently check that choice within the edition. The discrepancy is between representations of the commentary. Its manuscript history remains open.</p></details>
+<a href="turns/print.csv">Print comparison · CSV</a>
+<h3 id="otherturns">03 · What changes across schools?</h3>
+<p><b>Āryabhaṭa.</b> In the <a href="https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya.1">Gītikāpāda 2–10</a> the author teaches the reader how to encode numbers, count revolutions, place the epoch and use dimensions and correction circles. Gaṇita follows. <a href="https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya!suryadeva.1">Sūryadeva</a> identifies three elapsed quarters of the current Y, 72 Y per Manu and 14 Manus per day. The day is 1,008 Y. His four equal quarters of a Y each last 1,080,000 years. The following displacements start at zero to compare rates without importing the Saura epoch.</p>
+@ARY@
+<p>All nine return after one Y. The third quarter leaves the lunar apogee at +90° and node at +180°. The independent SS Dvāpara endpoint has the same pair even though the subdivisions differ.</p>
+<p lang="sa">बुधभृगुकुजगुरुशनि नवरा षह गत्वांशकान् प्रथमपाताः ।<br>सवितुरमीषां च तथा द्वाञखि साह्दाह्ल्यखिच्य मन्दोच्चम् ॥</p>
+<p>Gītikā 9 lists the first nodes of Mercury, Venus, Mars, Jupiter and Saturn, then the apse of the Sun followed by those five planets. Read the numerical groups as <i>na, va, ra, ṣa, ha</i> and <i>dvā, ñakhi, sā, hdā, hlya, khicya</i>. For example ha is 100, and khi + ca + ya gives 200 + 6 + 30. We use the Sanskrit number code and Sūryadeva’s node gloss where the linked automated English rendering differs.</p>
+@CROSS@
+<p>The five nodal deviations range in absolute value from 0.03° to 0.88°. Solar and Saturn apsides are within one degree too. The four other apsides differ by 9° to 11.96°. This comparison uses the start of Kali as the common named boundary. One set of angles cannot determine their evolution. We assign no new rates to the eleven Gītikā offsets.</p>
+<p><b>Śrīpati.</b> <a href="https://indike.org/pramana/in.astro.siddhanta.early.siddhantasekhara*misra.1">Siddhāntaśekhara 1.20–32</a> asks which interval suits planetary calculation. Creation and dissolution delimit the day in 21–22, then come elapsed Manus, epoch, revolutions and civil days. Śrīpati’s numeric gloss tabulates even the fast motions over K. Only Sun and Moon among these twenty return after one Y. For example, Mars has 2,296,828,522 turns per K. Its last three digits produce 0.522 × 360° = 187.92° after Y.</p>
+<p><a href="https://indike.org/pramana/in.astro.siddhanta.early.siddhantasekhara!makkibhatta.1.31">Makkibhaṭṭa on 1.31</a> discusses maximum corrections, greatest latitude and received authority. The displayed gloss is garbled in places, including Venus and Saturn node digits. The Śrīpati column tests the numerals printed alongside the linked base verses, provisionally 863 and 584 for those two magnitudes. It is a witness-specific comparison. The closure after K holds for any integral readings.</p>
+<details><summary>All signed counts and residual angles after one Y</summary>
+<p>¹ Smallest whole number of Y returning the SS argument to its input, 1,000 / gcd(1,000, |N|). Changes use the circle 0° to below 360°, so +282.96° is equivalent to −77.04°.</p>@RATES@</details>
+<details><summary>49 rate tests at quarter, half, three quarters and full span</summary>
+<p>Changes from the starting angle for each school’s native day length. Extending that length into a night is a mathematical test. The Āryabhaṭa rows use 1,008 Y as a test span without inferring a physical night from the Gītikā.</p>@SCHOOLS@</details>
+<div class="subbar"><a href="turns/rates.csv">Rates</a><a href="turns/quarters.csv">Ārya quarters</a><a href="turns/cross.csv">Kali comparison</a><a href="turns/schools.csv">49 tests</a></div>
+<h3 id="fullnight">04 · Does the system keep moving in the dark?</h3>
+<p>SS 1.20–21 makes night equal in duration to day. The day has K years, including T before motion begins. At dusk the elapsed motion is therefore K − T = 4,302,936,000 years. Carry the same rates forward for one night and ask how many angles have returned to their own dusk values.</p>
+<figure><figcaption><b>SS arguments back at the starting angle</b> · 20 distinct rates</figcaption>@CHART@</figure>
+<p>Each N is integral over K. The nine fast arguments close in Y. The other eleven require a joint interval of 1,000 Y. For example, 387 and 1,000 have no common divisor above one. The gcd of all twenty K counts is one, so even allowing fractional Y the first simultaneous return is K.</p>
+<p><b>Halfway through the night</b>, the solar, Venus and Saturn apsides and the Venus node have each swung to the opposite side under continuation. Their counts are odd. The other sixteen are back at their dusk phases. If all angles were held fixed, all twenty would still be at dusk values throughout. At dawn the two histories agree again.</p>
+<details><summary>Dusk, intermediate positions, dawn and the next motion origin</summary>@PATHS@</details>
+<p>Each sixteenth of a night spans 62.5 Y. Such regular sampling conceals many turns. For example the Moon makes 3,609,583,500 full turns each step, so its displayed 288° repeats. One year after dusk the same rule advances the Moon by 132.778° modulo a turn. Constant samples alone cannot establish rest.</p>
+@NIGHT@
+<h4>Three ways of crossing the boundary</h4>
+<ol><li><b>Continue through night and creation.</b> The next motion origin is (K − T) + K + T = 2K. All twenty have zero phase there. A model that starts afresh at the next motion origin gives the same values there.</li>
+<li><b>Pause for exactly K, then run for T.</b> The accumulated time becomes K. All twenty also return. This mathematical alternative would require motion during creation, contrary to Raṅganātha’s reading.</li>
+<li><b>Carry the dusk values unchanged through both intervals.</b> Only three distinct arguments are already zero, the solar rate, Mercury’s śīghra and Jupiter. Seventeen miss the next zero origin. Keeping motion through night alone and then pausing for T produces the same mismatch. A fresh origin differs from resuming a frozen configuration.</li></ol>
+<p class="note"><b>The evidence separates a restart from a simple pause.</b> A fresh origin and uninterrupted motion can produce identical active-day calculations. The SS gives no observed night positions to choose between them. A dissolved system would have no defined planetary longitude during the gap. Blank physical positions must never be counted as 0°.</p>
+<p>In the <a href="#objection">commentary on SS 1.45–47</a> Raṅganātha answers the continuity objection by distinguishing absent grahas at night from absent motion during creation. <a href="#otherclocks">Makkibhaṭṭa and the Bhāskara II tradition</a> also limit planetary reckoning. <a href="#survival">Purāṇic accounts of surviving lights</a> require checking which flood is meant. None supplies an intermediate measurement of a node. These are cosmological and computational claims with no regional observing site for the night. The physical evidence and its limits remain in the <a href="#gresult">three-worlds study</a>.</p>
+<div class="subbar"><a href="turns/night.csv">Night samples</a><a href="turns/paths.csv">Continuity paths</a><a href="turns/build.py">Exact calculation</a><a href="#turns">Return to the Mahāyuga</a></div>
+</section>

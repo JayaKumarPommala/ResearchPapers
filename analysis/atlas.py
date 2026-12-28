@@ -47,6 +47,10 @@ newitems+=entry('Start here','graha','Do grahas dissolve?', ''.join(f'<a data-se
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#graha">Three worlds and grahas</a>')
 origins=origins.replace('<h3 id="solarclock">','<p><a href="#graha">Does planetary motion stop? Compare the schools →</a></p><h3 id="solarclock">')
 origins+=runpy.run_path(str(docs/'graha/build.py'))['html']
+turnlinks=[('agegrid','Sixteen pādas'),('slowprint','Printed offsets'),('otherturns','Three Siddhāntas'),('fullnight','Night and restart')]
+newitems+=entry('Start here','turns','Planetary cycles', ''.join(f'<a data-section="{key}" data-group="Start here" href="#{key}">{title}</a>' for key,title in turnlinks))
+pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#turns">Planetary cycles</a>')
+origins+=runpy.run_path(str(docs/'turns/build.py'))['html']
 s=s.replace('<h2>Who moves continually?</h2>','<h2>Who moves continually?</h2><p><a href="#objection">Read the objection and the reply →</a></p>')
 newitems+=''.join(entry('Start here',k,v) for k,v in [('flood','Light, water and grahas'),('transitions','Kali and Manu transitions'),('floodtest','Global flood evidence')])
 pin=pin.replace('<div class="subbar">','<div class="subbar"><a href="#flood">Light, water and grahas</a>')
