@@ -1,0 +1,79 @@
+<section id="latitude">
+<style>
+#latitude{min-width:0;overflow-wrap:anywhere}
+#latitude .tscroll{overflow:auto;max-width:100%;margin:1em 0;border:1px solid #c4d6cd;border-radius:8px}
+#latitude table{width:100%;min-width:0;margin:0;border-collapse:separate;border-spacing:0;font-size:.9rem;font-variant-numeric:tabular-nums}
+#latitude tr>*{white-space:nowrap;padding:.58rem;text-align:right}
+#latitude tr>*:first-child{position:sticky;left:0;z-index:1;text-align:left;color:#153d37;background:#eaf2ed}
+#latitude details,#latitude .lbox{padding:1rem;margin:1rem 0;background:#eff6f1;border-radius:8px}
+#latitude summary{cursor:pointer;color:#174c43;font-weight:bold}
+#latitude h3{margin-top:1.6rem}
+#latitude [lang=sa]{font:1.1rem/1.8 'Noto Serif Devanagari','Nirmala UI',serif;color:#77411f}
+#latitude .lrow{display:grid;grid-template-columns:5em 1fr 10em;align-items:center;gap:.3rem;font-size:clamp(.73rem,1.3vw,1rem);font-variant-numeric:tabular-nums;text-align:right}
+#latitude .lrow b{text-align:left}
+#latitude .laxis{position:relative;height:2.3em;background:linear-gradient(to right,transparent 49.6%,#869e96 49.6% 50.4%,transparent 50.4%);border-bottom:1px solid #d1dfd7}
+#latitude .laxis i{position:absolute;width:.66em;height:.66em;background:#13675c;border-radius:50%;top:14%;transform:translateX(-50%)}
+#latitude .laxis i+i{top:57%;background:#ac4b14;border-radius:1px}
+@media(max-width:420px){#latitude .lrow{grid-template-columns:1fr 1.8fr}#latitude .laxis{grid-row:2;grid-column:1/3}}
+</style>
+<div class="k">Origins / 09 · Sūrya Siddhānta 2.46–58</div>
+<h2>What returns when we include latitude?</h2>
+<p>At the end of the present Mahāyuga, none of the seven bodies returns to its opening longitude after the solar time correction. At the end of a full Brahmā night, all seven return to both coordinates if the motions continue. That difference follows from the periods of the apsides and nodes.</p>
+<div class="subbar"><a href="#latages">Sixteen pādas</a><a href="#lattext">Rules and readings</a><a href="#latnight">Night</a><a href="#latpaths">Continuity</a></div>
+<h3 id="latages">01 · From the mean conjunction to a position on the sky</h3>
+<p>At the end of Dvāpara, the seven <a href="#turns">mean longitudes</a> agree at Aries. The first numeric column is the <a href="#sphuta">previous calculation through 2.45</a>. The next is bhujāntara in arcseconds. The remaining columns are longitude east from Aries and latitude north (+) or south (−) of the ecliptic in degrees.</p>
+@KALI@
+<p>All six non-solar bodies are south of the ecliptic at this boundary. The Moon has the largest timing shift here, +280.216″. Its corrected longitude is 5.124° and its latitude is −0.402°. The Sun defines the ecliptic in this calculation.</p>
+<h4>The 28th Mahāyuga of Vaivasvata Manu</h4>
+<p>Four equal samples within each age follow the earlier study. The step sizes are 432,000, 324,000, 216,000 and 108,000 solar years respectively. These cuts are research choices. The age durations include their twilights. Use the tables horizontally on narrow screens.</p>
+<details open><summary>Longitudes after bhujāntara · degrees</summary>@AGESL@</details>
+<details open><summary>Vikṣepa · degrees of ecliptic latitude</summary>@AGESB@</details>
+<details><summary>Bhujāntara alone · arcseconds</summary>@AGESS@</details>
+<p><a href="latitude/ages.csv">Download all 17 boundaries</a>. The Moon returned in the earlier calculation through 2.45. Its own apogee repeats, but the Sun’s apse changes. The common time correction therefore shifts the Moon by a net +0.127639° over this Mahāyuga.</p>
+<h3 id="lattext">02 · What the chapter asks us to calculate</h3>
+<p>The Sun’s emissary continues Maya’s instruction in astronomical reckoning. <a href="https://surya-siddhanta.vidhyamitra.com/1/">Chapter 1</a> supplies mean motions and latitude coefficients. In <a href="https://surya-siddhanta.vidhyamitra.com/2/">chapter 2</a>, the goal in 2.14 is agreement with sight. The tables and corrections in 15–45 lead to the time adjustment, speed, reversal and latitude. Verse 58 changes the subject to declination. Day length follows, then chapter 3 addresses direction, location and time. No verse here describes an observation during cosmic dissolution or sets the duration of a night.</p>
+<p lang="sa">अर्कबाहुफलाभ्यस्ता ग्रहभुक्तिर्विभाजिता ।<br>भचक्रकलिकाभिस्तु लिप्ताः कार्या ग्रहेऽर्कवत् ॥ २.४६ ॥</p>
+<p><b>2.46.</b> Multiply the body’s daily motion by the Sun’s equation and divide by the minutes in a circle. Apply the resulting minutes to the body following the solar sign. <a href="https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2">Raṅganātha</a> reads the daily motion as corrected speed. He explains the change from mean to apparent midnight. We apply the same time convention to each model boundary. No local civil date is inferred.</p>
+<div class="lbox"><b>Bhujāntara in degrees</b><p>Δλ = v × E<sub>Sun</sub> / 360</p>
+<p>v is signed daily motion in degrees per civil day. E<sub>Sun</sub> is the signed solar manda correction in degrees. The equivalent arcminute divisor is 21,600. Add the result once to the longitude through 2.45 and wrap to one circle. For retrograde motion a negative v reverses the displacement.</p></div>
+<details><summary>Speed derivation and the two readings of trijyā</summary>
+<p>SS 1.37–39 gives 1,577,917,828 civil days per Mahāyuga, also 1,603,000,080 lunar days less 25,082,252 omitted days. Each signed mean rate is 360 times the number of turns divided by the associated civil days.</p>
+<p>In 2.47–49 the Moon uses mean speed less apogee speed in the correction term. All other bodies use their mean speed. Multiply by the local sine-table difference divided by 225, then by the variable manda circumference divided by 360. Add this term to the mean speed for anomalies from 90° to below 270° and subtract elsewhere. We use the final manda argument and the interval starting at an exact reduced table knot, with the last interval at 90°.</p>
+<p lang="sa">मन्दस्फुटीकृतां भुक्तिं प्रोज्झ्य शीघ्रोच्चभुक्तितः ।<br>तच्छेषं विवरेणाथ हन्यात्त्रिज्यान्त्यकर्णयोः ॥ २.५० ॥<br>चलकर्णहृतं भुक्तौ कर्णे त्रिज्याधिके धनम् ।<br>ऋणमूनेऽधिके प्रोज्झ्य शेषं वक्रगतिर्भवेत् ॥ २.५१ ॥</p>
+<p><b>2.50–51.</b> From the fast apex’s motion subtract the manda-corrected motion. Scale the remainder by the difference between the last hypotenuse and the reference quantity and divide by the moving hypotenuse. The sign depends on their order. An excess subtraction gives retrograde motion.</p>
+<p>For the five planets let m be the manda-corrected speed, h the fast apex speed and C the final śīghra hypotenuse. Then v = m + (h − m)(C − V)/C. The Sun and Moon retain m.</p>
+<p>The <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=98">printed gloss under 2.50–51</a> interprets V as the cosine-jyā of the final śīghra correction. Raṅganātha cites the Siddhāntaśiromaṇi. The next page also reports Sudhākara Dvivedī’s reading. This is mediated testimony, with no independent manuscript collation. We also tested the literal radius V = 3,438. The largest difference in final longitude across 266 rows is 6.805″ for Venus at Kali’s end. The trace retains both speeds. Neither reading changes full-night closure because all inputs repeat.</p></details>
+<p lang="sa">कुजार्किगुरुपातानां ग्रहवच्छीघ्रजं फलम् ।<br>वामं तृतीयकं मान्दं बुधभार्गवयोः फलम् ॥ २.५६ ॥<br>स्वपातोनाद्ग्रहाज्जीवा शीघ्राद्भृगुजसौम्ययोः ।<br>विक्षेपघ्न्यन्त्यकर्णाप्ता विक्षेपस्त्रिज्यया विधोः ॥ २.५७ ॥</p>
+<p><b>2.56.</b> Apply the fast equation to the nodes of Mars, Saturn and Jupiter just as to the body. Reverse the third, slow correction for Mercury and Venus. <b>2.57.</b> Take the sine after subtracting the node from the body, or from the fast apex for Venus and Mercury. Multiply by the latitude coefficient and divide by the final hypotenuse, using the radius for the Moon.</p>
+<p><a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=106">Raṅganātha on 2.56–57</a> specifies the fourth fast result, the reversed full third result and the unchanged lunar node. We take the corrected body longitude after 2.46 where the rule calls for the body. The trace also preserves latitude before that timing adjustment. The fast apex and tabular nodes stay at the input epoch.</p>
+<div class="tscroll" tabindex="0"><table><thead><tr><th>Body</th><th>Coefficient</th><th>Adjusted node P</th><th>Angle for jyā</th><th>Divisor</th></tr></thead><tbody>
+<tr><td>Moon</td><td>270′</td><td>N</td><td>λ − P</td><td>3,438</td></tr>
+<tr><td>Mercury</td><td>120′</td><td>N − M₃</td><td>H − P</td><td>C</td></tr>
+<tr><td>Venus</td><td>120′</td><td>N − M₃</td><td>H − P</td><td>C</td></tr>
+<tr><td>Mars</td><td>90′</td><td>N + S₄</td><td>λ − P</td><td>C</td></tr>
+<tr><td>Jupiter</td><td>60′</td><td>N + S₄</td><td>λ − P</td><td>C</td></tr>
+<tr><td>Saturn</td><td>120′</td><td>N + S₄</td><td>λ − P</td><td>C</td></tr>
+</tbody></table></div>
+<p>N is the mean node, H the fast apex and λ the timed longitude. M₃ and S₄ are signed results. <a href="https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=62">SS 1.68–70</a> gives 21,600′ / 80 = 270′ for the Moon. Multiplying one ninth of this by two, three or four gives the others. These coefficients can be exceeded when C is smaller than the radius. Divide the resulting arcminutes by 60 for degrees.</p>
+<details><summary>Mars at Kali’s opening · worked example</summary>
+<p>Solar equation +2.120902° × Mars speed 0.742990° per day / 360 gives +15.758″. Adding that to 5.720413° gives 5.724790°. The node is 40.140000° − 3.719650° = 36.420350°. The wrapped difference is 329.304440°. Its signed jyā times 90′ divided by 5,658.1253 gives −27.9065′, or −0.465108°.</p>
+<p>For all three outer planets the same S₄ occurs in longitude and node. Subtraction cancels it. We checked this identity at every sample. The fast correction still affects the divisor and timing.</p></details>
+<h3 id="latnight">03 · If planetary motion continues through night</h3>
+<p>Each of sixteen steps spans 270 million solar years. Dusk is K − T after the previous motion origin, with K = 4,320,000,000 years and T = 17,064,000 years. Dawn is 2K − T. One-year offsets test what regular sampling can hide.</p>
+<div class="lbox"><b>Latitude at dusk and halfway through night</b><p><b style="color:#13675c">● Dusk</b> / <b style="color:#ac4b14">■ Half night</b> · degrees</p>
+@CHART@
+<p>South −5° to north +5°. The centre marks the ecliptic. Rounded labels can conceal small differences. Venus moves from +1.408° to −1.426°. The signs establish at least one crossing in a continuous model, without locating its time.</p></div>
+@HALF@
+<p>Before the time adjustment four longitudes still agreed with dusk at halfway. The solar correction changes sign. All seven timed longitudes therefore differ, even Jupiter by about 1.88″. Mercury alone among the six non-solar bodies repeats its latitude here.</p>
+<details open><summary>Night longitudes · degrees</summary>@NIGHTL@</details>
+<details open><summary>Night latitudes · degrees</summary>@NIGHTB@</details>
+<details><summary>Night bhujāntara · arcseconds</summary>@NIGHTS@</details>
+<p><a href="latitude/night.csv">Night and one-year offsets · CSV</a></p>
+<h3 id="latpaths">04 · Which histories can we distinguish?</h3>
+@TEST@
+<p>¹ The Sun has zero ecliptic latitude by definition. Longitude and paired tests include the Sun. Counts compare the model outputs before display rounding. Y denotes the current Mahāyuga. The first three comparisons refer to the opening of that Y or to dusk. The final three compare the next motion origin to a fresh zero origin.</p>
+<p><b>Why the whole night closes.</b> After exactly K, the original twenty arguments repeat because each advances by an integer number of turns. The corrected speeds, solar equation, nodes and final hypotenuses consequently repeat too. The same reasoning applies at any point within the cycle. The code checked every age boundary again at +K and +2K, including all 119 pairs at each shift.</p>
+<p><b>What would fail.</b> Freezing the dusk positions through night and the creation interval and then resuming them misses every fresh pair. Pausing only for K and then moving for T reaches the same origin as unbroken motion. Under withdrawal and fresh creation the intermediate coordinates are undefined. <a href="#objection">Raṅganātha’s reading of SS 1.45–47</a> challenges the premise of continuous motion. The endpoints alone cannot decide whether bodies survived.</p>
+<p>The calculations preserve both geological anchors, 1,972.949127 and 1,955.885127 Ma. They supply model ecliptic coordinates, with no conversion to an observer’s declination, local horizon or modern ephemeris. SS 2.58 distinguishes declination from latitude. Exported precision is for checking arithmetic.</p>
+<div class="subbar"><a href="latitude/trace.csv">266 calculation traces</a><a href="latitude/paths.csv">42 endpoint comparisons</a><a href="latitude/build.py">Source code</a><a href="#sphuta">Earlier corrections</a></div>
+</section>
