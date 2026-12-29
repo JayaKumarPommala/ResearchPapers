@@ -1,0 +1,126 @@
+# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.1)
+
+**Status: open; arithmetic reconstruction reproduced, independent 153/154 reigning monarchs not demonstrated.**  
+**Frozen constraints:** no epoch (including 6777 BCE or 3102 BCE), no change to text constants, no invented ruler, no inferred average reign, no fitting to the target count. Diagnostic logging is mandatory. All numbers are relative intervals and raw witness counts.
+
+## 1. Research question and counting contracts
+
+Three distinct classical reports survive. Arrian, *Indica* 9, describes 153 rulers and 6042 years ending at Sandrakottos, with three interruptions of republican government and a damaged passage; Pliny, *Natural History* VI.21, reports 154 and 6451 years 3 months ending at Alexander; Solinus 52.5 reports 153 intermediate rulers and the same 6451 years 3 months ending at Alexander. Greek name identification and endpoints are hypotheses to be checked after extraction. Their difference (409 years 3 months) is **not** a Purāṇic correction. Three months = 0.25 year only for this comparison. Do not subtract the fragmentary republic intervals to force a match.
+
+The primary Sanskrit words for a succession, e.g. *tataḥ*, *putraḥ*, *ātmajaḥ*, *dāyādaḥ*, and the expressions *rājā*, *rājyam akārayat*, have distinct meanings. Descent, adoption, spouse, group of brothers, sovereignty, and explicitly stated time in office are not interchangeable. A named genealogical slot is not automatically a king. Names may differ by recension; repeated names at different positions are not automatically identical. An unnamed group member remains anonymous. A collateral branch may have had kings but is not automatically sequential to the main line.
+
+## 2. Direct Sanskrit reconstruction (independent of 153)
+
+| Witness | Pūru through Jarāsaṃdha inclusive (genealogical slots) | Sahadeva through Ripuñjaya inclusive | Pradyota | Śiśunāga | Nanda count | First Maurya | Total inclusive |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Viṣṇu 4.19, 4.23–24 | 33 | 22 | 5 | 10 | 9 | 1 | 80 |
+| Bhāgavata 9.20–22, 12.1 | 32 | 22 | 5 | 10 | 9 | 1 | 79 |
+
+Counts are from the selected e-texts, not sovereign verification. Both include seven unnamed Nanda princes; the direct path has 73/72 nonempty labels. Intermediate slots excluding both ends: 78/77. Viṣṇu has 21 names AFTER Sahadeva; Pargiter's collated postwar list has 22. Another online Viṣṇu witness was reported to lack Sumati, but could not be reverified in this run; no count from it is admitted.
+
+The tentative maternal ancestry between Pṛthu and Pūru in Viṣṇu 1.14–15, 4.1, 4.6, 4.8, 4.10 contains 14 slots before Pūru when the ten Pracetases are a collective slot: Pṛthu, Antardhāna, Havirdhāna, Prācīnabarhis, Pracetases, Dakṣa, Aditi, Vivasvat, Vaivasvata Manu, Ilā/Sudyumna, Purūravas, Āyus, Nahuṣa, Yayāti. Combined with the 80 slots this gives 94 inclusive, 92 intermediate. It is not a succession of 94 kings. No separate Kaśyapa or Budha substituted for mothers. VP 1.15.129–132 places Aditi's children in a manvantara transition; VP 4.1.16 explicitly excludes Sudyumna from the kingdom share, while 4.1.17 describes a city grant. Manu's son/daughter narrative must not be turned into a serial accession list. At Virāṭ/other branches, do not add kings merely to fill missing count.
+
+## 3. Reproduce the historical 153/154 claim as an audit, not a target
+
+K. D. Sethna, *Purāṇa* VIII(1), 1966, pp.30–34, using Pargiter, identifies Dionysus with Pṛthu, leaves Pṛthu outside the intermediate count, and gives 53 ancestry slots through Sahadeva. His postwar 100 are:
+
+| Segment | Count | Cumulative |
+|---|---:|---:|
+| Intermediate ancestry through Sahadeva | 53 | 53 |
+| Bārhadratha AFTER Sahadeva | 22 | 75 |
+| Pradyota | 5 | 80 |
+| Śiśunāga | 10 | 90 |
+| Nanda | 9 | 99 |
+| Maurya | 10 | 109 |
+| Śuṅga | 10 | 119 |
+| Kāṇva | 4 | 123 |
+| Āndhra | 30 | 153 |
+
+The historical argument adds Bharadvāja separately for 154. It **explicitly** excludes Chandragupta Maurya as the endpoint and selects Gupta Chandragupta instead. If the same procedure stops before the first Maurya, it produces 99 intermediate slots (short by 54/55). If the endpoint is included, the ordinal is 100, not 153. The additional 54 slots after the Nanda dynasty are precisely 10+10+4+30. This is not confirmation of Megasthenes' list: the endpoint has changed. The conventional historical identification of Sandrakottos with Chandragupta Maurya is independently supported by Greek/Mauryan context, not by the target count (see UCL study in sources). Viṣṇu 4.24.12–15 itself describes other groups and regional rulers before/alongside mention of Guptas, not an immediate Andhra-to-Gupta accession. The sequence must not bypass these by fiat.
+
+The two hypothesis CSVs enumerate every slot, not every demonstrated monarch. Their postwar labels are our transparent representative choices: Pargiter for Bārhadrathas and Andhra, selected Viṣṇu names for other dynasties, Sethna for the 53 ancestry slots. There are 146 nonempty labels in 153, 147 in 154, including mythic/collective/alias/variant candidates; seven unnamed Nanda sons in both. These are not 146 independently established named kings. The 154 insertion is a non-reigning person under the cited author's interpretation, not an additional proven ruler.
+
+## 4. Key variants and resolution rules
+
+| Issue | Sanskrit evidence / loci | Decision |
+|---|---|---|
+| Pṛthu–Dionysus | Brahma 4.117 calls Pṛthu *ādirāja*; Viṣṇu 1.13–15 has royal and agricultural creation narrative | plausible comparison, not identity proof; no Greek name or unique chronological match |
+| Pracetases | VP 1.14 records ten brothers; collective fatherhood of Dakṣa in 1.15 | do not convert siblings into sequential reigns |
+| Kaśyapa | VP 1.15.129 says Aditi is Dakṣa's daughter and Kaśyapa is Marīci's son | spouse not a son in that descent line |
+| Budha and Ilā | VP 4.1.12–17; Budha son of Soma; Purūravas born to Ilā | spouse not substitution for genealogical ancestry |
+| Abhayada / Cārupada | VP 4.19.1 / BP 9.20.2 | alternate same-position readings; do not add both |
+| Rantināra branch | VP 4.19.1 Apratiratha→Ailīna; BP 9.20.6–7 Sumati→Rebhi; Sethna Matināra→Taṃsu | different chains retained; no union of incompatible branches |
+| Bharadvāja / Vitatha | VP 4.19.6 explicitly awards Bharadvāja the name Vitatha; BP 9.20.35–39, 9.21.1 similarly adopted-child context; Agni 278 gives different account | alias in VP; compare separate-person alternative, do not double-count under VP |
+| Bṛhatkṣatra→Hastin | VP 4.19.8 inserts Suhotra; BP 9.21.20 does not | preserve both counts |
+| Jarāsaṃdha's parent | VP 4.19.17 and BP 9.22.6–9 direct son of Bṛhadratha; Agni 278.29–30 gives long chain via Sambhava | graph branches remain separate; Kuśāgra line may have ruled but not proven serial; do not combine |
+| Somāpi/Mārjāri | BP 9.22.9 vs 9.22.46; VP 4.23.2 Somāpi; Mt 271.19 Somādhi | corresponding first postwar position; identity remains hypothesis |
+| Nirvṛti | Mt 271.26 and Pargiter pp.13–17; absent direct VP/BP selected lists | one extra collated slot, not silently added to direct text |
+| Nandas | VP 4.24.5: eight sons headed by Sumālya; Mt 272.20 Sukalpa variant | 9 total including father; 7 unnamed; no invented order or names |
+| Kāṇvāyana and Bhūmimitra in Śiśunāga row | Mt 272.8, 32–34; Pargiter p.20 | direct witness says 12; suspected duplicated intrusion recorded separately from ten-name VP/BP |
+| Mauryas | BP 12.1.12–14 has 9 explicit names but states 10; VP 4.24.6–7 gives ten including Daśaratha; Vā/Bd variants | retain counts and gaps; no automatic identity of Kunāla and Suyaśas |
+| Andhra | VP 4.24.11 names 25 here, declares 30; Pargiter pp.36–37 lists 30 from multiple manuscripts (one extra 24a disputed) | 30 names from collation possible; manuscript support not uniform; do not turn 24a into a settled 31st |
+| Parallel states | Mt 272.13–16 calls kings *tulyakālam* and *ekakālam*; VP 4.24.15 *tulyakālāḥ* | contemporaries not added serially; may overlap |
+
+Pargiter p.36: the Andhra names in Matsya manuscripts are variable, some list all 30 after accounting for repeats and order displacement. Vāyu manuscripts have 17–19, one 25; Brahmāṇḍa 17; Bhāgavata about 23; Pargiter's Viṣṇu witnesses generally 24. The direct VP selected e-text has 25 because it includes an additional Śātakarṇi after Pulimān. Preserve the difference. In BP 12.1.24 the text mentions other rulers collectively (*bahavaḥ*); do not give those anonymous individuals arbitrary names or ordering. The first Andhra in BP 12.1.20 is described with *balī*, not unambiguously a proper name.
+
+## 5. Reign-duration diagnostics (no adjusted numerals)
+
+| Dynasty | Viṣṇu | Bhāgavata | Other witness / issue |
+|---|---:|---:|---|
+| Bārhadratha | 1000 | 1000 | Mt 271.29–30: 32 stated, 19 explicitly listed postwar in selected e-text, sum 835 (829 if Śuci read 58 instead of selected literal 64); Pargiter's 22 collated entries across alternatives, chosen comparison sum 940, not same-witness sum |
+| Pradyota | 138 | 138 | Mt 272.1–4 four listed terms sum 125; Pargiter's five selected terms 23+24+50+21+20=138, with attested variants; some Mt 52/152 aggregate |
+| Śiśunāga | 362 | 360 | Mt 272.12 reads 360; Pargiter suggests 163 via hypothetical Prakrit reading—NOT applied; duplicate Kāṇva names flagged in Mt |
+| Nanda | 100 (father + sons) | 100 (sons wording) | Mt: Mahāpadma 88, eight sons collectively 12; father duration may be lifespan, not necessarily accession-to-death |
+| Maurya | 137 | 137 | variant 9/10 and corrupt individual years, e.g. late Bṛhadratha 7/70/87 in Pargiter apparatus; not normalized |
+| Śuṅga | 112 | >100 | Mt e-text 272.31 literal 300; textual corruption suspected, retained rather than changed |
+| Kāṇva | 45 | 345 | BP 12.1.19 explicitly says 300 + 45; VP has 45; Mt 272.32–35 9+14+12+10=45 |
+| Andhra | 456 | 456 | Pargiter's collated translation 460, Bd 456; 30 main collation, 29 known duration entries total 449.5 with 1 null; Pargiter conjectural 3 for Śivaskandha not used |
+| Bharata | — | **27,000** | BP 9.20.32, *samās triṇavasāhasrīḥ*, sovereignty; preserved exactly |
+
+For VP a naive sum is 2350 years, with 1500 preceding Nanda and 850 Nanda through Andhra. Do **not** identify the 2350 as elapsed historical years without testing dynasty overlaps and shared endpoints. Pargiter p.74 reports 836 from the Mahāpadma inauguration to last Andhra (difference 14 from 850); no change made. Separate relative anchor: VP 4.24.24 reads 1015 from Parīkṣit's birth to Nanda coronation. BP 12.2.26 adds *śatam* and reads 1115 in the inspected witness; Pargiter pp.74–75 reports 1050 for the Vā/Mt/Bd collated text (his note also reports VP/BP 1015). 1000-year aggregate and Parīkṣit's birth are not established equal-start intervals. None is an epoch.
+
+Literal same-unit, sequential-duration hypothesis including Bharata cannot match either Greek total: 27000 − 6042 = 20958; 27000 − 6451.25 = 20548.75. This is a conditional falsification of a literal common chronology, not a claim that the religious text is mistaken. No conversion into divine years, reign-to-generation factor, or arbitrary compression introduced. A symbolic reading would need independent textual support and would be a separate model.
+
+## 6. Other chronological leads
+
+* Saptarṣi Kāla: VP 4.24.25–31 defines 100 human years per lunar mansion, associates Maghā with Parīkṣit and Pūrvāṣāḍhā with Nanda. 27 × 100 = 2700 years; the forward distance Maghā (10th) to Pūrvāṣāḍhā (20th) is 10 stations = nominal 1000 years. This is station spacing, not a precise date for the rulers, because unknown positions within the 100-year windows and the cycle number remain. Pargiter p.75 reconstructs a full 2700-year cycle in his interpretation, not an independently established absolute epoch. Do not choose a cycle to force either Greek elapsed time.
+* Yudhiṣṭhira: VP 4.24.27–32 narrates Kṛṣṇa's departure, Yudhiṣṭhira's renunciation, and Parīkṣit's installation. It specifies relative events; no independent era start in absolute years. Varāhamihira's Yudhiṣṭhira/Śaka relation needs separate Sanskrit witness audit; not invoked here.
+* Āryabhaṭīya and Sūrya Siddhānta: no astronomical constants used or modified, no back-projected civil dates, no epoch arithmetic. A text-derived astronomical observation of unambiguous identity would be needed before an independent astronomical test.
+
+## 7. Coverage and source limits
+
+The source register inventories 18 Mahāpurāṇas plus Vāyu and supplementary Narasiṃha. Direct Sanskrit extraction is strongest in VP, BP, Mt, Agni and Brahma. Vāyu, Brahmāṇḍa and Garuḍa are represented via Pargiter's published Sanskrit apparatus; they were not re-collated from manuscript images. He argues several dynasty witnesses share ancestral material and also regards the surviving Bhaviṣya edition as corrupt for this purpose (introduction §§7–8, 34, 52). This is his textual-historical assessment, not seven independent confirmations. Other Purāṇas are explicitly marked not audited instead of making a negative claim about their contents. The Bhāgavata commentary index was located, but the verse-specific classical Sanskrit glosses were not accessible in this run; no commentary interpretation is claimed as verified. The 1928 translation and 1913 apparatus corroborate parsing, not absolute history.
+
+## 8. Reproducibility
+
+* `source_ledger.json`: all witness-specific slots, durations, intervals, evidence keys and coverage.
+* `witness_ledger.csv`: 373 records, with overlapping witnesses deliberately not deduplicated.
+* `hypothesis_153.csv` and `hypothesis_154.csv`: historical arithmetic audit only; all 153/154 slots.
+* `validate.py` and `diagnostics.jsonl`: deterministic checks and result log; Python stdlib only.
+* `source_coverage.csv`: audit coverage, pending source work.
+* `duration_ledger.csv`: transmitted dynasty totals and conjecture labels; individual reigns in witness ledger.
+
+Run `python3 validate.py` in this directory. A validation pass proves counts and invariants, not history. The remaining questions are seven unnamed Nanda princes; Andhra list/duration variants; Bārhadratha genealogy and overlaps; three relative interval readings; provenance of Greek arithmetic and election of an endpoint; full collated manuscripts and commentaries across the unexamined corpus. A reconstruction of named kings and complete reign lengths must remain **open** if contradictory witnesses or missing names remain.
+
+## 9. Source register
+
+- **VP_EARLY**: https://nithinpalal.com/granthalaya/purana/vishnu/1-14 ; https://nithinpalal.com/granthalaya/purana/vishnu/1-15 ; https://nithinpalal.com/granthalaya/purana/vishnu/4-1 ; https://nithinpalal.com/granthalaya/purana/vishnu/4-6 ; https://nithinpalal.com/granthalaya/purana/vishnu/4-10
+- **VP_PURU**: https://nithinpalal.com/granthalaya/purana/vishnu/4-19
+- **VP_POST**: https://nithinpalal.com/granthalaya/purana/vishnu/4-23
+- **VP_DYN**: https://nithinpalal.com/granthalaya/purana/vishnu/4-24
+- **BP_PURU**: https://indike.org/pramana/in.purana.bhagavata.9.20 ; https://indike.org/pramana/in.purana.bhagavata.9.21 ; https://indike.org/pramana/in.purana.bhagavata.9.22
+- **BP_POST**: https://indike.org/pramana/in.purana.bhagavata.9.22
+- **BP_DYN**: https://indike.org/pramana/in.purana.bhagavata.12.1
+- **MT_POST**: https://nithinpalal.com/granthalaya/purana/matsya/271
+- **MT_DYN**: https://nithinpalal.com/granthalaya/purana/matsya/272
+- **AGNI**: https://www.wisdomlib.org/hinduism/book/agni-purana-sanskrit/d/doc1234820.html
+- **PARGITER**: https://griet.ac.in/images/rare/The%20Purana%20Text%20of%20the%20Dynasties%20of%20the%20Kali%20Age.pdf
+- **SETHNA**: https://www.wisdomlib.org/hinduism/compilation/purana-bulletin/d/doc1456720.html
+- **ARRIAN**: https://indike.org/pramana/inf.gr.roman.arrian.indica.9
+- **PLINY_SOLINUS**: https://en.wikisource.org/wiki/Ancient_India_as_described_by_Megasthen%C3%AAs_and_Arrian/Frag._L._C
+- **BRAHMA**: https://indike.org/pramana/in.purana.brahma.4.117
+- **BP_INTERVAL**: https://vedabase.io/en/library/sb/12/2/26/
+- **BP_BHARATA**: https://indike.org/pramana/in.purana.bhagavata.9.20.32
+- **HISTORICAL_ENDPOINT**: https://discovery.ucl.ac.uk/id/eprint/10170898/1/Chandragupta-Maurya.pdf
+- Pargiter, *The Purāṇa Text of the Dynasties of the Kali Age* (1913), printed pp.13–43, 67–76 and introduction. His normalized text is a collation, not a single manuscript.
+- K.D. Sethna, *Megasthenes and the Indian Chronology*, *Purāṇa* VIII(1) (1966), pp.30–34. Audit of argument, not adopted historical conclusion.
