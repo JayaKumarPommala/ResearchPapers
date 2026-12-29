@@ -1,0 +1,45 @@
+/* DOM contract and interaction tests, no network or browser dependency. */
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const html=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
+const ids=new Map();
+class Element {
+  constructor(id,tag,value=''){this.id=id;this.tag=tag;this.value=value;this.textContent='';this.hidden=false;this.style={setProperty(){}};this.classList={remove(){},toggle(){return true;}}}
+  set innerHTML(s){this._innerHTML=s;if(this.tag==='select'){const m=/<option value="([^"]*)"/.exec(s);this.value=m?.[1]??''}}
+  get innerHTML(){return this._innerHTML||''}
+  setAttribute(){}
+  addEventListener(evt,fn){this['on'+evt]=fn}
+}
+const unescape=s=>s.replaceAll('&amp;','&').replaceAll('&quot;','"').replaceAll('&#39;',"'");
+for(const m of html.matchAll(/<([a-z]+)\b[^>]*\bid="([^"]+)"[^>]*>/g)){
+ const [tag,id]=[m[1],m[2]],e=new Element(id,tag);
+ if(tag==='select'){
+  const inner=html.slice(m.index+m[0].length).split('</select>')[0];
+  const options=[...inner.matchAll(/<option\b([^>]*)>([^<]*)/g)];
+  const chosen=options.find(x=>/\bselected\b/.test(x[1]))||options[0];
+  if(chosen)e.value=unescape(/value="([^"]*)"/.exec(chosen[1])?.[1]??chosen[2]);
+ } else e.value=/\bvalue="([^"]*)"/.exec(m[0])?.[1]??'';
+ ids.set(id,e);
+}
+ids.get('research-data').textContent=html.split('<script id="research-data" type="application/json">')[1].split('</script>')[0];
+const location={hash:'#overview',href:'https://example.test/#overview'};
+const document={getElementById:id=>ids.get(id),querySelectorAll:()=>[],documentElement:{scrollHeight:100,clientHeight:100,scrollTop:0}};
+const window={addEventListener(){},scrollTo(){}};
+const ctx=vm.createContext({document,window,location,console,URL,Blob,setTimeout});
+const script=html.split('<script>')[1].split('</script>')[0];
+vm.runInContext(script,ctx);
+const run=x=>vm.runInContext(x,ctx);
+const check=(name,fn)=>{fn();console.log('PASS',name)};
+check('page registry and links',()=>{assert.equal(run('pages.length'),18);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
+check('overview',()=>assert.equal((ids.get('overviewCards').innerHTML.match(/class="card"/g)||[]).length,4));
+check('event network',()=>{assert.equal(run("reach('R','K')"),true);assert.equal(run("reach('K','L')||reach('L','K')"),false);ids.get('eventA').value='K';ids.get('eventB').value='L';run('compare()');assert.match(ids.get('eventRelation').innerHTML,/Order not established/);});
+check('dynasty lanes',()=>{assert.match(ids.get('laneCount').textContent,/19 of 19/);ids.get('laneSearch').value='Kuru';run('renderLanes()');assert.match(ids.get('lanes').innerHTML,/Kuru/);});
+check('alternative witnesses',()=>{for(const [k,v] of Object.entries({MT:257,VA:251,BD:261,PARGITER:267})){ids.get('parallelSelect').value=k;run('pchart()');assert.equal(Number(ids.get('parallelTotal').textContent),v)}});
+check('836 calculator',()=>{for(const [m,a,t,expected] of [[123,456,836,'Exact conditional match'],[133,456,836,'+10 years']]){ids.get('maurya').value=m;ids.get('andhra').value=a;ids.get('interval').value=t;run('calc()');assert(ids.get('calcResult').innerHTML.includes(expected));}});
+check('153 and 154 audit',()=>{for(const n of ['153','154']){ids.get('hypSelect').value=n;run('hypRender()');assert.equal(run('hypRows().length'),Number(n));}});
+check('source and Sanskrit filtering',()=>{assert.match(ids.get('verseCount').textContent,/19 selected/);ids.get('verseSearch').value='Vajra';run('renderVerses()');assert.match(ids.get('verseList').innerHTML,/Vajra/);assert(ids.get('commentList').innerHTML.includes('Research finding'));});
+check('register filtering and pagination',()=>{ids.get('dataset').value='Sanskrit witness ledger (496)';run('renderData()');assert.match(ids.get('dataCount').textContent,/496 records/);ids.get('dataSearch').value='zzzzzz';run('renderData()');assert.match(ids.get('dataCount').textContent,/0 records/);});
+check('diagnostic logger',()=>{assert.match(ids.get('logCount').textContent,/280 diagnostic records/);ids.get('logSearch').value='graph_result';run('renderLogs()');assert.match(ids.get('logOutput').textContent,/graph_result/);});
+check('CSV export formatting',()=>assert.equal(run('csv([{a:1},{a:2}])'),'"a"\r\n"1"\r\n"2"'));
+console.log('All static-atlas contract tests passed.');
