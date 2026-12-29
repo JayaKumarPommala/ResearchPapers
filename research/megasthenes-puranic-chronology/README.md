@@ -1,6 +1,10 @@
-# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.2)
+# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.3 — supplementary six-issue audit)
 
-**Status: open; arithmetic reconstruction reproduced, independent 153/154 reigning monarchs not demonstrated.**  
+**Status: open; arithmetic reconstruction reproduced, independent 153/154 reigning monarchs not demonstrated.**
+
+**Latest investigation: [v0.3 six-issue audit](investigation_v03.md).** Direct Vāyu/Brahmāṇḍa Sanskrit editions and verse-specific classical commentaries are now included in a supplementary ledger. The exact 14-year post-Nanda discrepancy has a witness-local numerical explanation: VA Maurya terms total 123 rather than 137, yielding the counterfactual 836-year sum. Classical commentaries establish distinct serial/elapsed-year readings and the relative Saptarṣi algorithm. No manuscript folios were independently collated; the baseline below is preserved as the historical v0.2 record. See v0.3 for current coverage and corrected source-specific interval readings.
+
+Files: [new evidence](v03_evidence.json), [validator](validate_v03.py), [diagnostic JSONL](diagnostics_v03.jsonl).  
 **Frozen constraints:** no epoch (including 6777 BCE or 3102 BCE), no change to text constants, no invented ruler, no inferred average reign, no fitting to the target count. Diagnostic logging is mandatory. All numbers are relative intervals and raw witness counts.
 
 ## 1. Research question and counting contracts
