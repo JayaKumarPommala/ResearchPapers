@@ -21,3 +21,11 @@ He identifies Śaryaṇāvat as a lake and reads the verse in connection with th
 [Original commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.84.14)
 
 [Primary passage register](../README.md)
+
+## Original gloss on 1.117.22
+
+> tadīyaṃ mānuṣaṃ śiraḥ pracchidya anyatra vidhāya' aśvyena śirasā tamṛṣiṃ samayojayatamityarthaḥ
+
+Having removed his human head and placed it elsewhere, you two joined the sage with the horse’s head. This is Sāyaṇa’s explanation of the mantra, not the mantra itself.
+
+[Source](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.117.22)
