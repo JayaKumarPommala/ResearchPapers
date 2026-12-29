@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Build a fully self-contained static atlas from frozen local source registers."""
+import csv, json
+from pathlib import Path
+P=Path(__file__).resolve().parent
+def read_json(name): return json.loads((P/name).read_text(encoding='utf-8'))
+def read_csv(name):
+    with (P/name).open(encoding='utf-8',newline='') as f:return list(csv.DictReader(f))
+def read_log(name):
+    rows=[]
+    for line in (P/name).read_text(encoding='utf-8').splitlines():
+        try: rows.append(json.loads(line))
+        except json.JSONDecodeError: continue
+    return rows
+s=read_json('source_ledger.json')
+r3=read_json('v03_evidence.json');r4=read_json('v04_evidence.json');r5=read_json('v05_evidence.json')
+datasets={
+ 'Sanskrit witness ledger (496)':s['rows'],
+ 'Epic context register (190)':read_csv('epic_king_register.csv'),
+ 'Synchronized dynasties (19)':read_csv('synchronized_dynasties.csv'),
+ 'Event constraints (17)':read_csv('event_constraints.csv'),
+ 'Historical hypothesis 153':read_csv('hypothesis_153.csv'),
+ 'Historical hypothesis 154':read_csv('hypothesis_154.csv'),
+ 'Dynasty duration ledger':read_csv('duration_ledger.csv'),
+ 'R03 individual dynasty terms':[{'witness':x['witness'],'segment':x['segment'],'locus':x['locus'],'declared_count':x['stated_count'],'declared_years':x['stated_years'],'name':n,'years':v} for x in r3['dynasty_rows'] for n,v in x['entries']],
+ 'R04 genealogy paths':[{'path':x['id'],'source':x['source'],'locus':x['locus'],'position':i,'name':n,'role':x['role']} for x in r4['paths'] for i,n in enumerate(x['names'],1)],
+ 'R04 name variants':r4['path_variants'],
+ 'R05 classical witnesses':r5['greek_witnesses'],
+ 'R05 relative intervals':r5['relative_intervals'],
+ 'Corpus coverage':read_csv('source_coverage.csv')
+}
+logs={k:read_log(n) for k,n in [('R01','diagnostics.jsonl'),('R03','diagnostics_v03.jsonl'),('R04','diagnostics_v04.jsonl'),('R05','diagnostics_v05.jsonl')]}
+assert len(datasets['Sanskrit witness ledger (496)'])==496
+assert len(datasets['Epic context register (190)'])==190
+assert len(logs['R05'])==280
+# Script literal must not contain a closing HTML-script tag.
+payload=json.dumps({'r5':r5,'r4':r4,'sources':{**s['policy']['citation_keys'],**r3['sources']},'datasets':datasets,'logs':logs},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+template=(P/'atlas.template.html').read_text(encoding='utf-8')
+assert template.count('__RESEARCH_DATA__')==1
+(P/'index.html').write_text(template.replace('__RESEARCH_DATA__',payload),encoding='utf-8')
+print('Built static atlas:',(P/'index.html').stat().st_size,'bytes')
