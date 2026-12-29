@@ -1,0 +1,627 @@
+{
+  "version": "R07",
+  "policy": {
+    "epoch": null,
+    "constants_changed": false,
+    "count_target_fitting": false,
+    "unknown_reigns": null,
+    "criterion": "Exact adjacent individually attested reigns, source-local succession, father–son, no skipped unknowns; unknown is not rejection by invented duration."
+  },
+  "sources": {
+    "Arrian 8": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0074.tlg002.perseus-grc2:8/",
+    "BP 9.14": "https://indike.org/pramana/in.purana.bhagavata.9.14",
+    "VP 4.6": "https://www.sanskritsahitya.org/vishnupuranam/4.6",
+    "Duncker 1879": "https://classic-literature.net/max-duncker-1811-1886/the-history-of-antiquity-vol-4-of-6/",
+    "Purana Bulletin": "https://www.wisdomlib.org/hinduism/compilation/purana-bulletin/d/doc1456739.html",
+    "Kosambi 1952": "https://wiswo.org/books/_resources/book-reference-pdfs/Kosambi-1952-Ancient%20Kosala%20and%20Magadha.pdf#page=22",
+    "MB 10.16": "https://ambuda.org/texts/mahabharatam/10.16",
+    "Matsya 273.23": "https://shastriyashraddha.su/scriptures/matsya_purana/matsya-purana/chapter/273/verse/0023",
+    "Mahavamsa Pali": "https://indike.org/pramana/in.bauddha.theravada_postcanon.vamsa.mahavamsa.2",
+    "Dipavamsa Pali": "https://indike.org/pramana/in.bauddha.theravada_postcanon.vamsa.dipavamsa.3",
+    "Herodotus 1.102": "https://folio2.furman.edu/dramaturg/Herodotus/pages/chunk_080.html",
+    "Hebrew 2 Kings 15": "https://www.sefaria.org/II_Kings.15?lang=bi",
+    "Shahnameh Hushang": "https://ganjoor.net/ferdousi/shahname/hushang/sh1",
+    "Shahnameh Tahmuras": "https://ganjoor.net/ferdousi/shahname/tahmoores/sh1",
+    "MB 5.19": "https://ambuda.org/texts/mahabharatam/5.19",
+    "MB 6.20": "https://ambuda.org/texts/mahabharatam/6.20",
+    "MB 7.6": "https://ambuda.org/texts/mahabharatam/7.6",
+    "MB 2.25": "https://ambuda.org/texts/mahabharatam/2.25",
+    "MB 6.8": "https://ambuda.org/texts/mahabharatam/6.8",
+    "Harivamsa": "https://sanskritdocuments.org/doc_purana/harivanshapurANam.html",
+    "DNa": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions?level=4.2.1",
+    "RV 10.75 Sayana": "https://indike.org/pramana/in.veda.samhita.rg!sayana.10.75.6",
+    "Avesta Vd 1": "https://wikisource.org/wiki/Avesta/Vid%C4%93vd%C4%81d",
+    "Bundahishn": "https://avesta.org/pahlavi/grb1.htm",
+    "Ptolemy Geography": "https://www.wilbourhall.org/pdfs/ptolemy/Claudii_Ptolemaei_GeographiaVOL_II.pdf#page=103",
+    "Iranica Arang": "https://www.iranicaonline.org/articles/arang-river/",
+    "Witzel hydronyms": "https://michaelwitzel.org/wp-content/uploads/2014/06/Erdosy1995.pdf#page=135",
+    "IGNCA Russia hypothesis": "https://ignca.gov.in/Asi_data/4594.pdf#page=59",
+    "Primary Chronicle": "https://ru.wikisource.org/wiki/Повесть_временных_лет_(Нестор)/1997_(ДО)",
+    "BP 5.17": "https://indike.org/pramana/in.purana.bhagavata.5.17",
+    "Shiji 123": "https://toyoshi.lit.nagoya-u.ac.jp/maruha/siryo/shiji123.html",
+    "Sumerian King List": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1",
+    "Ashmolean prism": "https://ashmolean.org/sumerian-king-list",
+    "Visvanatha quotation": "https://en.bhaktivedantalibrary.com/books/sb/9/14/3/",
+    "Rajatarangini": "https://indike.org/pramana/in.lit.historical.kashmir.rajatarangini*durgaprasada.1.54"
+  },
+  "pairs": [
+    {
+      "label": "Greek target",
+      "first": "Spatembas",
+      "second": "Boudyas",
+      "first_years": 52,
+      "second_years": 20,
+      "relationship": "father → son",
+      "scope": "target",
+      "source": "Arrian 8",
+      "note": "Also names Kradeuas as Boudyas’s son; his term is unspecified. Source report, not independently verified."
+    },
+    {
+      "label": "Lunar dynasty candidate",
+      "first": "Soma",
+      "second": "Budha",
+      "first_years": null,
+      "second_years": null,
+      "relationship": "father → son",
+      "scope": "genealogy",
+      "source": "BP 9.14",
+      "note": "Brahmā appoints Soma over specified celestial/priestly domains; Budha fathers Purūravas. No term or serial royal succession asserted."
+    },
+    {
+      "label": "Sri Lanka Pāli control",
+      "first": "Bimbisāra",
+      "second": "Ajātasattu",
+      "first_years": 52,
+      "second_years": 32,
+      "relationship": "father → son",
+      "scope": "individual",
+      "source": "Mahavamsa Pali",
+      "note": "52 matches; 32 differs by 12. Dīpavaṃsa parallel is related Buddhist transmission."
+    },
+    {
+      "label": "Median control",
+      "first": "Deioces",
+      "second": "Phraortes",
+      "first_years": 53,
+      "second_years": 22,
+      "relationship": "father → son",
+      "scope": "individual",
+      "source": "Herodotus 1.102",
+      "note": "Both differ (+1,+2). Cyaxares succeeds Phraortes. Deioces was elected, not appointed by Dionysus."
+    },
+    {
+      "label": "Hebrew actual succession",
+      "first": "Azariah / Uzziah",
+      "second": "Jotham",
+      "first_years": 52,
+      "second_years": 16,
+      "relationship": "father → son",
+      "scope": "individual",
+      "source": "Hebrew 2 Kings 15",
+      "note": "2 Kings 15:2,32–33: Judah, not India."
+    },
+    {
+      "label": "Hebrew number coincidence",
+      "first": "Azariah / Uzziah",
+      "second": "Pekah",
+      "first_years": 52,
+      "second_years": 20,
+      "relationship": "separate overlapping kingdoms",
+      "scope": "parallel",
+      "source": "Hebrew 2 Kings 15",
+      "note": "2 Kings 15:2,27; Judah vs Israel. An exact pair of numbers does not imply succession."
+    },
+    {
+      "label": "Persian epic control",
+      "first": "Hūshang",
+      "second": "Tahmuras",
+      "first_years": 40,
+      "second_years": 30,
+      "relationship": "father → son",
+      "scope": "individual",
+      "source": "Shahnameh Hushang",
+      "note": "Compare Tahmuras opening; Persian civilizing traditions do not supply the target reigns."
+    },
+    {
+      "label": "Matsya scope control",
+      "first": "Āndhra Śrīparvatīya group",
+      "second": null,
+      "first_years": 52,
+      "second_years": null,
+      "relationship": "collective dynasty duration",
+      "scope": "aggregate",
+      "source": "Matsya 273.23",
+      "note": "52 as group duration in this reading, not an individual reign. Variant traditions must remain separate."
+    },
+    {
+      "label": "Kashmir scope control",
+      "first": "52 unrecorded rulers",
+      "second": null,
+      "first_years": null,
+      "second_years": null,
+      "relationship": "count of rulers",
+      "scope": "aggregate",
+      "source": "Rajatarangini",
+      "note": "1.54: 1266 years assigned to 52 missing kings; 52 is a count, not a reign."
+    }
+  ],
+  "identities": [
+    {
+      "candidate": "Brahmā → Soma → Budha → Purūravas",
+      "basis": "BP 9.14.3, 13–15; VP 4.6",
+      "structural": "Appointment + two successive father–son edges",
+      "reigns": "52 / 20 not attested",
+      "test": "Appointment is over Brahmins, plants and stars; friend and Indian kingship not attested; names not independently equivalent.",
+      "status": "STRUCTURAL LEAD ONLY",
+      "source": "BP 9.14"
+    },
+    {
+      "candidate": "Boudyas = Budha; Kradeuas = Purūravas",
+      "basis": "Max Duncker, History of Antiquity, vol. IV (1879 English ed.)",
+      "structural": "Genealogical proposal independently pre-dates this study",
+      "reigns": "No 52/20 proof",
+      "test": "Kradeuas identification depends on conjectural Greek-name alteration; retain the transmitted form.",
+      "status": "UNPROVEN; NO EMENDATION",
+      "source": "Duncker 1879"
+    },
+    {
+      "candidate": "Indra / Aśvatthāman",
+      "basis": "Kosambi (1952), Ancient Kosala and Magadha",
+      "structural": "Historical interpretation, not a source-local succession",
+      "reigns": "MB Aśvatthāman exile ≠ reign",
+      "test": "No Budha son or exact reign pair. MB 10.16 is a punitive narrative.",
+      "status": "NOT ESTABLISHED",
+      "source": "Kosambi 1952"
+    },
+    {
+      "candidate": "Spatembas / Saptāmbhas",
+      "basis": "Published Purana Bulletin discussion",
+      "structural": "Conjectural Sanskrit compound; not an attested king",
+      "reigns": "No individual terms",
+      "test": "Neither spelling reconstruction nor seven/saptarṣi association establishes a ruler.",
+      "status": "NOT ESTABLISHED",
+      "source": "Purana Bulletin"
+    },
+    {
+      "candidate": "Pṛthu / Balarāma / Manu and remaining R06 candidates",
+      "basis": "Retain all prior comparisons",
+      "structural": "Civilizing or genealogical motifs",
+      "reigns": "No exact pair established",
+      "test": "No accepted four-node correspondence with exact source terms and 153 serial rulers.",
+      "status": "OPEN",
+      "source": "Arrian 8"
+    }
+  ],
+  "passages": [
+    {
+      "region": "Greek",
+      "language": "Greek",
+      "source": "Arrian 8",
+      "locus": "8.1–3",
+      "raw": "πεντήκοντα καὶ δύο ἔτεα … τὸν πατέρα … τὸν δὲ παῖδα εἴκοσιν ἔτεα",
+      "en": "Spatembas ruled 52 years; his son Boudyas 20; Boudyas’s son Kradeuas followed.",
+      "finding": "72 years for the two reigns only. No generational constant, founder epoch or reign for Kradeuas."
+    },
+    {
+      "region": "India",
+      "language": "Sanskrit",
+      "source": "BP 9.14",
+      "locus": "9.14.3, 14–15",
+      "raw": "viprauṣadhyuḍugaṇānāṃ brahmaṇā kalpitaḥ patiḥ … tasyātmayonirakṛta budha ityabhidhāṃ nṛpa … tataḥ purūravā jajñe ilāyāṃ ya udāhṛtaḥ",
+      "en": "Brahmā appoints Soma lord over Brahmins, plants and stars; the boy is named Budha; Purūravas is born to Budha and Ilā.",
+      "finding": "Structural succession candidate, not explicitly the three successive kings or reign years in Arrian."
+    },
+    {
+      "region": "India",
+      "language": "Sanskrit",
+      "source": "Matsya 273.23",
+      "locus": "273.23",
+      "raw": "आन्ध्राः श्रीपार्व्वतीयाश्च ते द्विपञ्चाशतं समाः",
+      "en": "The Āndhras / Śrīparvatīyas are assigned fifty-two years in this reading.",
+      "finding": "Collective interval, not the individual term of Spatembas."
+    },
+    {
+      "region": "Sri Lanka",
+      "language": "Pāli",
+      "source": "Mahavamsa Pali",
+      "locus": "2.28–31",
+      "raw": "Dvāpaññāseva vassāni … Rajjaṃ dvattiṃsavassāni",
+      "en": "Bimbisāra reigned 52 years; his son Ajātasattu ruled 32.",
+      "finding": "Fails exact pair by 12 years."
+    },
+    {
+      "region": "Iran / Media",
+      "language": "Greek",
+      "source": "Herodotus 1.102",
+      "locus": "1.102–103",
+      "raw": "τρία καὶ πεντήκοντα ἔτεα … δύο καὶ εἴκοσι ἔτεα",
+      "en": "Deioces 53 years; Phraortes 22; Cyaxares succeeds.",
+      "finding": "Same succession shape, different durations; no evidence of Indian identity."
+    },
+    {
+      "region": "West Asia",
+      "language": "Hebrew",
+      "source": "Hebrew 2 Kings 15",
+      "locus": "15:2,27,32–33",
+      "raw": "חמשים ושתים שנה … עשרים שנה … שש עשרה שנה",
+      "en": "52 years for Uzziah; 20 for Pekah of Israel; 16 for Jotham of Judah.",
+      "finding": "52 and 20 belong to different kingdoms; no serial match."
+    },
+    {
+      "region": "Iran & Central Asia",
+      "language": "Sanskrit",
+      "source": "MB 5.19",
+      "locus": "5.19.21",
+      "raw": "सुदक्षिणश्च काम्बोजो यवनैश्च शकैस्तथा । उपाजगाम कौरव्यमक्षौहिण्या विशां पते ॥",
+      "en": "Kamboja Sudakṣiṇa arrived with Yavanas and Śakas to join the Kaurava side.",
+      "finding": "A named Kamboja ruler and named ethnonyms, not modern nationality."
+    },
+    {
+      "region": "East / Himalayan Asia",
+      "language": "Sanskrit",
+      "source": "MB 5.19",
+      "locus": "5.19.14–15",
+      "raw": "तस्य चीनैः किरातैश्च",
+      "en": "Bhagadatta is described with Cīnas and Kirātas.",
+      "finding": "Epic participation, not a Chinese-annal confirmation of the war."
+    },
+    {
+      "region": "Iran & Central Asia",
+      "language": "Sanskrit",
+      "source": "MB 6.20",
+      "locus": "6.20.13",
+      "raw": "शकैः किरातैर्यवनैः पह्लवैश्च",
+      "en": "Śakas, Kirātas, Yavanas and Pahlavas are associated with Kṛpa’s contingent.",
+      "finding": "Explicit Pahlava ethnonym; does not name an Iranian king."
+    },
+    {
+      "region": "Northwest",
+      "language": "Sanskrit",
+      "source": "MB 6.20",
+      "locus": "6.20.10",
+      "raw": "बाह्लीकानामेकदेशः",
+      "en": "A portion of the Bāhlīkas is named.",
+      "finding": "Bāhlīka people/place and the epic royal personal name must not be conflated."
+    },
+    {
+      "region": "Iran & Central Asia",
+      "language": "Sanskrit",
+      "source": "Harivamsa",
+      "locus": "14.3–4",
+      "raw": "शका यवनकाम्बोजाः पह्लवाः पारदैः सह",
+      "en": "Śakas, Yavanas, Kambojas, Pahlavas and Pāradas.",
+      "finding": "Sagara narrative, not the Mahābhārata battle roster."
+    },
+    {
+      "region": "Iran",
+      "language": "Old Persian (transliteration)",
+      "source": "DNa",
+      "locus": "22–29",
+      "raw": "Parthava · Bāxtriš · Gadāra · Sakā · Yaunā · Suguda · Hiduš",
+      "en": "Darius’s inscription lists Parthia, Bactria, Gandhāra, Saka, Ionians, Sogdia, India.",
+      "finding": "External ethnonym corroboration only; no Kamboja name and no war or 153 list."
+    },
+    {
+      "region": "China / Central Asia",
+      "language": "Classical Chinese",
+      "source": "Shiji 123",
+      "locus": "Dayuan account",
+      "raw": "大夏在大宛西南二千餘里媯水南",
+      "en": "Daxia (Bactria) lies southwest of Dayuan, south of the Gui river.",
+      "finding": "A geographical witness to Central Asian regions; not a king list or war record."
+    },
+    {
+      "region": "Northern Eurasia",
+      "language": "Vedic Sanskrit",
+      "source": "RV 10.75 Sayana",
+      "locus": "10.75.6",
+      "raw": "susártvā rasáyā śvetyā́ tyā́",
+      "en": "Rasā appears with other rivers in the Sindhu hymn.",
+      "finding": "An actual river name. Specific identification with the Volga is not established by the hymn."
+    },
+    {
+      "region": "Iran / Eurasia",
+      "language": "Avestan",
+      "source": "Avesta Vd 1",
+      "locus": "1.19",
+      "raw": "upa. aoδaēṣ̌u. raŋhaiiā̊.",
+      "en": "By the waters of Raŋhā.",
+      "finding": "Compare cognate Rasā; a linguistic relation is not a fixed common ancient river."
+    },
+    {
+      "region": "European / Eurasian geography",
+      "language": "Greek",
+      "source": "Ptolemy Geography",
+      "locus": "6.14.1–4",
+      "raw": "Ῥᾶ ποταμοῦ",
+      "en": "The Rha river in Caspian geography (conventionally identified with Volga).",
+      "finding": "Actual geographical witness, not evidence of a Kurukṣetra war link."
+    },
+    {
+      "region": "Northern Eurasia proposal",
+      "language": "Sanskrit",
+      "source": "MB 6.8",
+      "locus": "6.8.23 (CE)",
+      "raw": "तस्या जम्ब्वाः फलरसो नदी भूत्वा जनाधिप । मेरुं प्रदक्षिणं कृत्वा संप्रयात्युत्तरान्कुरून् ॥",
+      "en": "The fruit juice of that Jambū tree becomes a river, circles Meru and travels to the northern Kurus.",
+      "finding": "phalarasaḥ = fruit juice; not the feminine proper name Rasā, nor an explicit Russia/Volga toponym."
+    },
+    {
+      "region": "Northern Eurasia proposal",
+      "language": "Sanskrit",
+      "source": "MB 2.25",
+      "locus": "2.25.11–15",
+      "raw": "उत्तराः कुरवो ह्येते नात्र युद्धं प्रवर्तते … न प्रवेक्ष्यामि वो देशं",
+      "en": "These are the northern Kurus; no battle is conducted here. Arjuna says he will not enter their country.",
+      "finding": "Separate conquest narrative: no combat here; no modern Russia identification or war attendance."
+    },
+    {
+      "region": "Purāṇic geography",
+      "language": "Sanskrit",
+      "source": "BP 5.17",
+      "locus": "5.17.4–8",
+      "raw": "sītā … alakanandā … cakṣuḥ … bhadrā",
+      "en": "Four branches in Purāṇic cosmography.",
+      "finding": "Cakṣus/Oxus and other proposed real-world mappings need distinct philological and geographic proof."
+    },
+    {
+      "region": "Russia / East Europe",
+      "language": "Old East Slavic",
+      "source": "Primary Chronicle",
+      "locus": "Geographic introduction",
+      "raw": "на верхъ Волгы, и на вѣрхъ Двины и на вѣрхъ Днѣпра",
+      "en": "The upper Volga, Dvina and Dnieper.",
+      "finding": "Local geographic witness, not an independent witness to the epic or the Greek king list."
+    }
+  ],
+  "ethnonyms": [
+    {
+      "people": "Kamboja / Sudakṣiṇa",
+      "locus": "MB 5.19.21; 7.6",
+      "role": "Named king with Śakas and Yavanas; Kauravas",
+      "external": "Iranian-language frontier association; exact territory disputed",
+      "status": "Textual participation, modern boundary not inferred",
+      "source": "MB 5.19"
+    },
+    {
+      "people": "Śaka",
+      "locus": "MB 5.19.21; 6.20.13",
+      "role": "Named people in Kaurava contingents",
+      "external": "Old Persian Sakā",
+      "status": "Ethnonym correspondence, not national identity",
+      "source": "DNa"
+    },
+    {
+      "people": "Yavana",
+      "locus": "MB 5.19.21; 6.20.13",
+      "role": "Named people in Kaurava contingents",
+      "external": "Old Persian Yaunā (Ionians)",
+      "status": "Semantic history wider than one Greek polity",
+      "source": "DNa"
+    },
+    {
+      "people": "Pahlava",
+      "locus": "MB 6.20.13",
+      "role": "Named with Kṛpa’s contingent",
+      "external": "Old Persian Parthava, compare Middle Persian Pahlaw",
+      "status": "Iranian-linked ethnonym; no named Parthian sovereign in this verse",
+      "source": "MB 6.20"
+    },
+    {
+      "people": "Bāhlīka",
+      "locus": "MB 6.20.10",
+      "role": "Portion of Bāhlīka people; also distinct epic name",
+      "external": "Old Persian Bāxtriš, Bactria",
+      "status": "Plausible geographic/ethnonym comparison; not personal identity",
+      "source": "DNa"
+    },
+    {
+      "people": "Gāndhāra / Śakuni",
+      "locus": "MB 7.6",
+      "role": "Named Gandhāra contingent / king",
+      "external": "DNa Gadāra",
+      "status": "Northwest frontier; not automatically modern Iran",
+      "source": "MB 7.6"
+    },
+    {
+      "people": "Cīna / Kirāta / Bhagadatta",
+      "locus": "MB 5.19.14–15",
+      "role": "Contingent described with Bhagadatta",
+      "external": "Chinese/Himalayan associations debated",
+      "status": "Textual groups; no independent Chinese chronicle confirmation",
+      "source": "MB 5.19"
+    },
+    {
+      "people": "Sindhu-Sauvīra / Jayadratha",
+      "locus": "MB 5.19.19",
+      "role": "Named ruler and force",
+      "external": "Indus region",
+      "status": "Not automatically Iranian",
+      "source": "MB 5.19"
+    },
+    {
+      "people": "Pārada",
+      "locus": "Harivaṃśa 14.3–4",
+      "role": "Sagara episode (not war)",
+      "external": "Iranian frontier associations possible",
+      "status": "Do not introduce as war participant from another event",
+      "source": "Harivamsa"
+    }
+  ],
+  "rivers": [
+    {
+      "form": "Rasā",
+      "language": "Vedic Sanskrit",
+      "locus": "RV 10.75.6",
+      "source": "RV 10.75 Sayana",
+      "referent": "River in Sindhu hymn",
+      "status": "Named river; location unresolved"
+    },
+    {
+      "form": "Raŋhā",
+      "language": "Avestan",
+      "locus": "Vd 1.19",
+      "source": "Avesta Vd 1",
+      "referent": "Waters of Raŋhā",
+      "status": "Cognate comparison; geography unresolved"
+    },
+    {
+      "form": "Arang",
+      "language": "Middle Persian (translated witness)",
+      "locus": "Bundahišn ch. 1",
+      "source": "Bundahishn",
+      "referent": "Cosmological river",
+      "status": "Related name tradition; translation only here"
+    },
+    {
+      "form": "Ῥᾶ / Rha",
+      "language": "Greek",
+      "locus": "Ptolemy Geog. 6.14",
+      "source": "Ptolemy Geography",
+      "referent": "Conventionally Volga, Caspian geography",
+      "status": "Geographic identification; no proof of same Vedic referent"
+    },
+    {
+      "form": "phalarasaḥ (फलरसः)",
+      "language": "Sanskrit",
+      "locus": "MB CE 6.8.23",
+      "source": "MB 6.8",
+      "referent": "Jambū fruit juice becomes a river",
+      "status": "Not the proper noun Rasā; do not equate with Rha"
+    },
+    {
+      "form": "Uttarakuru",
+      "language": "Sanskrit",
+      "locus": "MB 2.25.11–15",
+      "source": "MB 2.25",
+      "referent": "Northern Kurus, no entry or battle",
+      "status": "Not a demonstrated Russian polity"
+    },
+    {
+      "form": "Волга / Двина / Днѣпръ",
+      "language": "Old East Slavic",
+      "locus": "Primary Chronicle, introduction",
+      "source": "Primary Chronicle",
+      "referent": "Volga, Dvina, Dnieper",
+      "status": "Independent regional geographic text; not an epic synchronism"
+    },
+    {
+      "form": "媯水 (Gui)",
+      "language": "Classical Chinese",
+      "locus": "Shiji 123",
+      "source": "Shiji 123",
+      "referent": "River north of Daxia; conventionally Oxus/Amu Darya",
+      "status": "Geographical comparison; not a demonstrated link to Cakṣus"
+    },
+    {
+      "form": "Cakṣus / Sītā / Bhadrā / Alakanandā",
+      "language": "Sanskrit",
+      "locus": "BP 5.17.4–8",
+      "source": "BP 5.17",
+      "referent": "Four cosmographic branches",
+      "status": "Exact modern river mapping open"
+    }
+  ],
+  "coverage": [
+    {
+      "region": "India: 18 Purāṇas + Vāyu, Narasiṃha; epic",
+      "review": "R01–R06 corpus, R07 targeted Sanskrit additions",
+      "limit": "Selected verses/registers; manuscript and commentary collation not exhaustive"
+    },
+    {
+      "region": "Sri Lanka",
+      "review": "Pāli Mahāvaṃsa and Dīpavaṃsa comparison",
+      "limit": "52/32 rejection; related traditions, not independent witnesses"
+    },
+    {
+      "region": "Iran, Afghanistan, Central Asia",
+      "review": "Avesta; Old Persian DNa; Greek Median history; Persian epic; Chinese Shiji",
+      "limit": "Ethnonym/river controls; no 153 sequence"
+    },
+    {
+      "region": "China",
+      "review": "Shiji 123; R06 T1450 register",
+      "limit": "Chinese-language geographical and genealogical witnesses, not war confirmation"
+    },
+    {
+      "region": "Nepal, Tibet, Singapore",
+      "review": "R06 source-local registers and catalogue leads",
+      "limit": "43 Nepal reign entries (translation/provisional); Tibetan/Singapore limited"
+    },
+    {
+      "region": "Greece and Latin Europe",
+      "review": "Arrian; R05 classical textual witnesses; Herodotus; Ptolemy",
+      "limit": "153 classical report; no full surviving list"
+    },
+    {
+      "region": "Russia / East Europe",
+      "review": "Old East Slavic Primary Chronicle; Greek Rha; Avestan cognates",
+      "limit": "Actual regional names, no war identification"
+    },
+    {
+      "region": "West Asia",
+      "review": "Hebrew Kings; Sumerian King List Oxford translation and prism catalogue",
+      "limit": "Parallel monarchies and independent dynasties; no matching sequence established"
+    },
+    {
+      "region": "Other European and Asian corpora",
+      "review": "Not exhaustively accessible / not independently collated",
+      "limit": "Japan, Korea, Southeast Asia beyond R06, Caucasus, Baltic, Norse, other Slavic and European archives remain open"
+    }
+  ],
+  "commentaries": [
+    {
+      "author": "Sāyaṇa",
+      "work": "Ṛgveda Bhāṣya",
+      "locus": "10.75.6",
+      "source": "RV 10.75 Sayana",
+      "sa": "paścāt susartvā rasayā śvetyā tyā kubhayā mehatnvā ca saha sajūrbhava",
+      "en": "Be united with Susartu, Rasā, Śvetyā, Tyā, Kubhā and Mehatnu.",
+      "finding": "Places the named Rasā in the river hymn; does not name the Volga. Do not confuse with epic phalarasaḥ."
+    },
+    {
+      "author": "Viśvanātha Cakravartin (quotation in later purport)",
+      "work": "BP 9.14.3 gloss, quoted witness only",
+      "locus": "9.14.3",
+      "source": "Visvanatha quotation",
+      "sa": "dṛgbhya ānandāśrubhya ata evāmṛtamayaḥ",
+      "en": "From the eyes, from tears of joy; hence filled with nectar.",
+      "finding": "Birth of Soma interpretation; not a reign-length gloss. Full original commentary edition not collated."
+    },
+    {
+      "author": "R07 research note (not traditional commentary)",
+      "work": "Succession and chronology",
+      "locus": "Arrian 8; BP 9.14; VP 4.6",
+      "source": "BP 9.14",
+      "sa": "Soma → Budha → Purūravas",
+      "en": "Compare appointment and descent, never replace the transmitted Greek names.",
+      "finding": "Duncker proposed a partial reconciliation; the candidate lacks both reign terms and proof of royal succession. 72 years applies to two rulers, not 153 generations."
+    },
+    {
+      "author": "R07 research note (not traditional commentary)",
+      "work": "War and textual geography",
+      "locus": "MB 5.19; 6.20; 6.8; 2.25",
+      "source": "MB 6.20",
+      "sa": "शकैः किरातैर्यवनैः पह्लवैश्च",
+      "en": "The epic names Pahlavas, Śakas, Kirātas and Yavanas.",
+      "finding": "External ethnonyms do not independently establish the historical event; phalarasaḥ is not Rasā."
+    },
+    {
+      "author": "R07 research note (not traditional commentary)",
+      "work": "Exact and rejected matches",
+      "locus": "Matsya 273.23; Mahāvaṃsa 2; Herodotus 1.102; 2 Kings 15",
+      "source": "Arrian 8",
+      "sa": "52 + 20 = 72",
+      "en": "Only adjacent individual rulers, with the same relationship and documentary scope, qualify.",
+      "finding": "The Matsya aggregate, 52/32 Buddhist pair, 53/22 Median pair and 52/20 separate Hebrew kingdoms are not valid matches."
+    }
+  ],
+  "issues": [
+    "No verified exact 52 → 20 father–son pair in scanned independent registers; neither Soma nor Budha has the required term in the cited passages.",
+    "Dionysus, Spatembas, Boudyas and Kradeuas remain unidentified in Sanskrit; no emendation or phonetic resemblance treated as proof.",
+    "153 is a classical reported total, not a reconstructed, individually documented Sanskrit sequence. Conditional R06 slots and 154 textual/translation variant remain frozen.",
+    "Iranian-linked and Central Asian ethnonyms are attested in epic and foreign texts; no dated independent foreign confirmation of the war is established.",
+    "Rasā–Raŋhā–Rha cognacy is a lead, not identity of all rivers or proof of Russia in the epic. Cakṣus/Oxus unresolved.",
+    "Full manuscript-by-manuscript collation, additional Asian/European scripts and unexamined reigns are outstanding; do not convert missing values to zero."
+  ]
+}
