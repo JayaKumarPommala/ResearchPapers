@@ -58,7 +58,7 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 **English:** Dadhyañc Ātharvaṇa spoke forth the honey through the horse’s head.
 
-**Context:** Sāyaṇa relates the passage to the teaching tradition. The mantra itself does not narrate the whole sequence.
+**Context:** The mantra refers to speech through the horse’s head. The full sequence appears in Śatapatha 14.1.1.24.
 
 [Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.116.12)
 
@@ -70,7 +70,7 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 **English:** Aśvins, you set a horse’s head upon Dadhīci, the Ātharvaṇa. True to his word, he proclaimed to you the honey of Tvaṣṭṛ, the secret belonging to you.
 
-**Context:** Sāyaṇa explains the head as replacing the human head and reads the secret in connection with Pravargya and Madhuvidyā. The wording does not say Tvaṣṭṛ performed the attachment.
+**Context:** The verse names the horse’s head and the honey of Tvaṣṭṛ. It does not say Tvaṣṭṛ performed the attachment.
 
 [Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.117.22)
 
@@ -82,7 +82,7 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 **English:** You won over Dadhyac’s mind, and then the horse’s head spoke to you.
 
-**Context:** The verse mentions the speaking head. Sāyaṇa explains the Aśvins’ service to the sage.
+**Context:** The verse mentions the speaking head and the Aśvins’ approach to the sage.
 
 [Source](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.119)
 
@@ -106,7 +106,7 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 **English:** Indra, unopposed, struck ninety-nine Vṛtras with Dadhīci’s bones.
 
-**Context:** Sāyaṇa connects the bones with the horse’s head. The mantra does not itself say that Indra killed the sage.
+**Context:** The mantra mentions the bones and the ninety-nine Vṛtras. It does not say that Indra killed the sage.
 
 [Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.13)
 
@@ -118,7 +118,7 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 **English:** Seeking the horse’s head hidden in the mountains, he found it at Śaryaṇāvat.
 
-**Context:** Sāyaṇa identifies Śaryaṇāvat as a lake and connects the found head with the preceding verse. This identification is commentary.
+**Context:** The verse names Śaryaṇāvat. Its identification as a lake belongs to commentary.
 
 [Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.14)
 
@@ -338,15 +338,13 @@ Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskr
 
 [Source](https://www.vedicsamhita.in/ayurveda/caraka/6/25)
 
-### Commentary and interpretation
+### Separate commentaries
 
-**Sāyaṇa on Ṛgveda 1.117.22.** The gloss explains pratyairayatam as placing the horse’s head on Dadhīci after removing his human head and setting it aside. It relates the teaching to Pravargya and Madhuvidyā. This is a commentarial expansion of the mantra. [Sanskrit commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.117.22)
+Each commentary is maintained independently.
 
-**Śaṅkara on Bṛhadāraṇyaka 2.5.16.** His explanation of the quoted mantra identifies aśvyam as belonging to a horse and describes the Aśvins setting the head on the sage. His reading belongs to the Upaniṣadic discussion of Madhuvidyā. [Sanskrit commentary and translation](https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/)
-
-**Sāyaṇa on Ṛgveda 1.84.13–14.** He links the search for the horse’s head to the bones used by Indra and identifies Śaryaṇāvat as a lake. The mantra itself does not supply that full narrative. [1.84.13 commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.84.13) · [1.84.14 commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.84.14)
-
-**Caraka and Cakrapāṇi.** The linked translation of Cikitsāsthāna 25 reports Cakrapāṇi’s explanation that additional surgical actions can be included within a sixfold classification. This is a reported gloss in the translation. The Sanskrit commentary has not been independently collated here. [Chapter](https://www.vedicsamhita.in/ayurveda/caraka/6/25)
+- [Sāyaṇa](commentaries/sayana.md)
+- [Śaṅkara](commentaries/shankara.md)
+- [Cakrapāṇi](commentaries/cakrapani.md)
 
 ### Reading the evidence
 
