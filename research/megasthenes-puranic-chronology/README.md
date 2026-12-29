@@ -137,3 +137,14 @@ Run `python3 validate.py` in this directory. A validation pass proves counts and
 - Matsya 273.2–17 gives 28 name/descriptor positions as transcribed, including ambiguous Saumya, but states 19 Andhra rulers (*ekonaviṃśatiḥ*) and 460 years. The 25 known duration terms sum to 364.5; 3 are unknown. Difference from aggregate: 95.5 years, not allocated to missing rulers. The first ruler Śiśuka and final Sulomā are kept as witnessed. No invented Kṛṣṇa or Skandhastambhi entries placed in this direct witness. The Pargiter collation remains separate.
 
 Sources: [Matsya 49](https://nithinpalal.com/granthalaya/purana/matsya/49), [Matsya 50](https://nithinpalal.com/granthalaya/purana/matsya/50), [Matsya 273](https://nithinpalal.com/granthalaya/purana/matsya/273), [Garuḍa Sanskrit text](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_garuDapurANa.htm), [Garuḍa 1.141](https://vmlt.in/books/garudapurana/garpur-1-141).
+
+## 11. R04 — 836-year manuscript variants and Mahābhārata/Bhāgavata synchronisms
+
+See [investigation_v04.md](investigation_v04.md) for the expanded research. Pargiter's scanned 1913 critical apparatus explicitly attests Aśoka's 26-year Vāyu reading (against the more common 36). One of twelve variant comparisons is exact: 100+123+112+45+456=836. This is a conditional arithmetic reconciliation, not a universal or historical chronology. The 826 interval variant and 137 Maurya aggregate remain unchanged.
+
+Mahābhārata 1.89–90, 2.13–14, 2.22 and 2.31, Bhāgavata 9.12, 9.22, 10.72–73, and the digitized Bhāvārthadīpikā provide branch relationships, explicit relative accession events and source-specific count variants. The epic register has 190 context rows, not 190 distinct kings. Ten parallel Purāṇic lines have 267 source-local slots (261 in the two-variant sensitivity), not a serial reign count. The 153/154 independent succession remains unproven; neither a missing-king insertion nor an assumed epoch was used.
+
+- [v04_evidence.json](v04_evidence.json) — source/branch/variant registry.
+- [epic_king_register.csv](epic_king_register.csv) — role-classified name and descriptor positions.
+- [validate_v04.py](validate_v04.py) — exhaustive defined variant matrix and deterministic diagnostics.
+- [diagnostics_v04.jsonl](diagnostics_v04.jsonl) — generated audit log.
