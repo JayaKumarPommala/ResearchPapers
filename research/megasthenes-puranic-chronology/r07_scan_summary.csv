@@ -1,0 +1,61 @@
+register,group,positions,known_pairs,incomplete_pairs,gaps,exact_numeric
+R01 Sanskrit,VP / early_genealogy,14,0,13,0,0
+R01 Sanskrit,VP / puru_genealogy,33,0,32,0,0
+R01 Sanskrit,BP / puru_genealogy,32,0,31,0,0
+R01 Sanskrit,VP / bārhadratha,22,0,21,0,0
+R01 Sanskrit,VP / pradyota,5,0,4,0,0
+R01 Sanskrit,VP / śiśunāga,10,0,9,0,0
+R01 Sanskrit,VP / nanda,9,0,8,0,0
+R01 Sanskrit,VP / maurya,10,0,9,0,0
+R01 Sanskrit,VP / śuṅga,10,0,9,0,0
+R01 Sanskrit,VP / kāṇva,4,0,3,0,0
+R01 Sanskrit,VP / āndhra,25,0,24,0,0
+R01 Sanskrit,BP / bārhadratha,22,0,21,0,0
+R01 Sanskrit,BP / pradyota,5,0,4,0,0
+R01 Sanskrit,BP / śiśunāga,10,0,9,0,0
+R01 Sanskrit,BP / nanda,9,0,8,0,0
+R01 Sanskrit,BP / maurya,9,0,8,0,0
+R01 Sanskrit,BP / śuṅga,10,0,9,0,0
+R01 Sanskrit,BP / kāṇva,4,0,3,0,0
+R01 Sanskrit,BP / āndhra,23,0,22,0,0
+R01 Sanskrit,MT / bārhadratha_postwar,19,18,0,0,0
+R01 Sanskrit,MT / pradyota,4,3,0,0,0
+R01 Sanskrit,MT / śiśunāga_raw,12,11,0,0,0
+R01 Sanskrit,MT / nanda,9,0,8,0,0
+R01 Sanskrit,AGNI / bṛhadratha_genealogy,11,0,10,0,0
+R01 Sanskrit,PARGITER_COLLATION / bārhadratha_postwar,22,21,0,0,0
+R01 Sanskrit,PARGITER_COLLATION / āndhra,30,27,2,0,0
+R01 Sanskrit,MT / early_puru_genealogy_fragment,12,0,11,0,0
+R01 Sanskrit,MT / bharata_genealogy_fragment,7,0,6,0,0
+R01 Sanskrit,MT / kuru_brihadratha_genealogy,22,0,21,0,0
+R01 Sanskrit,MT / āndhra_raw,28,22,5,0,0
+R01 Sanskrit,GARUDA / puru_genealogy_candidate,32,0,31,0,0
+R01 Sanskrit,GARUDA / bārhadratha,22,0,21,0,0
+R03 individual,BD / Bārhadratha after Sahadeva,21,18,2,0,0
+R03 individual,VA / Bārhadratha after Sahadeva,22,17,4,0,0
+R03 individual,BD / Pradyota,5,4,0,0,0
+R03 individual,VA / Pradyota,5,4,0,0,0
+R03 individual,BD / Śiśunāga,10,7,2,0,0
+R03 individual,VA / Śiśunāga,10,9,0,0,0
+R03 individual,BD / Nanda,1,0,0,0,0
+R03 individual,VA / Nanda,1,0,0,0,0
+R03 individual,BD / Maurya,9,4,4,0,0
+R03 individual,VA / Maurya,9,8,0,0,0
+R03 individual,VA / Śuṅga,10,5,4,0,0
+R03 individual,BD / Śuṅga,10,9,0,0,0
+R03 individual,BD / Kāṇva,4,3,0,0,0
+R03 individual,VA / Kāṇva,4,3,0,0,0
+R03 individual,BD / Āndhra,16,13,2,0,0
+R03 individual,VA / Āndhra,16,8,7,0,0
+R04 epic,MB_Puru_Shantanu,32,0,31,0,0
+R04 epic,BP_Kuru_Jahnu_Shantanu,14,0,13,0,0
+R04 epic,BP_Kuru_Sudhanus_Magadha,11,0,10,0,0
+R04 epic,BP_Brihadratha_Kushagra,6,0,5,0,0
+R04 epic,BP_Panchala,10,0,9,0,0
+R04 epic,BP_Bahlika,3,0,2,0,0
+R04 epic,BP_Postwar_Paurava,28,0,27,0,0
+R04 epic,BP_Postwar_Ikshvaku,32,0,31,0,0
+R06 Nepal provisional,Gopāla,8,7,0,0,0
+R06 Nepal provisional,Mahiṣapāla,3,2,0,0,0
+R06 Nepal provisional,Kirāta,32,31,0,0,0
+R06 Chinese,T1450,39,0,38,0,0
