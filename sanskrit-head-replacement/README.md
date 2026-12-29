@@ -1,457 +1,3204 @@
-# Sanskrit Evidence Register — Head Replacement and Changes of Form
+# Head replacement and changes of form
 
-Expanded selected passages from Vedic, Purāṇic and medical literature. Sanskrit is transcribed in Devanagari, generally without Vedic accents. Some entries contain excerpts rather than complete verses. English renderings and uncredited contextual notes are editorial. This is not an exhaustive manuscript survey.
+[Research atlas](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#overview) · [Text survey](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#survey) · [Sanskrit reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader) · [Source index and CSV](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#sources)
 
-## 1. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.22
+This register contains 94 entries covering 260 selected Sanskrit verses and prose units from 31 works. It includes passages from each of the eighteen Purāṇas listed in [Bhāgavata 12.13.4–9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94). The list defines the group for this survey. The traditional verse totals are separate from the counts below.
 
-**Group:** Head replacement
+The English summaries and contextual notes are editorial. Sanskrit from the linked digital editions appears in Devanāgarī. For some sources the script has been converted. Vedic accents are generally omitted. Spaces, line breaks, punctuation and numbering have been normalised for reading. Repeated quotations count as units where they occur. The review covers the listed passages and leaves other chapters, variants and manuscript readings open.
 
-> इन्द्रेण वा उक्तोऽस्मि ... तत एव ते शिरश्छिन्द्यामिति
+## Key comparisons
 
-**English:** Indra told me that if I teach this to another, he will cut off my head.
+### What do the Aśvins learn?
 
-**Context:** Reported warning. Dadhyañc refuses the pupils out of fear. Ellipsis marks omitted text.
+The ritual teaching concerns the head of the sacrifice. The Aśvins themselves propose and perform the temporary exchange of Dadhyañc’s head. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/37/3)
 
-[Source](https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.22)
+### Who taught Dadhyañc?
 
-## 2. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.23
+The Upaniṣad traces a lineage from Atharvan Daiva through Dadhyañc to the Aśvins. The Śatapatha describes Indra’s warning. Neither passage says Dadhyañc learned to attach heads. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/44/1)
 
-**Group:** Head replacement
+### Does every god know the procedure?
 
-> आवां त्वा तस्मात्त्रास्यावहे
+Śiva gives the order. The gods act as a group. The text then describes a prayer and revival. A plural verb cannot establish each participant’s individual expertise. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/17/73)
 
-**English:** We two shall protect you from that.
+### Who fits Gaṇeśa’s head?
 
-**Context:** The Aśvins propose preserving his head and using a horse’s head. This is a plan in dialogue.
+The Śiva Purāṇa gives a collective subject. The Brahmavaivarta names Hari. The Bhaviṣya assigns the act to Śani himself. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/31/78)
 
-[Source](https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.23)
+### Can Gaṇeśa assume a form at will?
 
-## 3. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.24
+Padma praises the elephant-faced god as one who takes a form at will. Liṅga describes Śiva assuming Gaṇeśvara’s form. Neither passage mentions a donor. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/82/32)
 
-**Group:** Head replacement
+### Where do the two ideas meet?
 
-> तौ होपनिन्ये तौ यदोपनिन्येऽथास्य शिरश्छित्त्वान्यत्रापनिदधतुः ...
+The honey teaching moves from the horse’s head to the one Self in many forms. The Bhāgavata lists mixed forms in the same chapter as Dadhyañc’s gifts. Neither passage identifies a common physical method. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/43/55)
 
-**English:** He accepted them as pupils. They cut off his head and set it aside…
+### How does Viṣṇu become horse-headed?
 
-**Context:** The remainder says they attach a horse’s head, he teaches, Indra cuts off that head, and they restore his own. The plural verbs refer to the Aśvins.
+Tvaṣṭṛ attaches a horse’s head in Devī Bhāgavata. In the Mahābhārata the Lord fashions a horse’s head for a second body. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/13/52)
 
-[Source](https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.24)
+### What makes Narasiṃha a composite?
 
-## 4. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.25
+The Bhāgavata describes an appearance from a pillar. Kūrma describes the two halves. Neither supplies a donor lion. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/22/83)
 
-**Group:** Teaching
+### How is Narasiṃha restrained?
 
-> दध्यङ् ह यन्मध्वाथर्वणो वामश्वस्य शीर्ष्णा
+Prahlāda approaches and prays in the Bhāgavata. The Liṅga Purāṇa describes Hara using wings and a tail to seize Hari. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/59/84)
 
-**English:** Dadhyañc Ātharvaṇa, with a horse’s head, [spoke] the honey to you two.
+### Which bones become the weapon?
 
-**Context:** The text cites Ṛgveda 1.116.12 in its ritual explanation. This is a quotation, not a second independent account.
+The hymn places the bones and the horse’s head in successive stanzas. The epic describes a voluntary gift of the body. The readings must be compared at the level of each text. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/48/50)
 
-[Source](https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.25)
+### Does joining always mean transfer?
 
-## 5. Dadhyañc — Ṛgveda 1.116.12
+Śukra restores Dadhīci’s injured body. Suśruta discusses local tissue repair. Neither passage describes replacing an entire head. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/75/27)
 
-**Group:** Teaching
+## Text survey
 
-> दध्यङ् ह यन्मध्वाथर्वणो वामश्वस्य शीर्ष्णा प्र यदीमुवाच
+### Vedic texts and Upaniṣads
 
-**English:** Dadhyañc Ātharvaṇa spoke forth the honey through the horse’s head.
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Ṛgveda | 8 | [5](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-5) · [6](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-6) · [7](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-7) · [9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-9) · [10](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-10) · [45](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-45) · [46](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-46) · [49](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-49) |
+| Atharvaveda | 9 | [47](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-47) · [48](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-48) |
+| Taittirīya Saṃhitā | 2 | [40](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-40) · [41](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-41) |
+| Śatapatha Brāhmaṇa | 13 | [1](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-1) · [2](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-2) · [3](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-3) · [4](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-4) · [11](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-11) · [37](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-37) · [38](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-38) · [39](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-39) |
+| Bṛhadāraṇyaka Upaniṣad | 5 | [8](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-8) · [42](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42) · [43](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-43) · [44](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-44) |
+| Śarabha Upaniṣad | 3 | [77](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-77) |
 
-**Context:** The mantra refers to speech through the horse’s head. The full sequence appears in Śatapatha 14.1.1.24.
+### Epics
 
-[Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.116.12)
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Mahābhārata | 12 | [50](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-50) · [51](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-51) · [52](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-52) |
+| Rāmāyaṇa | 3 | [53](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-53) · [54](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-54) |
 
-## 6. Dadhyañc — Ṛgveda 1.117.22
+### Eighteen Purāṇas in Bhāgavata 12.13
 
-**Group:** Head replacement
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Brahma | 2 | [91](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-91) |
+| Padma | 1 | [82](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-82) |
+| Viṣṇu | 1 | [90](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-90) |
+| Śiva | 51 | [15](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-15) · [16](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-16) · [17](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-17) · [21](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-21) · [25](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-25) · [71](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-71) · [72](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-72) · [73](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-73) · [74](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-74) · [75](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-75) |
+| Bhāgavata | 61 | [14](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-14) · [18](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-18) · [19](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19) · [20](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20) · [22](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-22) · [23](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-23) · [24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-24) · [55](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-55) · [56](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-56) · [57](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-57) · [58](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-58) · [59](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-59) · [60](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-60) · [61](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-61) · [62](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62) · [63](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-63) · [64](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-64) · [65](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-65) · [66](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-66) · [67](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-67) · [68](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-68) · [69](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-69) · [70](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-70) · [94](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94) |
+| Nārada | 3 | [87](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-87) |
+| Mārkaṇḍeya | 4 | [88](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-88) · [89](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-89) |
+| Agni | 2 | [85](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-85) |
+| Bhaviṣya | 6 | [78](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-78) |
+| Brahmavaivarta | 10 | [29](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-29) · [30](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-30) · [31](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-31) · [79](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-79) |
+| Liṅga | 15 | [32](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-32) · [76](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-76) · [84](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-84) |
+| Varāha | 1 | [34](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-34) |
+| Skanda | 8 | [35](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-35) · [36](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-36) |
+| Vāmana | 7 | [80](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-80) |
+| Kūrma | 2 | [83](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-83) |
+| Matsya | 4 | [33](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-33) |
+| Garuḍa | 1 | [86](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-86) |
+| Brahmāṇḍa | 6 | [81](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-81) |
 
-> आथर्वणायाश्विना दधीचेऽश्व्यं शिरः प्रत्यैरयतम् । स वां मधु प्र वोचदृतायन् त्वाष्ट्रं यद्दस्रावपिकक्ष्यं वाम् ॥
+### Additional Purāṇas
 
-**English:** Aśvins, you set a horse’s head upon Dadhīci, the Ātharvaṇa. True to his word, he proclaimed to you the honey of Tvaṣṭṛ, the secret belonging to you.
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Devī Bhāgavata | 3 | [12](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-12) · [13](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-13) |
+| Vāyu | 4 | [92](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-92) |
+| Gaṇeśa | 2 | [93](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-93) |
 
-**Context:** The verse names the horse’s head and the honey of Tvaṣṭṛ. It does not say Tvaṣṭṛ performed the attachment.
+### Medical works
 
-[Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.117.22)
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Suśruta Saṃhitā | 7 | [26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-26) · [27](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-27) |
+| Caraka Saṃhitā | 4 | [28](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-28) |
 
-## 7. Dadhyañc — Ṛgveda 1.119.9
+## Separate commentary pages
 
-**Group:** Teaching
+- [Sāyaṇa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
+- [Śaṅkara](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/shankara.html)
+- [Gaṅgāsahāya](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/gangasahaya.html)
+- [Cakrapāṇidatta](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/cakrapani.html)
 
-> युवं दधीचो मन आ विवासथोऽथा शिरः प्रति वामश्व्यं वदत्
+## Primary register
 
-**English:** You won over Dadhyac’s mind, and then the horse’s head spoke to you.
+### 1. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.22
 
-**Context:** The verse mentions the speaking head and the Aśvins’ approach to the sage.
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-1)
 
-[Source](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.119)
+**Śatapatha Brāhmaṇa 14.1.1.22**
 
-## 8. Dadhyañc — Bṛhadāraṇyaka Upaniṣad 2.5.16
+> स होवाच। इन्द्रेण वा उक्तोऽस्म्येतं चेदन्यस्मा अनुब्रूयास्तत एव ते शिरश्छिन्द्यामिति तस्माद्वै बिभेमि यद्वै मे स शिरो न च्छिन्द्यान्न वामुपनेष्य इति
 
-**Group:** Teaching
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-> इदं वै तन्मधु दध्यङ्ङाथर्वणोऽश्विभ्यामुवाच ।
+**English summary**
 
-**English:** This indeed is that honey which Dadhyañc Ātharvaṇa told the Aśvins.
+Dadhyañc reports Indra’s warning that teaching anyone else will cost him his head. He fears the threat and declines to initiate the two visitors.
 
-**Context:** Śaṅkara explains the horse’s head in his gloss on the quoted Ṛgvedic mantra. The surrounding teaching concerns the Self and the mutual relationship of beings.
+**Context**
 
-[Source](https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/)
+Compare the narrator’s account in paragraph 19 with the sage’s own report here.
 
-## 9. Dadhyañc — Ṛgveda 1.84.13
+[Other edition](<https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.22>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-**Group:** Bones
+### 2. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.23
 
-> इन्द्रो दधीचो अस्थभिर्वृत्राण्यप्रतिष्कुतः । जघान नवतीर्नव ॥
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-2)
 
-**English:** Indra, unopposed, struck ninety-nine Vṛtras with Dadhīci’s bones.
+**Śatapatha Brāhmaṇa 14.1.1.23**
 
-**Context:** The mantra mentions the bones and the ninety-nine Vṛtras. It does not say that Indra killed the sage.
+> तौ होचतुः। आवां त्वा तस्मात्त्रास्यावह इति कथं मा त्रास्येथे इति यदा नाऽउपनेष्यसेऽथ ते शिरश्छित्त्वान्यत्रापनिधास्यावोऽथाश्वस्य शिर आहृत्य तत्ते प्रतिधास्यावस्तेन नावनुवक्ष्यसि स यदा नावनुवक्ष्यस्यथ ते तदिन्द्रः शिरश्छेत्स्यत्यथ ते स्वं शिर आहृत्य तत्ते प्रतिधास्याव इति तथेति
 
-[Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.13)
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-## 10. Dadhyañc — Ṛgveda 1.84.14
+**English summary**
 
-**Group:** Bones
+The Aśvins offer protection. They propose keeping his head safe, substituting a horse’s head for the lesson and returning his own head after Indra strikes.
 
-> इच्छन्नश्वस्य यच्छिरः पर्वतेष्वपश्रितम् । तद्विदच्छर्यणावति ॥
+**Context**
 
-**English:** Seeking the horse’s head hidden in the mountains, he found it at Śaryaṇāvat.
+The Aśvins propose the exchange. Dadhyañc agrees. The linked editions differ over whether the plan names Indra explicitly here.
 
-**Context:** The verse names Śaryaṇāvat. Its identification as a lake belongs to commentary.
+[Other edition](<https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.23>)
 
-[Source](https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.14)
+### 3. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.24
 
-## 11. Viṣṇu — Śatapatha Brāhmaṇa 14.1.1.9–10
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-3)
 
-**Group:** Ritual restoration
+**Śatapatha Brāhmaṇa 14.1.1.24**
 
-> विष्णोः शिरः प्राचिच्छिदतुः
+> तौ होपनिन्ये। तौ यदोपनिन्येऽथास्य शिरश्छित्त्वान्यत्रापनिदधतुरथाश्वस्य शिर आहृत्य तद्धास्य प्रतिदधतुस्तेन हाभ्यामनूवाच स यदाभ्यामनूवाचाथास्य तदिन्द्रः शिरश्चिच्छेदाथास्य स्वं शिर आहृत्य तद्धास्य प्रतिदधतुः
 
-**English:** [The bow ends] severed Viṣṇu’s head.
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-**Context:** The head becomes the Sun in the ritual explanation. No horse-head attachment to Viṣṇu occurs in these paragraphs.
+**English summary**
 
-[Source](https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.9)
+Dadhyañc initiates the two. They set his head aside and fit a horse’s head. He teaches through it. Indra severs that head and the pair restore the sage’s own head.
 
-## 12. Hayagrīva — Devī Bhāgavata 1.5.104
+**Context**
 
-**Group:** Head replacement
+The dual verb प्रतिदधतुः marks the pair as the actors in both attachments. The passage distinguishes their actions from the subject taught.
 
-> तस्माच्छीर्षं हयस्यास्य समुद्धृत्य मनोहरम् । देहेऽत्र विशिरोविष्णोस्त्वष्टा संयोजयिष्यति ॥
+[Other edition](<https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.24>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-**English:** Tvaṣṭṛ will take this beautiful horse’s head and attach it to the headless body of Viṣṇu.
+### 4. Dadhyañc — Śatapatha Brāhmaṇa 14.1.1.25
 
-**Context:** The goddess directs the gods. The future verb saṃyojayiṣyati describes the intended joining.
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-4)
 
-[Source](https://vedapath.app/en/devi-bhagavatam/skandha-1/5/104)
+**Śatapatha Brāhmaṇa 14.1.1.25**
 
-## 13. Hayagrīva — Devī Bhāgavata 1.5.108–109
+> तस्मादेतदृषिणाभ्यनूक्तम्। दध्यङ् ह यन्मध्वाथर्वणो वामश्वस्य शीर्ष्णा प्र यदीमुवाचेत्ययतं तदुवाचेति हैवैतदुक्तम्
 
-**Group:** Head replacement
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-> त्वष्टा चातित्वरान्वितः । वाजिशीर्षं चकर्ताशु खड्गेन सुरसन्निधौ ॥
+**English summary**
 
-**English:** Tvaṣṭṛ swiftly cut off a horse’s head with a sword before the gods.
+The prose quotes the poet’s account of Dadhyañc speaking the honey to the two through a horse’s head.
 
-**Context:** The following verse describes attachment and the resulting horse-faced form. Tvaṣṭṛ is the agent in this account.
+**Context**
 
-[Source](https://satishsanthanam.bitbucket.io/datafiles/B01/C05/1.5.html)
+This paragraph quotes part of Ṛgveda 1.116.12. It is a reuse of that verse within the ritual explanation.
 
-## 14. Hayagrīva — Bhāgavata 2.7.11
+[Other edition](<https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.25>)
 
-**Group:** Divine form
+### 5. Dadhyañc — Ṛgveda 1.116.12
 
-> सत्रे ममास भगवान् हयशीर्षाथो साक्षात् स यज्ञपुरुषः
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-5)
 
-**English:** In my sacrifice the Lord appeared horse-headed, the person of sacrifice himself.
+**Ṛgveda 1.116.12**
 
-**Context:** This verse describes a horse-headed appearance and Vedic speech. It does not describe attachment.
+> तद्वां नरा सनये दंस उग्रमाविष्कृणोमि तन्यतुर्न वृष्टिम् ।  
+> दध्यङ्ह यन्मध्वाथर्वणो वामश्वस्य शीर्ष्णा प्र यदीमुवाच ॥१२॥
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.2.7.11)
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.११६>)
 
-## 15. Gaṇeśa — Śiva Purāṇa 2.4.13.5–6
+**English summary**
 
-**Group:** Variant
+The poet makes the Aśvins’ formidable deed known, like thunder announcing rain. Dadhyañc Ātharvaṇa spoke the honey to them through the horse’s head.
 
-> कल्पभेदाद्गणेशस्य जनिः प्रोक्ता
+**Context**
 
-**English:** Gaṇeśa’s birth has been told in different ways owing to differences of kalpa.
+The continuous text has शीर्ष्णा. The earlier word-by-word transcription displayed सीर्ष्णा. Compare the quotation in Bṛhadāraṇyaka 2.5.16.
 
-**Context:** Brahmā distinguishes the Śani account from the Śvetakalpa account he is about to narrate. This is the text’s explanation of variation.
+[Word-by-word text](<https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.116.12>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-[Source](https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1947638.html)
+### 6. Dadhyañc — Ṛgveda 1.117.22
 
-## 16. Gaṇeśa — Śiva Purāṇa 2.4.17.49
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-6)
 
-**Group:** Head replacement
+**Ṛgveda 1.117.22**
 
-> प्रथमं मिलितस्तत्र हस्ती चाप्येकदंतकः ॥
+> आथर्वणायाश्विना दधीचेऽश्व्यं शिरः प्रत्यैरयतम् ।  
+> स वां मधु प्र वोचदृतायन्त्वाष्ट्रं यद्दस्रावपिकक्ष्यं वाम् ॥२२॥
 
-**English:** The first encountered there was an elephant with one tusk.
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.११७>)
 
-**Context:** The party sent north encounters the elephant. This identifies the donor in this version.
+**English summary**
 
-[Source](https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc392812.html)
+Aśvins, you set a horse’s head upon Dadhīci, the Ātharvaṇa. True to his word, he proclaimed to you the honey of Tvaṣṭṛ, the secret belonging to you.
 
-## 17. Gaṇeśa — Śiva Purāṇa 2.4.17.50
+**Context**
 
-**Group:** Head replacement
+The verse names the horse’s head and the honey of Tvaṣṭṛ. It does not say Tvaṣṭṛ performed the attachment.
 
-> तच्छिरश्च तदा नीत्वा तत्र तेऽयोजयन् ध्रुवम् । संयोज्य देवतास्सर्वाः शिवं विष्णुं विधिं तदा ॥
+[Word-by-word text](<https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.117.22>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-**English:** They brought that head and firmly joined it there. The gods then brought together Śiva, Viṣṇu and Brahmā…
+### 7. Dadhyañc — Ṛgveda 1.119.9
 
-**Context:** The second half continues into the next verse. The first verb ayojayan describes joining the head; saṃyojya in the second half concerns assembling the gods.
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-7)
 
-[Source](https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1947899.html)
+**Ṛgveda 1.119.9**
 
-## 18. Dakṣa — Bhāgavata 4.7.3
+> उत स्या वां मधुमन्मक्षिकारपन्मदे सोमस्यौशिजो हुवन्यति ।  
+> युवं दधीचो मन आ विवासथोऽथा शिरः प्रति वामश्व्यं वदत् ॥९॥
 
-**Group:** Head replacement
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.११९>)
 
-> प्रजापतेर्दग्धशीर्ष्णो भवत्वजमुखं शिरः । मित्रस्य चक्षुषेक्षेत भागं स्वं बर्हिषो भगः ॥
+**English summary**
 
-**English:** Let the Prajāpati whose head was burned have a goat-faced head. Let Bhaga see his sacrificial share through Mitra’s eyes.
+After invoking honey and Soma, the poet addresses the pair. They won over Dadhīci’s mind and the horse’s head spoke to them.
 
-**Context:** Śiva gives the instruction. The verse also describes a separate restoration of sight.
+**Context**
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.4.7.3)
+The verse does not recount the removal or return of his human head.
 
-## 19. Dakṣa — Bhāgavata 4.7.8
+[Other edition](<https://indike.org/pramana/in.veda.samhita.rg*sakala.1.119.9>)
 
-**Group:** Head replacement
+### 8. Dadhyañc — Bṛhadāraṇyaka Upaniṣad 2.5.16
 
-> विधाय कार्त्स्न्येन च तद्यदाह भगवान्भवः । सन्दधुः कस्य कायेन सवनीयपशोः शिरः ॥
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-8)
 
-**English:** Carrying out what Bhava said, they joined the sacrificial animal’s head to Dakṣa’s body.
+**Bṛhadāraṇyaka Upaniṣad 2.5.16**
 
-**Context:** Sandadhuḥ is the plural perfect of sam-dhā, to put together. The goat is identified by 4.7.3.
+> इदं वै तन् मधु दध्यङ्ङ् आथर्वणो ऽश्विभ्याम् उवाच । तद् एतद् ऋषिः पश्यन्न् अवोचत् — तद् वां नरा सनये दंस उग्रम् आविष् कृणोमि तन्यतुर् न वृष्टिम् । दध्यङ् ह यन् मध्व् आथर्वणो वाम् अश्वस्य शीर्ष्णा प्र यद् ईम् उवाचेति ॥
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.4.7.8)
+[Source edition](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>)
 
-## 20. Dakṣa — Bhāgavata 4.7.9
+**English summary**
 
-**Group:** Head replacement
+The passage names Dadhyañc as the teacher of the honey to the Aśvins and cites the verse about speech through a horse’s head.
 
-> सन्धीयमाने शिरसि दक्षो रुद्राभिवीक्षितः । सद्यः सुप्त इवोत्तस्थौ ददृशे चाग्रतो मृडम् ॥
+**Context**
 
-**English:** As the head was being joined, Rudra looked upon Dakṣa. He rose at once as if from sleep and saw Śiva before him.
+The quotation corresponds to Ṛgveda 1.116.12. The next paragraph takes up the fitting of the head.
 
-**Context:** The verse associates the revival with Rudra’s gaze. Dakṣa’s recognition of Śiva continues in verse 10.
+[Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/shankara.html)
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.4.7.9)
+### 9. Dadhyañc — Ṛgveda 1.84.13
 
-## 21. Dakṣa — Śiva Purāṇa 7.1.23.37
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-9)
 
-**Group:** Variant
+**Ṛgveda 1.84.13**
 
-> तत्पापानुगुणं चक्रे जरच्छागमुखं मुखम् ॥
+> इन्द्रो दधीचो अस्थभिर्वृत्राण्यप्रतिष्कुतः ।  
+> जघान नवतीर्नव ॥१३॥
 
-**English:** He made [Dakṣa’s] face like that of an old goat, in accordance with his fault.
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेद:_सूक्तं_१.८४>)
 
-**Context:** This account names Brahmā and emphasizes the face and punishment. Do not silently substitute the Bhāgavata’s wording about joining a head.
+**English summary**
 
-[Source](https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1960607.html)
+With Dadhīci’s bones, the unopposed Indra struck down the Vṛtras. The Sanskrit numeral is नवतीर्नव.
 
-## 22. Narasiṃha — Bhāgavata 7.8.18
+**Context**
 
-**Group:** Divine form
+Griffith translates the number as 99. Wilson translates it as nine times ninety, or 810. The difference lies in how translators read the same words.
 
-> अदृश्यतात्यद्भुतरूपमुद्वहन् स्तम्भे सभायां न मृगं न मानुषम्
+[Word-by-word text](<https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.13>) · [Griffith · 99](<https://indike.org/pramana/in.veda.samhita.rg*sakala.1.84>) · [Wilson · 810](<https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc829875.html>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-**English:** He appeared in the pillar bearing an extraordinary form, neither beast nor human.
+### 10. Dadhyañc — Ṛgveda 1.84.14
 
-**Context:** The appearance is described directly. No donor lion or joining is specified.
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-10)
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.7.8.18)
+**Ṛgveda 1.84.14**
 
-## 23. Narasiṃha — Bhāgavata 7.8.19
+> इच्छन्नश्वस्य यच्छिरः पर्वतेष्वपश्रितम् ।  
+> तद्विदच्छर्यणावति ॥१४॥
 
-**Group:** Divine form
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेद:_सूक्तं_१.८४>)
 
-> नायं मृगो नापि नरो विचित्रमहो किमेतन्नृमृगेन्द्ररूपम् ॥
+**English summary**
 
-**English:** Neither beast nor man! How wonderful is this man-lion form?
+Seeking the horse’s head hidden in the mountains, he found it at Śaryaṇāvat.
 
-**Context:** The observer’s astonishment characterizes the form. The verse supplies no surgical mechanism.
+**Context**
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.7.8.19)
+The verse itself does not explicitly equate this head with the one in the teaching episode. See the separate commentary on 1.84.13–14.
 
-## 24. Mohinī — Bhāgavata 8.9.18
+[Word-by-word text](<https://indike.org/pramana/in.veda.samhita.rg%21padapatha.1.84.14>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 
-**Group:** Divine form
+### 11. Viṣṇu — Śatapatha Brāhmaṇa 14.1.1.9–10
 
-> तां श्रीसखीं कनककुण्डलचारुकर्णनासाकपोलवदनां परदेवताख्याम्
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-11)
 
-**English:** Her, the companion of Śrī, with lovely ears, nose, cheeks and face…
+**Śatapatha Brāhmaṇa 14.1.1.9**
 
-**Context:** The verse describes the appearance of the supreme deity in feminine form. Read with 8.9.17–19 for context.
+> तस्योपपरासृत्य। ज्यामपि जक्षुस्तस्यां च्छिन्नायां धनुरार्त्न्यौ विष्फुरन्त्यौ विष्णोः शिरः प्रचिच्छिदतुः
 
-[Source](https://indike.org/pramana/in.purana.bhagavata.8.9.18)
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-## 25. Śarabha — Śiva Purāṇa Śatarudra Saṃhitā 11–12
+**Śatapatha Brāhmaṇa 14.1.1.10**
 
-**Group:** Divine form
+> तद्घृङ्ङिति पपात। तत्पतित्वाऽसावादित्योऽभवदथेतरः प्राङेव प्रावृज्यत तद्यद्घृङ्ङित्यपतत्तस्माद्घर्मोऽथ यत्प्रावृज्यत तस्मात्प्रवर्ग्यः
 
-> शरभ
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
 
-**English:** Śarabha.
+**English summary**
 
-**Context:** The Śaiva account describes Śiva manifesting as Śarabha to pacify Narasiṃha. The Bhāgavata’s account does not contain this intervention. No donor head is described.
+The bowstring is gnawed through. The bow’s ends spring apart and sever Viṣṇu’s head. The fallen head becomes the sun.
 
-[Source](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226408.html)
+**Context**
 
-## 26. Repair — Suśruta Saṃhitā Sūtrasthāna 5.5
+This explanation of the ritual precedes the account of Dadhyañc. A horse’s head is not attached to Viṣṇu in these paragraphs.
 
-**Group:** Medical repair
+[Alternative text of 14.1.1.9](<https://indike.org/pramana/in.veda.brahmana.satapatha.14.1.1.9>)
 
-> तच्च शस्त्रकर्माष्टविधम् ... सीव्यमिति
+### 12. Hayagrīva — Devī Bhāgavata 1.5.104
 
-**English:** Surgical action is eightfold … including sewing.
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-12)
 
-**Context:** The classification includes cutting, probing and sewing. The section number follows the linked online edition.
+**Devī Bhāgavata 1.5.104**
 
-[Source](https://sanskritvidya.com/read/susrutasamhita/5/5)
+> तस्माच्छीर्षं हयस्यास्य समुद्धृत्य मनोहरम् । देहेऽत्र विशिरोविष्णोस्त्वष्टा संयोजयिष्यति ॥ १०४ ॥
 
-## 27. Repair — Suśruta Saṃhitā Sūtrasthāna 16.27–32
+[Source edition](<https://satishsanthanam.bitbucket.io/datafiles/B01/C05/1.5.html>)
 
-**Group:** Medical repair
+**English summary**
 
-> सुसंहितं सम्यगतो यथावन्नाडीद्वयेनाभिसमीक्ष्य बद्ध्वा
+Tvaṣṭṛ will take this beautiful horse’s head and attach it to the headless body of Viṣṇu.
 
-**English:** Having examined the properly united tissue, [the physician] binds it appropriately.
+**Context**
 
-**Context:** The passage concerns reconstruction of the nose and related external tissues. It does not describe replacing an entire head.
+The future verb संयोजयिष्यति states the goddess’s instruction. Verses 108–109 narrate its execution.
 
-[Source](https://www.vedicsamhita.in/ayurveda/susruta/1/16)
+[Devanāgarī edition](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०१/अध्यायः_०५>)
 
-## 28. Repair — Caraka Saṃhitā Cikitsāsthāna 25
+### 13. Hayagrīva — Devī Bhāgavata 1.5.108–109
 
-**Group:** Medical repair
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-13)
 
-> सन्धानम्
+**Devī Bhāgavata 1.5.108**
 
-**English:** Joining or union.
+> सूत उवाच । इति श्रुत्वा वचस्तेषां त्वष्टा चातित्वरान्वितः । वाजिशीर्षं चकर्ताशु खड्गेन सुरसन्निधौ ॥ १०८ ॥
 
-**Context:** The wound-treatment chapter includes sandhāna among treatment measures. The online translation notes a classification discussion attributed to Cakrapāṇi. Exact verse numbering requires edition checking.
+[Source edition](<https://satishsanthanam.bitbucket.io/datafiles/B01/C05/1.5.html>)
 
-[Source](https://www.vedicsamhita.in/ayurveda/caraka/6/25)
+**Devī Bhāgavata 1.5.109**
 
-### Separate commentaries
+> विष्णोः शरीरे तेनाशु योजितं वाजिमस्तकम् ।  
+> हयग्रीवो हरिर्जातो महामायाप्रसादतः ॥१०९॥
 
-Each commentary is maintained independently.
+[Source edition](<https://www.vaidhikadharma.org/puranas/devi-bhagavata/skandha-1/adhyaya-5/>)
 
-- [Sāyaṇa](commentaries/sayana.md)
-- [Śaṅkara](commentaries/shankara.md)
-- [Cakrapāṇi](commentaries/cakrapani.md)
+**English summary**
 
-- [Gaṅgāsahāya Śarman](commentaries/gangasahaya.md)
+Tvaṣṭṛ cut off a horse’s head and quickly joined it to Viṣṇu’s body. Hari became Hayagrīva through Mahāmāyā’s grace.
 
-### Reading the evidence
+**Context**
 
-The Aśvins act on Dadhyañc and restore his original head. The Devī Bhāgavata assigns Viṣṇu’s replacement to Tvaṣṭṛ. The Śiva Purāṇa and Bhāgavata describe different restorations under Śiva’s authority. The Śiva Purāṇa’s wording at 2.4.17.50 distinguishes joining the head from assembling the gods. Other accounts describe a manifested form without a donor. No passage examined establishes a common historical surgical technique or a chain of transmission.
+Verse 108 names Tvaṣṭṛ. The next verse says that he fitted the horse’s head. It attributes the resulting form to Mahāmāyā’s grace.
 
-### Coverage limits
+[Both verses in one edition](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०१/अध्यायः_०५>)
 
-The register samples relevant passages and variants. It does not collate all Purāṇas, manuscripts or commentaries. Further work remains on the Brahmavaivarta, Liṅga, Skanda, Matsya and Viṣṇu Purāṇas and on original medical commentaries such as Dalhaṇa and Cakrapāṇi. References in chapter ranges identify context, and excerpts are not substitutes for full editions. The sources do not describe a verified whole-head transplant.
+### 14. Hayagrīva — Bhāgavata 2.7.11
 
-## Additional Purāṇic witnesses
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-14)
 
-These entries preserve the distinctions among the linked editions. Sanskrit excerpts may be partial. The Skanda entries use IAST from the online edition. English is an editorial rendering.
+**Bhāgavata 2.7.11**
 
-### Gaṇeśa — Brahmavaivarta 3.12.6–7
+> सत्रे ममाऽस भगवान् हयशीर्ष एव ।  
+> साक्षात् स यज्ञपुरुषः तपनीयवर्णः ।  
+> छन्दोमयो मखमयोऽखिलदेवतात्मा ।  
+> वाचो बभूवुरुशतीः श्वसतोऽस्य नस्तः ॥ ११ ॥
 
-**Group:** Head replacement
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_२/अध्यायः_७>)
 
-> At Śani’s mere glance the head was severed. The head went to Goloka and entered Kṛṣṇa.
+**English summary**
 
-**English:** Śani’s gaze is the cause. The original head is not restored to the child in this account.
+Brahmā recalls the Lord’s horse-headed appearance at his rite. Vedic utterances arose with his breathing.
 
-**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+**Context**
 
-[Source](undefined)
+This edition reads हयशीर्ष एव. Pramāṇa and Vedabase display हयशीरषाथो. Neither describes a donor or attachment here.
 
-### Gaṇeśa — Brahmavaivarta 3.12.17–18
+[Other edition](<https://indike.org/pramana/in.purana.bhagavata.2.7.11>) · [Vedabase reading](<https://vedabase.io/en/library/sb/2/7/11/>)
 
-**Group:** Head replacement
+### 15. Gaṇeśa — Śiva Purāṇa 2.4.13.5–6
 
-> The Lord, pleased by her praise, granted a boon, providing another elephant’s head and reviving it.
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-15)
 
-**English:** The preceding verses describe the elephant and its mate. The wording of 17–18 varies in the online transcription. Consult 20–21 for the child’s restoration.
+**Śiva Purāṇa 2.4.13.5**
 
-**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+> ब्रह्मोवाच ।  
+> कल्पभेदाद्गणेशस्य जनिः प्रोक्ता विधेः परात् ।  
+> शनिदृष्टं शिरश्छिन्नं संचितं गजमाननम् ॥ ५ ॥
 
-[Source](undefined)
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1947638.html>)
 
-### Gaṇeśa — Brahmavaivarta 3.12.20–21
+**Śiva Purāṇa 2.4.13.6**
 
-**Group:** Head replacement
+> इदानीं श्वेतकल्पोक्ता गणेशोत्पत्तिरुच्यते ।  
+> यत्र च्छिन्नं शिरस्तस्य शिवेन च कृपालुना ॥ ६ ॥
 
-> Taking the child from Pārvatī, the Lord joined that head to the child and revived him by uttering a sound.
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1947639.html>)
 
-**English:** Viṣṇu performs the joining and revival. Verse 21 specifies huṃkāra, an utterance.
+**English summary**
 
-**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+Brahmā distinguishes a birth account involving Śani from the Śveta Kalpa account in which Śiva cuts off the head.
 
-[Source](undefined)
+**Context**
 
-### Vināyaka — Liṅga 1.105.9–10
+The narrator attributes differing accounts to differences of kalpa. This is an explicit reason to keep the narratives separate.
 
-**Group:** Variant
+### 16. Gaṇeśa — Śiva Purāṇa 2.4.17.49
 
-> इभाननाश्रितं वरं त्रिशूलपाशधारिणम् … गजाननं तदाम्बिका
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-16)
 
-**English:** The child appears elephant-faced. No donor-head attachment is narrated in this passage. Excerpt from 9; read 7–14 for the sequence.
+**Śiva Purāṇa 2.4.17.49**
 
-**Context:** https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105
+> पूजयित्वा पुनस्ते वै गताश्चोदङ्मुखास्तदा ।  
+> प्रथमं मिलितस्तत्र हस्ती चाप्येकदंतकः ॥ ४९ ॥
 
-[Source](undefined)
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc392812.html>)
 
-### Gāṅgeya — Matsya 154.502–505
+**English summary**
 
-**Group:** Variant
+After worshipping, they went north. The first being they met there was a one-tusked elephant.
 
-> Taking the bodily rubbings, she made a man with an elephant’s face.
+**Context**
 
-**English:** The goddess forms the figure from the material. The account calls him Gāṅgeya and grants him lordship over the Vināyakas. Do not infer a separate donor head.
+The previous two verses supply the instruction and the preparations.
 
-**Context:** https://nithinpalal.com/granthalaya/purana/matsya/154
+### 17. Gaṇeśa — Śiva Purāṇa 2.4.17.50–51
 
-[Source](undefined)
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-17)
 
-### Vināyaka — Varāha 23.17
+**Śiva Purāṇa 2.4.17.50**
 
-**Group:** Variant
+> तच्छिरश्च तदा नीत्वा तत्र तेऽयोजयन् ध्रुवम् ।  
+> संयोज्य देवतास्सर्वाः शिवं विष्णुं विधिं तदा ॥ ५० ॥
 
-> kumāra gajavaktras tvaṃ pralambajaṭharas tathā
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1947898.html>)
 
-**English:** Śiva’s curse describes the future form. The passage does not specify a donor-head operation.
+**Śiva Purāṇa 2.4.17.51**
 
-**Context:** https://vedapath.app/en/varaha-purana/23/17
+> प्रणम्य वचनं प्रोचुर्भवदुक्तं कृतं च नः ॥  
+> अनंतरं च तत्कार्यं भवताद्भवशेषितम् ॥ ५१ ॥
 
-[Source](undefined)
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
 
-### Hayagrīva — Skanda, Dharmāraṇya 15.3, 6–10
+**English summary**
 
-**Group:** Head replacement
+They brought the elephant’s head and attached it. The gods then bowed to Śiva, Viṣṇu and Brahmā and reported that they had done as instructed.
 
-> tadviṣṇośca śirastāvatsaṃdhatsvāmaravarddhaka | viśvakarmābravīddevānānayadhvaṃ śirastviti || 7 ||
+**Context**
 
-**English:** Brahmā asks Viśvakarman to act. In 8–10 the horse is drawn from the Sun’s chariot and the head joined to Viṣṇu’s body. Numbering follows the linked edition.
+Read संयोज्य at the line break with the next verse. The gods are the plural subject. The passage does not say that each god individually knew how to do this.
 
-**Context:** https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html
+### 18. Dakṣa — Bhāgavata 4.7.3
 
-[Source](undefined)
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-18)
 
-### Hayagrīva — Skanda, Dharmāraṇya 15.24–25
+**Bhāgavata 4.7.3**
 
-**Group:** Head replacement
+> प्रजापतेर्दग्धशीर्ष्णो भवत्वजमुखं शिरः ।  
+> मित्रस्य चक्षुषेक्षेत भागं स्वं बर्हिषो भगः ॥ ३ ॥
 
-> sūryāśvaśīrṣamānīya viśva karmāticāturaḥ | samadhatta śiro viṣṇo hayagrīvo'syataḥ prabho || 24 ||
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_४/अध्यायः_७>)
 
-**English:** Viśvakarman brought the Sun’s horse’s head and fitted it to Viṣṇu.
+**English summary**
 
-**Context:** Verse 25 identifies the resulting form as Hayagrīva. The transcription separates viśva karma; check compound spelling against the print edition.
+Let the Prajāpati whose head was burned have a goat-faced head. Let Bhaga see his sacrificial share through Mitra’s eyes.
 
-[Source](undefined)
+**Context**
+
+Śiva gives the instruction. The verse also describes a separate restoration of sight.
+
+[Other edition](<https://indike.org/pramana/in.purana.bhagavata.4.7.3>)
+
+### 19. Dakṣa — Bhāgavata 4.7.8
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19)
+
+**Bhāgavata 4.7.8**
+
+> विधाय कार्त्स्न्येन च तद् यदाह भगवान्भवः ।  
+> सन्दधुः कस्य कायेन सवनीयपशोः शिरः ॥ ८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_४/अध्यायः_७>)
+
+**English summary**
+
+Carrying out what Bhava said, they joined the sacrificial animal’s head to Dakṣa’s body.
+
+**Context**
+
+सन्दधुः is plural. The sacrifice supplies the animal and 4.7.3 specifies its kind. The next verse distinguishes the return to consciousness.
+
+[Other edition](<https://indike.org/pramana/in.purana.bhagavata.4.7.8>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/gangasahaya.html)
+
+### 20. Dakṣa — Bhāgavata 4.7.9
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20)
+
+**Bhāgavata 4.7.9**
+
+> सन्धीयमाने शिरसि दक्षो रुद्राभिवीक्षितः ।  
+> सद्यः सुप्त इवोत्तस्थौ ददृशे चाग्रतो मृडम् ॥ ९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_४/अध्यायः_७>)
+
+**English summary**
+
+As the head was being joined, Rudra looked upon Dakṣa. He rose at once as if from sleep and saw Śiva before him.
+
+**Context**
+
+The verse associates the revival with Rudra’s gaze. Dakṣa’s recognition of Śiva continues in verse 10.
+
+[Other edition](<https://indike.org/pramana/in.purana.bhagavata.4.7.9>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/gangasahaya.html)
+
+### 21. Dakṣa — Śiva Purāṇa 7.1.23.37
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-21)
+
+**Śiva Purāṇa 7.1.23.37**
+
+> दक्षस्य भगवानेव स्वयं ब्रह्मा पितामहः ।  
+> तत्पापानुगुणं चक्रे जरच्छागमुखं मुखम् ॥ ३७ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc1960607.html>)
+
+**English summary**
+
+Brahmā himself gave Dakṣa the face of an old goat in accordance with his offence.
+
+**Context**
+
+Brahmā is named here. Śiva Purāṇa 2.2.42.26 and Bhāgavata 4.7.8 use plural verbs for attachment.
+
+### 22. Narasiṃha — Bhāgavata 7.8.18
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-22)
+
+This verse is 7.8.18 in Pramāṇa and Sanskrit Wikisource. Vedabase numbers the same opening 7.8.17.
+
+**Bhāgavata 7.8.18**
+
+> सत्यं विधातुं निजभृत्यभाषितं  
+> व्याप्तिं च भूतेष्वखिलेषु चात्मनः ।  
+> अदृश्यतात्यद्भुतरूपमुद्वहन्  
+> स्तम्भे सभायां न मृगं न मानुषम् ॥ १८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_८>)
+
+**English summary**
+
+To make his servant’s words true and show his presence in all beings, he appeared in a pillar in the hall, bearing a wondrous form, neither beast nor human.
+
+**Context**
+
+The passage describes the purpose and manner of appearance. It names no donor and narrates no joining.
+
+[Pramāṇa · 7.8.18](<https://indike.org/pramana/in.purana.bhagavata.7.8.18>) · [Vedabase · 7.8.17](<https://vedabase.io/en/library/sb/7/8/17/>)
+
+### 23. Narasiṃha — Bhāgavata 7.8.19
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-23)
+
+This verse is 7.8.19 in Pramāṇa and Sanskrit Wikisource. Vedabase numbers it 7.8.18.
+
+**Bhāgavata 7.8.19**
+
+> स सत्त्वमेनं परितो विपश्यन्  
+> स्तम्भस्य मध्यादनुनिर्जिहानम् ।  
+> नायं मृगो नापि नरो विचित्रम्  
+> अहो किमेतन्नृमृगेन्द्ररूपम् ॥ १९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_८>)
+
+**English summary**
+
+Seeing the being emerge from the middle of the pillar, he looks it over and wonders, ‘Neither animal nor man! What is this strange form of man and lion?’
+
+**Context**
+
+Hiraṇyakaśipu is trying to identify what he sees. The compound नृमृगेन्द्ररूपम् describes its appearance.
+
+[Pramāṇa · 7.8.19](<https://indike.org/pramana/in.purana.bhagavata.7.8.19>) · [Vedabase · 7.8.18](<https://vedabase.io/en/library/sb/7/8/18/>)
+
+### 24. Mohinī — Bhāgavata 8.9.18
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-24)
+
+**Bhāgavata 8.9.18**
+
+> तां श्रीसखीं कनककुण्डलचारुकर्ण  
+> नासाकपोलवदनां परदेवताख्याम् ।  
+> संवीक्ष्य सम्मुमुहुरुत्स्मितवीक्षणेन  
+> देवासुरा विगलित स्तनपट्टिकान्ताम् ॥ १८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_९>)
+
+**English summary**
+
+Gods and demons alike were captivated by the figure’s smiling glance and appearance.
+
+**Context**
+
+For the change itself, read 8.8.42 and 8.9.27. This verse describes its effect on witnesses.
+
+[Other edition](<https://indike.org/pramana/in.purana.bhagavata.8.9.18>)
+
+### 25. Śarabha — Śiva Purāṇa Śatarudra Saṃhitā 11–12
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-25)
+
+Selected units from 11.62–64, 12.1–23. The online text at 12.4 and 12.21–22 needs comparison with print.
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 11.62**
+
+> इत्थं सर्वं समालोक्य संहारात्मानमात्मना ।  
+> न विनष्टन्त्वमात्मानं कुरु हे नृहरेऽबुध ॥ ६२ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377724.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 11.63**
+
+> नो चेदिदानीं क्रोधस्य महाभैरवरूपिणः ।  
+> वज्राशनिरिव स्थाणौ त्वयि मृत्युः पतिष्यति ॥ ६३ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377724.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 11.64**
+
+> नन्दीश्वर उवाच ।  
+> इत्युक्त्वा वीरभद्रोपि विररामाकुतोभयः ।  
+> दृष्ट्वा नृसिंहाभिप्रायं क्रोधमूर्त्तिश्शिवस्य सः ॥ ६४ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377724.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.1**
+
+> सनत्कुमार उवाच ॥  
+> नन्दीश्वर महाप्राज्ञ विज्ञातन्तदनन्तरम् ॥  
+> ममोपरि कृपां कृत्वा प्रीत्या त्वन्तद्वदाधुना ॥ १॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.2**
+
+> नन्दीश्वर उवाच ।  
+> इत्युक्तो वीरभद्रेण नृसिंहः क्रोधविह्वलः ।  
+> निनदन्ननु वेगेन तं ग्रहीतुम्प्रचक्रमे ॥ २ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.3**
+
+> अत्रान्तरे महाघोरं प्रत्यक्षभयकारणम् ।  
+> गगनव्यापि दुर्धर्षं शैवतेजस्समुद्भवम् ॥ ३ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.4**
+
+> वीरभद्रस्य तद्रूमदृश्यन्तु ततः क्षणात् ।  
+> तद्वै हिरण्मयं सौम्यं न सौरन्नाग्निसम्भवम् ॥ ४ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.5**
+
+> न तडिच्चन्द्रसदृशमनौपम्यम्महेश्वरम् ।  
+> तदा तेजांसि सर्वाणि तस्मिंल्लीनानि शंकरे ॥ ५ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.6**
+
+> न तद्व्योम महत्तेजो व्यक्तान्तश्चाभवत्ततः ।  
+> रुद्रसाधारणं चैव चिह्नितं विकृताकृति ॥ ६ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.7**
+
+> ततस्संहाररूपेण सुव्यक्तं परमेश्वरः ।  
+> पश्यतां सर्वदेवानां जयशब्दादिमंगलैः ॥ ७ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.8**
+
+> सहस्रबाहुर्जटिलश्चन्द्रार्द्धकृतशेखरः ।  
+> समृद्धोग्रशरीरेण पक्षाभ्याञ्चञ्चुना द्विजः ॥ ८ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.9**
+
+> अतितीक्ष्णो महादंष्ट्रो वज्रतुल्यनखायुधः ।  
+> कण्ठे कालो महाबाहुश्चतुष्पाद्वह्निसन्निभः ॥ ९ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.10**
+
+> युगान्तोद्यतजीमूतभीमगम्भीरनिस्वनः ।  
+> महाकुपितकृत्याग्निव्यावृत्तनयनत्रयः ॥ १० ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.11**
+
+> स्पष्टदंष्ट्राधरोष्ठश्च हुंकारसंयुतो हरः ।  
+> ईदृग्विधस्वरूपश्च ह्युग्र आविर्बभूव ह ॥ ११ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.12**
+
+> अरिस्तद्दर्शनादेव विनष्टबलविक्रमः ॥  
+> बिभ्रद्धाम सहस्रांशोरधः खद्योतविभ्रमम् ॥ १२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.13**
+
+> अथ विभ्रम्य पक्षाभ्यां नाभिपादान्विदारयन् ॥  
+> पादान्बबंध पुच्छेन बाहुभ्याम्बाहु मण्डलम् ॥१३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.14**
+
+> भिन्दन्नुरसि बाहुभ्यान्निजग्राह हरो हरिम् ।  
+> ततो जगाम गगनन्देवैस्सह महर्षिभिः ॥ १४ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.15**
+
+> सहसैवाभयाद्विष्णुं स हि श्येन इवोरगम् ।  
+> उत्क्षिप्योत्क्षिप्य संगृह्य निपात्य च निपात्य च ॥ १५ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.16**
+
+> उड्डीयोड्डीय भगवान्पक्षघातविमोहितम् ।  
+> हरीं हरस्तं वृषभं विवेशानन्त ईश्वरः ॥ १६ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/shiva-purana-sanskrit/d/doc377725.html>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.17**
+
+> अनुयान्तं सुरास्सर्वे नमोवाक्येन तुष्टुवुः ॥  
+> प्रणेमुस्सादरं प्रीत्या ब्रह्माद्याश्च मुनीश्वराः ॥ १७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.18**
+
+> नीयमानः परवशो दीनवक्त्रः कृताञ्जलिः ॥  
+> तुष्टाव परमेशानं हरिस्तं ललिताक्षरैः ॥ १८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.19**
+
+> नाम्नामष्टशतेनैव स्तुत्वा ताम्मृडमेव च ॥  
+> पुनश्च प्रार्थयामास नृसिंहः शरभेश्वरम् ॥ १९॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.20**
+
+> यदायदा ममाज्ञेयं मतिस्स्याद्गर्वदूषिता ॥  
+> तदातदाऽपनेतव्या त्वयैव परमेश्वर ॥२०॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.21**
+
+> नन्दीश्वर उवाच॥  
+> एवं विज्ञापयन्प्रीत्या शङ्करं नरकेसरी॥  
+> नत्वाऽशक्तोऽभवद्विष्णु जीवितान्त पराजितः ॥२१॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.22**
+
+> तद्वक्त्रं शेषगात्रान्तं कृत्वा सर्वस्वविग्रहम्॥  
+> शक्तियुक्तं तदीयांगं वीरभद्रः क्षणात्ततः ॥२२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**Śiva Purāṇa, Śatarudra Saṃhitā 12.23**
+
+> नन्दीश्वर उवाच॥  
+> अथ ब्रह्मादयो देवाश्शारभं रूपमास्थितम्॥  
+> तुष्टुवुः शंकरं देवं सर्वलोकैकशंकरम् ॥२३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_१२>)
+
+**English summary**
+
+After Vīrabhadra’s warning, an extraordinary winged, beaked, four-footed form appears. Hara seizes Hari. Narasiṃha petitions him and the gods praise Śaṅkara in the form of Śarabha.
+
+**Context**
+
+The account includes violent restraint. Verse 23 explicitly identifies the form as Śarabha. The wording of 12.21–22 is difficult. The passages do not describe grafting an animal head.
+
+### 26. Repair — Suśruta Saṃhitā Sūtrasthāna 5.5
+
+Medical repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-26)
+
+**Suśruta Saṃhitā, Sūtrasthāna 5.5**
+
+> तच्च शस्त्रकर्माष्टविधं तद्यथा छेद्यं भेद्यं लेख्यं वेध्यम् एष्यम् आहार्यं विस्राव्यं सीव्यम् इति
+
+[Source edition](<https://sanskritvidya.com/read/susrutasamhita/5/5>)
+
+**English summary**
+
+The text lists eight kinds of surgical action, including cutting, probing, extraction and suturing.
+
+**Context**
+
+The list classifies procedures. It does not describe changing a person’s head.
+
+[Suśruta Project · 5.5](<https://sushrutaproject.github.io/eTexts/eSushruta/sutrasthana/05-agropaharaniyadhyayah/>)
+
+### 27. Repair — Suśruta Saṃhitā Sūtrasthāna 16.27–32
+
+Medical repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-27)
+
+AyuReader 16.27–32 corresponds by sequence to the Choukhamba transcription 16.47–52. The chapter contains other material with different numbering. This mapping applies to these six verses only.
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.27**
+
+> विश्लेषितायास्त्वथ नासिकाया वक्ष्यामि सन्धानविधिं यथावत्। नासाप्रमाणं पृथिवीरुहाणां पत्रं गृहीत्वा त्ववलम्बि तस्य॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/27>)
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.28**
+
+> तेन प्रमाणेन हि गण्डपार्श्वादुत्कृत्य बद्धं त्वथ नासिकाग्रम्। विलिख्य चाशु प्रतिसंदधीत तत् साधुबन्धैर्भिषगप्रमत्तः॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/28>)
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.29**
+
+> सुसंहितं सम्यगतो यथावन्नाडीद्वयेनाभिसमीक्ष्य बद्ध्वा। प्रान्नम्य चैनामवचूर्णयेत्तु पतङ्गयष्टीमधुकाञ्जनैश्च॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/29>)
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.30**
+
+> संछाद्य सम्यक् पिचुना सितेन तैलन सिञ्चेदसकृत्तिलानाम्। घृतं च पाय्यः स नरः सुजीर्णे स्निग्धो विरेच्यः स यथोपदेशम्॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/30>)
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.31**
+
+> रूढं च सन्धानमुपागतं स्यात्तदर्धशेषं तु पुनर्निकृन्तेत्। हीनां पुनर्वर्धयितुं यतेत समां च कुर्यादतिवृद्धमांसाम्॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/31>)
+
+**Suśruta Saṃhitā, Sūtrasthāna 16.32**
+
+> नाडीयोगं विनौष्ठस्य नासासन्धानवद्विधिम्। य एवमेव जानीयात् स राज्ञः कर्तुमर्हति॥
+
+[Source edition](<https://ayureader.in/SS/Su/16/32>)
+
+**English summary**
+
+The first five verses concern repair of the nose. The sixth compares lip repair and distinguishes it by the absence of tubes.
+
+**Context**
+
+This is a comparison of external tissue repair. The witness texts vary in spelling and show possible transcription errors, especially in 29–30. Consult the original edition before citing.
+
+[Choukhamba · 16.47–52](<https://thevyasa.in/granth/sushruta-samhita-choukhamba/p-241-250/>) · [Second text · 16.27–32](<https://vishvasa.github.io/kalpAntaram/AyurvedaH/sushruta-saMhitA/sarva-prastutiH/01_sUtrasthAnam/16/>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/cakrapani.html)
+
+### 28. Repair — Caraka Saṃhitā Cikitsāsthāna 25.40–43
+
+Medical repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-28)
+
+**Caraka Saṃhitā, Cikitsāsthāna 25.40**
+
+> शोफघ्नं षड्विधं चैव शस्त्रकर्मावपीडनम्। निर्वापणं ससन्धानं स्वेदः शमनम् एषणम् ॥ ४० ॥
+
+[Source edition](<https://sushrutaproject.github.io/eTexts/eCaraka/cikitsasthanam/25-dvivraniyacikitsitam/>)
+
+**Caraka Saṃhitā, Cikitsāsthāna 25.41**
+
+> शोधनौ रोपणीयौ च कषायौ सप्रलेपनौ। द्वे तैले तद्गुणे पत्रं छादने द्वे च बन्धने ॥ ४१ ॥
+
+[Source edition](<https://sushrutaproject.github.io/eTexts/eCaraka/cikitsasthanam/25-dvivraniyacikitsitam/>)
+
+**Caraka Saṃhitā, Cikitsāsthāna 25.42**
+
+> भोज्यम् उत्सादनं दाहो द्विविधः सावसादनः। काठिन्यमार्दवकरे धूपनालेपने शुभे ॥ ४२ ॥
+
+[Source edition](<https://sushrutaproject.github.io/eTexts/eCaraka/cikitsasthanam/25-dvivraniyacikitsitam/>)
+
+**Caraka Saṃhitā, Cikitsāsthāna 25.43**
+
+> व्रणावचूर्णनं वर्ण्यं रोपणं लोमरोहणम्। इति षट्त्रिंशद् उद्दिष्टा व्रणानां समुपक्रमाः ॥ ४३ ॥
+
+[Source edition](<https://sushrutaproject.github.io/eTexts/eCaraka/cikitsasthanam/25-dvivraniyacikitsitam/>)
+
+**English summary**
+
+The chapter lists thirty-six wound treatments. Verse 40 places joining alongside other treatments, including six surgical actions.
+
+**Context**
+
+The verse uses ससन्धानम्. Cakrapāṇi discusses the count in his gloss on 25.40–43.
+
+[Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/cakrapani.html)
+
+### 29. Gaṇeśa — Brahmavaivarta 3.12.6–7
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-29)
+
+**Brahmavaivarta Purāṇa 3.12.6**
+
+> शनेश्च दृष्टिमात्रेण चिच्छिदे मस्तकं मुने ॥ चक्षुर्निमीलयामास तस्थौ नम्राननः शनिः ॥ ६ ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**Brahmavaivarta Purāṇa 3.12.7**
+
+> तस्थौ च पार्वतीक्रोडे तत्सर्वाङ्गं सलोहितम्॥ विवेश मस्तकं कृष्णे गत्वा गोलोकमीप्सितम् ॥ ७ ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**English summary**
+
+At Śani’s glance, the infant’s head separates. The body remains on Pārvatī’s lap and the head goes to Kṛṣṇa in Goloka.
+
+**Context**
+
+This account explains the fate of the original head. Compare Śiva Purāṇa 2.4.16.34.
+
+[Chapter text](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+### 30. Gaṇeśa — Brahmavaivarta 3.12.17–18
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-30)
+
+**Brahmavaivarta Purāṇa 3.12.17**
+
+> प्रभुस्तत्स्तवनात्तुष्टस्तस्यै विप्र वरं ददौ ॥ मुण्डातुण्डं पृथक्कृत्य युयुजेऽन्यगजस्य च ॥ १७ ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**Brahmavaivarta Purāṇa 3.12.18**
+
+> जीवयामास तं तत्र ब्रह्मज्ञानेन सर्ववित् ॥ सर्वांगे योजयामास गजस्य चरणाम्बुजम् ॥ १८ ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**English summary**
+
+The Lord grants the female elephant a boon. The passage speaks of joining part of another elephant and reviving the male elephant.
+
+**Context**
+
+The pronoun refers to the elephant, as the address in verse 19 confirms. The digital reading of 17 is difficult. The child is treated separately in 20–21.
+
+[Chapter text](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+### 31. Gaṇeśa — Brahmavaivarta 3.12.20–21
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-31)
+
+**Brahmavaivarta Purāṇa 3.12.20**
+
+> आहृत्य पार्वतीहस्ताद्बालं कृत्वा स्ववक्षसि ॥ रुचिरं तच्छिरस्सम्यग्योजयामास बालके ॥ २० ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**Brahmavaivarta Purāṇa 3.12.21**
+
+> ब्रह्मस्वरूपो भगवान्ब्रह्मज्ञानेन लीलया ॥ जीवयामास तं शीघ्रं हुंकारोच्चारणेन च ॥ २१ ॥
+
+[Source edition](<https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12>)
+
+**English summary**
+
+Hari holds the child to his chest, fits the head to him and revives him through sacred knowledge and the utterance हुं.
+
+**Context**
+
+The agent is Hari. The report of revival is separate from the joining.
+
+[Chapter text](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+### 32. Vināyaka — Liṅga 1.105.7–10
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-32)
+
+**Liṅga Purāṇa 1.105.7**
+
+> ततस्तदा निशम्य वै पिनाकधृक् सुरेश्वरः॥ गणेश्वरं सुरेश्वरं वपुर्दधार सः शिवः॥ १०५.७ ॥
+
+[Source edition](<https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105>)
+
+**Liṅga Purāṇa 1.105.8**
+
+> गणेश्वराश्च तुष्टुवुः सुरेश्वरा महेश्वरम्॥ समस्तलोकसंभवं भवार्त्तिहारिणं शुभम्॥ १०५.८ ॥
+
+[Source edition](<https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105>)
+
+**Liṅga Purāṇa 1.105.9**
+
+> इभाननाश्रितंवरं त्रिशूलपाशधारिणम्॥ समस्तलोकसंभवं गजाननं तदांबिका॥ १०५.९ ॥
+
+[Source edition](<https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105>)
+
+**Liṅga Purāṇa 1.105.10**
+
+> ददुः पुष्पवर्षं हि सिद्धा मुनींद्रास्तथा खेचरा देवसंघास्तदानीम्॥ तदा तुष्टुवुश्चैकदंतं सुरेशाः प्रणेमुर्गणेशं महेशं वितंद्राः॥ १०५.१० ॥
+
+[Source edition](<https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105>)
+
+**English summary**
+
+Śiva assumes the form of Gaṇeśvara. The description includes an elephant face and the gods praise the one-tusked lord.
+
+**Context**
+
+Verse 7 supplies the verb for assuming a body. Verses 9–10 alone describe the form and praise.
+
+### 33. Gāṅgeya — Matsya 154.502–505
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-33)
+
+**Matsya Purāṇa 154.502**
+
+> चूर्णैरुद्वर्तयामास मलिनान्तरितां तनुम् ।  
+> तदुद्वर्तनकं गृह्य नरं चक्रे गजाननम् ॥
+
+[Source edition](<https://nithinpalal.com/granthalaya/purana/matsya/154>)
+
+**Matsya Purāṇa 154.503**
+
+> पुत्रकं क्रीडती देवी तं चाप्यर्पयदम्भसि ।  
+> जाह्नव्यास्तु शिवासख्यास् ततः सोऽभूद्बृहद्वपुः ॥
+
+[Source edition](<https://nithinpalal.com/granthalaya/purana/matsya/154>)
+
+**Matsya Purāṇa 154.504**
+
+> कायेनातिविशालेन जगदापूरयत्तदा ।  
+> पुत्रेत्युवाच ते देवी पुत्रेत्यूचे च जाह्नवी ॥
+
+[Source edition](<https://nithinpalal.com/granthalaya/purana/matsya/154>)
+
+**Matsya Purāṇa 154.505**
+
+> गाङ्गेय इति देवैस्तु पूजितोऽभूद्गजाननः ।  
+> विनायकाधिपत्यं च ददावस्य पितामहः ॥
+
+[Source edition](<https://nithinpalal.com/granthalaya/purana/matsya/154>)
+
+**English summary**
+
+The goddess makes an elephant-faced man from material rubbed off her body. He grows in the water, both goddesses call him son, and the gods honor him as Gāṅgeya.
+
+**Context**
+
+The figure has an elephant face from the act of making. Verse 505 grants lordship over the Vināyakas.
+
+### 34. Vināyaka — Varāha 23.17
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-34)
+
+**Varāha Purāṇa 23.17**
+
+> कुमार गजवक्त्रस्त्वं प्रलम्बजठरस्तथा । भविष्यसि तथा सर्पैरुपवीतगतिर्ध्रुवम् ॥ एवं शशाप तं देवस्तीव्रकोपसमन्वितः ॥ २३.१७ ॥
+
+[Source edition](<https://vedapath.app/en/varaha-purana/23/17>)
+
+**English summary**
+
+The angry god declares that the youth will be elephant-faced, with a pendulous belly and serpents as a sacred thread.
+
+**Context**
+
+The passage uses a curse in the future tense. No donor or attachment is described.
+
+### 35. Hayagrīva — Skanda, Dharmāraṇya 15.3, 6–10
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-35)
+
+Selected complete verses from chapter 15. Numbering follows the linked Sanskrit edition.
+
+**Skanda Purāṇa, Dharmāraṇya 15.3**
+
+> ब्रह्मोवाच ।  
+> विश्वकर्मस्त्वमेवासि कार्यकर्ता सदा विभो ।  
+> शीघ्रमेव कुरु त्वं वै वक्त्रं सांद्रं च धन्विनः ॥ ३ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.6**
+
+> ब्रह्मोवाच ।  
+> दास्यामि सर्वयज्ञेषु विभागं सुरवर्द्धके ।  
+> सोमे त्वं प्रथमं वीर पूज्यसे श्रुतिकोविदैः ॥ ६ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.7**
+
+> तद्विष्णोश्च शिरस्तावत्संधत्स्वामरवर्द्धक ।  
+> विश्वकर्माब्रवीद्देवानानयध्वं शिरस्त्विति ॥ ७ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.8**
+
+> तन्नास्तीति सुराः सर्वे वदंति नृपसत्तम ।  
+> मध्याह्ने तु समुद्भूते रथस्थो दिवि चांशुमान् ॥ ८ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.9**
+
+> दृष्टं तदा सुरैः सर्वै रथादश्वमथानयन् ।  
+> छित्त्वा शीर्षं महीपाल कबंधाद्वाजिनो हरेः ॥ ९ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.10**
+
+> कबंधे योजयामास विश्वकर्मातिचातुरः ।  
+> दृष्ट्वा तं देवदेवेशं सुराः स्तुतिमकुर्वत ॥ १० ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**English summary**
+
+Brahmā asks Viśvakarman to act. In 8–10 the horse is drawn from the Sun’s chariot and the head joined to Viṣṇu’s body. Numbering follows the linked edition.
+
+**Context**
+
+This edition numbers two stanzas 3. The selection uses Brahmā’s first speech. The construction about cutting the head runs across 9 and 10.
+
+[Skanda 3.2.15](<https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः)/धर्मारण्य_खण्डः/अध्यायः_१५>)
+
+### 36. Hayagrīva — Skanda, Dharmāraṇya 15.24–25
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-36)
+
+**Skanda Purāṇa, Dharmāraṇya 15.24**
+
+> सूर्याश्वशीर्षमानीय विश्व कर्मातिचातुरः ।  
+> समधत्त शिरो विष्णो हयग्रीवोऽस्यतः प्रभो ॥ २४ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**Skanda Purāṇa, Dharmāraṇya 15.25**
+
+> विष्णुरुवाच ।  
+> तुष्टोऽहं नाकिनः सर्वे ददाम्रि वरमीप्सितम् ।  
+> हयग्रीवोऽस्म्यहं जातो देवदेवो जगत्पतिः ॥ २५ ॥
+
+[Source edition](<https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html>)
+
+**English summary**
+
+The gods say that Viśvakarman brought the head of a horse of the Sun and fitted it. Viṣṇu calls himself Hayagrīva.
+
+**Context**
+
+This is a retrospective speech in the same chapter as 15.9–10. The readings विश्व कर्म and ददाम्रि are preserved as printed online and need checking.
+
+[Skanda 3.2.15](<https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः)/धर्मारण्य_खण्डः/अध्यायः_१५>)
+
+### 37. The request — Śatapatha Brāhmaṇa 14.1.1.18–21
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-37)
+
+**Śatapatha Brāhmaṇa 14.1.1.18**
+
+> दध्यङ् ह वा आथर्वणः। एतं शुक्रमेतं यज्ञं विदांचकार यथायथैतद्यज्ञस्य शिरः प्रतिधीयते यथैष कृत्स्नो यज्ञो भवति
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**Śatapatha Brāhmaṇa 14.1.1.19**
+
+> स हेन्द्रेणोक्त आस। एतं चेदन्यस्मा अनुब्रूयास्तत एव ते शिरश्छिन्द्यामिति
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**Śatapatha Brāhmaṇa 14.1.1.20**
+
+> तदु हाश्विनोरनुश्रुतमास। दध्यङ्ङु ह वा आथर्वण एतं शुक्रमेतं यज्ञम्वेद यथायथैतद्यज्ञस्य शिरः प्रतिधीयते यथैष कृत्स्नो यज्ञो भवतीति
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**Śatapatha Brāhmaṇa 14.1.1.21**
+
+> तौ हैत्योचतुः। उप त्वाऽयावेति किमनुवक्ष्यमाणावित्येतं शुक्रमेतं यज्ञं यथायथैतद्यज्ञस्य शिरः प्रतिधीयते यथैष कृत्स्नो यज्ञो भवतीति
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**English summary**
+
+Dadhyañc knows how the sacrifice can be made whole by restoring its head. Indra forbids him to teach anyone else. The Aśvins come to study with him.
+
+**Context**
+
+This is what the two want to learn. Paragraphs 22–24 describe the separate exchange of heads that makes it possible for the sage to teach.
+
+### 38. Who may learn — Śatapatha Brāhmaṇa 14.1.1.26–27
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-38)
+
+**Śatapatha Brāhmaṇa 14.1.1.26**
+
+> तन्न सर्वस्मा अनुब्रूयात् एनस्यं हि तदथो नेन्म इन्द्रः शिरश्छिनददिति यो न्वेव ज्ञातस्तस्मै ब्रूयादथ योऽनूचानोऽथ योऽस्य प्रियः स्यान्न त्वेव सर्वस्मा इव
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**Śatapatha Brāhmaṇa 14.1.1.27**
+
+> सम्वत्सरवासिनेऽनुब्रूयात्। एष वै सम्वत्सरो य एष तपत्येष उ प्रवर्ग्यस्तदेतमेवैतत्प्रीणाति तस्मात्सम्वत्सरवासिनेऽनुब्रूयात्
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_१/ब्राह्मण_१>)
+
+**English summary**
+
+The teacher should be selective. The text specifies a student who has lived with the teacher for a year and relates that year to the sun and the Pravargya.
+
+**Context**
+
+The restrictions concern transmission of ritual learning.
+
+### 39. The Aśvins — Śatapatha Brāhmaṇa 14.2.2.20
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-39)
+
+**Śatapatha Brāhmaṇa 14.2.2.20**
+
+> अश्विना घर्मं पातमिति अश्विनावेवैतदाहाश्विनौ ह्येतद्यज्ञस्य शिरः प्रत्यधत्तां तावेवैतत्प्रीणाति
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्याय_२/ब्राह्मण_२>)
+
+**English summary**
+
+The Aśvins restore the head of the sacrifice.
+
+**Context**
+
+The ritual setting explains the object of the verb. Compare the personal head of Dadhyañc in 14.1.1.24.
+
+### 40. The physicians’ share — Taittirīya Saṃhitā 6.4.9
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-40)
+
+**Taittirīya Saṃhitā 6.4.9**
+
+> यज्ञस्य शिरो ऽछिद्यत  
+> ते देवा अश्विनाव् अब्रुवन्  
+> भिषजौ वै स्थ इदं यज्ञस्य शिरः प्रति धत्तम् इति  
+> ताव् अब्रूताम् ।  
+> वरं वृणावहै ग्रह एव नाव् अत्रापि गृह्यताम् इति  
+> ताभ्याम् एतम् आश्विनम् अगृह्णन्  
+> ततो वै तौ यज्ञस्य शिरः प्रत्यधत्ताम् ।  
+> यद् आश्विनो गृह्यते यज्ञस्य निष्कृत्यै  
+> तौ देवा अब्रुवन् ।  
+> अपूतौ वा इमौ मनुष्यचरु  
+> भिषजाव् इति  
+> तस्माद् ब्राह्मणेन भेषजं न कार्यम् अपूतो ह्य् एषो ऽमेध्यो यो भिषक्  
+> तौ बहिष्पवमानेन पवयित्वा ताभ्याम् एतम् आश्विनम् अगृह्णन्  
+> तस्माद् बहिष्पवमाने स्तुत आश्विनो गृह्यते  
+> तस्माद् एवं विदुषा बहिष्पवमान उपसद्यः पवित्रं वै बहिष्पवमान आत्मानम् एव पवयते  
+> तयोस् त्रेधा भैषज्यं वि न्य् अदधुः ।  
+> अग्नौ तृतीयम् अप्सु तृतीयम् ब्राह्मणे तृतीयम् ।  
+> तस्माद् उदपात्रम्  
+> उपनिधाय ब्राह्मणं दक्षिणतो निषाद्य भेषजं कुर्यात् ।  
+> यावद् एव भेषजं तेन करोति समर्धुकम् अस्य कृतम् भवति  
+> ब्रह्मवादिनो वदन्ति  
+> कस्मात् सत्याद् एकपात्रा द्विदेवत्या गृह्यन्ते द्विपात्रा हूयन्त इति  
+> यद् एकपात्रा गृह्यन्ते तस्माद् एको ऽन्तरतः प्राणो द्विपात्त्रा हूयन्ते तस्माद् द्वौद्वौ बहिष्टात् प्राणाः  
+> प्राणा वा एते यद् द्विदेवत्याः पशव इडा यद् इडाम् पूर्वां द्विदेवत्येभ्य उपह्वयेत ।  
+> पशुभिः प्राणान् अन्तर् दधीत प्रमायुकः स्यात् ।  
+> द्विदेवत्यान् भक्षयित्वेडाम् उप ह्वयते  
+> प्राणान् एवात्मन् धित्वा पशून् उप ह्वयते  
+> वाग् वा ऐन्द्र वायवश् चक्षुर् मैत्रावरुणः श्रोत्रम् आश्विनः  
+> पुरस्ताद् ऐन्द्रवायवम् भक्षयति तस्मात् पुरस्ताद् वाचा वदति  
+> पुरस्तान् मैत्रावरुणं तस्माद् पुरस्ताच् चक्षुषा पश्यति सर्वतः परिहारम् आश्विनं तस्मात् सर्वतः श्रोत्रेण शृणोति  
+> प्राणा वा एते यद् द्विदेवत्याः  
+> अरिक्तानि पात्राणि सादयति  
+> तस्माद् अरिक्ता अन्तरतः प्राणा यतः खलु वै यज्ञस्य विततस्य न क्रियते तद् अनु यज्ञꣳ रक्षाꣳस्य् अव चरन्ति  
+> यद् अरिक्तानि पात्राणि सादयति क्रियमाणम् एव तद् यज्ञस्य शये रक्षसाम् अनन्ववचाराय  
+> दक्षिणस्य हविर्धानस्योत्तरस्यां वर्तन्याꣳ सादयति वाच्य् एव वाचं दधाति ।  
+> आ तृतीयसवनात् परि शेरे यज्ञस्य संतत्यै॥
+
+[Source edition](<https://sa.wikisource.org/wiki/तैत्तिरीयसंहिता(विस्वरः)/काण्डम्_६/प्रपाठकः_४>)
+
+**English summary**
+
+The gods ask the two physicians to restore the head of the sacrifice. The Aśvins ask for a cup in the offering. They receive it and restore the head. The rest of the section explains purification, healing and the paired cups.
+
+**Context**
+
+The gods recognise the pair as physicians and ask them to perform the act. This gives no list of other deities who could perform it.
+
+### 41. Bricks as bones — Taittirīya Saṃhitā 5.6.6.3–4
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-41)
+
+**Taittirīya Saṃhitā 5.6.6.3–4**
+
+> प्रजापतिर् वा अथर्वा ।  
+> अग्निर् एव दध्यङ्ङ् आथर्वणस्  
+> तस्येष्टका अस्थानि ।  
+> एतꣳ ह वाव तद् ऋषिर् अभ्यनूवाच ।  
+> इन्द्रो दधीचो अस्थभिर् इति  
+> यद् इष्टकाभिर् अग्निं चिनोति सात्मानम् एवाग्निं चिनुते  
+> सात्मामुष्मिँल्लोके भवति य एवं वेद  
+> शरीरं वा एतद् अग्नेर् यच् चित्य आत्मा वैश्वानरः ।  
+> यच् चिते वैश्वानरं जुहोति शरीरम् एव सꣳ स्कृत्य  
+> अभ्यारोहति  
+> शरीरं वा एतद् यजमानः सꣳ स् कुरुते यद् अग्निं चिनुते  
+> यच् चिते वैश्वानरं जुहोति शरीरम् एव सꣳ स्कृत्यात्मनाभ्यारोहति  
+> तस्मात् तस्य नावद्यन्ति जीवन्न् एव देवान् अप्य् एति  
+> वैश्वानर्यर्चा पुरीषम् उप दधाति ।  
+> इयं वा अग्निर् वैश्वानरस्  
+> तस्यैषा चितिर् यत् पुरीषम्  
+> अग्निम् एव वैश्वानरं चिनुते ।  
+> एषा वा अग्नेः प्रिया तनूर् यद् वैश्वानरः  
+> प्रियाम् एवास्य तनुवम् अव रुन्द्धे ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/तैत्तिरीयसंहिता(विस्वरः)/काण्डम्_५/प्रपाठकः_६>)
+
+**English summary**
+
+In an explanation of the fire altar, Prajāpati is Atharvan, Agni is Dadhyañc and the bricks are his bones. The text quotes the opening words of Ṛgveda 1.84.13.
+
+**Context**
+
+This is a ritual interpretation of the bones. The epic tells a separate story about the sage’s gift.
+
+### 42. The horse’s head — Bṛhadāraṇyaka Upaniṣad 2.5.17
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)
+
+**Bṛhadāraṇyaka Upaniṣad 2.5.17**
+
+> इदं वै तन् मधु दध्यङ्ङ् आथर्वणो ऽश्विभ्याम् उवाच । तद् एतद् ऋषिः पश्यन्न् अवोचत् — आथर्वणायाश्विनौ दधीचे ऽश्व्यं शिरः प्रत्य् ऐरयतम् । स वां मधु प्र वोचद् ऋतायन् त्वाष्ट्रं यद् दस्राव् अपिकक्ष्यं वाम् इति ॥
+
+[Source edition](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>)
+
+**English summary**
+
+The Aśvins supplied a horse’s head to Dadhyañc. He declared the hidden honey to them.
+
+**Context**
+
+The quotation corresponds to Ṛgveda 1.117.22. Paragraphs 16 and 17 quote different hymns.
+
+[Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/shankara.html)
+
+### 43. One Self, many forms — Bṛhadāraṇyaka Upaniṣad 2.5.18–19
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-43)
+
+**Bṛhadāraṇyaka Upaniṣad 2.5.18**
+
+> इदं वै तन् मधु दध्यङ्ङ् आथर्वणो ऽश्विभ्याम् उवाच । तद् एतद् ऋषिः पश्यन्न् अवोचत् — पुरश् चक्रे द्विपदः पुरश् चक्रे चतुष्पदः । पुरः स पक्षी भुत्वा पुरः पुरुष आविशद् इति । स वा अयं पुरुषः सर्वासु पूर्षु पुरिशयः । नैनेन किं चनानावृतम् । नैनेन किं चनासंवृतम् ॥
+
+[Source edition](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>)
+
+**Bṛhadāraṇyaka Upaniṣad 2.5.19**
+
+> इदं वै तन् मधु दध्यङ्ङ् आथर्वणो ऽश्विभ्याम् उवाच । तद् एतद् ऋषिः पश्यन्न् अवोचत् — रूपंरूपं प्रतिरूपो बभूव तद् अस्य रूपं प्रतिचक्षणाय । इन्द्रो मायाभिः पुरुरूप ईयते युक्ता ह्य् अस्य हरयः शता दशेति । अयं वै हरयो ऽयं वै दश च सहस्रणि बहूनि चानन्तानि च । तद् एतद् ब्रह्मापूर्वम् अनपरम् अनन्तरम् अबाह्यम् । अयम् आत्मा ब्रह्म सर्वानुभूः । इत्य् अनुशासनम् ॥
+
+[Source edition](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>)
+
+**English summary**
+
+The teaching to the Aśvins continues. The person inhabits two-footed and four-footed citadels. Indra appears in many forms through his powers. The teaching concludes by identifying the Self with Brahman.
+
+**Context**
+
+This is a direct textual link between Dadhyañc’s teaching and plurality of forms. It does not explain a physical procedure for producing those forms.
+
+[Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/shankara.html)
+
+### 44. Who taught Dadhyañc? — Bṛhadāraṇyaka Upaniṣad 2.6.3
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-44)
+
+The online text transposes two letters in ऽव्शिभ्याम्. This reading text corrects it to ऽश्विभ्याम्.
+
+**Bṛhadāraṇyaka Upaniṣad 2.6.3**
+
+> घृतकौशिकात् ।  
+> घृतकौशिकः प्राशर्यायणात् ।  
+> पारशर्यायणः पाराशर्यात् ।  
+> पाराशर्यो जातूकर्ण्यात् ।  
+> जातूकर्ण्य आसुरायणाच् च यास्काच् च ।  
+> आसुरायणस् त्रैवणेः ।  
+> त्रैवणिर् औपजन्धनेः ।  
+> औपजन्धनिर् आसुरेः ।  
+> आसुरिर् भारद्वाजात् ।  
+> भारद्वाज आत्रेयात् ।  
+> आत्रेयो माण्टेः ।  
+> माण्टिर् गौतमात् ।  
+> गौतमो वात्स्यात् ।  
+> वात्स्यः शाण्डिल्यात् ।  
+> शाण्डिल्यः कैशोर्यात् काप्यात् ।  
+> कैशोर्यः काप्यः कुमारहारितात् ।  
+> कुमारहारितो गालवात् ।  
+> गालवो विदर्भीकौण्डिन्यात् ।  
+> विदर्भीकौण्डिन्यो वत्सनपातो बाभ्रवात् ।  
+> वत्सनपाद् बाभ्रवः पथः सौभरात् ।  
+> पन्थाः सौभरो ऽयास्याद् आङ्गिरसात् ।  
+> अयास्य आङ्गिरस आभूतेस् त्वाष्ट्रात् ।  
+> आभूतिस् त्वाष्ट्रो विश्वरूपात् त्वाष्ट्रात् ।  
+> विश्वरूपस् त्वाष्ट्रो ऽश्विभ्याम् ।  
+> अश्विनौ दधीच आथर्वणात् ।  
+> दध्यङ्ङ् आथर्वणो ऽथर्वणो दैवात् ।  
+> अथर्वा दैवो मृत्योः प्राध्वंसनात् ।  
+> मृत्युः प्राध्वंसनः प्रध्वंसनात् ।  
+> प्रध्वंसन एकर्षेः ।  
+> एकर्षिर् विप्रचित्तेः ।  
+> विप्रचित्तिर् व्यष्टेर् ।  
+> व्यष्टिः सनारोः ।  
+> सनारुः सनातनात् ।  
+> सनातनः सनगात् ।  
+> सनगः परमेष्ठिनः ।  
+> परमेष्ठी ब्रह्मणः ।  
+> ब्रह्म स्वयंभु ।  
+> ब्रह्मणे नमः ॥
+
+[Source edition](<https://upanishads.org.in/u/brihadaranyaka/p/2.6.3>)
+
+**English summary**
+
+Read the lineage from teacher to student. Atharvan Daiva taught Dadhyañc Ātharvaṇa, who taught the Aśvins. Viśvarūpa Tvāṣṭra learned from them.
+
+**Context**
+
+This lineage follows the honey teaching. It identifies teachers without attributing the head exchange to their curriculum.
+
+### 45. Indra’s many forms — Ṛgveda 6.47.18
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-45)
+
+**Ṛgveda 6.47.18**
+
+> रूपंरूपं प्रतिरूपो बभूव तदस्य रूपं प्रतिचक्षणाय ।  
+> इन्द्रो मायाभिः पुरुरूप ईयते युक्ता ह्यस्य हरयः शता दश ॥१८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_६.४७>)
+
+**English summary**
+
+Indra takes a corresponding form for each form and goes about in many shapes through his powers.
+
+**Context**
+
+The Bṛhadāraṇyaka quotes this verse at the end of the honey teaching. The hymn itself does not name Dadhyañc here.
+
+### 46. Viśpalā — Ṛgveda 1.116.15
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-46)
+
+**Ṛgveda 1.116.15**
+
+> चरित्रं हि वेरिवाच्छेदि पर्णमाजा खेलस्य परितक्म्यायाम् ।  
+> सद्यो जङ्घामायसीं विश्पलायै धने हिते सर्तवे प्रत्यधत्तम् ॥१५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.११६>)
+
+**English summary**
+
+The Aśvins fitted an iron leg for Viśpalā after she lost a leg, enabling her to enter the contest.
+
+**Context**
+
+The same hymn recalls Dadhyañc in verse 12. This is evidence for another kind of replacement in the poetry.
+
+### 47. A prayer for healing — Atharvaveda 4.12.1–7
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-47)
+
+**Atharvaveda 4.12.1**
+
+> रोहण्यसि रोहण्यस्थ्नश्छिन्नस्य रोहणी ।  
+> रोहयेदमरुन्धति ॥१॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.2**
+
+> यत्ते रिष्टं यत्ते द्युत्तमस्ति पेष्ट्रं त आत्मनि ।  
+> धाता तद्भद्रया पुनः सं दधत्परुषा परुः ॥२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.3**
+
+> सं ते मज्जा मज्ज्ञा भवतु समु ते परुषा परुः ।  
+> सं ते मांसस्य विस्रस्तं समस्थ्यपि रोहतु ॥३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.4**
+
+> मज्जा मज्ञा सं धीयतां चर्मणा चर्म रोहतु ।  
+> असृक्ते अस्थि रोहतु मांसं मांसेन रोहतु ॥४॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.5**
+
+> लोम लोम्ना सं कल्पया त्वचा सं कल्पया त्वचम् ।  
+> असृक्ते अस्थि रोहतु छिन्नं सं धेह्योषधे ॥५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.6**
+
+> स उत्तिष्ठ प्रेहि प्र द्रव रथः सुचक्रः ।  
+> सुपविः सुनाभिः प्रति तिष्ठोर्ध्वः ॥६॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**Atharvaveda 4.12.7**
+
+> यदि कर्तं पतित्वा संशश्रे यदि वाश्मा प्रहृतो जघान ।  
+> ऋभू रथस्येवाङ्गानि सं दधत्परुषा परुः ॥७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_४/सूक्तम्_१२>)
+
+**English summary**
+
+The speaker invokes healing for broken bone, marrow, flesh, skin and other tissues. Like is to come together with like. The last two stanzas compare the injured person and the joining of limbs to a chariot and its parts.
+
+**Context**
+
+The hymn calls for reunification after injury. There is no animal donor.
+
+### 48. Bones and the horse’s head — Atharvaveda 20.41.1–2
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-48)
+
+**Atharvaveda 20.41.1**
+
+> इन्द्रो दधीचो अस्थभिर्वृत्राण्यप्रतिष्कुतः ।  
+> जघान नवतीर्नव ॥१॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_२०/सूक्तम्_०४१>)
+
+**Atharvaveda 20.41.2**
+
+> इच्छन् अश्वस्य यच्छिरः पर्वतेष्वपश्रितम् ।  
+> तद्विदच्छर्यणावति ॥२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_२०/सूक्तम्_०४१>)
+
+**English summary**
+
+Indra strikes with Dadhīci’s bones. The next stanza recalls the discovery of the horse’s head at Śaryaṇāvat.
+
+**Context**
+
+These stanzas repeat Ṛgveda 1.84.13–14. Counting the two recitations as independent stories would exaggerate the evidence.
+
+### 49. Indra’s speech — Ṛgveda 10.48.2
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-49)
+
+**Ṛgveda 10.48.2**
+
+> अहमिन्द्रो रोधो वक्षो अथर्वणस्त्रिताय गा अजनयमहेरधि ।  
+> अहं दस्युभ्यः परि नृम्णमा ददे गोत्रा शिक्षन्दधीचे मातरिश्वने ॥२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ऋग्वेद:_सूक्तं_१०.४८>)
+
+**English summary**
+
+In a first-person speech, Indra refers to the chest of Atharvan’s son, water for Trita, wealth from the Dasyus, and Dadhyañc and Mātariśvan.
+
+**Context**
+
+The word वक्षः normally means ‘chest’. The verse has no explicit word for a head. A separate commentary discusses the word.
+
+[Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
+
+### 50. Tvaṣṭṛ and the weapon — Mahābhārata 3.98.20–23
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-50)
+
+**Mahābhārata 3.98.20**
+
+> ततो दधीचः परमप्रतीतः सुरोत्तमांस्तानिदमभ्युवाच । करोमि यद्वो हितमद्य देवाः स्वं चापि देहं त्वहमुत्सृजामि ॥ २० ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/3.98>)
+
+**Mahābhārata 3.98.21**
+
+> स एवमुक्त्वा द्विपदां वरिष्ठः प्राणान्वशी स्वान्सहसोत्ससर्ज । ततः सुरास्ते जगृहुः परासोरस्थीनि तस्याथ यथोपदेशम् ॥ २१ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/3.98>)
+
+**Mahābhārata 3.98.22**
+
+> प्रहृष्टरूपाश्च जयाय देवास्त्वष्टारमागम्य तमर्थमूचुः । त्वष्टा तु तेषां वचनं निशम्य प्रहृष्टरूपः प्रयतः प्रयत्नात् ॥ २२ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/3.98>)
+
+**Mahābhārata 3.98.23**
+
+> चकार वज्रं भृशमुग्ररूपं कृत्वा च शक्रं स उवाच हृष्टः । अनेन वज्रप्रवरेण देव भस्मीकुरुष्वाद्य सुरारिमुग्रम् ॥ २३ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/3.98>)
+
+**English summary**
+
+Dadhīci willingly leaves his body. The gods collect the bones and take them to Tvaṣṭṛ, who makes the thunderbolt.
+
+**Context**
+
+This account speaks of the body and bones. It does not single out the horse’s skull.
+
+### 51. Dhātṛ and the weapon — Mahābhārata 12.329.25–27
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-51)
+
+**Mahābhārata 12.329.25**
+
+> तान्ब्रह्मोवाच ऋषिर्भार्गवस्तपस्तप्यते दधीचः । स याच्यतां वरं यथा कलेवरं जह्यात् । तस्यास्थिभिर्वज्रं क्रियतामिति ॥ २५ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.329>)
+
+**Mahābhārata 12.329.26**
+
+> देवास्तत्रागच्छन्यत्र दधीचो भगवानृषिस्तपस्तेपे । सेन्द्रा देवास्तमभिगम्योचुर्भगवंस्तपसः कुशलमविघ्नं चेति । तान्दधीच उवाच स्वागतं भवद्भ्यः किं क्रियताम् । यद्वक्ष्यथ तत्करिष्यामीति । ते तमब्रुवञ्शरीरपरित्यागं लोकहितार्थं भगवान्कर्तुमर्हतीति । अथ दधीचस्तथैवाविमनाः सुखदुःखसमो महायोगी आत्मानं समाधाय शरीरपरित्यागं चकार ॥ २६ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.329>)
+
+**Mahābhārata 12.329.27**
+
+> तस्य परमात्मन्यवसृते तान्यस्थीनि धाता संगृह्य वज्रमकरोत् । तेन वज्रेणाभेद्येनाप्रधृष्येण ब्रह्मास्थिसंभूतेन विष्णुप्रविष्टेनेन्द्रो विश्वरूपं जघान । शिरसां चास्य छेदनमकरोत् । तस्मादनन्तरं विश्वरूपगात्रमथनसंभवं त्वष्ट्रोत्पादितमेवारिं वृत्रमिन्द्रो जघान ॥ २७ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.329>)
+
+**English summary**
+
+The gods ask the sage for his body for the world’s welfare. He relinquishes it. Dhātṛ makes the thunderbolt from the bones. Indra kills Viśvarūpa and then Vṛtra.
+
+**Context**
+
+This telling calls the sage a Bhārgava and names Dhātṛ as maker. Compare Tvaṣṭṛ in Book 3 and Viśvakarman in Bhāgavata 6.10.13.
+
+### 52. A second body — Mahābhārata 12.335.43–45, 53–54
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-52)
+
+**Mahābhārata 12.335.43**
+
+> एवं स्तुतः स भगवान्पुरुषः सर्वतोमुखः । जहौ निद्रामथ तदा वेदकार्यार्थमुद्यतः । ऐश्वरेण प्रयोगेण द्वितीयां तनुमास्थितः ॥ ४३ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.335>)
+
+**Mahābhārata 12.335.44**
+
+> सुनासिकेन कायेन भूत्वा चन्द्रप्रभस्तदा । कृत्वा हयशिरः शुभ्रं वेदानामालयं प्रभुः ॥ ४४ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.335>)
+
+**Mahābhārata 12.335.45**
+
+> तस्य मूर्धा समभवद्द्यौः सनक्षत्रतारका । केशाश्चास्याभवन्दीर्घा रवेरंशुसमप्रभाः ॥ ४५ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.335>)
+
+**Mahābhārata 12.335.53**
+
+> एतस्मिन्नन्तरे राजन्देवो हयशिरोधरः । जग्राह वेदानखिलान्रसातलगतान्हरिः । प्रादाच्च ब्रह्मणे भूयस्ततः स्वां प्रकृतिं गतः ॥ ५३ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.335>)
+
+**Mahābhārata 12.335.54**
+
+> स्थापयित्वा हयशिर उदक्पूर्वे महोदधौ । वेदानामालयश्चापि बभूवाश्वशिरास्ततः ॥ ५४ ॥
+
+[Source edition](<https://ambuda.org/texts/mahabharatam/12.335>)
+
+**English summary**
+
+The Lord takes a second body through divine power. He fashions a white horse’s head as the seat of the Vedas. After recovering the Vedas he returns to his own nature.
+
+**Context**
+
+The account describes creation of a form. No donor horse is taken and no previous head is removed in these verses.
+
+### 53. Mārīca becomes a deer — Rāmāyaṇa 3.42.14–15
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-53)
+
+**Rāmāyaṇa 3.42.14**
+
+> क्रियतां तत् सखे शीघ्रं यदर्थं वयमागताः।  
+> स रावणवचः श्रुत्वा मारीचो राक्षसस्तदा॥ १४॥
+
+[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४२>)
+
+**Rāmāyaṇa 3.42.15**
+
+> मृगो भूत्वाऽऽश्रमद्वारि रामस्य विचचार ह।  
+> स तु रूपं समास्थाय महदद्भुतदर्शनम्॥ १५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४२>)
+
+**English summary**
+
+At Rāvaṇa’s request Mārīca becomes a deer and roams about the entrance to Rāma’s hermitage.
+
+**Context**
+
+The assumption of a form is reversible in the later scene.
+
+### 54. Mārīca relinquishes the form — Rāmāyaṇa 3.44.20
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-54)
+
+**Rāmāyaṇa 3.44.20**
+
+> तेन मर्मणि निर्विद्धं शरेणानुपमेन हि।  
+> मृगरूपं तु तत् त्यक्त्वा राक्षसं रूपमास्थितः॥ २०॥
+
+[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४४>)
+
+**English summary**
+
+Wounded by the arrow, he abandons the deer form and assumes his rākṣasa form.
+
+**Context**
+
+The two verbs mark the relinquishing and resuming of forms.
+
+### 55. Mixed forms — Bhāgavata 6.9.40
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-55)
+
+**Bhāgavata 6.9.40**
+
+> त्रिभुवनात्मभवन त्रिविक्रम त्रिनयन त्रिलोकमनोहरानुभाव तवैव विभूतयो दितिजदनुजादयश्चापि तेषामुपक्रमसमयोऽयमिति स्वात्ममायया सुरनरमृगमिश्रितजलचराकृतिभिर्यथापराधं दण्डं दण्डधर दधर्थ एवमेनमपि भगवन् जहि त्वाष्ट्रमुत यदि मन्यसे ॥ ४० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_९>)
+
+**English summary**
+
+The gods address the Lord as one who, through his own power, assumes divine, human, animal, mixed and aquatic shapes to punish wrongdoing. They ask him to strike the son of Tvaṣṭṛ.
+
+**Context**
+
+This is an explicit category for mixed forms. The same chapter later names Dadhyañc and the Aśvins. It gives no instruction to assemble those forms from separate bodies.
+
+### 56. Three gifts of Dadhyañc — Bhāgavata 6.9.51–54
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-56)
+
+**Bhāgavata 6.9.51**
+
+> मघवन् यात भद्रं वो दध्यञ्चमृषिसत्तमम् ।  
+> विद्याव्रततपःसारं गात्रं याचत मा चिरम् ॥ ५१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_९>)
+
+**Bhāgavata 6.9.52**
+
+> स वा अधिगतो दध्यङ्ङश्विभ्यां ब्रह्म निष्कलम् ।  
+> यद्वा अश्वशिरो नाम तयोरमरतां व्यधात् ॥ ५२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_९>)
+
+**Bhāgavata 6.9.53**
+
+> दध्यङ्ङाथर्वणस्त्वष्ट्रे वर्माभेद्यं मदात्मकम् ।  
+> विश्वरूपाय यत्प्रादात्त्वष्टा यत्त्वमधास्ततः ॥ ५३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_९>)
+
+**Bhāgavata 6.9.54**
+
+> युष्मभ्यं याचितोऽश्विभ्यां धर्मज्ञोऽङ्गानि दास्यति ।  
+> ततस्तैरायुधश्रेष्ठो विश्वकर्मविनिर्मितः ।  
+> येन वृत्रशिरो हर्ता मत्तेजौपबृंहितः ॥ ५४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_९>)
+
+**English summary**
+
+The Lord directs the gods to Dadhyañc. The passage recalls knowledge called Aśvaśiras associated with the immortality of the Aśvins, armour passed through Tvaṣṭṛ and Viśvarūpa to Indra, and the promised bodily gift for a weapon made by Viśvakarman.
+
+**Context**
+
+These are three distinct transmissions. The name of the teaching recalls a horse’s head. The verses do not teach the act of attaching one.
+
+### 57. Viśvakarman’s weapon — Bhāgavata 6.10.11–13
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-57)
+
+**Bhāgavata 6.10.11**
+
+> एवं कृतव्यवसितो दध्यङ्ङाथर्वणस्तनुम् ।  
+> परे भगवति ब्रह्मणि आत्मानं सन्नयन्जहौ ॥ ११ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_१०>)
+
+**Bhāgavata 6.10.12**
+
+> यताक्षासुमनोबुद्धिः तत्त्वदृग् ध्वस्तबन्धनः ।  
+> आस्थितः परमं योगं न देहं बुबुधे गतम् ॥ १२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_१०>)
+
+**Bhāgavata 6.10.13**
+
+> अथेन्द्रो वज्रमुद्यम्य निर्मितं विश्वकर्मणा ।  
+> मुनेः शक्तिभिरुत्सिक्तो भगवत् तेजसान्वितः ॥ १३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_१०>)
+
+**English summary**
+
+Absorbed in yoga, Dadhyañc lets go of his body. Indra raises the thunderbolt made by Viśvakarman, strengthened by the sage’s power and the Lord’s radiance.
+
+**Context**
+
+Read alongside 6.9.54 for the request. The description of Indra continues in the following verse.
+
+### 58. Narasiṃha’s features — Bhāgavata 7.8.20
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-58)
+
+**Bhāgavata 7.8.20**
+
+> मीमांसमानस्य समुत्थितोऽग्रतो नृसिंहरूपस्तदलं भयानकम्।  
+> प्रतप्तचामीकरचण्डलोचनं स्फुरत्सटाकेशरजृम्भिताननम् २०।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_८>)
+
+**English summary**
+
+The terrifying man-lion stands before him with eyes like heated gold, a tossing mane and a wide-open mouth.
+
+**Context**
+
+This is the beginning of a longer physical description in the Sanskrit Wikisource numbering.
+
+### 59. Prahlāda approaches Narasiṃha — Bhāgavata 7.9.1–5, 51
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-59)
+
+**Bhāgavata 7.9.1**
+
+> एवं सुरादयः सर्वे ब्रह्मरुद्र पुरः सराः।  
+> नोपैतुमशकन्मन्यु संरम्भं सुदुरासदम् १ ।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**Bhāgavata 7.9.2**
+
+> साक्षात्श्रीः प्रेषिता देवैर्दृष्ट्वा तं महदद्भुतम्।  
+> अदृष्टाश्रुतपूर्वत्वात्सा नोपेयाय शङ्किता २।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**Bhāgavata 7.9.3**
+
+> प्रह्रादं प्रेषयामास ब्रह्मावस्थितमन्तिके।  
+> तात प्रशमयोपेहि स्वपित्रे कुपितं प्रभुम् ३।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**Bhāgavata 7.9.4**
+
+> तथेति शनकै राजन्महाभागवतोऽर्भकः।  
+> उपेत्य भुवि कायेन ननाम विधृताञ्जलिः ४।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**Bhāgavata 7.9.5**
+
+> स्वपादमूले पतितं तमर्भकं विलोक्य देवः कृपया परिप्लुतः।  
+> उत्थाप्य तच्छीर्ष्ण्यदधात्कराम्बुजं कालाहिवित्रस्तधियां कृताभयम् ५।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**Bhāgavata 7.9.51**
+
+> श्रीनारद उवाच।  
+> एतावद्वर्णितगुणो भक्त्या भक्तेन निर्गुणः।  
+> प्रह्रादं प्रणतं प्रीतो यतमन्युरभाषत ५१।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**English summary**
+
+Even Brahmā and Rudra cannot approach the enraged Lord. Brahmā sends Prahlāda. The Lord lifts the boy and touches his head. After the prayers, he speaks with his anger restrained.
+
+**Context**
+
+These verses tell how the encounter changes. Compare the Śarabha accounts in the Śiva and Liṅga Purāṇas and the local tradition in Nārada.
+
+### 60. A horse-headed rescuer — Bhāgavata 7.9.37
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-60)
+
+**Bhāgavata 7.9.37**
+
+> तस्मै भवान्हयशिरस्तनुवं हि बिभ्रद्।  
+> वेदद्रुहावतिबलौ मधुकैटभाख्यौ।  
+> हत्वानयच्छ्रुतिगणांश्च रजस्तमश्च।  
+> सत्त्वं तव प्रियतमां तनुमामनन्ति ३७।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_७/अध्यायः_९>)
+
+**English summary**
+
+Prahlāda recalls the Lord bearing a horse-headed body, killing Madhu and Kaiṭabha and bringing back the Vedas.
+
+**Context**
+
+Compare the second body in Mahābhārata 12.335. The name Hayagrīva also belongs to an adversary in the fish story.
+
+### 61. Mohinī assumed and relinquished — Bhāgavata 8.8.42 and 8.9.27
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-61)
+
+**Bhāgavata 8.8.42**
+
+> एतस्मिन्नन्तरे विष्णुः सर्वोपायविदीश्वरः ।  
+> योषिद्रूपमनिर्देश्यं दधारपरमाद्भुतम् ॥
+
+[Source edition](<https://indike.org/pramana/in.purana.bhagavata.8.8.42>)
+
+**Bhāgavata 8.9.27**
+
+> पीतप्रायेऽमृते देवैः भगवान् लोकभावनः ।  
+> पश्यतां असुरेन्द्राणां स्वं रूपं जगृहे हरिः ॥ २७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_९>)
+
+**English summary**
+
+Viṣṇu assumes a wondrous female form. After most of the nectar has been drunk by the gods, Hari resumes his own form in full view of the asuras.
+
+**Context**
+
+The verbs describe taking and resuming forms. The onlookers’ bewilderment is described at 8.9.18.
+
+### 62. Rāhu’s surviving head — Bhāgavata 8.9.24–26
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62)
+
+**Bhāgavata 8.9.24**
+
+> देवलिङ्गप्रतिच्छन्नः स्वर्भानुर्देवसंसदि ।  
+> प्रविष्टः सोममपिबत् चन्द्रार्काभ्यां च सूचितः ॥ २४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_९>)
+
+**Bhāgavata 8.9.25**
+
+> चक्रेण क्षुरधारेण जहार पिबतः शिरः ।  
+> हरिस्तस्य कबन्धस्तु सुधयाप्लावितोऽपतत् ॥ २५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_९>)
+
+**Bhāgavata 8.9.26**
+
+> शिरस्त्वमरतां नीतं अजो ग्रहमचीकॢपत् ।  
+> यस्तु पर्वणि चन्द्रार्कौ अभिधावति वैरधीः ॥ २६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_९>)
+
+**English summary**
+
+Disguised as a god, Svarbhānu drinks nectar. Hari cuts off his head with the discus. The body falls, but the head becomes immortal and Brahmā makes it a celestial power.
+
+**Context**
+
+This is survival after separation. The passage describes no replacement head.
+
+### 63. Varāha grows — Bhāgavata 3.13.18–19
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-63)
+
+**Bhāgavata 3.13.18**
+
+> इत्यभिध्यायतो नासा विवरात्सहसानघ ।  
+> वराहतोको निरगाद् अङ्गुष्ठपरिमाणकः ॥ १८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_३/अध्यायः_१३>)
+
+**Bhāgavata 3.13.19**
+
+> तस्याभिपश्यतः खस्थः क्षणेन किल भारत ।  
+> गजमात्रः प्रववृधे तदद्भुतं अभून्महत् ॥ १९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_३/अध्यायः_१३>)
+
+**English summary**
+
+A young boar the size of a thumb comes from the nostril and, in a moment, grows as large as an elephant.
+
+**Context**
+
+The elephant is a measure of size. The form is a boar throughout.
+
+### 64. Kūrma supports the mountain — Bhāgavata 8.7.9
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-64)
+
+**Bhāgavata 8.7.9**
+
+> विलोक्य विघ्नेशविधिं तदेश्वरो दुरन्तवीर्योऽवितथाभिसन्धिः।  
+> कृत्वा वपुः कच्छपमद्भुतं महत्प्रविश्य तोयं गिरिमुज्जहार ९।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_७>)
+
+**English summary**
+
+The Lord makes a great tortoise body, enters the water and lifts the mountain.
+
+**Context**
+
+The verb takes a whole body as its object.
+
+### 65. Matsya and the other Hayagrīva — Bhāgavata 8.24.8–9
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-65)
+
+**Bhāgavata 8.24.8**
+
+> कालेनागतनिद्रस्य धातुः शिशयिषोर्बली ।  
+> मुखतो निःसृतान् वेदान् हयग्रीवोऽन्तिकेऽहरत् ॥ ८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_२४>)
+
+**Bhāgavata 8.24.9**
+
+> ज्ञात्वा तद् दानवेन्द्रस्य हयग्रीवस्य चेष्टितम् ।  
+> दधार शफरीरूपं भगवान् हरिरीश्वरः ॥ ९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_२४>)
+
+**English summary**
+
+Hayagrīva steals the Vedas as they issue from the creator’s mouth. Hari recognises the deed of the demon king and takes the form of a fish.
+
+**Context**
+
+This Hayagrīva is the thief. In 7.9.37 the horse-headed Lord is the rescuer.
+
+### 66. Vāmana expands — Bhāgavata 8.20.21
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-66)
+
+**Bhāgavata 8.20.21**
+
+> तद्वामनं रूपमवर्धताद्भुतं  
+> हरेरनन्तस्य गुणत्रयात्मकम् ।  
+> भूः खं दिशो द्यौर्विवराः पयोधयः  
+> तिर्यङ्नृदेवा ऋषयो यदासत ॥ २१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_८/अध्यायः_२०>)
+
+**English summary**
+
+Hari’s dwarf form expands to encompass earth, sky, oceans and living beings.
+
+**Context**
+
+This change concerns scale and the extent of the body.
+
+### 67. Avatāras · 1–9 — Bhāgavata 1.3.6–14
+
+Avatāra list · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-67)
+
+**Bhāgavata 1.3.6**
+
+> स एव प्रथमं देवः कौमारं सर्गमाश्रितः।  
+> चचार दुश्चरं ब्रह्मा ब्रह्मचर्यमखण्डितम् ॥६॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.7**
+
+> द्वितीयं तु भवायास्य रसातलगतां महीम्।  
+> उद्धरिष्यन् उपादत्त यज्ञेशः सौकरं वपुः ॥७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.8**
+
+> तृतीयं ऋषिसर्गं वै देवर्षित्वमुपेत्य सः ।  
+> तन्त्रं सात्वतमाचष्ट नैष्कर्म्यं कर्मणां यतः॥८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.9**
+
+> तुर्ये धर्मकलासर्गे नरनारायणौ ऋषी ।  
+> भूत्वात्मोपशमोपेतं अकरोद् दुश्चरं तपः॥९॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.10**
+
+> पञ्चमः कपिलो नाम सिद्धेशः कालविप्लुतम् ।  
+> प्रोवाचासुरये सांख्यं तत्त्वग्रामविनिर्णयम्॥१०॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.11**
+
+> षष्ठे अत्रेरपत्यत्वं वृतः प्राप्तोऽनसूयया।  
+> आन्वीक्षिकीमलर्काय प्रह्लादादिभ्य ऊचिवान्॥११।
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.12**
+
+> ततः सप्तम आकूत्यां रुचेर्यज्ञोऽभ्यजायत ।  
+> स यामाद्यैः सुरगणैः अपात् स्वायंभुवान्तरम्।१२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.13**
+
+> अष्टमे मेरुदेव्यां तु नाभेर्जात उरुक्रमः ।  
+> दर्शयन्वर्त्म धीराणां सर्वाश्रम नमस्कृतम् ॥१३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.14**
+
+> ऋषिभिर्याचितो भेजे नवमं पार्थिवं वपुः ।  
+> दुग्धेमामोषधीर्विप्राः तेनायं स उशत्तमः॥१४॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**English summary**
+
+The Kumāras, Varāha, Nārada, Nara and Nārāyaṇa, Kapila, Dattātreya, Yajña, Ṛṣabha and Pṛthu. The sequence includes ascetics, teachers, a ruler and a boar body.
+
+**Context**
+
+The labels use conventional identifications where the text describes a figure by lineage or deed. Some positions include more than one person.
+
+### 68. Avatāras · 10–15 — Bhāgavata 1.3.15–19
+
+Avatāra list · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-68)
+
+**Bhāgavata 1.3.15**
+
+> रूपं स जगृहे मात्स्यं चाक्षुषोदधिसंप्लवे।  
+> नाव्यारोप्य महीमय्यां अपाद् वैवस्वतं मनुम्॥१५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.16**
+
+> सुरासुराणां उदधिं मथ्नतां मन्दराचलम् ।  
+> दध्रे कमठरूपेण पृष्ठ एकादशे विभुः ॥१६॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.17**
+
+> धान्वन्तरं द्वादशमं त्रयोदशममेव च।  
+> अपाययत्सुरान्अन्यान् मोहिन्या मोहयन्स्त्रिया॥१७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.18**
+
+> चतुर्दशं नारसिंहं बिभ्रद् दैत्येन्द्रमूर्जितम् ।  
+> ददार करजैरूरौ एरकां कटकृत् यथा॥१८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.19**
+
+> पञ्चदशं वामनकं कृत्वागादध्वरं बलेः।  
+> पदत्रयं याचमानः प्रत्यादित्सुस्त्रिविष्टपम्॥१९॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**English summary**
+
+Matsya saves Manu. Kūrma supports the mountain. Dhanvantari and Mohinī feature in the nectar episode. Narasiṃha tears the demon king with his claws. Vāmana asks Bali for three steps.
+
+**Context**
+
+Verse 17 contains two positions. In verse 18 the man-lion form is already being borne when the action starts.
+
+### 69. Avatāras · 16–20 — Bhāgavata 1.3.20–23
+
+Avatāra list · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-69)
+
+**Bhāgavata 1.3.20**
+
+> अवतारे षोडशमे पश्यन् ब्रह्मद्रुहो नृपान् ।  
+> त्रिःसप्तकृत्वः कुपितो निःक्षत्रां अकरोन्महीम्॥२०॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.21**
+
+> ततः सप्तदशे जातः सत्यवत्यां पराशरात् ।  
+> चक्रे वेदतरोः शाखा दृष्ट्वा पुंसोऽल्पमेधसः॥२१॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.22**
+
+> नरदेवत्वमापन्नः सुरकार्यचिकीर्षया ।  
+> समुद्रनिग्रहादीनि चक्रे वीर्याण्यतः परम्॥२२॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.23**
+
+> एकोनविंशे विंशतिमे वृष्णिषु प्राप्य जन्मनी ।  
+> रामकृष्णाविति भुवो भगवान् अहरद्भरम्॥२३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**English summary**
+
+Paraśurāma acts against the rulers. Vyāsa branches the Veda. Rāma acts for the gods. Balarāma and Kṛṣṇa are born among the Vṛṣṇis and relieve the earth’s burden.
+
+**Context**
+
+The names in the summary include identifications by deed. Verse 23 explicitly counts two births.
+
+### 70. Avatāras · Buddha, Kalki and beyond — Bhāgavata 1.3.24–26
+
+Avatāra list · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-70)
+
+**Bhāgavata 1.3.24**
+
+> ततः कलौ सम्प्रवृत्ते सम्मोहाय सुरद्विषाम् ।  
+> बुद्धो नाम्नाञ्जनसुतः कीकटेषु भविष्यति ॥
+
+[Source edition](<https://indike.org/pramana/in.purana.bhagavata.1.3>)
+
+**Bhāgavata 1.3.25**
+
+> अथासौ युगसंध्यायां दस्युप्रायेषु राजसु ।  
+> जनिता विष्णुयशसो नाम्ना कल्किर्जगत्पतिः॥२५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**Bhāgavata 1.3.26**
+
+> अवतारा ह्यसङ्ख्येया हरेः सत्त्वनिधेर्द्विजाः ।  
+> यथाविदासिनःकुल्याः सरसः स्युः सहस्रशः॥२६॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१/अध्यायः_३>)
+
+**English summary**
+
+Buddha and Kalki are foretold. The text then likens Hari’s innumerable descents to thousands of streams flowing from a lake.
+
+**Context**
+
+The two future figures follow the twenty numbered positions. Verse 26 leaves the list open. Verse 24 follows Pramāṇa for the parent’s name.
+
+### 71. Gaṇeśa’s first head — Śiva Purāṇa 2.4.16.34–35
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-71)
+
+**Śiva Purāṇa 2.4.16.34**
+
+> एतदंतरमासाद्य शूलपाणिस्तथोत्तरे ॥  
+> आगत्य च त्रिशूलेन तच्छिरो निरकृंतत ॥३४॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१६>)
+
+**Śiva Purāṇa 2.4.16.35**
+
+> छिन्ने शिरसि तस्यैव गणनाथस्य नारद ॥  
+> गणसैन्यं देवसैन्यमभवच्च सुनिश्चलम्॥३५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१६>)
+
+**English summary**
+
+Śiva seizes an opportunity and cuts off the head with his trident. Both armies fall still.
+
+**Context**
+
+The weapon and agent are explicit. Compare the glance of Śani in two other accounts.
+
+### 72. Śiva’s instruction — Śiva Purāṇa 2.4.17.47–48
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-72)
+
+**Śiva Purāṇa 2.4.17.47**
+
+> उत्तरस्यां पुनर्यात प्रथमं यो मिलेदिह॥  
+> तच्छिरश्च समाहृत्य योजनीयं कलेवरे ॥ ४७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**Śiva Purāṇa 2.4.17.48**
+
+> ॥ ब्रह्मोवाच ॥  
+> ततस्तैस्तत्कृतं सर्वं शिवाज्ञाप्रतिपालकैः ॥  
+> कलेवरं समानीय प्रक्षाल्य विधिवच्च तत् ॥४८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**English summary**
+
+The party must go north and bring the head of the first being they meet to join to the body. Those obeying Śiva bring and wash the body.
+
+**Context**
+
+The instruction precedes the encounter. It does not name an elephant in advance.
+
+### 73. Gaṇeśa revives — Śiva Purāṇa 2.4.17.52–56
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-73)
+
+The stanza between 54 and 56 is printed ९५ in the online text. Its position supplies the reference 55 here.
+
+**Śiva Purāṇa 2.4.17.52**
+
+> ब्रह्मोवाच ॥  
+> ततस्ते तु विरेजुश्च पार्षदाश्च सुराः सुखम् ॥  
+> अथ तद्वचनं श्रुत्वा शिवोक्तं पर्यपालयन् ॥ ५२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**Śiva Purāṇa 2.4.17.53**
+
+> ऊचुस्ते च तदा तत्र ब्रह्मविष्णुसुरास्तथा ॥  
+> प्रणम्येशं शिवं देवं स्वप्रभुं गुणवर्जितम् ॥ ५३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**Śiva Purāṇa 2.4.17.54**
+
+> यस्मात्त्वत्तेजसस्सर्वे वयं जाता महात्मनः ॥  
+> त्वत्तेजस्तत्समायातु वेदमंत्राभियोगतः ॥५४॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**Śiva Purāṇa 2.4.17.55 (printed 95)**
+
+> इत्येवमभिमंत्रेण मंत्रितं जलमुत्तमम्॥  
+> स्मृत्वा शिवं समेतास्ते चिक्षिपुस्तत्कलेवरे ॥९५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**Śiva Purāṇa 2.4.17.56**
+
+> तज्जलस्पर्शमात्रेण चिद्युतो जीवितो द्रुतम् ॥  
+> तदोत्तस्थौ सुप्त इव स बालश्च शिवेच्छया ॥ ५६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_४_(कुमारखण्डः)/अध्यायः_१७>)
+
+**English summary**
+
+Brahmā, Viṣṇu and the gods appeal to Śiva’s power. Together they sprinkle consecrated water on the body. At its touch the child regains consciousness and rises as if from sleep, by Śiva’s will.
+
+**Context**
+
+The head has already been joined in verses 50–51. This sequence distinguishes the participants in the prayer and revival from the earlier instruction.
+
+### 74. Dakṣa’s lost head — Śiva Purāṇa 2.2.42.22–27
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-74)
+
+**Śiva Purāṇa 2.2.42.22**
+
+> विशिरस्कं च तं दृष्ट्वा शंकरो लोकशंकरः ॥  
+> वीरभद्रमुवाचाग्रे विहसन्मुनिसत्तम ॥ २२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**Śiva Purāṇa 2.2.42.23**
+
+> शिरः कुत्रेति तेनोक्ते वीरभद्रोऽब्रवीत्प्रभुः ॥  
+> मया शिरो हुतं चाग्नौ तदानीमेव शंकर ॥२३॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**Śiva Purāṇa 2.2.42.24**
+
+> इति श्रुत्वा वचस्तस्य वीरभद्रस्य शंकरः ॥  
+> देवान् तथाज्ञपत्प्रीत्या यदुक्तं तत्पुरा प्रभुः ॥ २४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**Śiva Purāṇa 2.2.42.25**
+
+> विधाय कार्त्स्न्येन च तद्यदाह भगवान् भवः ॥  
+> मया विष्ण्वादयः सर्वे भृग्वादीनथ सत्वरम् ॥२५॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**Śiva Purāṇa 2.2.42.26**
+
+> अथ प्रजापतेस्तस्य सवनीयपशोश्शिरः॥  
+> बस्तस्य संदधुश्शंभोः कायेनारं सुशासनात्॥२६॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**Śiva Purāṇa 2.2.42.27**
+
+> संधीयमाने शिरसि शंभुसद्दृष्टिवीक्षितः ॥  
+> सद्यस्सुप्त इवोत्तस्थौ लब्धप्राणः प्रजापतिः॥२७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_४२>)
+
+**English summary**
+
+Vīrabhadra says he consigned the head to fire. On Śiva’s orders a he-goat’s head is joined to the body. Under Śiva’s gaze Dakṣa regains life and rises as if from sleep.
+
+**Context**
+
+Verse 26 has a plural verb for joining. Compare the singular attribution to Brahmā in 7.1.23.37.
+
+### 75. Śukra repairs Dadhīci — Śiva Purāṇa 2.2.38.17–20
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-75)
+
+**Śiva Purāṇa 2.2.38.17**
+
+> वज्रेण तं च चिच्छेद दधीचं ताडितः क्षुवः॥  
+> जगर्जातीव संक्रुद्धो ब्रह्मांडाधिपतिः कुधीः ॥१७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_३८>)
+
+**Śiva Purāṇa 2.2.38.18**
+
+> पपात भूमौ निहतो तेन वज्रेण भार्गवः॥  
+> शुक्रं सस्मार क्षुवकृद्भार्गवस्य कुलंधरः॥१८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_३८>)
+
+**Śiva Purāṇa 2.2.38.19**
+
+> शुक्रोथ संधयामास ताडितं च क्षुवेन तु॥  
+> योगी दधीचस्य तदा देहमागत्य सद्रुतम्॥१९॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_३८>)
+
+**Śiva Purāṇa 2.2.38.20**
+
+> संधाय पूर्ववद्देहं दधीचस्याह भार्गवः ॥  
+> शिवभक्ताग्रणीर्भृत्यं जयविद्याप्रवर्तकः ॥ २० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_३८>)
+
+**English summary**
+
+Kṣuva strikes Dadhīci with the thunderbolt. The sage recalls Śukra, who comes and restores his body to its former condition.
+
+**Context**
+
+The reported repair concerns Dadhīci’s body after a different injury. No horse, exchanged head or Aśvins appear in this selection.
+
+### 76. Śukra’s intervention — Liṅga Purāṇa 1.35.12–14
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-76)
+
+**Liṅga Purāṇa 1.35.12**
+
+> यथा वज्रधरः श्रीमान्बलवांस्तमसान्वितः॥  
+> पपात भूमौ निहतो वज्रेण द्विजपुंगवः॥ ३५.१२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_३५>)
+
+**Liṅga Purāṇa 1.35.13**
+
+> सस्मार च तदा तत्र दुःखाद्वै भार्गवं मुनिम्॥  
+> शुक्रोपि संधयामास ताडितं कुलिशेन तम्॥ ३५.१३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_३५>)
+
+**Liṅga Purāṇa 1.35.14**
+
+> योगादेत्य दधीचस्य देहं देहभृतांवरः॥  
+> संधाय पूर्ववद्देहं दधीचस्याह भार्गवः॥ ३५.१४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_३५>)
+
+**English summary**
+
+The sage falls when struck. Śukra comes by yoga and joins Dadhīci’s body as it was before.
+
+**Context**
+
+The wording closely parallels Śiva Purāṇa 2.2.38.19–20. The words for joining alone cannot establish a donor.
+
+### 77. Śarabha’s intervention — Śarabha Upaniṣad 4–6
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-77)
+
+**Śarabha Upaniṣad 4**
+
+> यो घोरं वेषमास्थाय शरभाख्यं महेश्वरः ।  
+> नृसिंहं लोकहन्तारं संजघान महाबलः ॥ ४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शरभोपनिषत्>)
+
+**Śarabha Upaniṣad 5**
+
+> हरिं हरन्तं पादाभ्यामनुयान्ति सुरेश्वराः ।  
+> मावधीः पुरुषं विष्णुं विक्रमस्व महानसि ॥ ५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शरभोपनिषत्>)
+
+**Śarabha Upaniṣad 6**
+
+> कृपया भगवान्विष्णुं विददार नखैः खरैः ।  
+> चर्माम्बरो महावीरो वीरभद्रो बभूव ह ॥ ६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/शरभोपनिषत्>)
+
+**English summary**
+
+Maheśvara takes the fearsome guise called Śarabha and strikes down Narasiṃha. The gods plead that Viṣṇu be spared. The next verse describes tearing with claws and names Vīrabhadra.
+
+**Context**
+
+The violent language and the plea stand together. This account differs from the prayer of Prahlāda. Verse 4 describes assuming a guise.
+
+### 78. Śani fits the elephant head — Bhaviṣya Purāṇa, Pratisarga 3.4.12.95–100
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-78)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.95**
+
+> एतस्मिन्नंतरे तत्र सूर्यपुत्रः शनिः स्वयम् ॥  
+> क्रूरदृष्टिः समायातः कालात्मा देवमण्डपे ॥ ९५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.96**
+
+> तस्य दर्शनमात्रेण स बालो विशिरा ह्यभूत् ॥  
+> हाहाकारो महाँश्चासीत्कैलासे गुह्यकालये ॥ ९६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.97**
+
+> तच्छिरश्चंद्रलोके वै तुलासंस्थे दिवाकरे ॥  
+> सप्तविंशद्दिनान्येव प्रकाशयति भूतले ॥ ९७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.98**
+
+> निंदितो दैवतैस्तत्र शनिर्जनभयंकरः ॥  
+> गजस्य मस्तकं छित्त्वा दन्तैकं रागरूपि यत् ॥ ९८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.99**
+
+> तच्छिशोः कंधरे रक्तेऽरोपयत्सूर्यसंभवः ॥  
+> गज योन्या स्तुतो ब्रह्मा कर्कटस्य तदा शिरः ॥ ९९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**Bhaviṣya Purāṇa, Pratisarga 3.4.12.100**
+
+> समारोप्य तु तद्योनिः कर्कटो विशिरीकृतः ॥  
+> एवं गजाननो जातो गणेशश्चेश्वरः स्वयम् ॥ १००
+
+[Source edition](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/तृतीय_पर्व_चतुर्थ_भागः/अध्यायः_१२>)
+
+**English summary**
+
+At Śani’s appearance the child loses his head. Reproached by the gods, Śani cuts off a one-tusked elephant’s head. The son of the Sun places it on the child’s neck. The account calls the child Gaṇeśa.
+
+**Context**
+
+Read verses 98–99 together to identify Śani. The difficult continuation about a crab should be checked against another witness. This is the Pratisarga account in the linked edition.
+
+### 79. Hari obtains the elephant’s head — Brahmavaivarta Purāṇa 3.12.10–13
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-79)
+
+**Brahmavaivarta Purāṇa 3.12.10**
+
+> तान्सर्वान्मूर्च्छितान्दृष्ट्वैवारुह्य गरुडं हरिः ॥  
+> जगाम पुष्पभद्रां स चोत्तरस्यां दिशि स्थिताम् ॥ १० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+**Brahmavaivarta Purāṇa 3.12.11**
+
+> पुष्पभद्रानदीतीरे ह्यपश्यत्कानने स्थितम् ॥  
+> गजेन्द्रं निद्रितं तत्र शयानं हस्तिनीयुतम् ॥ ११ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+**Brahmavaivarta Purāṇa 3.12.12**
+
+> तथोदक्छिरसं रम्यं मूर्च्छितं सुरतश्रमात् ॥  
+> परितः शावकात्कृत्वा परमानन्दमानसम् ॥ १२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+**Brahmavaivarta Purāṇa 3.12.13**
+
+> शीघ्रं सुदर्शनेनैव चिच्छिदे तच्छिरो मुदा ॥  
+> स्थापयामास गरुडे रुधिराक्तं मनोहरम् ॥ १३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_३_(गणपतिखण्डः)/अध्यायः_१२>)
+
+**English summary**
+
+Hari rides Garuḍa north, finds a sleeping elephant by the Puṣpabhadrā, cuts off its head with Sudarśana and places it on Garuḍa.
+
+**Context**
+
+This supplies the donor and the agent between the loss in 6–7 and the attachment in 20–21.
+
+### 80. An elephant face from the beginning — Vāmana Purāṇa 54.58–59, 65–66, 70–72
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-80)
+
+**Vāmana Purāṇa 54.58**
+
+> मालिनी तूर्णमगमद् गृहं स्नानस्य कारणात्।  
+> तस्यां गतायां शैलेयी मलाच्चक्रे गजाननम्॥ ५४.५८
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.59**
+
+> चतुर्भुजं पीनवक्षं पुरुषं लक्षणान्वितम्।  
+> कृत्वोत्ससर्ज भूम्यां च स्थिता भद्रासने पुनः॥ ५४.५९
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.65**
+
+> स्नातस्तस्य ततोऽधस्तात् स्थितः स मलपूरुषः।  
+> उमास्वेदं भवस्वेदं जलभूतिसमन्वितम्॥ ५४.६५
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.66**
+
+> तत्संपर्कात् समुत्तस्थौ फूत्कृत्य करमुत्तमम्।  
+> अपत्यं हि विदित्वा च प्रीतिमान् भुवनेश्वरः॥ ५४.६६
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.70**
+
+> यत्तदङ्गमलाद्दिव्यं कृतं गजमुखं नरम्।  
+> ततः प्रीता गिरिसुता तं पुत्रं परिषष्वजे॥ ५४.७०
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.71**
+
+> मूर्ध्नि चैनमुपाघ्राय ततः शर्वोऽब्रवीदुमाम्।  
+> नायकेन विना देवि तव भूतोऽपि पुत्रकः॥ ५४.७१
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**Vāmana Purāṇa 54.72**
+
+> यस्माज्जातस्ततो नाम्ना भविष्यति विनायकः।  
+> एष विघ्नसहस्राणि सुरादीनां करिष्यति॥ ५४.७२
+
+[Source edition](<https://sa.wikisource.org/wiki/वामनपुराणम्/चतुष्पञ्चाषत्तमोऽध्यायः>)
+
+**English summary**
+
+The goddess makes a four-armed elephant-faced figure from material rubbed off her body. It rises after contact with the bathing substances. She embraces him and Śiva explains the name Vināyaka.
+
+**Context**
+
+The face is present before the figure rises. Compare Matsya 154.502–505.
+
+### 81. Gaṇeśa from Lalitā’s smile — Brahmāṇḍa Purāṇa, Uttara 3.27.67–72
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-81)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.67**
+
+> ततः सा ललिता देवी कामेश्वरमुखं प्रति ।  
+> दत्तदृष्टडिः समहसदतिरक्तरदावलिः ॥ ३,२७.६७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.68**
+
+> तस्याः स्मितप्रभापुञ्जे कुञ्जराकृतिमान्मुखे ।  
+> कटक्रोडगलद्दानः कश्चिदेव व्यजृंभत ॥ ३,२७.६८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.69**
+
+> जपापटलपाटल्यो बालचन्द्रवपुर्धरः ।  
+> बीजपूरगदामिक्षुचापं शूलं सुदर्शनम् ॥ ३,२७.६९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.70**
+
+> अब्जपाशोत्पलव्रीहिमञ्जरीवरदां कुशान् ।  
+> रत्नकुंभं च दशभिः स्वकैर्हस्तैः समुद्वहन् ॥ ३,२७.७० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.71**
+
+> तुन्दिलश्चन्द्रचूडालो मन्द्रबृंहितनिस्वनः ।  
+> सिद्धिलक्ष्मीसमाश्लिष्टः प्रणनाम महेश्वरीम् ॥ ३,२७.७१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**Brahmāṇḍa Purāṇa, Uttara 3.27.72**
+
+> तया कृताशीः स महान्गणनाथो गजाननः ।  
+> जयविघ्नमहायन्त्रंभेत्तुं वेगाद्विनिर्ययौ ॥ ३,२७.७२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः_२७>)
+
+**English summary**
+
+Lalitā smiles towards Kāmeśvara. An elephant-faced figure emerges in the radiance of her smile. The text describes his attributes and calls him Gaṇanātha and Gajānana.
+
+**Context**
+
+He appears with that face. The reading दत्तदृष्टडिः in 67 appears corrupt and is retained for comparison.
+
+### 82. Form at will and an elephant face — Padma Purāṇa, Sṛṣṭi 1.64.7
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-82)
+
+**Padma Purāṇa, Sṛṣṭi 1.64.7**
+
+> कामरूपधरं देवं वंदेहं गणनायकम्।  
+> गजवक्त्रं सुरश्रेष्ठं चारुकर्णविभूषितम्७।
+
+[Source edition](<https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_६४>)
+
+**English summary**
+
+I bow to the leader of the hosts who bears a form at will, elephant-faced, foremost among the gods, adorned with beautiful ears.
+
+**Context**
+
+The same stanza says कामरूपधरं and गजवक्त्रं. This is a direct link between freedom of form and an elephant face in praise. It tells no story of how the face was obtained.
+
+### 83. Two halves of a form — Kūrma Purāṇa 1.16.54–55
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-83)
+
+**Kūrma Purāṇa 1.16.54**
+
+> संचिन्त्य मनसा देवः सर्वज्ञानमयोऽमलः ।  
+> नरस्यार्धतनुं कृत्वा सिंहस्यार्धतनुं तथा ॥ १६.५४
+
+[Source edition](<https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/षोडशो‍ऽध्यायः>)
+
+**Kūrma Purāṇa 1.16.55**
+
+> नृसिंहवपुरव्यक्तो हिरण्यकशिपोः पुरे ।  
+> आविर्बभूव सहसा मोहयन् दैत्यपुंगवान् ॥ १६.५५
+
+[Source edition](<https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/षोडशो‍ऽध्यायः>)
+
+**English summary**
+
+Having reflected, the Lord makes half the body human and half lion. He suddenly appears in Hiraṇyakaśipu’s city in the man-lion form.
+
+**Context**
+
+This is explicit about the two halves. The text does not describe a lion’s head being cut off or joined to another body.
+
+### 84. Śarabha restrains Hari — Liṅga Purāṇa 1.96.1, 66–72
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-84)
+
+**Liṅga Purāṇa 1.96.1**
+
+> ऋषय ऊचुः॥  
+> कथं देवो महादेवो विश्वसंहारकारकः॥  
+> शरभाख्यं महाघोरं विकृतं रूपमास्थितः॥ ९६.१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.66**
+
+> पश्यतां सर्वदेवानां जयशब्दादिमंगलैः॥  
+> सहस्रबाहुर्जटिलश्चंद्रार्धकृतशेखरः॥ ९६.६६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.67**
+
+> स मृगार्धशरीरेण पक्षाभ्यां चंचुना द्विजाः॥  
+> अतितीक्ष्णमहादंष्ट्रो वज्रतुल्यनखायुधः॥ ९६.६७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.68**
+
+> कंठे कालो महाबाहुश्चतुष्पाद्वह्निसंभवः॥  
+> युगांतोद्यतजीमूतभीमगंभीरनिःस्वनः॥ ९६.६८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.69**
+
+> समं कुपितवृत्ताग्निव्यावृत्तनयनत्रयः॥  
+> स्पष्टदंष्ट्रोधरोष्ठश्च हुंकारेण युतो हरः॥ ९६.६९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.70**
+
+> हरिस्तद्दर्शनादेव विनष्टबलविक्रमः॥  
+> बिभ्रदौर्म्यं सहस्रांशोरधः खद्योतविभ्रमम्॥ ९६.७० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.71**
+
+> अथ विभ्रम्य पक्षाभ्यां नाभिपादेभ्युदारयन्॥  
+> पादावाबध्य पुच्छेन बाहुभ्यां बाहुमंडलम्॥ ९६.७१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**Liṅga Purāṇa 1.96.72**
+
+> भिन्दन्नुरसि बाहुभ्यां निजग्राह हरो हरिम्॥  
+> ततो जगाम गगनं देवैः सह महर्षिभिः॥ ९६.७२ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_९६>)
+
+**English summary**
+
+The sages ask how Mahādeva assumed Śarabha’s form. The description gives Hara a partly animal body, wings, a beak, claws and four feet. He binds Hari’s feet with his tail, seizes him and goes into the sky.
+
+**Context**
+
+The question explicitly concerns an assumed form. The subsequent action uses the features of that form.
+
+### 85. The man-lion body — Agni Purāṇa 4.3–4
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-85)
+
+**Agni Purāṇa 4.3**
+
+> धर्मदेवादिरक्षाकृतं ततः सोऽन्तर्द्दधे हरिः।  
+> हिरण्याक्षस्य वै भ्राता हिरण्यकशिपुस्तथा ॥ ३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_४>)
+
+**Agni Purāṇa 4.4**
+
+> जितदेवयज्ञभागः सर्वदेवाधिकारकृत्।  
+> नारसिंहवपुः कृत्वा तं जघान सुरैः सह ॥ ४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_४>)
+
+**English summary**
+
+The narrative turns from Hiraṇyākṣa to his brother Hiraṇyakaśipu. Hari makes a man-lion body and kills him.
+
+**Context**
+
+The operative expression is नारसिंहवपुः कृत्वा. No donor or attachment is stated.
+
+### 86. Narasiṃha in a short catalogue — Garuḍa Purāṇa, Ācāra 1.142.7
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-86)
+
+**Garuḍa Purāṇa, Ācāra 1.142.7**
+
+> नरसिंहोऽवर्तोर्णोऽथ हिरण्यकशिपुंरिपुम् ।  
+> दैत्यान्निहतवान्वेदधर्मादीनभ्यपालयत् ॥ १,१४२.७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_१४२>)
+
+**English summary**
+
+The stanza recalls Narasiṃha defeating Hiraṇyakaśipu and protecting the Vedas and dharma.
+
+**Context**
+
+The digital reading अवर्तोर्णो is suspect. The verse is included for the named episode. Its precise verb requires another witness.
+
+### 87. Narasiṃha as stone — Nārada Purāṇa, Uttara 67.25–27
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-87)
+
+**Nārada Purāṇa, Uttara 67.25**
+
+> अथान्या नारसिंहाख्या शिला तत्र सुरेश्वरी ॥  
+> हिरण्यकशिपुं हत्वा स्थितो यत्र बभूव ह ॥ ६७-२५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_६७>)
+
+**Nārada Purāṇa, Uttara 67.26**
+
+> ततः सुरर्षिभिः सर्वैः क्रोधस्तस्य निवारितः ॥  
+> प्रार्थितश्च विशालायां स्थातुं तत्र सदैव हि ॥ ६७-२६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_६७>)
+
+**Nārada Purāṇa, Uttara 67.27**
+
+> चतुर्भुजस्तथा तत्र शिलारूपमुपागतः ॥  
+> जलक्रीडापरो नित्यं वर्तते तोयमध्यगः ॥ ६७-२७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_६७>)
+
+**English summary**
+
+After Hiraṇyakaśipu is killed, the gods and sages calm the Lord’s anger and ask him to remain. The four-armed Lord takes the form of a stone in the water.
+
+**Context**
+
+The setting is a description of a sacred place. This account has its own sequence of pacification and change of form.
+
+### 88. Vārāhī and Nārasiṃhī — Mārkaṇḍeya Purāṇa 88.18–19
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-88)
+
+**Mārkaṇḍeya Purāṇa 88.18**
+
+> जज्ञे वाराहमतुलं रूपं या बिभ्रती हरेः ।  
+> शक्तिः साप्यायौ तत्र वाराहीं बिभ्रती तनुम्॥८८.१८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०८६-०९०>)
+
+**Mārkaṇḍeya Purāṇa 88.19**
+
+> नारसिंही नृसिंहस्य बिभ्रती सदृशं वपुः ।  
+> प्राप्ता तत्र सटाक्षेपक्षिप्तनक्षत्रसंहतिः॥८८.१९॥
+
+[Source edition](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०८६-०९०>)
+
+**English summary**
+
+Vārāhī appears bearing the boar form. Nārasiṃhī arrives bearing a body like Narasiṃha’s, her mane scattering the stars.
+
+**Context**
+
+The text compares the forms of the powers and their corresponding deities. Resemblance is the point of the description.
+
+### 89. A double and a mare — Mārkaṇḍeya Purāṇa 77.11, 23
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-89)
+
+**Mārkaṇḍeya Purāṇa 77.11**
+
+> ततः पितृगृहे गन्तुं कृतबुद्धिर्यशस्विनी ।  
+> छायामयीमात्मतनुं निर्ममे दयितां रवेः ॥ ७७.११ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_७७>)
+
+**Mārkaṇḍeya Purāṇa 77.23**
+
+> सूर्यतापमनिच्छन्ती तेजसस्तस्य बिभ्यती ।  
+> तपश्चचार तत्रापि वडवारूपधारिणी ॥ ७७.२३ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_७७>)
+
+**English summary**
+
+Saṃjñā makes a shadow likeness of herself. Later she practises austerities in the form of a mare, fearing the Sun’s heat.
+
+**Context**
+
+Creating a likeness and personally taking another form are distinct actions in this account.
+
+### 90. Varāha’s tusk — Viṣṇu Purāṇa 1.4.26
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-90)
+
+**Viṣṇu Purāṇa 1.4.26**
+
+> ततः समुत्क्षिप्य धरां स्वदंष्ट्रया महावराहः स्फुटपद्मलोचनः ।  
+> रसातलादुत्पलपत्रसन्निभः समुत्थितो नील इवाचलो महान् २६ ।
+
+[Source edition](<https://sa.wikisource.org/wiki/विष्णुपुराणम्/प्रथमांशः/अध्यायः_४>)
+
+**English summary**
+
+The great boar emerges from the depths with the earth lifted on his tusk.
+
+**Context**
+
+This verse describes the action of an already present form. It supplies no account of how the form originated.
+
+### 91. The sacrifice becomes a deer — Brahma Purāṇa 39.75–76
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-91)
+
+**Brahma Purāṇa 39.75**
+
+> पक्षवातविनिर्धूतैः शिवारुतविनादितैः।  
+> स तस्य यज्ञो नृपतेबध्यिमानस्तदा गणैः॥ ३९.७५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मपुराणम्/अध्यायः_३९>)
+
+**Brahma Purāṇa 39.76**
+
+> आस्थाय मृगरूपं वै खमेवाभ्यपतत्तदा।  
+> तन्तु यज्ञं तथारूपं गच्छन्तमुपलभ्य सः॥ ३९.७६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/ब्रह्मपुराणम्/अध्यायः_३९>)
+
+**English summary**
+
+Assailed by the attendants, the sacrifice takes the form of a deer and flies into the sky.
+
+**Context**
+
+The subject is the sacrifice itself. The text at the end of verse 75 is damaged in this transcription. Verse 76 repeats the object यज्ञं.
+
+### 92. The fleeing deer and severance — Vāyu Purāṇa 1.30.155–158
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-92)
+
+**Vāyu Purāṇa 1.30.155**
+
+> चक्रुरन्ये तथा नादान् सर्वभूतभयंकरान्।  
+> छित्त्वा शिरोऽन्ये यज्ञस्य विनदन्ति भयङ्कराः ॥ ३०.१५५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_३०>)
+
+**Vāyu Purāṇa 1.30.156**
+
+> दक्षो दक्षपतिश्चैव देवो यज्ञपतिस्तथा।  
+> मृगरूपेण चाकाशे प्रपलायितुमारभत् ॥ ३०.१५६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_३०>)
+
+**Vāyu Purāṇa 1.30.157**
+
+> वीरभद्रोऽप्रमेयात्मा ज्ञात्वा तस्य बलन्तदा।  
+> अन्तरिक्षगतस्याशु चिच्छेदास्य शिरो महान् ॥ ३०.१५७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_३०>)
+
+**Vāyu Purāṇa 1.30.158**
+
+> दक्षः प्रजापतिश्चैव विनष्ट भ्रान्तचेतनः।  
+> क्रुद्धेन वीरभद्रेण शिरः पादेन पीडितः।  
+> जराभिभूततीव्रात्मा निपपात महीतले ॥ ३०.१५८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_३०>)
+
+**English summary**
+
+The passage speaks of cutting the head of the sacrifice, flight in deer form, Vīrabhadra’s blow in the air and Dakṣa’s fall.
+
+**Context**
+
+The subjects in 156–158 are difficult. These verses cannot by themselves establish whose head was later replaced. Compare Brahma 39.75–76.
+
+### 93. Gajānana appears — Gaṇeśa Purāṇa, Upāsanā 1.15.17–18
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-93)
+
+**Gaṇeśa Purāṇa, Upāsanā 1.15.17**
+
+> ततो गजाननो दृष्ट्वा तां निष्ठां मम सुदृढाम् ।  
+> तुतोष परया भक्त्या प्रादुरासीत्ततः पुरः ॥१७॥
+
+[Source edition](<https://sa.wikisource.org/wiki/गणेशपुराणम्/खण्डः_१(उपासनाखण्डम्)/अध्यायः_१५>)
+
+**Gaṇeśa Purāṇa, Upāsanā 1.15.18**
+
+> कोटि सूर्य समान श्रीर्ज्वालामालीव हव्यभुक् ।  
+> दहन्निव त्रिलोकीं स संहरन्निव रोदसी ॥१८॥
+
+[Source edition](<https://sa.wikisource.org/wiki/गणेशपुराणम्/खण्डः_१(उपासनाखण्डम्)/अध्यायः_१५>)
+
+**English summary**
+
+Pleased with the speaker’s steadfast devotion, the elephant-faced Lord appears in blazing splendour.
+
+**Context**
+
+This is a manifestation before a devotee. It does not explain his birth.
+
+### 94. Which eighteen Purāṇas? — Bhāgavata 12.13.4–9
+
+Text catalogue · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94)
+
+**Bhāgavata 12.13.4**
+
+> ब्राह्मं दश सहस्राणि पाद्मं पञ्चोनषष्टि च ।  
+> श्रीवैष्णवं त्रयोविंशत् चतुर्विंशति शैवकम् ॥ ४ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**Bhāgavata 12.13.5**
+
+> दशाष्टौ श्रीभागवतं नारदं पञ्चविंशति ।  
+> मार्कण्डं नव वाह्नं च दशपञ्च चतुःशतम् ॥ ५ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**Bhāgavata 12.13.6**
+
+> चतुर्दश भविष्यं स्यात् तथा पञ्चशतानि च ।  
+> दशाष्टौ ब्रह्मवैवर्तं लैङ्गमेकादशैव तु ॥ ६ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**Bhāgavata 12.13.7**
+
+> चतुर्विंशति वाराहं एकाशीतिसहस्रकम् ।  
+> स्कान्दं शतं तथा चैकं वामनं दश कीर्तितम् ॥ ७ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**Bhāgavata 12.13.8**
+
+> कौर्मं सप्तदशाख्यातं मात्स्यं तत्तु चतुर्दश ।  
+> एकोनविंशत् सौपर्णं ब्रह्माण्डं द्वादशैव तु ॥ ८ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**Bhāgavata 12.13.9**
+
+> एवं पुराणसन्दोहः चतुर्लक्ष उदाहृतः ।  
+> तत्राष्टदशसाहस्रं श्रीभागवतं इष्यते ॥ ९ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>)
+
+**English summary**
+
+Sūta names the Purāṇas and gives their traditional verse counts. The catalogue concludes with a combined count of 400,000 and assigns 18,000 to the Bhāgavata.
+
+**Context**
+
+This catalogue defines the eighteen used for this survey. Vāhna and Sauparṇa correspond here to Agni and Garuḍa. Traditional totals are not counts of verses checked in this atlas.
