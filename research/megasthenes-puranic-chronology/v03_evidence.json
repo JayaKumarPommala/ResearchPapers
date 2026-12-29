@@ -1,0 +1,913 @@
+{
+  "policy": {
+    "epoch": null,
+    "constants_changed": false,
+    "target_used_as_constraint": false,
+    "unknown_years": null,
+    "diagnostic_logging": true
+  },
+  "sources": {
+    "BD": "https://druvx13.github.io/GRETIL-mirror/gretil/1_sanskr/3_purana/brndp2_u.htm",
+    "VA": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३७",
+    "BP_COMMENT": "https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/12/02_kali-dharmaH/",
+    "BP_NANDA_COMMENT": "https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/12/01_rAja-vaMshAnukIrtanaM/",
+    "BP_BHARATA_COMMENT": "https://vislesaka.sastranidhi.org/puranatilakam/canto/9/chapter/20/verse/32",
+    "BS": "https://www.wisdomlib.org/hinduism/book/brihat-samhita-sanskrit/d/doc1218599.html",
+    "UTPALA": "https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/varAhamihiraH/bRhatsaMhitA/bhaTTotpala-vivRtiH/02/",
+    "PALI": "https://www.payer.de/mahavamsa/chronik052.htm",
+    "PALI_NAMES": "https://www.vipassana.info/n/nanda.htm",
+    "PALI_VARIANTS": "https://ignca.gov.in/Asi_data/57151.pdf#page=30",
+    "PALI_EDITION": "https://palitextsociety.org/product/mahabodhiva%E1%B9%83sa/",
+    "PALI_MANUSCRIPT": "https://colenda.library.upenn.edu/catalog/81431-p32d14",
+    "LINGA": "https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_६७",
+    "PADMA": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_०८",
+    "KURMA": "https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/द्वाविंशतितमोऽध्यायः",
+    "VARAHA": "https://sa.wikisource.org/wiki/वराहपुराणम्/अध्यायः_१७",
+    "PRTHU": "https://indike.org/pramana/in.purana.bhagavata*stiehl.4.18.31",
+    "SETHNA_ID": "https://www.wisdomlib.org/hinduism/compilation/purana-bulletin/ocr/1456733/61"
+  },
+  "dynasty_rows": [
+    {
+      "witness": "BD",
+      "segment": "Bārhadratha after Sahadeva",
+      "locus": "2.74.109–122",
+      "stated_count": 22,
+      "stated_years": 1000,
+      "entries": [
+        [
+          "Somāpi",
+          58
+        ],
+        [
+          "Śrutaśravas",
+          67
+        ],
+        [
+          "Ayutāyu",
+          26
+        ],
+        [
+          "Nirāmitra",
+          100
+        ],
+        [
+          "Sukṣatra",
+          56
+        ],
+        [
+          "Bṛhatkarmā",
+          23
+        ],
+        [
+          "Senājit",
+          null
+        ],
+        [
+          "Śrutañjaya",
+          40
+        ],
+        [
+          "Ripuñjaya (early occurrence)",
+          35
+        ],
+        [
+          "Śuci",
+          58
+        ],
+        [
+          "Kṣema",
+          28
+        ],
+        [
+          "Suvrata",
+          64
+        ],
+        [
+          "Dharmanetra",
+          5
+        ],
+        [
+          null,
+          58
+        ],
+        [
+          "Suśrama",
+          38
+        ],
+        [
+          "Dṛḍhasena",
+          58
+        ],
+        [
+          "Sumati",
+          33
+        ],
+        [
+          "Sunetra",
+          40
+        ],
+        [
+          "Satyajit",
+          83
+        ],
+        [
+          "Viśvajit",
+          25
+        ],
+        [
+          "Ariñjaya",
+          50
+        ]
+      ],
+      "note": "E-text has obvious OCR noise; 58 for anonymous nrpati at 117 is a distinct duration clause, not an established ruler name; Senājit duration lacks number. Count scope may include Sahadeva."
+    },
+    {
+      "witness": "VA",
+      "segment": "Bārhadratha after Sahadeva",
+      "locus": "37.289–303",
+      "stated_count": 32,
+      "stated_years": 1000,
+      "entries": [
+        [
+          "Somādhi",
+          58
+        ],
+        [
+          "Śrutaśravas",
+          64
+        ],
+        [
+          "Ayutāyu",
+          26
+        ],
+        [
+          "Nirāmitra",
+          100
+        ],
+        [
+          "Sukṛtta",
+          56
+        ],
+        [
+          "Bṛhatkarmā",
+          23
+        ],
+        [
+          "Senājit",
+          null
+        ],
+        [
+          "Śrutañjaya",
+          40
+        ],
+        [
+          null,
+          35
+        ],
+        [
+          "Śuci",
+          null
+        ],
+        [
+          "Kṣema",
+          28
+        ],
+        [
+          "Bhuvata",
+          64
+        ],
+        [
+          "Dharmanetra",
+          5
+        ],
+        [
+          null,
+          58
+        ],
+        [
+          "Suvrata",
+          38
+        ],
+        [
+          "Dṛḍhasena",
+          58
+        ],
+        [
+          "Sumati",
+          33
+        ],
+        [
+          "Sucala",
+          22
+        ],
+        [
+          "Sunetra",
+          40
+        ],
+        [
+          "Satyajit",
+          83
+        ],
+        [
+          "Vīrajit",
+          35
+        ],
+        [
+          "Arīñjaya",
+          50
+        ]
+      ],
+      "note": "Śuci numeral अष्टपञ्चा शतं is textually malformed; no normalized value. Unnamed 35y clause is description only; 58y clause likewise. 32 may cover wider lineage."
+    },
+    {
+      "witness": "BD",
+      "segment": "Pradyota",
+      "locus": "2.74.123–127",
+      "stated_count": 5,
+      "stated_years": 138,
+      "entries": [
+        [
+          "Pradyoti",
+          23
+        ],
+        [
+          "Pālaka",
+          24
+        ],
+        [
+          "Viśākhayūpa",
+          50
+        ],
+        [
+          "Ajaka",
+          21
+        ],
+        [
+          "Nandivardhana",
+          20
+        ]
+      ]
+    },
+    {
+      "witness": "VA",
+      "segment": "Pradyota",
+      "locus": "37.304–308",
+      "stated_count": 5,
+      "stated_years": 138,
+      "entries": [
+        [
+          "Pradyota",
+          23
+        ],
+        [
+          "Pālaka",
+          24
+        ],
+        [
+          "Viśākhayūpa",
+          50
+        ],
+        [
+          "Ajaka",
+          31
+        ],
+        [
+          "Vartivardhana",
+          20
+        ]
+      ]
+    },
+    {
+      "witness": "BD",
+      "segment": "Śiśunāga",
+      "locus": "2.74.128–135",
+      "stated_count": 10,
+      "stated_years": 360,
+      "entries": [
+        [
+          "Śiśunāga",
+          40
+        ],
+        [
+          "Kākavarṇa",
+          null
+        ],
+        [
+          "Kṣemadharmā",
+          20
+        ],
+        [
+          "Kṣatraujas",
+          40
+        ],
+        [
+          "Vidhisāra",
+          38
+        ],
+        [
+          "Ajātaśatru",
+          25
+        ],
+        [
+          "Darbhaka",
+          35
+        ],
+        [
+          "Udayī",
+          33
+        ],
+        [
+          "Nandivardhana",
+          40
+        ],
+        [
+          "Sahānandi",
+          43
+        ]
+      ],
+      "note": "Kākavarṇa numeral paṭtriṃśac is corrupt OCR. Conditional comparison 36 gives sum 350, not 360."
+    },
+    {
+      "witness": "VA",
+      "segment": "Śiśunāga",
+      "locus": "37.309–316",
+      "stated_count": 10,
+      "stated_years": null,
+      "entries": [
+        [
+          "Śiśunāka",
+          40
+        ],
+        [
+          "Śakavarṇa",
+          36
+        ],
+        [
+          "Kṣemavarmā",
+          20
+        ],
+        [
+          "Ajātaśatru",
+          25
+        ],
+        [
+          "Kṣatraujas",
+          40
+        ],
+        [
+          "Vivisāra",
+          28
+        ],
+        [
+          "Darśaka",
+          25
+        ],
+        [
+          "Udayī",
+          33
+        ],
+        [
+          "Nandivardhana",
+          42
+        ],
+        [
+          "Mahānandī",
+          43
+        ]
+      ],
+      "note": "Aggregate first word अतानि, possible damaged शतानि; 362 conditional only; order differs from BD."
+    },
+    {
+      "witness": "BD",
+      "segment": "Nanda",
+      "locus": "2.74.139–143",
+      "stated_count": 9,
+      "stated_years": 100,
+      "entries": [
+        [
+          "Mahāpadma",
+          88
+        ]
+      ],
+      "group_count": 8,
+      "group_years": 12,
+      "note": "Eight sons not named in this text."
+    },
+    {
+      "witness": "VA",
+      "segment": "Nanda",
+      "locus": "37.320–324",
+      "stated_count": 9,
+      "stated_years": 100,
+      "entries": [
+        [
+          "Mahāpadma",
+          28
+        ]
+      ],
+      "group_count": 8,
+      "group_years": 12,
+      "note": "Raw aṣṭā viṃśati 28, not silently emended to 88. Eight sons not named."
+    },
+    {
+      "witness": "BD",
+      "segment": "Maurya",
+      "locus": "2.74.144–149",
+      "stated_count": 9,
+      "stated_years": 137,
+      "entries": [
+        [
+          "Candragupta",
+          24
+        ],
+        [
+          "Bhadrasāra",
+          25
+        ],
+        [
+          "Aśoka",
+          36
+        ],
+        [
+          "Kulāla",
+          8
+        ],
+        [
+          "Bandhupālita",
+          8
+        ],
+        [
+          "Indrapālita",
+          null
+        ],
+        [
+          "Devavarmā",
+          7
+        ],
+        [
+          "Śatadhanu",
+          null
+        ],
+        [
+          "Bṛhadratha",
+          7
+        ]
+      ]
+    },
+    {
+      "witness": "VA",
+      "segment": "Maurya",
+      "locus": "37.325–330",
+      "stated_count": 9,
+      "stated_years": 137,
+      "entries": [
+        [
+          "Candragupta",
+          24
+        ],
+        [
+          "Bhadrasāra",
+          25
+        ],
+        [
+          "Aśoka",
+          26
+        ],
+        [
+          "Kunāla",
+          8
+        ],
+        [
+          "Bandhupālita",
+          8
+        ],
+        [
+          "Indrapālita",
+          10
+        ],
+        [
+          "Devavarmā",
+          7
+        ],
+        [
+          "Śatadhara",
+          8
+        ],
+        [
+          "Bṛhadaśva",
+          7
+        ]
+      ]
+    },
+    {
+      "witness": "VA",
+      "segment": "Śuṅga",
+      "locus": "37.331–337",
+      "stated_count": 10,
+      "stated_years": 112,
+      "entries": [
+        [
+          "Puṣpamitra",
+          60
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          7
+        ],
+        [
+          "Vasumitra",
+          10
+        ],
+        [
+          "Dhruka",
+          2
+        ],
+        [
+          "Pulindaka",
+          3
+        ],
+        [
+          "Ghoṣasuta",
+          3
+        ],
+        [
+          "Vikramitra",
+          null
+        ],
+        [
+          "Bhāgavata",
+          32
+        ],
+        [
+          "Kṣemabhūmi",
+          10
+        ]
+      ],
+      "note": "Verse 332 is damaged; eight could describe sons or years, no allocation. Vikramitra duration unclear. Descriptor slots not verified distinct kings."
+    },
+    {
+      "witness": "BD",
+      "segment": "Śuṅga",
+      "locus": "2.74.150–156",
+      "stated_count": 10,
+      "stated_years": 112,
+      "entries": [
+        [
+          "Puṣpamitra",
+          60
+        ],
+        [
+          "Agnimitra",
+          8
+        ],
+        [
+          "Sujyeṣṭha",
+          7
+        ],
+        [
+          "Vasumitra",
+          10
+        ],
+        [
+          "Bhadra",
+          2
+        ],
+        [
+          "Pulindaka",
+          3
+        ],
+        [
+          "Ghoṣa",
+          3
+        ],
+        [
+          "Vajramitra",
+          7
+        ],
+        [
+          "Bhāgavata",
+          32
+        ],
+        [
+          "Devabhūmi",
+          10
+        ]
+      ]
+    },
+    {
+      "witness": "BD",
+      "segment": "Kāṇva",
+      "locus": "2.74.157–160",
+      "stated_count": 4,
+      "stated_years": 45,
+      "entries": [
+        [
+          "Vasudeva",
+          5
+        ],
+        [
+          "Bhūmimitra",
+          24
+        ],
+        [
+          "Nārāyaṇa",
+          12
+        ],
+        [
+          "Suśarmā",
+          4
+        ]
+      ]
+    },
+    {
+      "witness": "VA",
+      "segment": "Kāṇva",
+      "locus": "37.338–341",
+      "stated_count": 4,
+      "stated_years": 45,
+      "entries": [
+        [
+          "Unnamed Kāṇṭhāyana",
+          9
+        ],
+        [
+          "Bhūmitra",
+          24
+        ],
+        [
+          "Nārāyaṇa",
+          12
+        ],
+        [
+          "Suśarmā",
+          10
+        ]
+      ],
+      "note": "Name of first king unclear after damaged predecessor clause; no assignment to Vasudeva in raw witness."
+    },
+    {
+      "witness": "BD",
+      "segment": "Āndhra",
+      "locus": "2.74.161–170",
+      "stated_count": 30,
+      "stated_years": 456,
+      "entries": [
+        [
+          "Siṃdhuka",
+          23
+        ],
+        [
+          "Kṛṣṇa",
+          10
+        ],
+        [
+          "Śāntakarṇi",
+          56
+        ],
+        [
+          "Āpolava",
+          12
+        ],
+        [
+          "Paṭumān",
+          24
+        ],
+        [
+          "Aniṣṭakarmā",
+          25
+        ],
+        [
+          "Hāla",
+          1
+        ],
+        [
+          "Paṭṭallaka",
+          null
+        ],
+        [
+          "Purīṣabhīru",
+          21
+        ],
+        [
+          "Śātakarṇi",
+          1
+        ],
+        [
+          "Śivasvāti",
+          28
+        ],
+        [
+          "Gautamīputra",
+          21
+        ],
+        [
+          "Yajña Śrī Śātakarṇi",
+          19
+        ],
+        [
+          "Vijaya",
+          6
+        ],
+        [
+          "Deḍaśrī Śātakarṇi",
+          3
+        ],
+        [
+          "Pulomāri",
+          7
+        ]
+      ],
+      "note": "pañcapattallako nāma is a name/descriptor with ambiguous pañca; no duration allocated. 16 visible labels, not all 30; Pargiter reports 17."
+    },
+    {
+      "witness": "VA",
+      "segment": "Āndhra",
+      "locus": "37.342–352",
+      "stated_count": 30,
+      "stated_years": 456,
+      "entries": [
+        [
+          "Sindhuka",
+          23
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Śātakarṇi",
+          56
+        ],
+        [
+          "Āpādabaddha",
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Nemikṛṣṇa",
+          25
+        ],
+        [
+          "Hāla",
+          1
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Putrikaṣeṇa",
+          21
+        ],
+        [
+          "Śātakarṇi",
+          1
+        ],
+        [
+          "Śivasvāmī",
+          28
+        ],
+        [
+          "Gautamīputra",
+          21
+        ],
+        [
+          "Yajñaśrī Śātakarṇi",
+          19
+        ],
+        [
+          "Vijaya",
+          6
+        ],
+        [
+          "Daṇḍaśrī Śātakarṇi",
+          3
+        ],
+        [
+          "Pulovā",
+          7
+        ]
+      ],
+      "note": "37.343, 345, 347 contain disordered numbers/group expression; no duration allocated to the ambiguous clauses. Aggregate 456 read in parallel to BD; VA numeral form unusual."
+    }
+  ],
+  "interval_witnesses": [
+    {
+      "witness": "VA",
+      "locus": "37.409",
+      "years": 1015,
+      "endpoint_raw": "महादेवाभिषेकात्तु",
+      "endpoint_certainty": "corrupt/ambiguous, not silently read Mahāpadma"
+    },
+    {
+      "witness": "BD",
+      "locus": "2.74.227",
+      "years": 1050,
+      "endpoint_raw": "mahānandābhiṣekānta",
+      "endpoint_certainty": "Mahānanda wording; not automatically Mahāpadma"
+    },
+    {
+      "witness": "BP",
+      "locus": "12.2.26",
+      "years": 1115,
+      "endpoint_raw": "nandābhiṣecanam",
+      "endpoint_certainty": "Nanda coronation"
+    },
+    {
+      "witness": "VP",
+      "locus": "4.24.24",
+      "years": 1015,
+      "endpoint_raw": "nandābhiṣecanam",
+      "endpoint_certainty": "Nanda coronation"
+    }
+  ],
+  "post_nanda": {
+    "stated_durations": [
+      100,
+      137,
+      112,
+      45,
+      456
+    ],
+    "relative_interval": 836,
+    "loci": [
+      "VA 37.410–411",
+      "BD 2.74.228–229"
+    ]
+  },
+  "commentarial_totals": {
+    "sridhara_bp_12_2_26": [
+      1000,
+      138,
+      360
+    ],
+    "visvanatha_bp_12_2_26": "prefer verse interval; successive counting of regional rulers",
+    "vamsidhara_bp_12_2_32": "10 stations, 100 years each; 1000 nominal",
+    "sridhara_bharata_years": 27000,
+    "utpala_saka_offset": 2526,
+    "stations": 27,
+    "years_per_station": 100,
+    "magha_index": 10,
+    "purvashadha_index": 20
+  },
+  "nanda_external": {
+    "pali_names": [
+      "Uggasena",
+      "Paṇḍuka",
+      "Paṇḍugati",
+      "Bhūtapāla",
+      "Raṭṭhapāla",
+      "Govisānaka",
+      "Dasasiddhaka",
+      "Kevaṭṭa",
+      "Dhana"
+    ],
+    "variants_reported": {
+      "Raṭṭhapāla": "Kaṭṭhapāla",
+      "Govisānaka": "Govindasūka"
+    },
+    "pali_total_years": 22,
+    "purana_total_years": 100,
+    "pali_primary_names_inspected": false,
+    "purana_missing_names": 7
+  },
+  "issues": [
+    {
+      "id": "I1",
+      "status": "PARTIAL",
+      "detail": "Direct BD/VA Sanskrit e-texts; selected additional corpus passages; manuscript-folio collation remains open."
+    },
+    {
+      "id": "I2",
+      "status": "RESOLVED_INTERPRETATION_NOT_HISTORICAL_DURATION",
+      "detail": "Śrīdhara and Viśvanātha disagree on priority; Bharata literal 27000 attested."
+    },
+    {
+      "id": "I3",
+      "status": "PARTIAL",
+      "detail": "Pāli nine-name reported list; no proven Sanskrit equivalences or Purāṇic names."
+    },
+    {
+      "id": "I4",
+      "status": "RESOLVED_COUNTING_RULE_NOT_OVERLAP_SCHEDULE",
+      "detail": "Explicit simultaneity and commentarial successive-counting objection; actual intervals unidentified."
+    },
+    {
+      "id": "I5",
+      "status": "OPEN_IDENTITY",
+      "detail": "Pṛthu has culture-founder parallels; not unique, no name equivalence."
+    },
+    {
+      "id": "I6",
+      "status": "RESOLVED_RELATIVE_CLOCK_NOT_EPOCH",
+      "detail": "Bhaṭṭotpala algorithm verified; phase and synchronization to absolute era remain undetermined."
+    }
+  ]
+}
