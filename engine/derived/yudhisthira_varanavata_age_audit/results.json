@@ -1,0 +1,399 @@
+{
+  "scope": "192 retained cells, 96 per branch; not global new scan",
+  "projection": {
+    "location_mode_month_groups": 24,
+    "matched_pairs": 96,
+    "expected_pairs": 96,
+    "maximum_matrix_delta_days": 0,
+    "all_projected_cells_identical": true
+  },
+  "branches": {
+    "2": {
+      "cells": 96,
+      "Y_age_at_V_days": [
+        11215.444931442173,
+        11215.629698423745
+      ],
+      "R_to_V_days": [
+        5030.682672480696,
+        5059.801886892292
+      ],
+      "VJ_year_boundary_counts_YV_RV_YR": [
+        [
+          31,
+          14,
+          17
+        ]
+      ],
+      "VJ_lunation_boundary_counts_YV_RV_YR": [
+        [
+          380,
+          171,
+          209
+        ]
+      ],
+      "VJ_elapsed_tithis": [
+        11399.304684416633,
+        11399.492480365117
+      ],
+      "SS_elapsed_tithis": [
+        11393.773300135546,
+        11393.954725342897
+      ],
+      "SS_completed_true_phase_cycles": [
+        379,
+        379
+      ],
+      "SS_newmoon_crossings": [
+        380,
+        380
+      ],
+      "VJ_completed_years": [
+        30,
+        30
+      ],
+      "VJ_elapsed_lunations": [
+        379.9768228138878,
+        379.9830826788372
+      ],
+      "VJ_remaining_days_after_30_years": [
+        235.44493144217267,
+        235.62969842374514
+      ],
+      "VJ_RtoV_13y_0m_exact": 0,
+      "VJ_RtoV_13y_0m_completed_band": 96,
+      "VJ_RtoV_13y_0m_required_delayed_start_days": [
+        272.68267248069606,
+        301.8018868922918
+      ],
+      "VJ_RtoV_13y_6m_exact": 0,
+      "VJ_RtoV_13y_6m_completed_band": 96,
+      "VJ_RtoV_13y_6m_required_delayed_start_days": [
+        95.58589828714776,
+        124.7051126987435
+      ],
+      "VJ_life_78y_6m_exact36_exact108": 0,
+      "VJ_life_78y_6m_exact36_completed108": 0,
+      "VJ_life_78y_6m_exact36_running108": 0,
+      "VJ_life_78y_6m_exact36_min_overrun_108_days": 412.5417056357255,
+      "VJ_life_78y_6m_ordinal36_exact108": 0,
+      "VJ_life_78y_6m_ordinal36_completed108": 96,
+      "VJ_life_78y_6m_ordinal36_running108": 0,
+      "VJ_life_78y_6m_ordinal36_min_overrun_108_days": 46.54170563572552,
+      "VJ_life_78y_12m_exact36_exact108": 0,
+      "VJ_life_78y_12m_exact36_completed108": 0,
+      "VJ_life_78y_12m_exact36_running108": 0,
+      "VJ_life_78y_12m_exact36_min_overrun_108_days": 589.6384798292711,
+      "VJ_life_78y_12m_ordinal36_exact108": 0,
+      "VJ_life_78y_12m_ordinal36_completed108": 96,
+      "VJ_life_78y_12m_ordinal36_running108": 0,
+      "VJ_life_78y_12m_ordinal36_min_overrun_108_days": 223.6384798292711,
+      "VJ_life_78y_18m_exact36_exact108": 0,
+      "VJ_life_78y_18m_exact36_completed108": 0,
+      "VJ_life_78y_18m_exact36_running108": 0,
+      "VJ_life_78y_18m_exact36_min_overrun_108_days": 766.7352540228167,
+      "VJ_life_78y_18m_ordinal36_exact108": 0,
+      "VJ_life_78y_18m_ordinal36_completed108": 0,
+      "VJ_life_78y_18m_ordinal36_running108": 0,
+      "VJ_life_78y_18m_ordinal36_min_overrun_108_days": 400.73525402281666,
+      "VJ_life_79y_6m_exact36_exact108": 0,
+      "VJ_life_79y_6m_exact36_completed108": 0,
+      "VJ_life_79y_6m_exact36_running108": 0,
+      "VJ_life_79y_6m_exact36_min_overrun_108_days": 778.5417056357255,
+      "VJ_life_79y_6m_ordinal36_exact108": 0,
+      "VJ_life_79y_6m_ordinal36_completed108": 0,
+      "VJ_life_79y_6m_ordinal36_running108": 0,
+      "VJ_life_79y_6m_ordinal36_min_overrun_108_days": 412.5417056357255,
+      "VJ_life_79y_12m_exact36_exact108": 0,
+      "VJ_life_79y_12m_exact36_completed108": 0,
+      "VJ_life_79y_12m_exact36_running108": 0,
+      "VJ_life_79y_12m_exact36_min_overrun_108_days": 955.6384798292711,
+      "VJ_life_79y_12m_ordinal36_exact108": 0,
+      "VJ_life_79y_12m_ordinal36_completed108": 0,
+      "VJ_life_79y_12m_ordinal36_running108": 0,
+      "VJ_life_79y_12m_ordinal36_min_overrun_108_days": 589.6384798292711,
+      "VJ_life_79y_18m_exact36_exact108": 0,
+      "VJ_life_79y_18m_exact36_completed108": 0,
+      "VJ_life_79y_18m_exact36_running108": 0,
+      "VJ_life_79y_18m_exact36_min_overrun_108_days": 1132.7352540228167,
+      "VJ_life_79y_18m_ordinal36_exact108": 0,
+      "VJ_life_79y_18m_ordinal36_completed108": 0,
+      "VJ_life_79y_18m_ordinal36_running108": 0,
+      "VJ_life_79y_18m_ordinal36_min_overrun_108_days": 766.7352540228167,
+      "SS_completed_years": [
+        30,
+        30
+      ],
+      "SS_elapsed_lunations": [
+        379.79077666599926,
+        379.7970334659624
+      ],
+      "SS_remaining_days_after_30_years": [
+        257.68223699772716,
+        257.8670039792996
+      ],
+      "SS_RtoV_13y_0m_exact": 0,
+      "SS_RtoV_13y_0m_completed_band": 96,
+      "SS_RtoV_13y_0m_required_delayed_start_days": [
+        282.31883822143664,
+        311.4380526330324
+      ],
+      "SS_RtoV_13y_6m_exact": 0,
+      "SS_RtoV_13y_6m_completed_band": 96,
+      "SS_RtoV_13y_6m_required_delayed_start_days": [
+        105.13531054500618,
+        134.25452495660193
+      ],
+      "SS_life_78y_6m_exact36_exact108": 0,
+      "SS_life_78y_6m_exact36_completed108": 0,
+      "SS_life_78y_6m_exact36_running108": 0,
+      "SS_life_78y_6m_exact36_min_overrun_108_days": 434.8657646741558,
+      "SS_life_78y_6m_ordinal36_exact108": 0,
+      "SS_life_78y_6m_ordinal36_completed108": 96,
+      "SS_life_78y_6m_ordinal36_running108": 0,
+      "SS_life_78y_6m_ordinal36_min_overrun_108_days": 69.60700819267367,
+      "SS_life_78y_12m_exact36_exact108": 0,
+      "SS_life_78y_12m_exact36_completed108": 0,
+      "SS_life_78y_12m_exact36_running108": 0,
+      "SS_life_78y_12m_exact36_min_overrun_108_days": 612.0492923505881,
+      "SS_life_78y_12m_ordinal36_exact108": 0,
+      "SS_life_78y_12m_ordinal36_completed108": 96,
+      "SS_life_78y_12m_ordinal36_running108": 0,
+      "SS_life_78y_12m_ordinal36_min_overrun_108_days": 246.79053586910595,
+      "SS_life_78y_18m_exact36_exact108": 0,
+      "SS_life_78y_18m_exact36_completed108": 0,
+      "SS_life_78y_18m_exact36_running108": 0,
+      "SS_life_78y_18m_exact36_min_overrun_108_days": 789.2328200270204,
+      "SS_life_78y_18m_ordinal36_exact108": 0,
+      "SS_life_78y_18m_ordinal36_completed108": 0,
+      "SS_life_78y_18m_ordinal36_running108": 0,
+      "SS_life_78y_18m_ordinal36_min_overrun_108_days": 423.97406354553095,
+      "SS_life_79y_6m_exact36_exact108": 0,
+      "SS_life_79y_6m_exact36_completed108": 0,
+      "SS_life_79y_6m_exact36_running108": 0,
+      "SS_life_79y_6m_exact36_min_overrun_108_days": 800.1245211556306,
+      "SS_life_79y_6m_ordinal36_exact108": 0,
+      "SS_life_79y_6m_ordinal36_completed108": 0,
+      "SS_life_79y_6m_ordinal36_running108": 0,
+      "SS_life_79y_6m_ordinal36_min_overrun_108_days": 434.8657646741558,
+      "SS_life_79y_12m_exact36_exact108": 0,
+      "SS_life_79y_12m_exact36_completed108": 0,
+      "SS_life_79y_12m_exact36_running108": 0,
+      "SS_life_79y_12m_exact36_min_overrun_108_days": 977.3080488320629,
+      "SS_life_79y_12m_ordinal36_exact108": 0,
+      "SS_life_79y_12m_ordinal36_completed108": 0,
+      "SS_life_79y_12m_ordinal36_running108": 0,
+      "SS_life_79y_12m_ordinal36_min_overrun_108_days": 612.0492923505881,
+      "SS_life_79y_18m_exact36_exact108": 0,
+      "SS_life_79y_18m_exact36_completed108": 0,
+      "SS_life_79y_18m_exact36_running108": 0,
+      "SS_life_79y_18m_exact36_min_overrun_108_days": 1154.4915765084952,
+      "SS_life_79y_18m_ordinal36_exact108": 0,
+      "SS_life_79y_18m_ordinal36_completed108": 0,
+      "SS_life_79y_18m_ordinal36_running108": 0,
+      "SS_life_79y_18m_ordinal36_min_overrun_108_days": 789.2328200270204
+    },
+    "3": {
+      "cells": 96,
+      "Y_age_at_V_days": [
+        11188.443647311235,
+        11188.628420620205
+      ],
+      "R_to_V_days": [
+        5030.682672480696,
+        5059.801886892292
+      ],
+      "VJ_year_boundary_counts_YV_RV_YR": [
+        [
+          31,
+          14,
+          17
+        ]
+      ],
+      "VJ_lunation_boundary_counts_YV_RV_YR": [
+        [
+          379,
+          171,
+          208
+        ]
+      ],
+      "VJ_elapsed_tithis": [
+        11371.860756283548,
+        11372.04855866316
+      ],
+      "SS_elapsed_tithis": [
+        11366.250492699886,
+        11366.431523035813
+      ],
+      "SS_completed_true_phase_cycles": [
+        378,
+        378
+      ],
+      "SS_newmoon_crossings": [
+        379,
+        379
+      ],
+      "VJ_completed_years": [
+        30,
+        30
+      ],
+      "VJ_elapsed_lunations": [
+        379.06202520945163,
+        379.06828528877196
+      ],
+      "VJ_remaining_days_after_30_years": [
+        208.4436473112346,
+        208.62842062020536
+      ],
+      "VJ_RtoV_13y_0m_exact": 0,
+      "VJ_RtoV_13y_0m_completed_band": 96,
+      "VJ_RtoV_13y_0m_required_delayed_start_days": [
+        272.68267248069606,
+        301.8018868922918
+      ],
+      "VJ_RtoV_13y_6m_exact": 0,
+      "VJ_RtoV_13y_6m_completed_band": 96,
+      "VJ_RtoV_13y_6m_required_delayed_start_days": [
+        95.58589828714776,
+        124.7051126987435
+      ],
+      "VJ_life_78y_6m_exact36_exact108": 0,
+      "VJ_life_78y_6m_exact36_completed108": 0,
+      "VJ_life_78y_6m_exact36_running108": 0,
+      "VJ_life_78y_6m_exact36_min_overrun_108_days": 385.540421504782,
+      "VJ_life_78y_6m_ordinal36_exact108": 0,
+      "VJ_life_78y_6m_ordinal36_completed108": 96,
+      "VJ_life_78y_6m_ordinal36_running108": 0,
+      "VJ_life_78y_6m_ordinal36_min_overrun_108_days": 19.54042150478199,
+      "VJ_life_78y_12m_exact36_exact108": 0,
+      "VJ_life_78y_12m_exact36_completed108": 0,
+      "VJ_life_78y_12m_exact36_running108": 0,
+      "VJ_life_78y_12m_exact36_min_overrun_108_days": 562.6371956983348,
+      "VJ_life_78y_12m_ordinal36_exact108": 0,
+      "VJ_life_78y_12m_ordinal36_completed108": 96,
+      "VJ_life_78y_12m_ordinal36_running108": 0,
+      "VJ_life_78y_12m_ordinal36_min_overrun_108_days": 196.63719569833484,
+      "VJ_life_78y_18m_exact36_exact108": 0,
+      "VJ_life_78y_18m_exact36_completed108": 0,
+      "VJ_life_78y_18m_exact36_running108": 0,
+      "VJ_life_78y_18m_exact36_min_overrun_108_days": 739.7339698918804,
+      "VJ_life_78y_18m_ordinal36_exact108": 0,
+      "VJ_life_78y_18m_ordinal36_completed108": 0,
+      "VJ_life_78y_18m_ordinal36_running108": 0,
+      "VJ_life_78y_18m_ordinal36_min_overrun_108_days": 373.7339698918804,
+      "VJ_life_79y_6m_exact36_exact108": 0,
+      "VJ_life_79y_6m_exact36_completed108": 0,
+      "VJ_life_79y_6m_exact36_running108": 0,
+      "VJ_life_79y_6m_exact36_min_overrun_108_days": 751.540421504782,
+      "VJ_life_79y_6m_ordinal36_exact108": 0,
+      "VJ_life_79y_6m_ordinal36_completed108": 0,
+      "VJ_life_79y_6m_ordinal36_running108": 0,
+      "VJ_life_79y_6m_ordinal36_min_overrun_108_days": 385.540421504782,
+      "VJ_life_79y_12m_exact36_exact108": 0,
+      "VJ_life_79y_12m_exact36_completed108": 0,
+      "VJ_life_79y_12m_exact36_running108": 0,
+      "VJ_life_79y_12m_exact36_min_overrun_108_days": 928.6371956983348,
+      "VJ_life_79y_12m_ordinal36_exact108": 0,
+      "VJ_life_79y_12m_ordinal36_completed108": 0,
+      "VJ_life_79y_12m_ordinal36_running108": 0,
+      "VJ_life_79y_12m_ordinal36_min_overrun_108_days": 562.6371956983348,
+      "VJ_life_79y_18m_exact36_exact108": 0,
+      "VJ_life_79y_18m_exact36_completed108": 0,
+      "VJ_life_79y_18m_exact36_running108": 0,
+      "VJ_life_79y_18m_exact36_min_overrun_108_days": 1105.7339698918804,
+      "VJ_life_79y_18m_ordinal36_exact108": 0,
+      "VJ_life_79y_18m_ordinal36_completed108": 0,
+      "VJ_life_79y_18m_ordinal36_running108": 0,
+      "VJ_life_79y_18m_ordinal36_min_overrun_108_days": 739.7339698918804,
+      "SS_completed_years": [
+        30,
+        30
+      ],
+      "SS_elapsed_lunations": [
+        378.87642696933057,
+        378.8826839835596
+      ],
+      "SS_remaining_days_after_30_years": [
+        230.68095286678908,
+        230.86572617575985
+      ],
+      "SS_RtoV_13y_0m_exact": 0,
+      "SS_RtoV_13y_0m_completed_band": 96,
+      "SS_RtoV_13y_0m_required_delayed_start_days": [
+        282.31883822143664,
+        311.4380526330324
+      ],
+      "SS_RtoV_13y_6m_exact": 0,
+      "SS_RtoV_13y_6m_completed_band": 96,
+      "SS_RtoV_13y_6m_required_delayed_start_days": [
+        105.13531054500618,
+        134.25452495660193
+      ],
+      "SS_life_78y_6m_exact36_exact108": 0,
+      "SS_life_78y_6m_exact36_completed108": 0,
+      "SS_life_78y_6m_exact36_running108": 0,
+      "SS_life_78y_6m_exact36_min_overrun_108_days": 407.86448054321954,
+      "SS_life_78y_6m_ordinal36_exact108": 0,
+      "SS_life_78y_6m_ordinal36_completed108": 96,
+      "SS_life_78y_6m_ordinal36_running108": 0,
+      "SS_life_78y_6m_ordinal36_min_overrun_108_days": 42.60572406173742,
+      "SS_life_78y_12m_exact36_exact108": 0,
+      "SS_life_78y_12m_exact36_completed108": 0,
+      "SS_life_78y_12m_exact36_running108": 0,
+      "SS_life_78y_12m_exact36_min_overrun_108_days": 585.0480082196518,
+      "SS_life_78y_12m_ordinal36_exact108": 0,
+      "SS_life_78y_12m_ordinal36_completed108": 96,
+      "SS_life_78y_12m_ordinal36_running108": 0,
+      "SS_life_78y_12m_ordinal36_min_overrun_108_days": 219.7892517381697,
+      "SS_life_78y_18m_exact36_exact108": 0,
+      "SS_life_78y_18m_exact36_completed108": 0,
+      "SS_life_78y_18m_exact36_running108": 0,
+      "SS_life_78y_18m_exact36_min_overrun_108_days": 762.2315358960768,
+      "SS_life_78y_18m_ordinal36_exact108": 0,
+      "SS_life_78y_18m_ordinal36_completed108": 0,
+      "SS_life_78y_18m_ordinal36_running108": 0,
+      "SS_life_78y_18m_ordinal36_min_overrun_108_days": 396.9727794145947,
+      "SS_life_79y_6m_exact36_exact108": 0,
+      "SS_life_79y_6m_exact36_completed108": 0,
+      "SS_life_79y_6m_exact36_running108": 0,
+      "SS_life_79y_6m_exact36_min_overrun_108_days": 773.1232370246944,
+      "SS_life_79y_6m_ordinal36_exact108": 0,
+      "SS_life_79y_6m_ordinal36_completed108": 0,
+      "SS_life_79y_6m_ordinal36_running108": 0,
+      "SS_life_79y_6m_ordinal36_min_overrun_108_days": 407.86448054321954,
+      "SS_life_79y_12m_exact36_exact108": 0,
+      "SS_life_79y_12m_exact36_completed108": 0,
+      "SS_life_79y_12m_exact36_running108": 0,
+      "SS_life_79y_12m_exact36_min_overrun_108_days": 950.3067647011267,
+      "SS_life_79y_12m_ordinal36_exact108": 0,
+      "SS_life_79y_12m_ordinal36_completed108": 0,
+      "SS_life_79y_12m_ordinal36_running108": 0,
+      "SS_life_79y_12m_ordinal36_min_overrun_108_days": 585.0480082196518,
+      "SS_life_79y_18m_exact36_exact108": 0,
+      "SS_life_79y_18m_exact36_completed108": 0,
+      "SS_life_79y_18m_exact36_running108": 0,
+      "SS_life_79y_18m_exact36_min_overrun_108_days": 1127.490292377559,
+      "SS_life_79y_18m_ordinal36_exact108": 0,
+      "SS_life_79y_18m_ordinal36_completed108": 0,
+      "SS_life_79y_18m_ordinal36_running108": 0,
+      "SS_life_79y_18m_ordinal36_min_overrun_108_days": 762.2315358960768
+    }
+  },
+  "age_gate_count": 80,
+  "selective_gates": {},
+  "max_phase_unwrap_error_deg": 3.4924596548080444e-10,
+  "native_kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  },
+  "SS_mean_lunation_days": 29.530587946071716,
+  "VJ_lunation_days": 29.516129032258068,
+  "no_epoch": true
+}

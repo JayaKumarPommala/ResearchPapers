@@ -1,0 +1,22 @@
+{
+  "results.json": {
+    "sha256": "3dba08eb9c23d18fa07b041b0dadef69dfb2b64462a4da9d40190c0025e575a3",
+    "parts": [
+      "results.json.gz.b64.part00",
+      "results.json.gz.b64.part01",
+      "results.json.gz.b64.part02"
+    ]
+  },
+  "pair_refinement.json": {
+    "sha256": "0604f70ad5ccea1caad970676ec57c732e92b75e50992575c0a0300cd209a1c6",
+    "parts": [
+      "pair_refinement.json.gz.b64.part00"
+    ]
+  },
+  "audit.log": {
+    "sha256": "b44f6116e16b34622e0f43cbe9dae117dc9e4ef730331e1eff95d54645e76b24",
+    "parts": [
+      "audit.log.gz.b64.part00"
+    ]
+  }
+}

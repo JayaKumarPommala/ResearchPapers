@@ -1,0 +1,16 @@
+month_scheme,test,count_convention,BK_same_named_month_pairs,KA_Phalguni_intervals,KA_Phalguni_Phalguna_intervals
+amanta,exact_duration_K_to_A,synodic,,1,0
+amanta,exact_duration_K_to_A,civil,,2,0
+amanta,exact_duration_K_to_A,solar,,0,0
+amanta,named_month_index_shift,inclusive_three_labels,0,,0
+amanta,named_month_index_shift,elapsed_three_labels,0,,0
+purnimanta,exact_duration_K_to_A,synodic,,1,0
+purnimanta,exact_duration_K_to_A,civil,,3,0
+purnimanta,exact_duration_K_to_A,solar,,0,0
+purnimanta,named_month_index_shift,inclusive_three_labels,0,,0
+purnimanta,named_month_index_shift,elapsed_three_labels,0,,0
+solar_proxy,exact_duration_K_to_A,synodic,,1,0
+solar_proxy,exact_duration_K_to_A,civil,,3,0
+solar_proxy,exact_duration_K_to_A,solar,,0,0
+solar_proxy,named_month_index_shift,inclusive_three_labels,0,,0
+solar_proxy,named_month_index_shift,elapsed_three_labels,0,,0

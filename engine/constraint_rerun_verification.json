@@ -1,0 +1,6786 @@
+{
+  "verified_group_count": 240,
+  "failed": [],
+  "three_month_gate": [
+    {
+      "days": "2745/31",
+      "elongation_deg": "0",
+      "nakshatra_shift": "405/62"
+    },
+    {
+      "days": "90",
+      "elongation_deg": "1080/61",
+      "nakshatra_shift": "486/61"
+    },
+    {
+      "days": "183/2",
+      "elongation_deg": "36",
+      "nakshatra_shift": "189/20"
+    }
+  ],
+  "VJ_weekday_gap": {
+    "0": [
+      [
+        371,
+        370.0399079869469,
+        371.8667861409797,
+        19,
+        31
+      ]
+    ],
+    "1": [
+      [
+        371,
+        370.0399079869469,
+        371.8667861409797,
+        19,
+        31
+      ],
+      [
+        371,
+        370.76144962166427,
+        371.9032258064515,
+        56,
+        68
+      ]
+    ],
+    "2": [
+      [
+        371,
+        370.0399079869469,
+        371.8667861409797,
+        19,
+        31
+      ],
+      [
+        371,
+        370.76144962166427,
+        371.9032258064515,
+        56,
+        68
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        433,
+        -1,
+        163880050
+      ],
+      "source": "independent",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "source": "regression",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        759,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        473,
+        -1,
+        606504996
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        840,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        954,
+        -1,
+        374483137
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        655,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        275,
+        -1,
+        70630
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        591,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        892,
+        -1,
+        37718586
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        879,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        813,
+        -1,
+        928586880
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        813,
+        -1,
+        928586880
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        813,
+        -1,
+        928586880
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        813,
+        -1,
+        928586880
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        943,
+        -1,
+        981596884
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        326,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        886,
+        -1,
+        208156353
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        886,
+        -1,
+        208156353
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        886,
+        -1,
+        208156353
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        886,
+        -1,
+        208156353
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        941,
+        1,
+        1087392253
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        455,
+        -1,
+        1510153331
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        726,
+        -1,
+        166527083
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        574,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        145,
+        1,
+        172852269
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        956,
+        1,
+        1125040209
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        182,
+        1,
+        811471403
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        182,
+        1,
+        811471403
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        182,
+        1,
+        811471403
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        182,
+        1,
+        811471403
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        710,
+        -1,
+        1130013573
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        133,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        133,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        133,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        133,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        0,
+        -1,
+        1482690623
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        683,
+        1,
+        12300959
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        664,
+        1,
+        395369000
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        664,
+        1,
+        395369000
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        664,
+        1,
+        395369000
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        664,
+        1,
+        395369000
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        346,
+        1,
+        1380339642
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        434,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        897,
+        -1,
+        399900764
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        467,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        565,
+        -1,
+        976935451
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        945,
+        1,
+        888751032
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        98,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        98,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        98,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        98,
+        -1,
+        1489015809
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        147,
+        -1,
+        166132968
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        -1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        -1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        -1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        904,
+        -1,
+        142114648
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        573,
+        1,
+        1014583407
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "nominal_years",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        770,
+        1,
+        404874128
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        486,
+        1,
+        682792575
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        486,
+        1,
+        682792575
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        486,
+        1,
+        682792575
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        486,
+        1,
+        682792575
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 0,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 1,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "completed",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    },
+    {
+      "seed": [
+        589,
+        -1,
+        442522084
+      ],
+      "source": "archive_sample",
+      "tier": "order_and_ages",
+      "month": 2,
+      "mode": "running",
+      "checks": {
+        "order": true,
+        "B_K_weekday": true,
+        "B_K_same_convention": true,
+        "A_month": true,
+        "Y_noon": true,
+        "H_noon": true,
+        "B_central_day": true,
+        "A_daylight": true,
+        "K_root": true,
+        "K_midtime": true,
+        "H_phase": true,
+        "H_VJ_phase": true,
+        "SS_chart_match": true,
+        "SS_gates": true,
+        "dual_clock_ages": true
+      }
+    }
+  ]
+}

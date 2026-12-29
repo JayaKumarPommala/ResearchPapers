@@ -1,0 +1,334 @@
+{
+  "scope": "192 retained correlated location-linked witnesses; no global rescan; proposed timing interpretations separately tested",
+  "native_year": 365.2587564814815,
+  "VJ_year": 366,
+  "VJ_lunation": 29.516129032258068,
+  "summary": [
+    {
+      "branch": 2,
+      "cells": 96,
+      "sites": 24,
+      "Y_H_gap_envelope": [
+        456.005820417339,
+        456.00582312433886
+      ],
+      "H_A_gap_envelope": [
+        493.09605455439055,
+        493.13771706407505
+      ],
+      "Y_D_same_sunrise_day_gap_envelope": [
+        455.7208687713505,
+        456.7629283914848
+      ],
+      "Y_D_same_daylight_gap_envelope": [
+        455.7208687713505,
+        456.3153871698262
+      ],
+      "Y_D_two_year_shortfall_min_range": [
+        251.62416838270883,
+        251.66583359939364
+      ],
+      "Y_D_two_year_repeat_necessary_passes": 0,
+      "Y_D_one_year_minimum_hypothesis_passes": 96,
+      "Y_H_exact_VJ_year_passes": 0,
+      "Y_H_exact_SS_year_passes": 0,
+      "Y_H_exact_12_lunations_passes": 0,
+      "Y_H_exact_13_lunations_passes": 0,
+      "H_A_min_one_vow_year_passes": 96,
+      "H_A_after_vow_gap_envelope": [
+        127.09605455439055,
+        127.87896058259355
+      ],
+      "arrival_age_days_envelope": [
+        6155.786146314767,
+        6184.803924178161
+      ],
+      "reception_to_varana_envelope": [
+        5030.682672480696,
+        5059.801886892292
+      ],
+      "Y_to_varana_envelope": [
+        11215.444931442173,
+        11215.629698423745
+      ],
+      "exact_13yr_VJ_reception_to_varana_passes": 0,
+      "exact_13yr_SS_reception_to_varana_passes": 0,
+      "Y_native_sun_range": [
+        74.41883765505474,
+        74.45900840659706
+      ],
+      "Y_native_moon_range": [
+        232.65289067847908,
+        233.1794067800188
+      ],
+      "Y_native_phase_range": [
+        158.23405302342434,
+        158.72039837342174
+      ],
+      "days_until_Purnima_tithi_range": [
+        0.7890855526795804,
+        0.8307507693643856
+      ],
+      "days_until_full_moon_range": [
+        1.7899839605343004,
+        1.8316491772191057
+      ],
+      "Moon_at_next_full_moon_range": [
+        256.1815231502439,
+        256.1815231502439
+      ],
+      "full_moon_mansion": [
+        "Pūrva Āṣāḍhā"
+      ],
+      "VJ_full_moon_mansion_witness": [
+        "Pūrva Āṣāḍhā"
+      ],
+      "VJ_Moon_at_full_moon_witness_range": [
+        255.59139784946092,
+        255.59139784946092
+      ],
+      "sequential_lifetime_days_envelope": [
+        40602.17701605985,
+        40660.92002100439
+      ],
+      "sequential_108_completed_possible_passes": 0,
+      "sequential_minimum_overrun_days_range": [
+        708.1770160598535,
+        708.2186812765358
+      ],
+      "sequential_36th_ordinal_lifetime_days_envelope": [
+        40236.91825957837,
+        40660.92002100439
+      ],
+      "sequential_36th_ordinal_108_completed_possible_passes": 0,
+      "sequential_36th_ordinal_minimum_overrun_days_range": [
+        342.91825957837136,
+        342.95992479505367
+      ],
+      "overlap_six_months_lifetime_days_envelope": [
+        40425.08024186631,
+        40483.82324681085
+      ],
+      "overlap_six_months_108_completed_possible_passes": 0,
+      "overlap_six_months_minimum_overrun_days_range": [
+        531.0802418663079,
+        531.1219070829902
+      ],
+      "overlap_six_months_36th_ordinal_lifetime_days_envelope": [
+        40059.821485384826,
+        40483.82324681085
+      ],
+      "overlap_six_months_36th_ordinal_108_completed_possible_passes": 0,
+      "overlap_six_months_36th_ordinal_minimum_overrun_days_range": [
+        165.8214853848258,
+        165.8631506015081
+      ],
+      "omit_residence_overlap_lifetime_days_envelope": [
+        40059.82148538483,
+        40117.82324681085
+      ],
+      "omit_residence_overlap_108_completed_possible_passes": 0,
+      "omit_residence_overlap_minimum_overrun_days_range": [
+        165.82148538483307,
+        165.86315060151537
+      ],
+      "omit_residence_overlap_36th_ordinal_lifetime_days_envelope": [
+        39694.56272890335,
+        40117.82324681085
+      ],
+      "omit_residence_overlap_36th_ordinal_108_completed_possible_passes": 96,
+      "Y_to_K_gap_envelope": [
+        422.4914672850498,
+        422.5331325017346
+      ],
+      "K_max_days_if_Y_dies_age108_range": [
+        39471.46686749827,
+        39471.50853271495
+      ],
+      "planned_dark14_offset0_native_passes": 96,
+      "planned_dark14_offset0_joint_passes": 0,
+      "planned_dark14_offset0_native_gap_envelope": [
+        374.12243505604783,
+        375.2805760807878
+      ],
+      "planned_dark14_offset10_native_passes": 96,
+      "planned_dark14_offset10_joint_passes": 0,
+      "planned_dark14_offset10_native_gap_envelope": [
+        403.79821766167333,
+        404.9976351089117
+      ]
+    },
+    {
+      "branch": 3,
+      "cells": 96,
+      "sites": 24,
+      "Y_H_gap_envelope": [
+        429.0045362864006,
+        429.0045453207979
+      ],
+      "H_A_gap_envelope": [
+        493.09605455439055,
+        493.13771706407505
+      ],
+      "Y_D_same_sunrise_day_gap_envelope": [
+        428.7195846404121,
+        429.7616505879438
+      ],
+      "Y_D_same_daylight_gap_envelope": [
+        428.7195846404121,
+        429.3141093662852
+      ],
+      "Y_D_two_year_shortfall_min_range": [
+        278.62544618624986,
+        278.66711773033205
+      ],
+      "Y_D_two_year_repeat_necessary_passes": 0,
+      "Y_D_one_year_minimum_hypothesis_passes": 96,
+      "Y_H_exact_VJ_year_passes": 0,
+      "Y_H_exact_SS_year_passes": 0,
+      "Y_H_exact_12_lunations_passes": 0,
+      "Y_H_exact_13_lunations_passes": 0,
+      "H_A_min_one_vow_year_passes": 96,
+      "H_A_after_vow_gap_envelope": [
+        127.09605455439055,
+        127.87896058259355
+      ],
+      "arrival_age_days_envelope": [
+        6128.784862183828,
+        6157.80264637462
+      ],
+      "reception_to_varana_envelope": [
+        5030.682672480696,
+        5059.801886892292
+      ],
+      "Y_to_varana_envelope": [
+        11188.443647311235,
+        11188.628420620205
+      ],
+      "exact_13yr_VJ_reception_to_varana_passes": 0,
+      "exact_13yr_SS_reception_to_varana_passes": 0,
+      "Y_native_sun_range": [
+        100.26117684093269,
+        100.30082358623054
+      ],
+      "Y_native_moon_range": [
+        228.7736575493727,
+        229.29491118761658
+      ],
+      "Y_native_phase_range": [
+        128.51248070844002,
+        128.99408760138604
+      ],
+      "days_until_Purnima_tithi_range": [
+        3.2642520820544405,
+        3.3059236261366323
+      ],
+      "days_until_full_moon_range": [
+        4.226157139423663,
+        4.267828683505911
+      ],
+      "Moon_at_next_full_moon_range": [
+        284.32085589224897,
+        284.32085589224897
+      ],
+      "full_moon_mansion": [
+        "Śravaṇa"
+      ],
+      "VJ_full_moon_mansion_witness": [
+        "Śravaṇa"
+      ],
+      "VJ_Moon_at_full_moon_witness_range": [
+        284.6236559139761,
+        284.6236559139761
+      ],
+      "sequential_lifetime_days_envelope": [
+        40575.17573192892,
+        40633.91874320085
+      ],
+      "sequential_108_completed_possible_passes": 0,
+      "sequential_minimum_overrun_days_range": [
+        681.1757319289172,
+        681.2174034729978
+      ],
+      "sequential_36th_ordinal_lifetime_days_envelope": [
+        40209.916975447435,
+        40633.91874320085
+      ],
+      "sequential_36th_ordinal_108_completed_possible_passes": 0,
+      "sequential_36th_ordinal_minimum_overrun_days_range": [
+        315.9169754474351,
+        315.9586469915157
+      ],
+      "overlap_six_months_lifetime_days_envelope": [
+        40398.07895773537,
+        40456.8219690073
+      ],
+      "overlap_six_months_108_completed_possible_passes": 0,
+      "overlap_six_months_minimum_overrun_days_range": [
+        504.07895773537166,
+        504.12062927945226
+      ],
+      "overlap_six_months_36th_ordinal_lifetime_days_envelope": [
+        40032.82020125389,
+        40456.8219690073
+      ],
+      "overlap_six_months_36th_ordinal_108_completed_possible_passes": 0,
+      "overlap_six_months_36th_ordinal_minimum_overrun_days_range": [
+        138.82020125388954,
+        138.86187279797014
+      ],
+      "omit_residence_overlap_lifetime_days_envelope": [
+        40032.82020125389,
+        40090.8219690073
+      ],
+      "omit_residence_overlap_108_completed_possible_passes": 0,
+      "omit_residence_overlap_minimum_overrun_days_range": [
+        138.82020125388954,
+        138.8618727979774
+      ],
+      "omit_residence_overlap_36th_ordinal_lifetime_days_envelope": [
+        39667.56144477241,
+        40090.8219690073
+      ],
+      "omit_residence_overlap_36th_ordinal_108_completed_possible_passes": 96,
+      "Y_to_K_gap_envelope": [
+        395.4901831541114,
+        395.5318546981936
+      ],
+      "K_max_days_if_Y_dies_age108_range": [
+        39498.468145301806,
+        39498.509816845886
+      ],
+      "planned_dark14_offset0_native_passes": 96,
+      "planned_dark14_offset0_joint_passes": 0,
+      "planned_dark14_offset0_native_gap_envelope": [
+        374.12243505604783,
+        375.2805760807878
+      ],
+      "planned_dark14_offset10_native_passes": 96,
+      "planned_dark14_offset10_joint_passes": 0,
+      "planned_dark14_offset10_native_gap_envelope": [
+        403.79821766167333,
+        404.9976351089117
+      ]
+    }
+  ],
+  "projection_without_Y": {
+    "location_mode_month_groups": 24,
+    "matched_pairs": 96,
+    "expected_pairs": 96,
+    "maximum_matrix_delta_days": 0,
+    "all_projected_cells_identical": true
+  },
+  "unchanged_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  }
+}

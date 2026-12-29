@@ -1,0 +1,38 @@
+{
+  "totals": {
+    "input": {
+      "cells": 384,
+      "sites": 24,
+      "branches": [
+        2,
+        3
+      ]
+    },
+    "tight_14th_year": {
+      "cells": 0,
+      "sites": 0,
+      "branches": []
+    },
+    "daylight_departure": {
+      "cells": 0,
+      "sites": 0,
+      "branches": []
+    },
+    "sunrise_ashtami": {
+      "cells": 0,
+      "sites": 0,
+      "branches": []
+    },
+    "sunrise_both": {
+      "cells": 0,
+      "sites": 0,
+      "branches": []
+    },
+    "sunrise_both_clocks_witness": {
+      "cells": 0,
+      "sites": 0,
+      "branches": []
+    }
+  },
+  "witnesses": []
+}

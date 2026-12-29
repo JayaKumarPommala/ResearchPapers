@@ -1,0 +1,1027 @@
+{
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "unchanged_kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "location_linked_trajectory.py": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
+  },
+  "cells": 192,
+  "paired_projections_identical_except_Y": 96,
+  "Y_shift_days_range": [
+    27.001277803540972,
+    27.001284130938416
+  ],
+  "Hastinapura_existing_site": [
+    29.16,
+    78.02
+  ],
+  "unique_sunset_dates_computed": 5063,
+  "chronological_envelope_days_from_K_reference": [
+    5733.286000479795,
+    10793.087887372089
+  ],
+  "native_hasta_intervals": 185,
+  "angular_root_audit": {
+    "monotonic_roots": 370,
+    "max_angular_nano_deg": 1
+  },
+  "status": "primary: sunset and arrival/preparation/exhibition/Varana precedence. Hasta, same tithi, Moon altitude, Mars angular proximity, App80 year and hypothetical Karna ages are isolated sensitivities, not text attested.",
+  "summary": {
+    "2": {
+      "core_sunset": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "any_daylight_joint_hasta": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "sunset_VJ_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          184,
+          185
+        ]
+      },
+      "sunset_joint_hasta": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_same_tithi": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_moon_above_horizon": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_mars_within_10deg": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_mars_within_5deg": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "SS_hasta_mars_within_5deg": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          7,
+          7
+        ]
+      },
+      "SS_hasta_moon_above_horizon": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          92,
+          93
+        ]
+      },
+      "core_app80_VJ_year": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4665,
+          4694
+        ]
+      },
+      "core_app80_SS_year": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4666,
+          4695
+        ]
+      },
+      "daylight_joint_hasta_app80_VJ_year": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "daylight_joint_hasta_app80_SS_year": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "age_18_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          403,
+          432
+        ]
+      },
+      "age_18_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          16,
+          17
+        ]
+      },
+      "age_18_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          390,
+          419
+        ]
+      },
+      "age_18_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          15,
+          16
+        ]
+      },
+      "age_20_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1135,
+          1164
+        ]
+      },
+      "age_20_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          44,
+          45
+        ]
+      },
+      "age_20_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1120,
+          1149
+        ]
+      },
+      "age_20_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          43,
+          44
+        ]
+      },
+      "age_22_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1867,
+          1896
+        ]
+      },
+      "age_22_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          68,
+          69
+        ]
+      },
+      "age_22_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1851,
+          1880
+        ]
+      },
+      "age_22_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          68,
+          69
+        ]
+      },
+      "age_25_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          2965,
+          2994
+        ]
+      },
+      "age_25_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          110,
+          111
+        ]
+      },
+      "age_25_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          2947,
+          2976
+        ]
+      },
+      "age_25_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          109,
+          110
+        ]
+      },
+      "age_28_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4063,
+          4092
+        ]
+      },
+      "age_28_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          154,
+          155
+        ]
+      },
+      "age_28_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4042,
+          4071
+        ]
+      },
+      "age_28_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          153,
+          154
+        ]
+      },
+      "age_30_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4795,
+          4824
+        ]
+      },
+      "age_30_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          178,
+          179
+        ]
+      },
+      "age_30_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4773,
+          4802
+        ]
+      },
+      "age_30_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          178,
+          179
+        ]
+      },
+      "age_32_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_32_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_32_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_32_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_35_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_35_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_35_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_35_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_40_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_40_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_40_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_40_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "nearest_SS_VJ_Hasta_window_gap_days_range": [
+        0.67856161115742,
+        0.6785616111601485
+      ],
+      "conditional_min_age_at_first_possible_sunset_VJ_years_range": [
+        16.820351314057483,
+        16.899731911345942
+      ],
+      "all_possible_tithis_SS": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "all_possible_tithis_VJ": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "SS_hasta_tithis": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "VJ_hasta_tithis": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "union_common_tithis": []
+    },
+    "3": {
+      "core_sunset": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "any_daylight_joint_hasta": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "sunset_VJ_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          184,
+          185
+        ]
+      },
+      "sunset_joint_hasta": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_same_tithi": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_moon_above_horizon": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_mars_within_10deg": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "sunset_joint_hasta_mars_within_5deg": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "SS_hasta_mars_within_5deg": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          7,
+          7
+        ]
+      },
+      "SS_hasta_moon_above_horizon": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          92,
+          93
+        ]
+      },
+      "core_app80_VJ_year": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4665,
+          4694
+        ]
+      },
+      "core_app80_SS_year": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4666,
+          4695
+        ]
+      },
+      "daylight_joint_hasta_app80_VJ_year": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "daylight_joint_hasta_app80_SS_year": {
+        "surviving_cells": 0,
+        "candidate_days_range": [
+          0,
+          0
+        ]
+      },
+      "age_18_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          430,
+          459
+        ]
+      },
+      "age_18_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          17,
+          18
+        ]
+      },
+      "age_18_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          417,
+          446
+        ]
+      },
+      "age_18_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          16,
+          17
+        ]
+      },
+      "age_20_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1162,
+          1191
+        ]
+      },
+      "age_20_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          44,
+          45
+        ]
+      },
+      "age_20_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1147,
+          1176
+        ]
+      },
+      "age_20_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          44,
+          45
+        ]
+      },
+      "age_22_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1894,
+          1923
+        ]
+      },
+      "age_22_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          69,
+          70
+        ]
+      },
+      "age_22_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          1878,
+          1907
+        ]
+      },
+      "age_22_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          69,
+          70
+        ]
+      },
+      "age_25_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          2992,
+          3021
+        ]
+      },
+      "age_25_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          111,
+          112
+        ]
+      },
+      "age_25_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          2974,
+          3003
+        ]
+      },
+      "age_25_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          110,
+          111
+        ]
+      },
+      "age_28_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4090,
+          4119
+        ]
+      },
+      "age_28_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          155,
+          156
+        ]
+      },
+      "age_28_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4069,
+          4098
+        ]
+      },
+      "age_28_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          154,
+          155
+        ]
+      },
+      "age_30_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4822,
+          4851
+        ]
+      },
+      "age_30_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          179,
+          180
+        ]
+      },
+      "age_30_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          4800,
+          4829
+        ]
+      },
+      "age_30_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          178,
+          179
+        ]
+      },
+      "age_32_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_32_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_32_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_32_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_35_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_35_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_35_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_35_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_40_VJ_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_40_VJ_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "age_40_SS_core": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          5031,
+          5060
+        ]
+      },
+      "age_40_SS_SS_hasta": {
+        "surviving_cells": 96,
+        "candidate_days_range": [
+          185,
+          186
+        ]
+      },
+      "nearest_SS_VJ_Hasta_window_gap_days_range": [
+        0.67856161115742,
+        0.6785616111601485
+      ],
+      "conditional_min_age_at_first_possible_sunset_VJ_years_range": [
+        16.746577313699728,
+        16.82595792827616
+      ],
+      "all_possible_tithis_SS": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "all_possible_tithis_VJ": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "SS_hasta_tithis": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "VJ_hasta_tithis": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "union_common_tithis": []
+    }
+  }
+}

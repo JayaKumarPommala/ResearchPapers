@@ -1,0 +1,780 @@
+{
+  "scope": "11 retained phase IDs only; continuous strict DBM over original 371-crossing nominal-year branch, both completed/running age modes; fixed native epsilon. Subsequent exact-boundary and later-event tests use tighter elapsed local-night/15 gate. No historical calendar year, changed constants, external ephemeris, commentary. New grammar gates conditional across source witnesses. Not a global phase-space enumeration.",
+  "hashes_before_after": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  },
+  "counts": {
+    "base": [
+      2,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      17
+    ],
+    "same_night": [
+      5,
+      8,
+      9,
+      10,
+      15
+    ],
+    "elapsed_48min": [
+      5
+    ],
+    "elapsed_night_mu": [
+      5
+    ],
+    "fixed_midnight_48min": [],
+    "central_night_fifteenth": [],
+    "native_exact_Phalguni_boundary": [
+      5
+    ],
+    "joint_exact_Phalguni_boundary": [
+      5
+    ],
+    "death_spring_uttara_full_age_cells": [],
+    "joint_boundary_and_death_cells": [],
+    "joint_boundary_and_death_native_star_only": [
+      5
+    ],
+    "joint_boundary_and_death_VJ_star_only": [
+      5
+    ]
+  },
+  "families": [
+    {
+      "family": 2,
+      "seed": "147:-1:166132968",
+      "combo": "D",
+      "base_1min": 34,
+      "K_elong_deg": 271.8369453621468,
+      "K_offset_min": -35.48888262603504,
+      "SS_K_to_Navami_min": 466.1437146694507,
+      "SS_Navami_vs_mid_min": 430.65483204341564,
+      "dawn_vs_mid_min": 312.4637568729639,
+      "local_night_mu_min": 41.64860846460049,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 58.09658131877796,
+      "Jupiter_altitude_max_deg": 58.09658131877796,
+      "base": 34,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "combo": "A",
+      "base_1min": 26,
+      "K_elong_deg": 275.64710098097356,
+      "K_offset_min": -9.320948302635113,
+      "SS_K_to_Navami_min": 37.95326271245975,
+      "SS_Navami_vs_mid_min": 28.63231440982463,
+      "dawn_vs_mid_min": 308.4247698898357,
+      "local_night_mu_min": 41.116116043716616,
+      "minimum_joint_K_to_D_min": 37.95326271245975,
+      "Jupiter_altitude_min_deg": 69.25283191511289,
+      "Jupiter_altitude_max_deg": 69.25283191511289,
+      "base": 26,
+      "same_night": 26,
+      "elapsed_48min": 18,
+      "elapsed_night_mu": 18,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 6,
+      "joint_exact_Phalguni_boundary": 6,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 4,
+      "joint_boundary_and_death_VJ_star_only": 2
+    },
+    {
+      "family": 7,
+      "seed": "455:-1:1510153331",
+      "combo": "A",
+      "base_1min": 26,
+      "K_elong_deg": 271.16062494414484,
+      "K_offset_min": -25.134774419872407,
+      "SS_K_to_Navami_min": 520.9485364805927,
+      "SS_Navami_vs_mid_min": 495.81376206072025,
+      "dawn_vs_mid_min": 309.7815871962617,
+      "local_night_mu_min": 41.29480418093907,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 69.81874085033077,
+      "Jupiter_altitude_max_deg": 69.81874085033077,
+      "base": 26,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 8,
+      "seed": "467:-1:976935451",
+      "combo": "A",
+      "base_1min": 26,
+      "K_elong_deg": 274.29246325199534,
+      "K_offset_min": -37.74671771376648,
+      "SS_K_to_Navami_min": 184.57378858199064,
+      "SS_Navami_vs_mid_min": 146.82707086822418,
+      "dawn_vs_mid_min": 320.9143068123387,
+      "local_night_mu_min": 42.76928581894303,
+      "minimum_joint_K_to_D_min": 184.57378858199064,
+      "Jupiter_altitude_min_deg": 57.49037506163412,
+      "Jupiter_altitude_max_deg": 57.49037506163412,
+      "base": 26,
+      "same_night": 26,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 9,
+      "seed": "473:-1:606504996",
+      "combo": "B",
+      "base_1min": 26,
+      "K_elong_deg": 275.2473641184466,
+      "K_offset_min": -44.96533395223257,
+      "SS_K_to_Navami_min": 81.72643509639133,
+      "SS_Navami_vs_mid_min": 36.76110114415876,
+      "dawn_vs_mid_min": 331.84135077814165,
+      "local_night_mu_min": 44.22298707415448,
+      "minimum_joint_K_to_D_min": 81.72643509639133,
+      "Jupiter_altitude_min_deg": 65.33681682698722,
+      "Jupiter_altitude_max_deg": 65.33681682698722,
+      "base": 26,
+      "same_night": 26,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 10,
+      "seed": "565:-1:976935451",
+      "combo": "A",
+      "base_1min": 26,
+      "K_elong_deg": 273.415129052588,
+      "K_offset_min": -41.29402876395557,
+      "SS_K_to_Navami_min": 279.6271997826894,
+      "SS_Navami_vs_mid_min": 238.33317101873382,
+      "dawn_vs_mid_min": 321.49303421942795,
+      "local_night_mu_min": 42.845976235031095,
+      "minimum_joint_K_to_D_min": 279.6271997826894,
+      "Jupiter_altitude_min_deg": 53.73484481934661,
+      "Jupiter_altitude_max_deg": 53.73484481934661,
+      "base": 26,
+      "same_night": 26,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 11,
+      "seed": "574:-1:166132968",
+      "combo": "D",
+      "base_1min": 34,
+      "K_elong_deg": 272.73865493390747,
+      "K_offset_min": -31.663169092706912,
+      "SS_K_to_Navami_min": 363.96209639284695,
+      "SS_Navami_vs_mid_min": 332.29892730014006,
+      "dawn_vs_mid_min": 312.0102601639961,
+      "local_night_mu_min": 41.58920274215931,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 61.6289554071968,
+      "Jupiter_altitude_max_deg": 61.6289554071968,
+      "base": 34,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 12,
+      "seed": "726:-1:166527083",
+      "combo": "B",
+      "base_1min": 36,
+      "K_elong_deg": 271.02573954944825,
+      "K_offset_min": -37.34331674602257,
+      "SS_K_to_Navami_min": 544.7172585692551,
+      "SS_Navami_vs_mid_min": 507.3739418232326,
+      "dawn_vs_mid_min": 312.15735037304523,
+      "local_night_mu_min": 41.608210854553825,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 52.2907466590047,
+      "Jupiter_altitude_max_deg": 52.2907466590047,
+      "base": 36,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 14,
+      "seed": "897:-1:399900764",
+      "combo": "D",
+      "base_1min": 24,
+      "K_elong_deg": 271.83382429735326,
+      "K_offset_min": -43.89943481971734,
+      "SS_K_to_Navami_min": 475.34116040904524,
+      "SS_Navami_vs_mid_min": 431.4417255893279,
+      "dawn_vs_mid_min": 318.668033530895,
+      "local_night_mu_min": 42.47199374125329,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 66.95299073178084,
+      "Jupiter_altitude_max_deg": 66.95299073178084,
+      "base": 24,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 15,
+      "seed": "941:1:1087392253",
+      "combo": "A",
+      "base_1min": 26,
+      "K_elong_deg": 274.54880705283574,
+      "K_offset_min": -43.42572597418575,
+      "SS_K_to_Navami_min": 156.17283810636923,
+      "SS_Navami_vs_mid_min": 112.74711213218346,
+      "dawn_vs_mid_min": 323.93866969611986,
+      "local_night_mu_min": 43.17225101358106,
+      "minimum_joint_K_to_D_min": 156.17283810636923,
+      "Jupiter_altitude_min_deg": 60.09542985932989,
+      "Jupiter_altitude_max_deg": 60.09542985932989,
+      "base": 26,
+      "same_night": 26,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    },
+    {
+      "family": 17,
+      "seed": "954:-1:374483137",
+      "combo": "D",
+      "base_1min": 22,
+      "K_elong_deg": 270.31508380844275,
+      "K_offset_min": -46.61833071430964,
+      "SS_K_to_Navami_min": 616.226749089535,
+      "SS_Navami_vs_mid_min": 569.6084183752254,
+      "dawn_vs_mid_min": 316.0188332841704,
+      "local_night_mu_min": 42.12056655206277,
+      "minimum_joint_K_to_D_min": null,
+      "Jupiter_altitude_min_deg": 70.6498861496222,
+      "Jupiter_altitude_max_deg": 70.6498861496222,
+      "base": 22,
+      "same_night": 0,
+      "elapsed_48min": 0,
+      "elapsed_night_mu": 0,
+      "fixed_midnight_48min": 0,
+      "central_night_fifteenth": 0,
+      "native_exact_Phalguni_boundary": 0,
+      "joint_exact_Phalguni_boundary": 0,
+      "death_spring_uttara_full_age_cells": 0,
+      "joint_boundary_and_death_cells": 0,
+      "joint_boundary_and_death_native_star_only": 0,
+      "joint_boundary_and_death_VJ_star_only": 0
+    }
+  ],
+  "details": [
+    {
+      "family": 2,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 238,
+        "DBM_negative_cycle": 68,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 5,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 1783,
+        "DBM_negative_cycle": 1302,
+        "monotonic_roots": 3688,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 7,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 174,
+        "DBM_negative_cycle": 48,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 8,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 174,
+        "DBM_negative_cycle": 48,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 9,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 174,
+        "DBM_negative_cycle": 48,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 10,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 174,
+        "DBM_negative_cycle": 48,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 11,
+      "statistics": {
+        "B_root_count": 2,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 7,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 234,
+        "DBM_negative_cycle": 68,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 12,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 238,
+        "DBM_negative_cycle": 66,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 14,
+      "statistics": {
+        "B_root_count": 3,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 9,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 178,
+        "DBM_negative_cycle": 50,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 15,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 174,
+        "DBM_negative_cycle": 48,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "family": 17,
+      "statistics": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 212,
+        "DBM_negative_cycle": 66,
+        "monotonic_roots": 22,
+        "max_angular_nano_deg": 1
+      }
+    }
+  ],
+  "bounded_48min_cells": 18,
+  "exact_joint_boundary_cells": 6,
+  "later_event_witnesses": 24,
+  "later_event_sensitivity": [
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": false,
+      "Uttara_Phalguni": "none",
+      "feasible_cells": 36
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": false,
+      "Uttara_Phalguni": "none",
+      "feasible_cells": 18
+    },
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": true,
+      "Uttara_Phalguni": "none",
+      "feasible_cells": 12
+    },
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": false,
+      "Uttara_Phalguni": "both",
+      "feasible_cells": 0
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": true,
+      "Uttara_Phalguni": "none",
+      "feasible_cells": 6
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": false,
+      "Uttara_Phalguni": "both",
+      "feasible_cells": 0
+    },
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": true,
+      "Uttara_Phalguni": "both",
+      "feasible_cells": 0
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": true,
+      "Uttara_Phalguni": "both",
+      "feasible_cells": 0
+    },
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": false,
+      "Uttara_Phalguni": "native",
+      "feasible_cells": 84,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": true,
+      "Uttara_Phalguni": "native",
+      "feasible_cells": 12,
+      "Y_noon_options": [
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "completed_14_band": false,
+      "spring": false,
+      "Uttara_Phalguni": "VJ",
+      "feasible_cells": 87,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "completed_14_band": true,
+      "spring": true,
+      "Uttara_Phalguni": "VJ",
+      "feasible_cells": 6,
+      "Y_noon_options": [
+        -422.50756224,
+        -395.50627924
+      ]
+    }
+  ],
+  "tight_birthday_sensitivity": [
+    {
+      "family": 5,
+      "clock": "native",
+      "passed": 0
+    },
+    {
+      "family": 5,
+      "clock": "VJ",
+      "passed": 0
+    },
+    {
+      "family": 5,
+      "clock": "both",
+      "passed": 0
+    }
+  ],
+  "Varanavata_sensitivity": [
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "native",
+      "bright": 6,
+      "dark": 0,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "VJ",
+      "bright": 6,
+      "dark": 0,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "both",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    },
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "native",
+      "bright": 12,
+      "dark": 0,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "VJ",
+      "bright": 12,
+      "dark": 0,
+      "Y_noon_options": [
+        -477.49836078,
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "birth",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "both",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "native",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "VJ",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_year_clock_bracket",
+      "clock": "both",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "native",
+      "bright": 4,
+      "dark": 0,
+      "Y_noon_options": [
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "VJ",
+      "bright": 4,
+      "dark": 0,
+      "Y_noon_options": [
+        -422.50756224,
+        -395.50627924
+      ]
+    },
+    {
+      "family": 5,
+      "stage": "death_native",
+      "relative_year_convention": "13_completed_year_band",
+      "clock": "both",
+      "bright": 0,
+      "dark": 0,
+      "Y_noon_options": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+family,completed_14_band,spring,Uttara_Phalguni,feasible_cells,Y_noon_options
+5,False,False,none,36,
+5,True,False,none,18,
+5,False,True,none,12,
+5,False,False,both,0,
+5,True,True,none,6,
+5,True,False,both,0,
+5,False,True,both,0,
+5,True,True,both,0,
+5,False,False,native,84,"[-477.49836078,-422.50756224,-395.50627924]"
+5,True,True,native,12,"[-422.50756224,-395.50627924]"
+5,False,False,VJ,87,"[-477.49836078,-422.50756224,-395.50627924]"
+5,True,True,VJ,6,"[-422.50756224,-395.50627924]"

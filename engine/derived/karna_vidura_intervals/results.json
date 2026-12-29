@@ -1,0 +1,824 @@
+{
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "cells": 192,
+  "native_kernels_sha256": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486"
+  },
+  "year_days": {
+    "VJ": 366,
+    "SS": 365.2587564814815
+  },
+  "nine_month_days": {
+    "VJ": {
+      "synodic": 265.6451612903226,
+      "civil": 270,
+      "solar": 274.5
+    },
+    "SS": {
+      "synodic": 265.77529151464546,
+      "civil": 270,
+      "solar": 273.94406736111114
+    }
+  },
+  "scenario_notes": {
+    "App61": "30 counted nights modeled as broad 29\u201331 day sensitivity; not exact birth-to-marriage duration",
+    "Devaprabha": "5/6\u20137/6 of year sensitivity for complete season circuit; 9 months conception-to-birth; no definite Y gestation. Chronology only; full text natal Tuesday fails both under inherited weekday convention.",
+    "Vidura_100_conditional": "100 curse years interpreted as lifespan and 87\u201388 Y age at merger only as conditional sensitivity",
+    "forced_cross_corpus": "same postwar forest departure before 16 elapsed years and after Yadu death in 36th year: impossible; not a branch-specific rejection"
+  },
+  "summary": {
+    "2|VJ|CE|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Vidura_core|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Vidura_100_conditional|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|forced_cross_corpus|synodic|free": {
+      "tested": 96,
+      "pass_count": 0,
+      "rejected": 96,
+      "projection_unchanged": 0
+    },
+    "2|VJ|Devaprabha|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|civil|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|solar|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|CE|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|App61|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|VJ|Devaprabha|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Vidura_core|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Vidura_100_conditional|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|forced_cross_corpus|synodic|free": {
+      "tested": 96,
+      "pass_count": 0,
+      "rejected": 96,
+      "projection_unchanged": 0
+    },
+    "2|SS|Devaprabha|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|civil|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|solar|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|CE|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|App61|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "2|SS|Devaprabha|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Vidura_core|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Vidura_100_conditional|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|forced_cross_corpus|synodic|free": {
+      "tested": 96,
+      "pass_count": 0,
+      "rejected": 96,
+      "projection_unchanged": 0
+    },
+    "3|VJ|Devaprabha|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|civil|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|solar|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|CE|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|App61|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|VJ|Devaprabha|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Vidura_core|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Vidura_100_conditional|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|forced_cross_corpus|synodic|free": {
+      "tested": 96,
+      "pass_count": 0,
+      "rejected": 96,
+      "projection_unchanged": 0
+    },
+    "3|SS|Devaprabha|synodic|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|civil|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|solar|free": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|CE|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|App61|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|0.25": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|1": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|7": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|30": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|90": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|180": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|365": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    },
+    "3|SS|Devaprabha|synodic|730": {
+      "tested": 96,
+      "pass_count": 96,
+      "rejected": 0,
+      "projection_unchanged": 96
+    }
+  },
+  "rows": 12288,
+  "conditional_vidura_age_at_varana_days": {
+    "B2|VJ": [
+      15607.444931442173,
+      15973.629698423745
+    ],
+    "B2|SS": [
+      15598.550009219947,
+      15963.993532683002
+    ],
+    "B3|VJ": [
+      15580.443647311236,
+      15946.628420620204
+    ],
+    "B3|SS": [
+      15571.548725089007,
+      15936.992254879464
+    ]
+  },
+  "conclusion": "All 192 original cells retain identical projected bounds for all individually feasible packages. Forced late-event synchronization contradicts both. No unique branch."
+}

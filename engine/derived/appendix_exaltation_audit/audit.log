@@ -1,0 +1,18 @@
+2026-12-25 21:48:42,498 family 01 145:1:172852269: replay 132, projected B days [-372], max classical/nav 2/4, combos [], exact offsets FAIL
+2026-12-25 21:48:42,886 family 02 147:-1:166132968: replay 204, projected B days [-372], max classical/nav 3/5, combos ['D'], exact offsets FAIL
+2026-12-25 21:48:43,286 family 03 275:-1:70630: replay 156, projected B days [-372], max classical/nav 2/4, combos [], exact offsets FAIL
+2026-12-25 21:48:43,663 family 04 346:1:1380339642: replay 80, projected B days [-372], max classical/nav 2/4, combos [], exact offsets FAIL
+2026-12-25 21:48:44,048 family 05 391:-1:42692305: replay 182, projected B days [-372], max classical/nav 3/5, combos ['A'], exact offsets FAIL
+2026-12-25 21:48:44,436 family 06 433:-1:163880050: replay 200, projected B days [-372], max classical/nav 0/0, combos [], exact offsets FAIL
+2026-12-25 21:48:44,843 family 07 455:-1:1510153331: replay 130, projected B days [-372], max classical/nav 3/5, combos ['A'], exact offsets FAIL
+2026-12-25 21:48:45,238 family 08 467:-1:976935451: replay 182, projected B days [-372], max classical/nav 3/5, combos ['A'], exact offsets FAIL
+2026-12-25 21:48:45,687 family 09 473:-1:606504996: replay 182, projected B days [-372], max classical/nav 3/5, combos ['B'], exact offsets FAIL
+2026-12-25 21:48:46,092 family 10 565:-1:976935451: replay 156, projected B days [-372], max classical/nav 3/5, combos ['A'], exact offsets FAIL
+2026-12-25 21:48:46,512 family 11 574:-1:166132968: replay 204, projected B days [-372], max classical/nav 3/5, combos ['D'], exact offsets FAIL
+2026-12-25 21:48:46,892 family 12 726:-1:166527083: replay 216, projected B days [-372], max classical/nav 3/5, combos ['B'], exact offsets FAIL
+2026-12-25 21:48:47,252 family 13 770:1:404874128: replay 156, projected B days [-372], max classical/nav 2/4, combos [], exact offsets FAIL
+2026-12-25 21:48:47,625 family 14 897:-1:399900764: replay 48, projected B days [-372], max classical/nav 3/5, combos ['D'], exact offsets FAIL
+2026-12-25 21:48:48,001 family 15 941:1:1087392253: replay 182, projected B days [-372], max classical/nav 3/5, combos ['A'], exact offsets FAIL
+2026-12-25 21:48:48,365 family 16 943:-1:981596884: replay 28, projected B days [-372], max classical/nav 0/2, combos [], exact offsets FAIL
+2026-12-25 21:48:48,739 family 17 954:-1:374483137: replay 132, projected B days [-372], max classical/nav 3/5, combos ['D'], exact offsets FAIL
+2026-12-25 21:48:48,802 TOTAL {'families': 17, 'nominal_witnesses': 2570, 'witness_exact5': 1818, 'conditional_five_families': 11, 'combo_family_counts': {'A': 5, 'B': 2, 'C': 0, 'D': 4}, 'classical_five_families': 0, 'max_classical': 3, 'max_NAV': 5, 'exact_App_I_families': 0, 'all_constraints_families': 0, 'days_checked': 1802, 'BK_range_days': [371.48157433291027, 371.55164088851046], 'KA_range_days': [525.6229437526206, 527.4965345103569], 'max_replay_residual_deg': 0.0, 'max_root_error_deg': 1.028865881380625e-11}

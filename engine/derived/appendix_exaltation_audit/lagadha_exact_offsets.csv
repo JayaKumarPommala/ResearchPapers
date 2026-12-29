@@ -1,0 +1,4 @@
+convention,days_fraction,days,Lagadha_elongation_advance_deg,elongation_fraction,Lagadha_lunar_nakshatra_advance,required_delta_min_exclusive_deg,required_delta_max_exclusive_deg,B_K_phase_pass
+synodic,2745/31,88.54838709677419,0.0,0,6.532258064516129,192,216,False
+civil,90,90.0,17.704918032786885,1080/61,7.967213114754099,192,216,False
+solar,183/2,91.5,36.0,36,9.45,192,216,False

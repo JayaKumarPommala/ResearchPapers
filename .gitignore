@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.dylib
+*.dll
+engine/constraint_rerun_witnesses.jsonl.gz
+engine/pin.log
+engine/inverse.log
+audit_output/
+.DS_Store

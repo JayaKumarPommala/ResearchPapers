@@ -1,0 +1,155 @@
+{
+  "per_body_geocentric_identity": true,
+  "partition_corners": [
+    {
+      "coords": [
+        27,
+        75
+      ],
+      "base_1min": 26,
+      "base_quartermin": 26
+    },
+    {
+      "coords": [
+        37,
+        90
+      ],
+      "base_1min": 12,
+      "base_quartermin": 12
+    }
+  ],
+  "Mathura_B_sensitivity": {
+    "lat": 31,
+    "lon": 80,
+    "B_lat": 27.49,
+    "B_lon": 77.67,
+    "base": 26,
+    "elapsed": 18,
+    "exact": 6,
+    "counts": {
+      "exact_natal": 6,
+      "fixed48_arrival": 763,
+      "seasonal_arrival": 763,
+      "first48_arrival": 763,
+      "old_native_death": 4,
+      "old_native_death_varana": 4,
+      "old_VJ_death": 2,
+      "fixed48_elapsed_native": 8,
+      "fixed48_local_day_native": 8,
+      "fixed48_local_day_native_varana": 8,
+      "seasonal_elapsed_native": 8,
+      "seasonal_local_day_native": 8,
+      "first48_elapsed_native": 8,
+      "first48_local_day_native": 8,
+      "fixed48_local_day_native_daylight": 6,
+      "fixed48_elapsed_VJ": 4,
+      "fixed48_local_day_VJ": 4,
+      "seasonal_elapsed_VJ": 4,
+      "seasonal_local_day_VJ": 4,
+      "first48_elapsed_VJ": 4,
+      "first48_local_day_VJ": 4
+    },
+    "branches": {
+      "exact_natal": [
+        1,
+        2,
+        3
+      ],
+      "fixed48_arrival": [
+        1,
+        2,
+        3
+      ],
+      "seasonal_arrival": [
+        1,
+        2,
+        3
+      ],
+      "first48_arrival": [
+        1,
+        2,
+        3
+      ],
+      "old_native_death": [
+        2,
+        3
+      ],
+      "old_native_death_varana": [
+        2,
+        3
+      ],
+      "old_VJ_death": [
+        2,
+        3
+      ],
+      "fixed48_elapsed_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native_varana": [
+        2,
+        3
+      ],
+      "seasonal_elapsed_native": [
+        2,
+        3
+      ],
+      "seasonal_local_day_native": [
+        2,
+        3
+      ],
+      "first48_elapsed_native": [
+        2,
+        3
+      ],
+      "first48_local_day_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native_daylight": [
+        2,
+        3
+      ],
+      "fixed48_elapsed_VJ": [
+        2,
+        3
+      ],
+      "fixed48_local_day_VJ": [
+        2,
+        3
+      ],
+      "seasonal_elapsed_VJ": [
+        2,
+        3
+      ],
+      "seasonal_local_day_VJ": [
+        2,
+        3
+      ],
+      "first48_elapsed_VJ": [
+        2,
+        3
+      ],
+      "first48_local_day_VJ": [
+        2,
+        3
+      ]
+    },
+    "stats": {
+      "B_root_count": 1,
+      "B_extrema": 0,
+      "B_partitions": 1,
+      "B_cells_examined": 5,
+      "B_max_root_error_nano_deg": 1,
+      "B_feasible_cells": 1,
+      "DBM_calls": 256,
+      "DBM_negative_cycle": 100,
+      "monotonic_roots": 970,
+      "max_angular_nano_deg": 1
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "scope": "192 retained correlated cells; root-text discovery audit, not global rescan or complete manuscript collation",
+  "corpus_records": 4179,
+  "lexical_context_hits": 6,
+  "branch_projection": {
+    "location_mode_month_groups": 24,
+    "matched_pairs": 96,
+    "expected_pairs": 96,
+    "maximum_matrix_delta_days": 0,
+    "all_projected_cells_identical": true
+  },
+  "branches": {
+    "2": {
+      "cells": 96,
+      "native_fullmoon_months": [
+        "Ashadha"
+      ],
+      "vj_fullmoon_months": [
+        "Ashadha"
+      ],
+      "native_fullmoon_lon_range": [
+        256.1815231502439,
+        256.1815231502439
+      ],
+      "vj_fullmoon_lon_range": [
+        255.59139784946092,
+        255.59139784946092
+      ],
+      "native_solar_signs": [
+        2
+      ],
+      "vj_solar_signs": [
+        2
+      ],
+      "ages": {
+        "Balarama": [
+          50.93970342819637,
+          51.02981636358851
+        ],
+        "Krishna": [
+          422.4914672850498,
+          422.5331325017346
+        ],
+        "Bhima": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "Arjuna": [
+          949.1018749717296,
+          949.1435401884139
+        ],
+        "Hastinapura_reception": [
+          6155.786146314767,
+          6184.803924178161
+        ],
+        "Pandu_death": [
+          6140.522874981978,
+          6168.970830139291
+        ],
+        "Varanavata_departure": [
+          11215.444931442173,
+          11215.629698423745
+        ]
+      },
+      "gates": {
+        "age_VJ_completed_completed_completed": 96,
+        "age_VJ_completed_completed_running": 0,
+        "age_VJ_completed_running_completed": 0,
+        "age_VJ_completed_running_running": 0,
+        "age_VJ_running_completed_completed": 0,
+        "age_VJ_running_completed_running": 0,
+        "age_VJ_running_running_completed": 0,
+        "age_VJ_running_running_running": 0,
+        "exact_Y16_VJ": 0,
+        "exact_RV13_VJ": 0,
+        "age_SS_completed_completed_completed": 96,
+        "age_SS_completed_completed_running": 0,
+        "age_SS_completed_running_completed": 0,
+        "age_SS_completed_running_running": 0,
+        "age_SS_running_completed_completed": 0,
+        "age_SS_running_completed_running": 0,
+        "age_SS_running_running_completed": 0,
+        "age_SS_running_running_running": 0,
+        "exact_Y16_SS": 0,
+        "exact_RV13_SS": 0,
+        "Devi_nominal_VJ_year_cadence": 96,
+        "Karttika_VJ_57yr_exact_native": 0,
+        "Karttika_VJ_57yr_exact_joint": 0,
+        "Karttika_VJ_57yr_band_native": 0,
+        "Karttika_VJ_57yr_band_joint": 0,
+        "Karttika_VJ_58yr_exact_native": 0,
+        "Karttika_VJ_58yr_exact_joint": 0,
+        "Karttika_VJ_58yr_band_native": 96,
+        "Karttika_VJ_58yr_band_joint": 0,
+        "Karttika_SS_57yr_exact_native": 0,
+        "Karttika_SS_57yr_exact_joint": 0,
+        "Karttika_SS_57yr_band_native": 0,
+        "Karttika_SS_57yr_band_joint": 0,
+        "Karttika_SS_58yr_exact_native": 0,
+        "Karttika_SS_58yr_exact_joint": 0,
+        "Karttika_SS_58yr_band_native": 96,
+        "Karttika_SS_58yr_band_joint": 0
+      },
+      "karttika_ages": {
+        "Karttika_VJ_57yr_exact_native_age_days": null,
+        "Karttika_VJ_57yr_exact_joint_age_days": null,
+        "Karttika_VJ_57yr_band_native_age_days": null,
+        "Karttika_VJ_57yr_band_joint_age_days": null,
+        "Karttika_VJ_58yr_exact_native_age_days": null,
+        "Karttika_VJ_58yr_exact_joint_age_days": null,
+        "Karttika_VJ_58yr_band_native_age_days": [
+          33015.59481736067,
+          33016.55929497864
+        ],
+        "Karttika_VJ_58yr_band_joint_age_days": null,
+        "Karttika_SS_57yr_exact_native_age_days": null,
+        "Karttika_SS_57yr_exact_joint_age_days": null,
+        "Karttika_SS_57yr_band_native_age_days": null,
+        "Karttika_SS_57yr_band_joint_age_days": null,
+        "Karttika_SS_58yr_exact_native_age_days": null,
+        "Karttika_SS_58yr_exact_joint_age_days": null,
+        "Karttika_SS_58yr_band_native_age_days": [
+          33015.59481736067,
+          33016.55929497864
+        ],
+        "Karttika_SS_58yr_band_joint_age_days": null
+      },
+      "hypothetical_natal_months": {
+        "Ashadha": 96,
+        "Shravana": 0
+      }
+    },
+    "3": {
+      "cells": 96,
+      "native_fullmoon_months": [
+        "Shravana"
+      ],
+      "vj_fullmoon_months": [
+        "Shravana"
+      ],
+      "native_fullmoon_lon_range": [
+        284.32085589224897,
+        284.32085589224897
+      ],
+      "vj_fullmoon_lon_range": [
+        284.6236559139761,
+        284.6236559139761
+      ],
+      "native_solar_signs": [
+        3
+      ],
+      "vj_solar_signs": [
+        3
+      ],
+      "ages": {
+        "Balarama": [
+          23.93841929725795,
+          24.028538560047537
+        ],
+        "Krishna": [
+          395.4901831541114,
+          395.5318546981936
+        ],
+        "Bhima": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "Arjuna": [
+          922.1005908407911,
+          922.142262384873
+        ],
+        "Hastinapura_reception": [
+          6128.784862183828,
+          6157.80264637462
+        ],
+        "Pandu_death": [
+          6113.521590851039,
+          6141.9695523357495
+        ],
+        "Varanavata_departure": [
+          11188.443647311235,
+          11188.628420620205
+        ]
+      },
+      "gates": {
+        "age_VJ_completed_completed_completed": 96,
+        "age_VJ_completed_completed_running": 0,
+        "age_VJ_completed_running_completed": 0,
+        "age_VJ_completed_running_running": 0,
+        "age_VJ_running_completed_completed": 0,
+        "age_VJ_running_completed_running": 0,
+        "age_VJ_running_running_completed": 0,
+        "age_VJ_running_running_running": 0,
+        "exact_Y16_VJ": 0,
+        "exact_RV13_VJ": 0,
+        "age_SS_completed_completed_completed": 96,
+        "age_SS_completed_completed_running": 0,
+        "age_SS_completed_running_completed": 0,
+        "age_SS_completed_running_running": 0,
+        "age_SS_running_completed_completed": 0,
+        "age_SS_running_completed_running": 0,
+        "age_SS_running_running_completed": 0,
+        "age_SS_running_running_running": 0,
+        "exact_Y16_SS": 0,
+        "exact_RV13_SS": 0,
+        "Devi_nominal_VJ_year_cadence": 96,
+        "Karttika_VJ_57yr_exact_native": 0,
+        "Karttika_VJ_57yr_exact_joint": 0,
+        "Karttika_VJ_57yr_band_native": 0,
+        "Karttika_VJ_57yr_band_joint": 0,
+        "Karttika_VJ_58yr_exact_native": 0,
+        "Karttika_VJ_58yr_exact_joint": 0,
+        "Karttika_VJ_58yr_band_native": 96,
+        "Karttika_VJ_58yr_band_joint": 0,
+        "Karttika_SS_57yr_exact_native": 0,
+        "Karttika_SS_57yr_exact_joint": 0,
+        "Karttika_SS_57yr_band_native": 0,
+        "Karttika_SS_57yr_band_joint": 0,
+        "Karttika_SS_58yr_exact_native": 0,
+        "Karttika_SS_58yr_exact_joint": 0,
+        "Karttika_SS_58yr_band_native": 96,
+        "Karttika_SS_58yr_band_joint": 0
+      },
+      "karttika_ages": {
+        "Karttika_VJ_57yr_exact_native_age_days": null,
+        "Karttika_VJ_57yr_exact_joint_age_days": null,
+        "Karttika_VJ_57yr_band_native_age_days": null,
+        "Karttika_VJ_57yr_band_joint_age_days": null,
+        "Karttika_VJ_58yr_exact_native_age_days": null,
+        "Karttika_VJ_58yr_exact_joint_age_days": null,
+        "Karttika_VJ_58yr_band_native_age_days": [
+          32988.59353322973,
+          32989.5580171751
+        ],
+        "Karttika_VJ_58yr_band_joint_age_days": null,
+        "Karttika_SS_57yr_exact_native_age_days": null,
+        "Karttika_SS_57yr_exact_joint_age_days": null,
+        "Karttika_SS_57yr_band_native_age_days": null,
+        "Karttika_SS_57yr_band_joint_age_days": null,
+        "Karttika_SS_58yr_exact_native_age_days": null,
+        "Karttika_SS_58yr_exact_joint_age_days": null,
+        "Karttika_SS_58yr_band_native_age_days": [
+          32988.59353322973,
+          32989.5580171751
+        ],
+        "Karttika_SS_58yr_band_joint_age_days": null
+      },
+      "hypothetical_natal_months": {
+        "Ashadha": 0,
+        "Shravana": 96
+      }
+    }
+  },
+  "age_precision": {
+    "Balarama": {
+      "disjoint_gap_days": 26.91116486814883,
+      "overlap_days": 0,
+      "sufficient_symmetric_uncertainty_lt_days": 13.455582434074415
+    },
+    "Krishna": {
+      "disjoint_gap_days": 26.959612586856167,
+      "overlap_days": 0,
+      "sufficient_symmetric_uncertainty_lt_days": 13.479806293428084
+    },
+    "Bhima": {
+      "disjoint_gap_days": 27.00127509654112,
+      "overlap_days": 0,
+      "sufficient_symmetric_uncertainty_lt_days": 13.50063754827056
+    },
+    "Arjuna": {
+      "disjoint_gap_days": 26.959612586856565,
+      "overlap_days": 0,
+      "sufficient_symmetric_uncertainty_lt_days": 13.479806293428283
+    },
+    "Hastinapura_reception": {
+      "disjoint_gap_days": 0,
+      "overlap_days": 2.0165000598526603,
+      "sufficient_symmetric_uncertainty_lt_days": null
+    },
+    "Pandu_death": {
+      "disjoint_gap_days": 0,
+      "overlap_days": 1.4466773537715198,
+      "sufficient_symmetric_uncertainty_lt_days": null
+    },
+    "Varanavata_departure": {
+      "disjoint_gap_days": 26.816510821967313,
+      "overlap_days": 0,
+      "sufficient_symmetric_uncertainty_lt_days": 13.408255410983656
+    }
+  },
+  "postwar_duration_conflict": {
+    "VJ": {
+      "exact_delta_days": 1098,
+      "completed_band_gap_days": 732
+    },
+    "SS": {
+      "exact_delta_days": 1095.7762694444446,
+      "completed_band_gap_days": 730.517512962963
+    }
+  },
+  "kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  },
+  "no_new_hard_gate": true
+}

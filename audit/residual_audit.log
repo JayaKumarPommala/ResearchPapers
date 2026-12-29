@@ -1,0 +1,15 @@
+Exact rate, scale, epicycle and 257-instant × 9-body independent phase/stage checks PASS
+500 Julian conversion and weekday checks PASS
+Dated and undated phase-family link PASS (six arbitrary instants)
+Confirmed unused mean_exact helper omits MoonA origin and silently truncates fractional input: {'MoonA_at_zero_actual': 0.0, 'MoonA_at_zero_expected': 90.0, 'Sun_fractional_actual': 0.0, 'Sun_fractional_expected': 0.4928013272944654}
+Raman | Julian | 3228 BCE 07-20 | Moon 51.094474 Venus 186.128284 Saturn 256.789621 solar elong 261.802327
+Raman | Gregorian_same_label | 3228 BCE 08-15 | Moon 35.264023 Venus 181.926127 Saturn 257.428581 solar elong 220.396964
+Raman | wrong_BCE_sign_negative_control | 3229 BCE 07-20 | Moon 288.653121 Venus 123.947591 Saturn 245.835846 solar elong 139.108710
+Raman | Julian_previous_day | 3228 BCE 07-19 | Moon 38.948924 Venus 185.772267 Saturn 256.785189 solar elong 250.631681
+Raman | Julian_next_day | 3228 BCE 07-21 | Moon 63.385631 Venus 186.426032 Saturn 256.794139 solar elong 273.118013
+Fagan | Julian | 3251 BCE 07-04 | Moon 32.081621 Venus 139.039147 Saturn 339.941374 solar elong 258.370261
+Fagan | Gregorian_same_label | 3251 BCE 07-30 | Moon 13.166773 Venus 171.197104 Saturn 337.841495 solar elong 214.133117
+Fagan | wrong_BCE_sign_negative_control | 3252 BCE 07-04 | Moon 255.645312 Venus 179.288762 Saturn 325.958458 solar elong 121.683963
+Fagan | Julian_previous_day | 3251 BCE 07-03 | Moon 18.009153 Venus 137.805289 Saturn 340.015027 solar elong 245.263911
+Fagan | Julian_next_day | 3251 BCE 07-05 | Moon 45.967047 Venus 140.273059 Saturn 339.866868 solar elong 271.289567
+Kernel unchanged 15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637; result JSON saved.

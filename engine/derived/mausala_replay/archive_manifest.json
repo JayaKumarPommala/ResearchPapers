@@ -1,0 +1,19 @@
+{
+  "results.json": {
+    "parts": [
+      "results.json.gz.b64.part00",
+      "results.json.gz.b64.part01",
+      "results.json.gz.b64.part02"
+    ],
+    "sha256": "566d9b3857493aa9dcc2fbadeb96bc95eca00fae4db55c9ee36fd58b482c3516",
+    "size": 963454
+  },
+  "audit.log": {
+    "parts": [
+      "audit.log.gz.b64.part00",
+      "audit.log.gz.b64.part01"
+    ],
+    "sha256": "f244b0a4d6815b37f3b3f063c065614aabf33a84131bf8d16c6d6cf8e6a17cb4",
+    "size": 769319
+  }
+}

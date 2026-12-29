@@ -1,0 +1,6305 @@
+{
+  "scope": "All 192 retained B2/B3 cells, not a re-search of rejected families; twins excluded.",
+  "cells": 192,
+  "unique_locations": 24,
+  "tests": 37632,
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "existing_engine_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "libdbm.so": "6af6b41f27715b7a19f05adf7cc94184d72718bb1513f036a6905c1e64b45f85",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "location_linked_trajectory.py": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
+  },
+  "hashes_unchanged": true,
+  "clock_year_and_month_days": {
+    "VJ_solar": [
+      366,
+      29.516129032258068
+    ],
+    "SS_mean_solar": [
+      365.2587564814815,
+      29.53058794607172
+    ],
+    "VJ_12_lunations": [
+      354.1935483870968,
+      29.516129032258068
+    ],
+    "SS_12_lunations": [
+      354.36705535286063,
+      29.53058794607172
+    ],
+    "VJ_13_lunations": [
+      383.7096774193549,
+      29.516129032258068
+    ],
+    "SS_13_lunations": [
+      383.89764329893234,
+      29.53058794607172
+    ],
+    "schematic_360": [
+      360.0,
+      30.0
+    ]
+  },
+  "branch_summary": {
+    "2": {
+      "sunrise": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "Y_to_D": [
+          455.7208687713505,
+          456.7629283914848
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 275.2370716085152,
+          "SS_mean_solar": 273.7545845714782,
+          "VJ_12_lunations": 251.62416838270883,
+          "SS_12_lunations": 251.97118231423644,
+          "VJ_13_lunations": 310.65642644722493,
+          "SS_13_lunations": 311.03235820637985,
+          "schematic_360": 263.2370716085152
+        },
+        "native_moon": [
+          127.23946231699693,
+          140.57820612559334
+        ],
+        "native_elongation": [
+          326.66535724721155,
+          339.0483910545445
+        ],
+        "VJ_moon": [
+          123.74324068132046,
+          136.92876691697893
+        ],
+        "VJ_elongation": [
+          321.2748396354509,
+          333.47637137590937
+        ]
+      },
+      "midnight": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "Y_to_D": [
+          455.4974813181438,
+          456.53904667189886
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 275.46095332810114,
+          "SS_mean_solar": 273.97846629106414,
+          "VJ_12_lunations": 251.8480501022948,
+          "SS_12_lunations": 252.1950640338224,
+          "VJ_13_lunations": 310.8803081668109,
+          "SS_13_lunations": 311.2562399259658,
+          "schematic_360": 263.46095332810114
+        },
+        "native_moon": [
+          124.2248338387623,
+          137.61466060000203
+        ],
+        "native_elongation": [
+          323.8641328593396,
+          336.2987377529482
+        ],
+        "VJ_moon": [
+          120.79892080626814,
+          133.97793244899367
+        ],
+        "VJ_elongation": [
+          318.55024512421005,
+          330.74574843539085
+        ]
+      },
+      "daylight": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "Y_to_D": [
+          455.7208687713505,
+          456.3153871698262
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 275.6846128301738,
+          "SS_mean_solar": 274.2021257931368,
+          "VJ_12_lunations": 252.07170960436747,
+          "SS_12_lunations": 252.41872353589508,
+          "VJ_13_lunations": 311.10396766888357,
+          "SS_13_lunations": 311.4798994280385,
+          "schematic_360": 263.6846128301738
+        },
+        "native_moon": [
+          127.23946231699693,
+          134.63357700489394
+        ],
+        "native_elongation": [
+          326.66535724721155,
+          333.5313217452089
+        ],
+        "VJ_moon": [
+          123.74324068132046,
+          131.0300268806859
+        ],
+        "VJ_elongation": [
+          321.2748396354509,
+          328.01783581994096
+        ]
+      },
+      "simultaneous": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "Y_to_D": [
+          456.005820417339,
+          456.00582312433886
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 275.99417687566114,
+          "SS_mean_solar": 274.51168983862414,
+          "VJ_12_lunations": 252.3812736498548,
+          "SS_12_lunations": 252.7282875813824,
+          "VJ_13_lunations": 311.4135317143709,
+          "SS_13_lunations": 311.7894634735258,
+          "schematic_360": 263.99417687566114
+        },
+        "native_moon": [
+          130.50814825783192,
+          131.06408371788956
+        ],
+        "native_elongation": [
+          329.70162565765804,
+          330.2177602135338
+        ],
+        "VJ_moon": [
+          126.94987126475826,
+          127.49899680223461
+        ],
+        "VJ_elongation": [
+          324.2421694290788,
+          324.75031544883313
+        ]
+      }
+    },
+    "3": {
+      "sunrise": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "Y_to_D": [
+          428.7195846404121,
+          429.7616505879438
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 302.2383494120562,
+          "SS_mean_solar": 300.7558623750192,
+          "VJ_12_lunations": 278.62544618624986,
+          "SS_12_lunations": 278.9724601177775,
+          "VJ_13_lunations": 337.65770425076596,
+          "SS_13_lunations": 338.0336360099209,
+          "schematic_360": 290.2383494120562
+        },
+        "native_moon": [
+          127.23946231699693,
+          140.57820612559334
+        ],
+        "native_elongation": [
+          326.66535724721155,
+          339.0483910545445
+        ],
+        "VJ_moon": [
+          123.74324068132046,
+          136.92876691697893
+        ],
+        "VJ_elongation": [
+          321.2748396354509,
+          333.47637137590937
+        ]
+      },
+      "midnight": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "Y_to_D": [
+          428.4961971872054,
+          429.53776886835794
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 302.46223113164206,
+          "SS_mean_solar": 300.97974409460505,
+          "VJ_12_lunations": 278.8493279058357,
+          "SS_12_lunations": 279.1963418373633,
+          "VJ_13_lunations": 337.8815859703518,
+          "SS_13_lunations": 338.25751772950673,
+          "schematic_360": 290.46223113164206
+        },
+        "native_moon": [
+          124.2248338387623,
+          137.61466060000203
+        ],
+        "native_elongation": [
+          323.8641328593396,
+          336.2987377529482
+        ],
+        "VJ_moon": [
+          120.79892080626814,
+          133.97793244899367
+        ],
+        "VJ_elongation": [
+          318.55024512421005,
+          330.74574843539085
+        ]
+      },
+      "daylight": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "Y_to_D": [
+          428.7195846404121,
+          429.3141093662852
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 302.6858906337148,
+          "SS_mean_solar": 301.2034035966778,
+          "VJ_12_lunations": 279.07298740790844,
+          "SS_12_lunations": 279.42000133943606,
+          "VJ_13_lunations": 338.10524547242454,
+          "SS_13_lunations": 338.48117723157947,
+          "schematic_360": 290.6858906337148
+        },
+        "native_moon": [
+          127.23946231699693,
+          134.63357700489394
+        ],
+        "native_elongation": [
+          326.66535724721155,
+          333.5313217452089
+        ],
+        "VJ_moon": [
+          123.74324068132046,
+          131.0300268806859
+        ],
+        "VJ_elongation": [
+          321.2748396354509,
+          328.01783581994096
+        ]
+      },
+      "simultaneous": {
+        "cells": 96,
+        "Y_to_Bhima": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "Y_to_D": [
+          429.0045362864006,
+          429.0045453207979
+        ],
+        "minimum_deficit_days": {
+          "VJ_solar": 302.9954546792021,
+          "SS_mean_solar": 301.5129676421651,
+          "VJ_12_lunations": 279.38255145339576,
+          "SS_12_lunations": 279.7295653849234,
+          "VJ_13_lunations": 338.41480951791186,
+          "SS_13_lunations": 338.7907412770668,
+          "schematic_360": 290.9954546792021
+        },
+        "native_moon": [
+          130.50814825783192,
+          131.06408371788956
+        ],
+        "native_elongation": [
+          329.70162565765804,
+          330.2177602135338
+        ],
+        "VJ_moon": [
+          126.94987126475826,
+          127.49899680223461
+        ],
+        "VJ_elongation": [
+          324.2421694290788,
+          324.75031544883313
+        ]
+      }
+    }
+  },
+  "scenarios": {
+    "B2|sunrise|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.2370716085152,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.2370716085152,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.2370716085152,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.7545845714782,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.7545845714782,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.7545845714782,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.62416838270883,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.6451612903226,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.62416838270883,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.97118231423644,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.77529151464546,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.97118231423644,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        310.65642644722493,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        310.65642644722493,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.03235820637985,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.03235820637985,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|sunrise|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.2370716085152,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        270.0,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|sunrise|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        456.7629283914848
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.2370716085152,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.7629283914848
+      ]
+    },
+    "B2|midnight|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.46095332810114,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.46095332810114,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.46095332810114,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.97846629106414,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.97846629106414,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        273.97846629106414,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.8480501022948,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.6451612903226,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        251.8480501022948,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.1950640338224,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.77529151464546,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.1950640338224,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        310.8803081668109,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        310.8803081668109,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.2562399259658,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.2562399259658,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|midnight|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.46095332810114,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        270.0,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|midnight|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        456.53904667189886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.46095332810114,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.4974813181438,
+        456.53904667189886
+      ]
+    },
+    "B2|daylight|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.6846128301738,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.6846128301738,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.6846128301738,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.2021257931368,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.2021257931368,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.2021257931368,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.07170960436747,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.6451612903226,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.07170960436747,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.41872353589508,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.77529151464546,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.41872353589508,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.10396766888357,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.10396766888357,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.4798994280385,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.4798994280385,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|daylight|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.6846128301738,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        270.0,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|daylight|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        456.3153871698262
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.6846128301738,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        455.7208687713505,
+        456.3153871698262
+      ]
+    },
+    "B2|simultaneous|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.99417687566114,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.99417687566114,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        275.99417687566114,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.51168983862414,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.51168983862414,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        274.51168983862414,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.3812736498548,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.6451612903226,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.3812736498548,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.7282875813824,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        265.77529151464546,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        252.7282875813824,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.4135317143709,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.4135317143709,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.7894634735258,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        311.7894634735258,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B2|simultaneous|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.99417687566114,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        270.0,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B2|simultaneous|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        456.00582312433886
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        263.99417687566114,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        456.005820417339,
+        456.00582312433886
+      ]
+    },
+    "B3|sunrise|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.2383494120562,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.2383494120562,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        300.7558623750192,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        300.7558623750192,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.62544618624986,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.62544618624986,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.62544618624986,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.9724601177775,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.9724601177775,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.9724601177775,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        337.65770425076596,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        337.65770425076596,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.0336360099209,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.0336360099209,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|sunrise|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.2383494120562,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.2383494120562,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|sunrise|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        429.7616505879438
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.2383494120562,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.7616505879438
+      ]
+    },
+    "B3|midnight|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.46223113164206,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.46223113164206,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        300.97974409460505,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        300.97974409460505,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.8493279058357,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.8493279058357,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        278.8493279058357,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.1963418373633,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.1963418373633,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.1963418373633,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        337.8815859703518,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        337.8815859703518,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.25751772950673,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.25751772950673,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|midnight|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.46223113164206,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.46223113164206,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|midnight|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        429.53776886835794
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.46223113164206,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.4961971872054,
+        429.53776886835794
+      ]
+    },
+    "B3|daylight|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.6858906337148,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.6858906337148,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        301.2034035966778,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        301.2034035966778,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.07298740790844,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.07298740790844,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.07298740790844,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.42000133943606,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.42000133943606,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.42000133943606,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.10524547242454,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.10524547242454,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.48117723157947,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.48117723157947,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|daylight|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.6858906337148,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.6858906337148,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|daylight|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        429.3141093662852
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.6858906337148,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        428.7195846404121,
+        429.3141093662852
+      ]
+    },
+    "B3|simultaneous|VJ_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        366.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.9954546792021,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        366.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        302.9954546792021,
+        366.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_mean_solar|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_mean_solar|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_mean_solar|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_mean_solar|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_mean_solar|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        365.2587564814815
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        301.5129676421651,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_mean_solar|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_mean_solar|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        365.2587564814815,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        301.5129676421651,
+        365.2587564814815
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.38255145339576,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        354.1935483870968
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.38255145339576,
+        295.16129032258067
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.1935483870968,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.38255145339576,
+        354.1935483870968
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_12_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_12_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_12_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_12_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_12_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.7295653849234,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_12_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        354.36705535286063
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.7295653849234,
+        295.30587946071716
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_12_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        354.36705535286063,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        279.7295653849234,
+        354.36705535286063
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        383.7096774193549
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.41480951791186,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|VJ_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|VJ_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.7096774193549,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.41480951791186,
+        383.7096774193549
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_13_lunations|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_13_lunations|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_13_lunations|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_13_lunations|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_13_lunations|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        383.89764329893234
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.7907412770668,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|SS_13_lunations|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|SS_13_lunations|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        383.89764329893234,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        338.7907412770668,
+        383.89764329893234
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|schematic_360|order_only": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        null
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|schematic_360|same_day_years_jar_free": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        -0.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        -0.0,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|schematic_360|jar_same_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|schematic_360|jar_at_least_two_years": {
+      "tested": 96,
+      "pass": 0,
+      "fail": 96,
+      "unchanged": 0,
+      "jar_bounds": null,
+      "Kunti_invocation_to_birth_bounds": null,
+      "Y_to_D_bounds": null
+    },
+    "B3|simultaneous|schematic_360|jar_one_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.9954546792021,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|schematic_360|jar_one_year_trial_gestation_9_10_months": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        360.0
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.9954546792021,
+        300.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    },
+    "B3|simultaneous|schematic_360|jar_second_running_year_trial": {
+      "tested": 96,
+      "pass": 96,
+      "fail": 0,
+      "unchanged": 96,
+      "jar_bounds": [
+        360.0,
+        429.0045453207979
+      ],
+      "Kunti_invocation_to_birth_bounds": [
+        290.9954546792021,
+        360.0
+      ],
+      "Y_to_D_bounds": [
+        429.0045362864006,
+        429.0045453207979
+      ]
+    }
+  },
+  "age_policy_only": [
+    {
+      "age_mode": "completed",
+      "clock": "VJ_solar",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 732,
+      "deficit_days": 10.601139814814815,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "SS_mean_solar",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 730.517512962963,
+      "deficit_days": 9.118652777777811,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "VJ_12_lunations",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 708.3870967741937,
+      "deficit_days": -13.011763410991534,
+      "status": 1,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "SS_12_lunations",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 708.7341107057213,
+      "deficit_days": -12.664749479463921,
+      "status": 1,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "VJ_13_lunations",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 767.4193548387098,
+      "deficit_days": 46.020494653524565,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "SS_13_lunations",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 767.7952865978647,
+      "deficit_days": 46.39642641267949,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "completed",
+      "clock": "schematic_360",
+      "upper_Y_to_D_days": 721.3988601851852,
+      "jar_min_days": 720.0,
+      "deficit_days": -1.3988601851851854,
+      "status": 1,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "VJ_solar",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 732,
+      "deficit_days": 9.859896296296029,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "SS_mean_solar",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 730.517512962963,
+      "deficit_days": 8.377409259259025,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "VJ_12_lunations",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 708.3870967741937,
+      "deficit_days": -13.75300692951032,
+      "status": 1,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "SS_12_lunations",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 708.7341107057213,
+      "deficit_days": -13.405992997982707,
+      "status": 1,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "VJ_13_lunations",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 767.4193548387098,
+      "deficit_days": 45.27925113500578,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "SS_13_lunations",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 767.7952865978647,
+      "deficit_days": 45.6551828941607,
+      "status": 0,
+      "same_day_allowance_days": 2
+    },
+    {
+      "age_mode": "running",
+      "clock": "schematic_360",
+      "upper_Y_to_D_days": 722.140103703704,
+      "jar_min_days": 720.0,
+      "deficit_days": -2.1401037037039714,
+      "status": 1,
+      "same_day_allowance_days": 2
+    }
+  ],
+  "note": "No fixed Kunti gestation or one-year jar duration in stated CE verses. One-year/9\u201310-month and ordinal interpretations are sensitivity only. Same-day is not exact instant; upper bounds of day intervals open."
+}

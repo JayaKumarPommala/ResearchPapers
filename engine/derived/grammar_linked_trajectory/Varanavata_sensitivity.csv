@@ -1,0 +1,13 @@
+family,stage,relative_year_convention,clock,bright,dark,Y_noon_options
+5,birth,13_year_clock_bracket,native,6,0,"[-477.49836078,-422.50756224,-395.50627924]"
+5,birth,13_year_clock_bracket,VJ,6,0,"[-477.49836078,-422.50756224,-395.50627924]"
+5,birth,13_year_clock_bracket,both,0,0,[]
+5,birth,13_completed_year_band,native,12,0,"[-477.49836078,-422.50756224,-395.50627924]"
+5,birth,13_completed_year_band,VJ,12,0,"[-477.49836078,-422.50756224,-395.50627924]"
+5,birth,13_completed_year_band,both,0,0,[]
+5,death_native,13_year_clock_bracket,native,0,0,[]
+5,death_native,13_year_clock_bracket,VJ,0,0,[]
+5,death_native,13_year_clock_bracket,both,0,0,[]
+5,death_native,13_completed_year_band,native,4,0,"[-422.50756224,-395.50627924]"
+5,death_native,13_completed_year_band,VJ,4,0,"[-422.50756224,-395.50627924]"
+5,death_native,13_completed_year_band,both,0,0,[]

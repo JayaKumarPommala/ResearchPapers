@@ -1,0 +1,38 @@
+{
+  "native_kernel_sha256": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+  "reference_seed": [
+    391,
+    -1,
+    42692305
+  ],
+  "relative_days": [
+    0.0,
+    105.93804134151935,
+    477.4896822300298,
+    510.99661943655974,
+    1003.1787917654597
+  ],
+  "weekday_rule": "weekday at preceding local sunrise",
+  "obliquity_deg": 23.975181903708638,
+  "date_difference_years": 1306,
+  "reference_day_difference": 477037,
+  "moonrise_elapsed_days": 477036.9704967649,
+  "dated_comparison": [
+    {
+      "year_BCE": 3227,
+      "reference_RMS_deg": 56.885480213891576,
+      "closest_nominal_RMS_deg": 32.04723370530693,
+      "closest_nominal_seed": "574:-1:166132968",
+      "nominal_distinct_seeds": 17
+    },
+    {
+      "year_BCE": 4533,
+      "reference_RMS_deg": 24.509138634203662,
+      "closest_nominal_RMS_deg": 9.542289796885385,
+      "closest_nominal_seed": "455:-1:1510153331",
+      "nominal_distinct_seeds": 17
+    }
+  ],
+  "distinct_nominal_seeds": 17,
+  "caveat": "Nakshatra sectors are computed memberships, not observed physical star positions."
+}

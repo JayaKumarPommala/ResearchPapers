@@ -1,0 +1,76 @@
+{
+  "scope": "192 inherited location/age cells; existence witnesses only; trial window not textual birth age",
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "unchanged_kernels_sha256": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486"
+  },
+  "trial_conception_window_days_before_Y": [
+    365.2587564814815,
+    730.517512962963
+  ],
+  "conditional_elongation_deg": [
+    120,
+    180
+  ],
+  "summary": {
+    "B2": {
+      "cells": 96,
+      "joint_feasible": 96,
+      "example_dawns_per_cell": [
+        53,
+        54
+      ],
+      "example_first_dawn_days_before_Y": [
+        711.2826382878732,
+        711.2989507844495
+      ]
+    },
+    "B3": {
+      "cells": 96,
+      "joint_feasible": 96,
+      "example_dawns_per_cell": [
+        54,
+        55
+      ],
+      "example_first_dawn_days_before_Y": [
+        709.2832413178925,
+        709.3011600109426
+      ]
+    }
+  },
+  "VJ_100_year_days": 36600,
+  "SS_100_year_days": 36525.87564814815,
+  "vidura_conditional_age_bridge": {
+    "assumptions": [
+      "100-year shudra state = lifespan",
+      "same endpoint as merger",
+      "Y lifespan exactly 108 years",
+      "postwar reign exactly 36 years",
+      "merger in elapsed year band 15–16 after war"
+    ],
+    "Y_age_at_merger_years": [
+      87,
+      88
+    ],
+    "Vidura_older_years": [
+      12,
+      13
+    ],
+    "VJ_gap_days": [
+      4392,
+      4758
+    ],
+    "SS_gap_days": [
+      4383.105077777778,
+      4748.363834259259
+    ],
+    "status": "sensitivity only; whole literal Appendix 67 closure failed both branches in previous audit"
+  },
+  "birth_order": "Karna < Y, Vidura < Y; relative Karna/Vidura order not independently quantified",
+  "constraint_conclusion": "Neither branch rejected. Divine identity is not an angular observation."
+}

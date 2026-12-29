@@ -1,0 +1,745 @@
+{
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "cells": 192,
+  "kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "location_linked_trajectory.py": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
+  },
+  "age_specs": [
+    [
+      "VJ",
+      "16_exact",
+      5856.0,
+      5856.0
+    ],
+    [
+      "VJ",
+      "16_completed_years",
+      5856.0,
+      6222.0
+    ],
+    [
+      "VJ",
+      "12y8m_synodic_exact",
+      4628.129032258064,
+      4628.129032258064
+    ],
+    [
+      "VJ",
+      "12y8m_synodic_completed",
+      4628.129032258064,
+      4657.645161290323
+    ],
+    [
+      "VJ",
+      "12y8m_civil_exact",
+      4632.0,
+      4632.0
+    ],
+    [
+      "VJ",
+      "12y8m_civil_completed",
+      4632.0,
+      4662.0
+    ],
+    [
+      "VJ",
+      "12y8m_solar_exact",
+      4636.0,
+      4636.0
+    ],
+    [
+      "VJ",
+      "12y8m_solar_completed",
+      4636.0,
+      4666.5
+    ],
+    [
+      "SS",
+      "16_exact",
+      5844.140103703704,
+      5844.140103703704
+    ],
+    [
+      "SS",
+      "16_completed_years",
+      5844.140103703704,
+      6209.398860185185
+    ],
+    [
+      "SS",
+      "12y8m_synodic_exact",
+      4619.349781346352,
+      4619.349781346352
+    ],
+    [
+      "SS",
+      "12y8m_synodic_completed",
+      4619.349781346352,
+      4648.880369292424
+    ],
+    [
+      "SS",
+      "12y8m_civil_exact",
+      4623.105077777778,
+      4623.105077777778
+    ],
+    [
+      "SS",
+      "12y8m_civil_completed",
+      4623.105077777778,
+      4653.105077777778
+    ],
+    [
+      "SS",
+      "12y8m_solar_exact",
+      4626.610915432099,
+      4626.610915432099
+    ],
+    [
+      "SS",
+      "12y8m_solar_completed",
+      4626.610915432099,
+      4657.04914513889
+    ]
+  ],
+  "natal": {
+    "2": {
+      "native_phase": [
+        158.23405302342434,
+        158.72039837342174
+      ],
+      "vj_phase": [
+        162.46622837156974,
+        162.97440740784805
+      ],
+      "native_sun": [
+        74.41883765505474,
+        74.45900840659706
+      ],
+      "vj_sun": [
+        74.17738400845974,
+        74.21836618880502
+      ],
+      "native_moon": [
+        232.65289067847908,
+        233.1794067800188
+      ],
+      "vj_moon": [
+        236.64361238002675,
+        237.19277359665284
+      ]
+    },
+    "3": {
+      "native_phase": [
+        128.51248070844002,
+        128.99408760138604
+      ],
+      "vj_phase": [
+        131.79328879508466,
+        132.3015450048697
+      ],
+      "native_sun": [
+        100.26117684093269,
+        100.30082358623054
+      ],
+      "vj_sun": [
+        100.73601791358192,
+        100.77700631759717
+      ],
+      "native_moon": [
+        228.7736575493727,
+        229.29491118761658
+      ],
+      "vj_moon": [
+        232.52930670866408,
+        233.0785513224655
+      ]
+    }
+  },
+  "summary": {
+    "2|VJ|16_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|16_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|16_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|16_completed_years|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|VJ|16_completed_years|wide": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|VJ|16_completed_years|solar_proxy": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_synodic_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_civil_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|VJ|12y8m_solar_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|16_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|16_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|16_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|16_completed_years|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|SS|16_completed_years|wide": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|SS|16_completed_years|solar_proxy": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_synodic_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_civil_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "2|SS|12y8m_solar_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|16_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|16_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|16_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|16_completed_years|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|VJ|16_completed_years|wide": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|VJ|16_completed_years|solar_proxy": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_synodic_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_civil_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|VJ|12y8m_solar_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|16_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|16_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|16_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|16_completed_years|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|SS|16_completed_years|wide": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|SS|16_completed_years|solar_proxy": {
+      "cells": 96,
+      "SS": 96,
+      "VJ": 96,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_synodic_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_civil_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_exact|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_exact|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_exact|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_completed|strict": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_completed|wide": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    },
+    "3|SS|12y8m_solar_completed|solar_proxy": {
+      "cells": 96,
+      "SS": 0,
+      "VJ": 0,
+      "joint": 0
+    }
+  },
+  "test_count": 9216,
+  "notes": "All age/month scenarios are conditional modern hypotheses. Exact times at Y-gap; completed ages use interval. No natal tithi asserted by CE. Full moon strict Magha 120\u2013133 1/3, broad 106 2/3\u2013146 2/3; Makara solar proxy separate. Both lunar systems use next full moon for waxing fortnight."
+}

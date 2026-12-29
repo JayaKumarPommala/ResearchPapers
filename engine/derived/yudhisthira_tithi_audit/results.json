@@ -1,0 +1,567 @@
+{
+  "scope": "all 192 prior location-linked late/Varanavata cells; 11 retained IDs replayed at 31N 80E; variant tests only, no global search",
+  "location_summary": [
+    {
+      "branch": 2,
+      "cells": 96,
+      "sites": 24,
+      "native_tithis": [
+        14
+      ],
+      "native_padas": [
+        2
+      ],
+      "VJ_tithis": [
+        14
+      ],
+      "VJ_padas_witness": [
+        3,
+        4
+      ],
+      "native_E_range": [
+        158.23405302342434,
+        158.72039837342174
+      ],
+      "native_moon_range": [
+        232.65289067847908,
+        233.1794067800188
+      ],
+      "native_eighth_E_range": [
+        158.0112037109219,
+        158.94759527213097
+      ],
+      "native_eighth_tithis": [
+        14
+      ],
+      "VJ_eighth_tithis": [
+        14
+      ],
+      "tests": {
+        "Purna_class": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "full_moon_tithi": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "shukla_panchami": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "bright": {
+          "native": 96,
+          "VJ": 96,
+          "joint": 96,
+          "eighth_envelope_native": 96
+        },
+        "non_rikta": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        }
+      }
+    },
+    {
+      "branch": 3,
+      "cells": 96,
+      "sites": 24,
+      "native_tithis": [
+        11
+      ],
+      "native_padas": [
+        1
+      ],
+      "VJ_tithis": [
+        11,
+        12
+      ],
+      "VJ_padas_witness": [
+        2
+      ],
+      "native_E_range": [
+        128.51248070844002,
+        128.99408760138604
+      ],
+      "native_moon_range": [
+        228.7736575493727,
+        229.29491118761658
+      ],
+      "native_eighth_E_range": [
+        128.28066977091453,
+        129.22788982508035
+      ],
+      "native_eighth_tithis": [
+        11
+      ],
+      "VJ_eighth_tithis": [
+        11,
+        12
+      ],
+      "tests": {
+        "Purna_class": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "full_moon_tithi": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "shukla_panchami": {
+          "native": 0,
+          "VJ": 0,
+          "joint": 0,
+          "eighth_envelope_native": 0
+        },
+        "bright": {
+          "native": 96,
+          "VJ": 96,
+          "joint": 96,
+          "eighth_envelope_native": 96
+        },
+        "non_rikta": {
+          "native": 96,
+          "VJ": 96,
+          "joint": 96,
+          "eighth_envelope_native": 96
+        }
+      }
+    }
+  ],
+  "reopened": [
+    {
+      "family": 2,
+      "seed": "147:-1:166132968",
+      "combo": "D",
+      "base": 34,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        12,
+        13,
+        16,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "combo": "A",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 26,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 6,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 18,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 6,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        18
+      ],
+      "same_night_tithis": [
+        11,
+        14,
+        18
+      ],
+      "elapsed_tithis": [
+        11,
+        14,
+        18
+      ],
+      "exactA_birth_tithis": [
+        {
+          "Y_noon": -477.5048316648324,
+          "Y_tithi": 18,
+          "VJ_tithis": [
+            18
+          ]
+        },
+        {
+          "Y_noon": -477.5048316648324,
+          "Y_tithi": 18,
+          "VJ_tithis": [
+            18
+          ]
+        },
+        {
+          "Y_noon": -422.51403424211065,
+          "Y_tithi": 14,
+          "VJ_tithis": [
+            14
+          ]
+        },
+        {
+          "Y_noon": -422.51403424211065,
+          "Y_tithi": 14,
+          "VJ_tithis": [
+            14
+          ]
+        },
+        {
+          "Y_noon": -395.51275221960213,
+          "Y_tithi": 11,
+          "VJ_tithis": [
+            12
+          ]
+        },
+        {
+          "Y_noon": -395.51275221960213,
+          "Y_tithi": 11,
+          "VJ_tithis": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "family": 7,
+      "seed": "455:-1:1510153331",
+      "combo": "A",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        13,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 8,
+      "seed": "467:-1:976935451",
+      "combo": "A",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 26,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        18
+      ],
+      "same_night_tithis": [
+        11,
+        14,
+        18
+      ],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 9,
+      "seed": "473:-1:606504996",
+      "combo": "B",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 26,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        17
+      ],
+      "same_night_tithis": [
+        11,
+        14,
+        17
+      ],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 10,
+      "seed": "565:-1:976935451",
+      "combo": "A",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 26,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        18
+      ],
+      "same_night_tithis": [
+        11,
+        14,
+        18
+      ],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 11,
+      "seed": "574:-1:166132968",
+      "combo": "D",
+      "base": 34,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        12,
+        13,
+        16,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 12,
+      "seed": "726:-1:166527083",
+      "combo": "B",
+      "base": 36,
+      "base_purna_native": 10,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        15,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 14,
+      "seed": "897:-1:399900764",
+      "combo": "D",
+      "base": 24,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        13,
+        16,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 15,
+      "seed": "941:1:1087392253",
+      "combo": "A",
+      "base": 26,
+      "base_purna_native": 0,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 26,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        18
+      ],
+      "same_night_tithis": [
+        11,
+        14,
+        18
+      ],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    },
+    {
+      "family": 17,
+      "seed": "954:-1:374483137",
+      "combo": "D",
+      "base": 22,
+      "base_purna_native": 6,
+      "base_purna_VJ": 0,
+      "base_purna_joint": 0,
+      "same_night": 0,
+      "same_night_purna_native": 0,
+      "same_night_purna_joint": 0,
+      "night_exactA": 0,
+      "night_exactA_purna_native": 0,
+      "night_exactA_purna_joint": 0,
+      "night_exactA_purna_native_late": 0,
+      "night_exactA_purna_native_late_varana": 0,
+      "elapsed_mu": 0,
+      "elapsed_purna_native": 0,
+      "elapsed_purna_joint": 0,
+      "elapsed_exactA": 0,
+      "elapsed_exactA_purna_native": 0,
+      "elapsed_exactA_purna_joint": 0,
+      "base_tithis": [
+        11,
+        14,
+        15,
+        18
+      ],
+      "same_night_tithis": [],
+      "elapsed_tithis": [],
+      "exactA_birth_tithis": []
+    }
+  ],
+  "kernel_hashes_before_after": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  }
+}

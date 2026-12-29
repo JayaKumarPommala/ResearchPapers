@@ -1,0 +1,371 @@
+{
+  "scope": "192 retained geographic cells plus all 11 previously retained phase IDs at 31N 80E; not a global search",
+  "retained": {
+    "2": {
+      "cells": 96,
+      "weekday_counts": {
+        "Monday": 96
+      },
+      "Tuesday": 0,
+      "moon_Jyeshtha": 96,
+      "moon_Vrscika": 96,
+      "asc_Vrscika": 0,
+      "exalted_sets": [
+        [
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ]
+      ],
+      "asc_range": [
+        166.97371599607277,
+        169.96593391147502
+      ]
+    },
+    "3": {
+      "cells": 96,
+      "weekday_counts": {
+        "Sunday": 96
+      },
+      "Tuesday": 0,
+      "moon_Jyeshtha": 96,
+      "moon_Vrscika": 96,
+      "asc_Vrscika": 0,
+      "exalted_sets": [
+        [
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ]
+      ],
+      "asc_range": [
+        190.70491619446076,
+        191.91089159691884
+      ]
+    }
+  },
+  "reopened": [
+    {
+      "family": 2,
+      "seed": "147:-1:166132968",
+      "combo": "D",
+      "base": 34,
+      "Tuesday_base": 10,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "combo": "A",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 10,
+      "Tuesday_night_exactA": 2,
+      "Tuesday_elapsed": 6,
+      "Tuesday_elapsed_exactA": 2,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 7,
+      "seed": "455:-1:1510153331",
+      "combo": "A",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 8,
+      "seed": "467:-1:976935451",
+      "combo": "A",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 10,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 9,
+      "seed": "473:-1:606504996",
+      "combo": "B",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 10,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 10,
+      "seed": "565:-1:976935451",
+      "combo": "A",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 10,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 11,
+      "seed": "574:-1:166132968",
+      "combo": "D",
+      "base": 34,
+      "Tuesday_base": 10,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 12,
+      "seed": "726:-1:166527083",
+      "combo": "B",
+      "base": 36,
+      "Tuesday_base": 10,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 14,
+      "seed": "897:-1:399900764",
+      "combo": "D",
+      "base": 24,
+      "Tuesday_base": 10,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 15,
+      "seed": "941:1:1087392253",
+      "combo": "A",
+      "base": 26,
+      "Tuesday_base": 10,
+      "Tuesday_night": 10,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    },
+    {
+      "family": 17,
+      "seed": "954:-1:374483137",
+      "combo": "D",
+      "base": 22,
+      "Tuesday_base": 6,
+      "Tuesday_night": 0,
+      "Tuesday_night_exactA": 0,
+      "Tuesday_elapsed": 0,
+      "Tuesday_elapsed_exactA": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_native_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_VJ_late_fixed48_varana": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48": 0,
+      "Tuesday_elapsed_exactA_none_late_fixed48_varana": 0
+    }
+  ],
+  "Tuesday_exactA": [
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "branch": 1,
+      "month": 1,
+      "mode": "completed",
+      "Y_noon": -477.5048316648324,
+      "local_day": -478,
+      "weekday": "Tuesday",
+      "Tuesday": true,
+      "moon_Jyeshtha": true,
+      "moon_Vrscika": true,
+      "ascendant": 125.26943025755952,
+      "ascendant_Vrscika": false,
+      "exalted_sign_grahas": [
+        "Sun",
+        "Mars",
+        "Saturn"
+      ],
+      "exalted_count": 3,
+      "planet_longitudes": {
+        "Sun": 20.591642291719054,
+        "Moon": 228.36191797297684,
+        "Mars": 273.28167100863163,
+        "Mercury": 36.914250720353536,
+        "Jupiter": 79.70825068139725,
+        "Venus": 10.392729673983775,
+        "Saturn": 189.89462266252397,
+        "Rahu": 41.53183915647088,
+        "Ketu": 221.53183915647088
+      },
+      "Y_to_B_days": [
+        105.9443892580565,
+        105.99283697676384
+      ],
+      "Y_to_K_days": [
+        477.49615311490993,
+        477.49615311490993
+      ],
+      "Y_to_H_days": [
+        510.996618745483,
+        510.996618745483
+      ],
+      "Y_to_A_days": [
+        1004.1065608015897,
+        1004.1065608015897
+      ],
+      "Y_to_reception_possible_days": [
+        6128.10656080159,
+        6209.398860185185
+      ],
+      "native_late": 0,
+      "native_late_fixed48": 0,
+      "native_late_fixed48_varana": 0,
+      "VJ_late": 0,
+      "VJ_late_fixed48": 0,
+      "VJ_late_fixed48_varana": 0,
+      "none_late": 0,
+      "none_late_fixed48": 0,
+      "none_late_fixed48_varana": 0
+    },
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "branch": 1,
+      "month": 1,
+      "mode": "running",
+      "Y_noon": -477.5048316648324,
+      "local_day": -478,
+      "weekday": "Tuesday",
+      "Tuesday": true,
+      "moon_Jyeshtha": true,
+      "moon_Vrscika": true,
+      "ascendant": 125.26943025755952,
+      "ascendant_Vrscika": false,
+      "exalted_sign_grahas": [
+        "Sun",
+        "Mars",
+        "Saturn"
+      ],
+      "exalted_count": 3,
+      "planet_longitudes": {
+        "Sun": 20.591642291719054,
+        "Moon": 228.36191797297684,
+        "Mars": 273.28167100863163,
+        "Mercury": 36.914250720353536,
+        "Jupiter": 79.70825068139725,
+        "Venus": 10.392729673983775,
+        "Saturn": 189.89462266252397,
+        "Rahu": 41.53183915647088,
+        "Ketu": 221.53183915647088
+      },
+      "Y_to_B_days": [
+        105.9443892580565,
+        105.99283697676384
+      ],
+      "Y_to_K_days": [
+        477.49615311490993,
+        477.49615311490993
+      ],
+      "Y_to_H_days": [
+        510.996618745483,
+        510.996618745483
+      ],
+      "Y_to_A_days": [
+        1004.1065608015897,
+        1004.1065608015897
+      ],
+      "Y_to_reception_possible_days": [
+        5762.10656080159,
+        5844.140103703704
+      ],
+      "native_late": 0,
+      "native_late_fixed48": 0,
+      "native_late_fixed48_varana": 0,
+      "VJ_late": 0,
+      "VJ_late_fixed48": 0,
+      "VJ_late_fixed48_varana": 0,
+      "none_late": 0,
+      "none_late_fixed48": 0,
+      "none_late_fixed48_varana": 0
+    }
+  ],
+  "kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  }
+}

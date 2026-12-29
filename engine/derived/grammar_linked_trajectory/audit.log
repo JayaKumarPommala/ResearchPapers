@@ -1,0 +1,12 @@
+2026-12-25 22:14:51,237 family 02: base=34 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:14:54,839 family 05: base=26 night=26 <=48m=18 night-mu=18 central=0 Phalgunis exact both=6 later death=0 both=0
+2026-12-25 22:14:55,756 family 07: base=26 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:14:56,877 family 08: base=26 night=26 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:14:57,980 family 09: base=26 night=26 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:14:59,135 family 10: base=26 night=26 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:00,137 family 11: base=34 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:01,205 family 12: base=36 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:02,022 family 14: base=24 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:03,103 family 15: base=26 night=26 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:03,914 family 17: base=22 night=0 <=48m=0 night-mu=0 central=0 Phalgunis exact both=0 later death=0 both=0
+2026-12-25 22:15:03,949 survivors: {'base': [2, 5, 7, 8, 9, 10, 11, 12, 14, 15, 17], 'same_night': [5, 8, 9, 10, 15], 'elapsed_48min': [5], 'elapsed_night_mu': [5], 'fixed_midnight_48min': [], 'central_night_fifteenth': [], 'native_exact_Phalguni_boundary': [5], 'joint_exact_Phalguni_boundary': [5], 'death_spring_uttara_full_age_cells': [], 'joint_boundary_and_death_cells': [], 'joint_boundary_and_death_native_star_only': [5], 'joint_boundary_and_death_VJ_star_only': [5]}

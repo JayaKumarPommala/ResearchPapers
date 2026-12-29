@@ -1,0 +1,399 @@
+{
+  "scope": "192 frozen cells; not all possible phase families. Month hypotheses are noncanonical.",
+  "archive_sha256": "1eaae39ada2262f1ad79d879ba72c0bda78826e60d3dc4468acb00cdc94dd139",
+  "kernel_hashes": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "location_linked_trajectory.py": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
+  },
+  "summary": {
+    "2": {
+      "cells": 96,
+      "native_sun": [
+        74.41883765505474,
+        74.45900840659706
+      ],
+      "native_moon": [
+        232.65289067847908,
+        233.1794067800188
+      ],
+      "native_E": [
+        158.23405302342434,
+        158.72039837342174
+      ],
+      "native_fullmoon": [
+        256.1815231502439,
+        256.1815231502439
+      ],
+      "native_ASC": [
+        166.97371599607277,
+        169.965933911475
+      ],
+      "vj_sun": [
+        74.17738400845974,
+        74.21836618880502
+      ],
+      "vj_moon": [
+        236.64361238002675,
+        237.19277359665284
+      ],
+      "vj_E": [
+        162.46622837156974,
+        162.97440740784805
+      ],
+      "vj_fullmoon": [
+        255.59139784946092,
+        255.59139784946092
+      ],
+      "native_Ashvina_strict": 0,
+      "vj_Ashvina_strict": 0,
+      "native_Karttika_strict": 0,
+      "vj_Karttika_strict": 0,
+      "native_Jyeshtha_strict": 0,
+      "vj_Jyeshtha_strict": 0,
+      "native_Ashvina_wide": 0,
+      "vj_Ashvina_wide": 0,
+      "native_Karttika_wide": 0,
+      "vj_Karttika_wide": 0,
+      "native_Jyeshtha_wide": 0,
+      "vj_Jyeshtha_wide": 0,
+      "native_tula": 0,
+      "vj_tula": 0,
+      "native_dhanu_ASC": 0
+    },
+    "3": {
+      "cells": 96,
+      "native_sun": [
+        100.26117684093269,
+        100.30082358623054
+      ],
+      "native_moon": [
+        228.7736575493727,
+        229.29491118761658
+      ],
+      "native_E": [
+        128.51248070844002,
+        128.99408760138604
+      ],
+      "native_fullmoon": [
+        284.32085589224897,
+        284.32085589224897
+      ],
+      "native_ASC": [
+        190.70491619446076,
+        191.91089159691884
+      ],
+      "vj_sun": [
+        100.73601791358192,
+        100.77700631759717
+      ],
+      "vj_moon": [
+        232.52930670866408,
+        233.0785513224655
+      ],
+      "vj_E": [
+        131.79328879508466,
+        132.3015450048697
+      ],
+      "vj_fullmoon": [
+        284.6236559139761,
+        284.6236559139761
+      ],
+      "native_Ashvina_strict": 0,
+      "vj_Ashvina_strict": 0,
+      "native_Karttika_strict": 0,
+      "vj_Karttika_strict": 0,
+      "native_Jyeshtha_strict": 0,
+      "vj_Jyeshtha_strict": 0,
+      "native_Ashvina_wide": 0,
+      "vj_Ashvina_wide": 0,
+      "native_Karttika_wide": 0,
+      "vj_Karttika_wide": 0,
+      "native_Jyeshtha_wide": 0,
+      "vj_Jyeshtha_wide": 0,
+      "native_tula": 0,
+      "vj_tula": 0,
+      "native_dhanu_ASC": 0
+    }
+  },
+  "analytic_VJ_purna": [
+    {
+      "tithi": 5,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          356.34408602150535,
+          360.0
+        ],
+        [
+          0.0,
+          22.64516129032262
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": true,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": true,
+        "Karttika": true,
+        "Jyeshtha": false
+      },
+      "solar_tula": true
+    },
+    {
+      "tithi": 5,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          356.34408602150535,
+          360.0
+        ],
+        [
+          0.0,
+          22.64516129032262
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": true,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": true,
+        "Karttika": true,
+        "Jyeshtha": false
+      },
+      "solar_tula": true
+    },
+    {
+      "tithi": 10,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          291.505376344086,
+          317.8064516129032
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 10,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          291.505376344086,
+          317.8064516129032
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 15,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          226.66666666666666,
+          252.96774193548387
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": true
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": true
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 15,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          226.66666666666666,
+          252.96774193548387
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": true
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": true
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 20,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          161.8279569892473,
+          188.1290322580645
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 20,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          190.86021505376345,
+          217.1612903225806
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": true
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 25,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          96.98924731182797,
+          123.29032258064518
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 25,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          126.02150537634407,
+          152.32258064516122
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 30,
+      "convention": "amanta",
+      "full_moon_arc": [
+        [
+          32.15053763440861,
+          58.45161290322582
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": true,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": true,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    },
+    {
+      "tithi": 30,
+      "convention": "purnimanta",
+      "full_moon_arc": [
+        [
+          61.18279569892468,
+          87.48387096774195
+        ]
+      ],
+      "strict_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "wide_month": {
+        "Ashvina": false,
+        "Karttika": false,
+        "Jyeshtha": false
+      },
+      "solar_tula": false
+    }
+  ],
+  "comparison": {
+    "Raghavan": {
+      "sun": 181,
+      "moon": 236,
+      "E": 55,
+      "VJ_illustrative_next_fullmoon": 11.080645161290306
+    },
+    "unverified_2504_table": {
+      "mean_sun": 108.23333333333333,
+      "moon": 118.45,
+      "listed_difference": 10.216666666666667,
+      "note": "not a true elongation if mixed mean and true; provenance and coordinate frame unverified"
+    }
+  }
+}

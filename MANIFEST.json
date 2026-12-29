@@ -1,0 +1,784 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 146,
+      "sha256": "22f5de8b32d6fe84ec37bc94876fbf694786ab42880ad15869e29bd2554e8833"
+    },
+    {
+      "path": "README.md",
+      "bytes": 16395,
+      "sha256": "56ba2c05655245c3085157e46096ffc309154a8d62f7bd2992436f0f0206d6d9"
+    },
+    {
+      "path": "archive/optimization/ENGINE_OPTIMIZATION_REPORT.md",
+      "bytes": 6519,
+      "sha256": "b06de1c9cb51b51bb4db88d2c445659f278eecf6cc6b51e048381e77247002d1"
+    },
+    {
+      "path": "archive/optimization/timing_baseline.json",
+      "bytes": 1564,
+      "sha256": "e257834255a7196b8ab7da8a589bfc27b8561c1aa87ad27257f7ed3426b3c7f9"
+    },
+    {
+      "path": "archive/optimization/timing_optimized.json",
+      "bytes": 1564,
+      "sha256": "580b62510c2d9a00585d8ecb7711403eeb2eaeec2232b2a58034673f108fc4e7"
+    },
+    {
+      "path": "archive/optimization/trajectory_baseline.json",
+      "bytes": 1692,
+      "sha256": "fbf4879a134701a3ae189d6adb85eec89fe6e809f6e66fab4f95c0d18bb73c06"
+    },
+    {
+      "path": "archive/optimization/trajectory_optimized.json",
+      "bytes": 1692,
+      "sha256": "2a99c8b6fbf3193115b6f15fb14fdbd7e7649c62c155737cc234fbaa8ea0b2bc"
+    },
+    {
+      "path": "audit/audit_residuals.py",
+      "bytes": 11360,
+      "sha256": "57754d22c4f56e40287e983e3f49f98483e90ab681750cd2284648c66ec1f304"
+    },
+    {
+      "path": "audit/residual_audit.json",
+      "bytes": 58036,
+      "sha256": "7431eb604955df78cb895a77f9c5411fc652e90807201507a996b5c242e890f0"
+    },
+    {
+      "path": "audit/residual_audit.log",
+      "bytes": 1732,
+      "sha256": "08dc1dbca527e31841fe56e7e19752b547158ecd567e309f3b88f8011e76053b"
+    },
+    {
+      "path": "engine/CONSTRAINT_RERUN_README.md",
+      "bytes": 3241,
+      "sha256": "7be15fe5eaed96ae5495a1a193374345aa9c125dd9d4ac39fe2be92f5d2623ae"
+    },
+    {
+      "path": "engine/README.md",
+      "bytes": 7465,
+      "sha256": "58bbba7e78a2cd2da5ea1654bab909a914d44fe3806c0e50867a30ad3e57d865"
+    },
+    {
+      "path": "engine/angular_seeds_table.npy",
+      "bytes": 8203664,
+      "sha256": "f8379e0dc04f5f52ec25ad559ad965d2cec9001995ca3eae9ab80404e6116ebf"
+    },
+    {
+      "path": "engine/appendix_exaltation_audit.py",
+      "bytes": 17539,
+      "sha256": "2d98da18c7e1aa5372480806c93a4725d2f01d03316b0a72c1044dd5fdb08d6e"
+    },
+    {
+      "path": "engine/archive_parts/constraint_rerun_witnesses.jsonl.gz.part-00",
+      "bytes": 6000000,
+      "sha256": "2cd1d54d36fa62ef1f4586b8bf46ec1f3efbf98ace9d78390b3f0e358e1cf695"
+    },
+    {
+      "path": "engine/archive_parts/constraint_rerun_witnesses.jsonl.gz.part-01",
+      "bytes": 6000000,
+      "sha256": "4cda41624109d6d93500af9e20524dbb60050c1d041c1b765d9a81db56072e07"
+    },
+    {
+      "path": "engine/archive_parts/constraint_rerun_witnesses.jsonl.gz.part-02",
+      "bytes": 1348011,
+      "sha256": "ca82e874ee8285948051806c480ecd517063bf66f35c219314497d83ea063bde"
+    },
+    {
+      "path": "engine/archive_parts/manifest.json",
+      "bytes": 781,
+      "sha256": "1978adc14a1d0a4be40a30bc0bbf71f97ab32fd65aa8d66cd562cd5287ba3313"
+    },
+    {
+      "path": "engine/archived_date_scan/README.md",
+      "bytes": 3682,
+      "sha256": "f079bb1204b612441dd2376460f72162d42a2f395c645f0a4cf859317d23bd42"
+    },
+    {
+      "path": "engine/archived_date_scan/all_roots.csv",
+      "bytes": 7893106,
+      "sha256": "e336af1382ae18551c5082b7743e0ad7422b158ecb764b72b3dbe3b976d5e123"
+    },
+    {
+      "path": "engine/archived_date_scan/console.log",
+      "bytes": 1846,
+      "sha256": "8106210c3c4a3c59e735ef8c4d2df0934fffa6c18d80a26992a18e3f40ac88b9"
+    },
+    {
+      "path": "engine/archived_date_scan/feasible_22_25_core.csv",
+      "bytes": 44372,
+      "sha256": "0caba3a43638dac0d92777d51f1699cad7033969be48b1618e41a54109b7729c"
+    },
+    {
+      "path": "engine/archived_date_scan/feasible_22_25_full.csv",
+      "bytes": 1287,
+      "sha256": "0537796d84dba8fadfe34c101db4d41ef4345a3f13ce3b8a2e7fb810d15ba41a"
+    },
+    {
+      "path": "engine/archived_date_scan/fixed_tilt_sensitivity.csv",
+      "bytes": 64890,
+      "sha256": "a9167a9d648f3dc7804818ac25eb3dc1fecd768c1643534b64786609c8da6e81"
+    },
+    {
+      "path": "engine/archived_date_scan/results.json",
+      "bytes": 26345,
+      "sha256": "877ec0f27f0d9c12aa79cb2105bc801a6cc0034aadf4e905c69da23a2851f5f1"
+    },
+    {
+      "path": "engine/archived_date_scan/traditional_date_details.json",
+      "bytes": 3208,
+      "sha256": "62e96977af17e4d061fade34a7f53af2d2697c996b5e131e357c3712a82db4f6"
+    },
+    {
+      "path": "engine/audit_scan.py",
+      "bytes": 23619,
+      "sha256": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a"
+    },
+    {
+      "path": "engine/build_dbm.sh",
+      "bytes": 302,
+      "sha256": "61f833c1dbd87243eb5d8788dab76de37d6bb27b5f058adb8d93fa784e86b1cc"
+    },
+    {
+      "path": "engine/chronology.py",
+      "bytes": 13429,
+      "sha256": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486"
+    },
+    {
+      "path": "engine/constraint_rerun.log",
+      "bytes": 5989,
+      "sha256": "83fcda44bdd457f19968948cab99ec4d9cbe530b3fcbc35797f5f93450056ffd"
+    },
+    {
+      "path": "engine/constraint_rerun.py",
+      "bytes": 9034,
+      "sha256": "06ee1dc1a7741f34313902afe5a9a09098d62cfed05b9f23c1025cd1279feffa"
+    },
+    {
+      "path": "engine/constraint_rerun_results.json",
+      "bytes": 1591809,
+      "sha256": "050d8d5fe548880c63165d492109a65bea202a17e4a048986b64d6ca4ff37bed"
+    },
+    {
+      "path": "engine/constraint_rerun_verification.json",
+      "bytes": 152512,
+      "sha256": "a90ae236c8453257edd0743d217d4bfa3aba153fbff9998db927eb6d2604d17c"
+    },
+    {
+      "path": "engine/dbm.cpp",
+      "bytes": 646,
+      "sha256": "7f22bb9397a709b2f4bcd33b44686e8d124eabf11542cef539be576aa24754b8"
+    },
+    {
+      "path": "engine/dbm.py",
+      "bytes": 1624,
+      "sha256": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293"
+    },
+    {
+      "path": "engine/derived/all_nominal_seed_alignments.csv",
+      "bytes": 157176,
+      "sha256": "423108671126d95ac6790dfe3a7ea5989f16b1d904feab1ec464c2bdea7a7757"
+    },
+    {
+      "path": "engine/derived/all_nominal_seed_birth_summaries.csv",
+      "bytes": 20780,
+      "sha256": "c185c91364791197cad17df571dc2143790738a5a0a849621d821b423838fe46"
+    },
+    {
+      "path": "engine/derived/angular_residuals.csv",
+      "bytes": 1312,
+      "sha256": "e55e7e2055bbff851a337cca339c22a9018b620860c088220d5e57879f093bf2"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/B_interval_cells.csv",
+      "bytes": 13941,
+      "sha256": "4c4acd433e6a64354d25f729456a06170ec1388790ade4c18f8e801f1d5940d0"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/audit.log",
+      "bytes": 2963,
+      "sha256": "c1b8fc6b2b893256bbe30a5d3ef781c0ca50734759a84bed257f62b7bbf67b31"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/exact_offset_native_checks.csv",
+      "bytes": 9063,
+      "sha256": "fa101dfa9ca1e0b232ad512736533d06025797980951f12a204af2512fea3dd5"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/families.csv",
+      "bytes": 7379,
+      "sha256": "b15311459460222574924862cb10634616db5ca057bc9b0ed04c8e3e4df44273"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/lagadha_exact_offsets.csv",
+      "bytes": 387,
+      "sha256": "5fab529d4653550cb35705e1b309c386616eb2e4ee19a8fafa769d42e3aa7dca"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/lagadha_month_count_checks.csv",
+      "bytes": 889,
+      "sha256": "1bb1ca04ea0d8d926101542b3859fe04d97d88f24d6600a592131bd713fa5eca"
+    },
+    {
+      "path": "engine/derived/appendix_exaltation_audit/results.json",
+      "bytes": 30562,
+      "sha256": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+    },
+    {
+      "path": "engine/derived/comparison_summary.json",
+      "bytes": 1095,
+      "sha256": "31fe2bc0d0e93850a50511fd3cf2d9aee23496ccfbe1556d45b28a13359a6f9b"
+    },
+    {
+      "path": "engine/derived/constraint_register.csv",
+      "bytes": 1060,
+      "sha256": "f1642b779bc6fbfc64e1f809d683c15d74bb77b695037740998050b42c144f18"
+    },
+    {
+      "path": "engine/derived/dated_candidate_RMS.csv",
+      "bytes": 226,
+      "sha256": "c53268912170619c66e23847b745fdc2edf9d4cbee30557121e75d6c048d0d44"
+    },
+    {
+      "path": "engine/derived/dated_candidate_alignments.csv",
+      "bytes": 3410,
+      "sha256": "750b83b7b6964b3b6d978e758d588c732de5653da90e75b1c864780acd778dfd"
+    },
+    {
+      "path": "engine/derived/dated_candidate_constraints.csv",
+      "bytes": 1247,
+      "sha256": "56cab96ed85305c448604c22d448f9c921266dc1729d7b04516357bc18d80829"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/Varanavata_sensitivity.csv",
+      "bytes": 868,
+      "sha256": "ccb77331d7e6970f33bfdcc1b4ed64b1586c7bfdd11c4eb904d4c5d353095956"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/audit.log",
+      "bytes": 1848,
+      "sha256": "5b08bc812cd300c67f66c9d7525db9deb8a484ddfe8875603227e215592fef64"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/bounded_48min_cells.json",
+      "bytes": 75991,
+      "sha256": "ce756b25cc8e47654dd6c0c82e4f7c0f4af1f6032aa6bc25936022c84882bba6"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/exact_joint_boundary_cells.json",
+      "bytes": 35230,
+      "sha256": "79525747373ad447496d063e423c48f06bf778115017ecf6d92eec15cc2cfacf"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/families.csv",
+      "bytes": 2777,
+      "sha256": "7ad0590b83b6c87a5933396575fa615f97c6b2f12d8dc71f4591821ae153c0e3"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/later_event_sensitivity.csv",
+      "bytes": 501,
+      "sha256": "332488215da9ab93e884070e40034aa96bb4b20e8de46914018146cede0edb4b"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/later_event_witnesses.json",
+      "bytes": 21062,
+      "sha256": "2dc0b3192bc72899b72e9dadb8427bb9867392a9cd952f38ebed1f6942666b4c"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/results.json",
+      "bytes": 22243,
+      "sha256": "a43e24c86e49cefc8e101251298c59afc694b5352f99170edba031204b2a7bcb"
+    },
+    {
+      "path": "engine/derived/grammar_linked_trajectory/tight_birthday_sensitivity.csv",
+      "bytes": 51,
+      "sha256": "8ea1439026ee508cbbfa59a15088391fe81eb2055dc07e6e501765ff0269a0e6"
+    },
+    {
+      "path": "engine/derived/illustrative_twin_alignments.csv",
+      "bytes": 76339,
+      "sha256": "c9f8cd2892f83439f7dedfa2cbf53c797d371a48fd6972fb0b136e3662d098b7"
+    },
+    {
+      "path": "engine/derived/illustrative_twin_summaries.csv",
+      "bytes": 16019,
+      "sha256": "3a08447f3c5e23a992653e3530eb39e4f53680b6c8c6782da4edb4ebe05327a8"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/archive_manifest.json",
+      "bytes": 161,
+      "sha256": "9874853635ce318ab51f2165b0c02cdc0252470c2c27b8993d5924c003767f9e"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/audit.log",
+      "bytes": 1728,
+      "sha256": "861efcf2208541c7bc887714a5d9416ad25743e560fcba57e5134f0c39ff3509"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/departure_results.json",
+      "bytes": 606,
+      "sha256": "ba059334393041adc090891ab5da59bc2945a80018c4abe1d2d24e1b94d5d1fb"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/departure_sensitivity.csv",
+      "bytes": 1122,
+      "sha256": "92a1726eae75711d810ccb7583bd2acebe9457a0d0b281e907ef75505b23de86"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/grid.csv",
+      "bytes": 6143,
+      "sha256": "cb728785bc10d4ac138b30dd408caa81584655e5b40d32581e7df9163a53586a"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/regression.json",
+      "bytes": 2869,
+      "sha256": "33f5d9189d9c608b18ecc61292bbccf26e734111ad418748d5b12ac4fdf1f8e2"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/results.json",
+      "bytes": 71385,
+      "sha256": "8e9c08a9065798af90443d5b9dd9916fa7b45da32cad0947a835cca0b48f2f0b"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part00",
+      "bytes": 48000,
+      "sha256": "d04389d1d5420b7cfc845e84c1623195f810416717bbbe58edfecf9d11cea5d5"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part01",
+      "bytes": 48000,
+      "sha256": "d2705c679fe483902ee52c25dd102be0d5f7169b6d1c2111e868aabc1b82a110"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part02",
+      "bytes": 48000,
+      "sha256": "87136abfb503122ca98ec59d28c85db0d6211c943dbeee532804a814a88f1552"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part03",
+      "bytes": 48000,
+      "sha256": "539d276d7f0bc023d3cf1be175255d75601b3ec9e37f4c415e12e14ff71a9887"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part04",
+      "bytes": 48000,
+      "sha256": "772b33389023094fb12bea76c243671c15033e4393cd123610927f0b58193b72"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part05",
+      "bytes": 48000,
+      "sha256": "b22a7cea1a84fcc606b30d10da7290ede7bf01bd72563c97c6146e76385f22c8"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part06",
+      "bytes": 48000,
+      "sha256": "b3b36c3ef4b5b5cb3213a80d863ef8aaba93fd486e8d6020686d1e2bdfd1752a"
+    },
+    {
+      "path": "engine/derived/location_linked_trajectory/witnesses.json.gz.b64.part07",
+      "bytes": 22732,
+      "sha256": "ebebf83477ed0f7dfb723770af83338fc614a2ea958afc7f12d0991a292395f9"
+    },
+    {
+      "path": "engine/derived/nakshatra_sectors.csv",
+      "bytes": 1716,
+      "sha256": "fb2f548b93c32601d259329b21ebf43a27097b63aba97675c548db410981cef5"
+    },
+    {
+      "path": "engine/derived/reference_birth_chart_alignments.csv",
+      "bytes": 9419,
+      "sha256": "36b535b4377b6b6d078e4d6c253e90480b96edc56552746fa4de2cc2d59f07d6"
+    },
+    {
+      "path": "engine/derived/reference_birth_timing_and_lunar_details.csv",
+      "bytes": 1351,
+      "sha256": "d127d598bbe06cb1759429f7636a3f3663435b23ae99082e66f86917fd182abb"
+    },
+    {
+      "path": "engine/derived/researcher_chart_comparison.csv",
+      "bytes": 13901,
+      "sha256": "4ad8353a7fcc2301907d5f0026512b41a4bd1d151c8d933495862edb6aeb9109"
+    },
+    {
+      "path": "engine/derived/researcher_chart_comparison.json",
+      "bytes": 180095,
+      "sha256": "4bb9ffa48125a0e017c870276b95839de7ab5dd2f312b625fea8f48777a9e094"
+    },
+    {
+      "path": "engine/derived/researcher_comparison_summary.csv",
+      "bytes": 1409,
+      "sha256": "189ca8d02b7e5552adecc1df76d96825d4ffe6f23418c5d319342d4cd25d59a2"
+    },
+    {
+      "path": "engine/derived/researcher_consolidated_full.csv",
+      "bytes": 84342,
+      "sha256": "841f30cb4cdb73ca892f3bcdba5af1d741d40415884b50711245dc2147c9bffb"
+    },
+    {
+      "path": "engine/derived/researcher_date_diagnostics.csv",
+      "bytes": 1631,
+      "sha256": "9057e0dc6bc5c5b668deb81fa8c02fcd4000c7c6a49af7977a34b333cd6e143e"
+    },
+    {
+      "path": "engine/derived/researcher_gate_diagnostics.csv",
+      "bytes": 4497,
+      "sha256": "7c5d8b76994aa8c214c9ce9a361c937f8d64ae7d84e90a4455f3274daa4c6efa"
+    },
+    {
+      "path": "engine/derived/yudhisthira_linked_event_audit/audit.log",
+      "bytes": 870,
+      "sha256": "65510f035b025626b134b304ba5fdeb184c9d0a8011c26180ca907e006d18d88"
+    },
+    {
+      "path": "engine/derived/yudhisthira_linked_event_audit/cells.csv",
+      "bytes": 215636,
+      "sha256": "0d036ac27a729332265dc4dc59abcf9c887faaba8be01358845c7c4e2a2a3fe2"
+    },
+    {
+      "path": "engine/derived/yudhisthira_linked_event_audit/results.json",
+      "bytes": 10484,
+      "sha256": "ab40bfaf9b595d5bf06e2cb176db226dc186a545144edac5c6362e9cdff02b5f"
+    },
+    {
+      "path": "engine/derived/yudhisthira_month_age_audit/audit.log",
+      "bytes": 6254,
+      "sha256": "294f12213cc65d2c9ae854128833531cc22ea2fe7e8d7d09aaf55e876efb41b7"
+    },
+    {
+      "path": "engine/derived/yudhisthira_month_age_audit/cells.csv",
+      "bytes": 148261,
+      "sha256": "a0e752280ed8ad373443e402738e92f646d047e7f4a7c3d7d755dff5615f119a"
+    },
+    {
+      "path": "engine/derived/yudhisthira_month_age_audit/corpus_hits.csv",
+      "bytes": 3491,
+      "sha256": "bc1186c9fe64743f9b06ead9ac4ded3022d8e7af12ccc60c323b7293e9b974c0"
+    },
+    {
+      "path": "engine/derived/yudhisthira_month_age_audit/results.json",
+      "bytes": 10503,
+      "sha256": "5ba41fef82fb2ee6e78e02994e301bdef7ea987721f23f9629297130a8fc7359"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/Tuesday_exactA_cells.csv",
+      "bytes": 1647,
+      "sha256": "b5a4f61bef616fb10e2c7211eccc44598041d7e7b3dce07b70d7fa08f52e2e11"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/audit.log",
+      "bytes": 5505,
+      "sha256": "0e31ff445d5dc347ddd3a2c60077c187fc517fc2c88354ca1a22a5c13eab547c"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/reopened_families.csv",
+      "bytes": 916,
+      "sha256": "96b5f7bcb81f96e56f4c707f6a919ba19a14a577209e62445c732de55bb75108"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/results.json",
+      "bytes": 11452,
+      "sha256": "38ad4d4ee5b9e8eba37da30e9f14a54806f99f6734ff75250bb53aa10e5dd4d7"
+    },
+    {
+      "path": "engine/derived/yudhisthira_royal_rite_weekday_audit/retained_cells.csv",
+      "bytes": 75215,
+      "sha256": "c198e486f2d65c7cb63f15521fe8ba9d9dcb5a1591c1247d8c70aaf188b5c537"
+    },
+    {
+      "path": "engine/derived/yudhisthira_tithi_audit/audit.log",
+      "bytes": 882,
+      "sha256": "90fd00ca772ed5ebf1f7054c648f56389cc7eccd5b018b6a7c6f57aee67b3a3f"
+    },
+    {
+      "path": "engine/derived/yudhisthira_tithi_audit/location_cells.csv",
+      "bytes": 110507,
+      "sha256": "d37c807ce898aa56952f874ea349bd53d9cc2dc9a3186fe62375452b15f68a0d"
+    },
+    {
+      "path": "engine/derived/yudhisthira_tithi_audit/reopened_family_scan.csv",
+      "bytes": 1374,
+      "sha256": "d5daa2b80a6e4703f9fd6d9d2988f6e5390e5ed39e0150dfb374cf6bdb05cd1d"
+    },
+    {
+      "path": "engine/derived/yudhisthira_tithi_audit/results.json",
+      "bytes": 14062,
+      "sha256": "953844b59ead13976d686071821b2cc40e3e16bebc2519a6e0b59a3e6d712a74"
+    },
+    {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/audit.log",
+      "bytes": 13235,
+      "sha256": "8414050c509529192ec5c1b4fb6499efc793875f090182ba88dfb52f0c021b11"
+    },
+    {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/cells.csv",
+      "bytes": 291757,
+      "sha256": "f35f10cec1b6c0f7cf2d596c259b44de18a54a28c62a12c2e8a6704b8763ed05"
+    },
+    {
+      "path": "engine/derived/yudhisthira_varanavata_age_audit/results.json",
+      "bytes": 15941,
+      "sha256": "876bb7befee445ec9ad0931375e24cdb75442e1374e33edba66c5873caa040e0"
+    },
+    {
+      "path": "engine/family_vector.py",
+      "bytes": 9226,
+      "sha256": "15246022bbdf3e25b9e7d50d9043838a09752720cff2b25614eb140b36562cc1"
+    },
+    {
+      "path": "engine/grammar_linked_trajectory.py",
+      "bytes": 20832,
+      "sha256": "1e7c7e23aefc67dff0a58fa317d6f88f3e2b6f722767e2e5e337013cea43940e"
+    },
+    {
+      "path": "engine/location_departure_audit.py",
+      "bytes": 4939,
+      "sha256": "8af9bc7fe4b860dedc1bb543e1cd750c92d69e517ffd17eab28697b0e1f074e3"
+    },
+    {
+      "path": "engine/location_linked_trajectory.py",
+      "bytes": 16319,
+      "sha256": "b9707cfba24a7199dc94760de5317cbb5dcd77bb231ac7b21209f183d300f276"
+    },
+    {
+      "path": "engine/native_model.py",
+      "bytes": 15368,
+      "sha256": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637"
+    },
+    {
+      "path": "engine/phase_model.py",
+      "bytes": 3890,
+      "sha256": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29"
+    },
+    {
+      "path": "engine/pin_date.py",
+      "bytes": 7893,
+      "sha256": "7b04eadb6c0fa82e5715da28164d3dc3dca2432a7bb4cca42f3f55d5bed28a0d"
+    },
+    {
+      "path": "engine/reproduce.py",
+      "bytes": 11256,
+      "sha256": "19d382aa5ec515bbccfa3ba95e00d36962b4f10389f5b115c8b1e7293a629d5d"
+    },
+    {
+      "path": "engine/requirements.txt",
+      "bytes": 46,
+      "sha256": "5309c81f08541420293a029f8ff88a6458a61d7b25e0aadf24ffbcd58ea18ec3"
+    },
+    {
+      "path": "engine/solver_guards.py",
+      "bytes": 2492,
+      "sha256": "55745f1ece8eecae518609d12d65e1a2bebfdfd4958d2a1e108bf8df3a141e67"
+    },
+    {
+      "path": "engine/test_reproduction.py",
+      "bytes": 1247,
+      "sha256": "08cc7ac475d4d92d88039f703adf799ad3694aee5881f14aa56145646f00ade1"
+    },
+    {
+      "path": "engine/variable_phase.py",
+      "bytes": 2089,
+      "sha256": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8"
+    },
+    {
+      "path": "engine/verify_constraint_rerun.py",
+      "bytes": 2805,
+      "sha256": "56135ab7fa982807a06dc71867e91c7c18f469d4b40201cd286d681e613c1902"
+    },
+    {
+      "path": "engine/vj.py",
+      "bytes": 3977,
+      "sha256": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7"
+    },
+    {
+      "path": "engine/yudhisthira_linked_event_audit.py",
+      "bytes": 11277,
+      "sha256": "96084c31fc4bf602bbb14ed94e6891393c0e0dd201bdf22ca5decc23b4d7cd11"
+    },
+    {
+      "path": "engine/yudhisthira_month_age_audit.py",
+      "bytes": 10250,
+      "sha256": "b5c8920d9a9e34c4a72414ad2da8d7b7cd0795f6350faa0124a3d317c54e6c90"
+    },
+    {
+      "path": "engine/yudhisthira_royal_rite_weekday_audit.py",
+      "bytes": 6813,
+      "sha256": "31ede3bc9c9b437f3279e6aee8efce56469225a310f5538dfabe975645a3ae97"
+    },
+    {
+      "path": "engine/yudhisthira_tithi_audit.py",
+      "bytes": 9508,
+      "sha256": "f5f6989d82cffc667b92a3e88c5243df5a3106a2c739636a669c9e4c39c015cb"
+    },
+    {
+      "path": "engine/yudhisthira_varanavata_age_audit.py",
+      "bytes": 6113,
+      "sha256": "37a44fa5b5dcbe5bb9ee1f5245ec131947c7a20c184059211994b060d0b85570"
+    },
+    {
+      "path": "research/Appendix_I_and_Five_Exaltation_Audit.md",
+      "bytes": 9169,
+      "sha256": "edca3cefd16a8032442dabc0c463e19c38d18f0b1885603608afcbd79be7e017"
+    },
+    {
+      "path": "research/Bhagavata_10_1_33_lexical_candidates.csv",
+      "bytes": 20559,
+      "sha256": "6a7724e6ad942760f955031f273c24b894bd2c7f4d331c452769069a331eac88"
+    },
+    {
+      "path": "research/Birth_Text_Constraint_Register.md",
+      "bytes": 28371,
+      "sha256": "c20f347e7aec196dc91af2d7482a8b185f350ec879cfbd823be734bee2c3f7cc"
+    },
+    {
+      "path": "research/Comparative_Chronology.md",
+      "bytes": 31153,
+      "sha256": "9af45c64dd63bb826ac2272c5796415c2c58f7c0368c38578c85cd53df568e69"
+    },
+    {
+      "path": "research/Complete_Sanskrit_Research_Corpus.md",
+      "bytes": 495422,
+      "sha256": "baa783d5a54398e62ef4d74eb7da7a6c8d8aec9f16837726d8f4ce4992e9d0a0"
+    },
+    {
+      "path": "research/Complete_Sanskrit_Verse_Ledger.csv",
+      "bytes": 628249,
+      "sha256": "49ffeaaa170889f67d2cf2971ab1f52004185ef2ea5584beff7cd3ff2310ca3e"
+    },
+    {
+      "path": "research/Grammar_Linked_Common_Trajectory.md",
+      "bytes": 13177,
+      "sha256": "cca2af4b053e76853fc897f7c55ea6dd03b8b6f2d7ddf675cd0fa7a53c75b769"
+    },
+    {
+      "path": "research/Location_Linked_Common_Trajectory.md",
+      "bytes": 11219,
+      "sha256": "2908a11db72013606ecb9924bbbf8a17189781eb8d6ed02a2c3d6ce80fcb4aec"
+    },
+    {
+      "path": "research/Planetary_Residual_Audit.md",
+      "bytes": 15572,
+      "sha256": "2a9a2b7d2c74c2886735601216ce44a8bff16fd76acda5ea39281b4cafab0516"
+    },
+    {
+      "path": "research/Precise_Astronomical_Reading_Register.csv",
+      "bytes": 202149,
+      "sha256": "bc88c2447730c90d9d5744bf2d551c323227570c079200a661d7d2c0d650a364"
+    },
+    {
+      "path": "research/Precise_Astronomical_Reading_Register.md",
+      "bytes": 110223,
+      "sha256": "cb27b2004e23c97ad9f6d81fdda8075e749eeb2d2ea4009705f02ce08e03a955"
+    },
+    {
+      "path": "research/Sanskrit_Coverage_Ledger.csv",
+      "bytes": 5782,
+      "sha256": "f7a91aab3de2b2b66b728d06174dedefdcba83c73a135fd930262f301e69ccb3"
+    },
+    {
+      "path": "research/Sanskrit_Source_Provenance.md",
+      "bytes": 3536,
+      "sha256": "b6b56b7061b8e6f10438da5ff8f891b7f85842614c14bf423e533d77de0c6723"
+    },
+    {
+      "path": "research/Sanskrit_Verse_Corpus.md",
+      "bytes": 45562,
+      "sha256": "45aa603fbbf7a4657348639baaa90ad3ef2cda86bf336d5803ad36b6e902d29c"
+    },
+    {
+      "path": "research/Selected_Sanskrit_Verses.md",
+      "bytes": 4421,
+      "sha256": "ea4904a8f0a47abbdb4d9d4edf763ed082b03fb01c4b905b5ce43a5cc147922e"
+    },
+    {
+      "path": "research/Twin_Chart_Sensitivity.md",
+      "bytes": 2316,
+      "sha256": "fe36be63507bb03a140d8067b0c8df9192e2381a7ebe7bda64751c1d828c962c"
+    },
+    {
+      "path": "research/Yudhisthira_Birth_Month_and_Age_Audit.md",
+      "bytes": 13963,
+      "sha256": "2be53c51e2bbbebfdbf1b6f6dbb8f66d3cd38e79687cbfa006d41ea28bab9660"
+    },
+    {
+      "path": "research/Yudhisthira_Birth_Tithi_Audit.md",
+      "bytes": 7763,
+      "sha256": "4c4de51d1f18d265ce87fe65a30acd2ca08007db2e99d1891bc5fcfd01eb3f53"
+    },
+    {
+      "path": "research/Yudhisthira_Jaina_Natal_Witness_Audit.md",
+      "bytes": 5773,
+      "sha256": "62d698ed124185e5d4c41aa12fd07e7d9ceaea1fa1153a688cacf2efab8dc49b"
+    },
+    {
+      "path": "research/Yudhisthira_Linked_Event_Audit.md",
+      "bytes": 14733,
+      "sha256": "2825a2943de652f68fc592ef5bed876e35023f941dff733c3f3c5869e323f993"
+    },
+    {
+      "path": "research/Yudhisthira_Royal_Rite_Weekday_Audit.md",
+      "bytes": 7812,
+      "sha256": "6d4c4dc85164ff3054f7e5e8c9e8568e8590b20a6c1d2bb303e654d1baf80e9c"
+    },
+    {
+      "path": "research/Yudhisthira_Varanavata_Age_Audit.md",
+      "bytes": 10836,
+      "sha256": "715a9caf66e3257044e037adba9f891edc6052874f64c860735bcfe3b6be2307"
+    },
+    {
+      "path": "scripts/audit_researcher_claims.py",
+      "bytes": 3332,
+      "sha256": "d8a3edb8bf9038788e147838db6d8ab339ed7ebdc2c271dce3964c9d8126b523"
+    },
+    {
+      "path": "scripts/build_dashboard.py",
+      "bytes": 7586,
+      "sha256": "3168a2b8875fddfef0e936881c6c319da526e15921460e5c4c04d8bc2a9ff2d6"
+    },
+    {
+      "path": "scripts/build_precise_astro_register.py",
+      "bytes": 37822,
+      "sha256": "5ad59b9baa2187184d135c48fd885355e85a43d1d277ed7dccdeab0992254b8d"
+    },
+    {
+      "path": "scripts/compare_researcher_charts.py",
+      "bytes": 16017,
+      "sha256": "676a229594f5adc69595c5c9b9adf2313c6b5366f54cb2b2107bae5852c6335a"
+    },
+    {
+      "path": "scripts/dashboard_template.html",
+      "bytes": 118253,
+      "sha256": "53c96db9f2c0262f28584780841c413da7c2ec13035b7bd82498b54c5ea154a5"
+    },
+    {
+      "path": "scripts/expand_sanskrit_corpus.py",
+      "bytes": 13143,
+      "sha256": "c2876aa85154c08a0222ba3e47dcbca127fb98114a350ab63ef7b612d9583757"
+    },
+    {
+      "path": "scripts/extend_birth_gallery.py",
+      "bytes": 4975,
+      "sha256": "a05ab2563087bf89c6f6c2876ab0c4666577a50301a0b982989deecc5ecc1858"
+    },
+    {
+      "path": "scripts/researcher_witnesses.py",
+      "bytes": 7095,
+      "sha256": "52d16f1b36d1a08aeb51b9752c570e8d464b8330923aeffd9b37d154461406e8"
+    },
+    {
+      "path": "scripts/restore_archives.py",
+      "bytes": 1613,
+      "sha256": "0b8310796bedfd5bfa9cdfe58d01eb83f296018832d7754ecc5587ed7da892ef"
+    },
+    {
+      "path": "scripts/test_dashboard.cjs",
+      "bytes": 23010,
+      "sha256": "9bb931743519d2d92c311984cc90184700397a3434baf20cb3c2c08a52ac3ed5"
+    },
+    {
+      "path": "scripts/test_researcher_comparison.py",
+      "bytes": 3054,
+      "sha256": "53625bd48d550f8f87a99c3dc35cc95ccef52281f468b63667a5cb210f12f869"
+    }
+  ]
+}

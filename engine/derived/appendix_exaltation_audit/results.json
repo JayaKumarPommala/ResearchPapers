@@ -1,0 +1,1048 @@
+{
+  "scope": "all 17 archived nominal phase IDs; all 2570 archived nominal witnesses; all Wednesday days in original -740..-1 envelope, B mid-day interval partitions at 1 and 0.25 minutes; no historical year or fitting. Continuous B/K projection is a superset of full trajectory; archived full witnesses demonstrate each surviving combo. Not a global phase-space or formal interval-arithmetic proof.",
+  "textual_sources": {
+    "Appendix_I_67_61": "arjun\u0101t ke\u015bavo jye\u1e63\u1e6dhas tribhir m\u0101sair mah\u0101bhuja\u1e25",
+    "Appendix_I_67_62": "k\u1e5b\u1e63\u1e47\u0101t sa\u1e43kar\u1e63a\u1e47o jye\u1e63\u1e6dhas tribhir m\u0101sair mah\u0101bala\u1e25",
+    "Garga_1_10_27_variant": "uccair grahaih pa\u00f1cabhir \u0101v\u1e5bte ca; alternate uccairg\u1e5bhai\u1e25; neither names grahas nor node exaltation signs"
+  },
+  "unchanged_sha256": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595"
+  },
+  "totals": {
+    "families": 17,
+    "nominal_witnesses": 2570,
+    "witness_exact5": 1818,
+    "conditional_five_families": 11,
+    "combo_family_counts": {
+      "A": 5,
+      "B": 2,
+      "C": 0,
+      "D": 4
+    },
+    "classical_five_families": 0,
+    "max_classical": 3,
+    "max_NAV": 5,
+    "exact_App_I_families": 0,
+    "all_constraints_families": 0,
+    "days_checked": 1802,
+    "BK_range_days": [
+      371.48157433291027,
+      371.55164088851046
+    ],
+    "KA_range_days": [
+      525.6229437526206,
+      527.4965345103569
+    ],
+    "max_replay_residual_deg": 0.0,
+    "max_root_error_deg": 1.028865881380625e-11
+  },
+  "exact_offsets": [
+    {
+      "convention": "synodic",
+      "days_fraction": "2745/31",
+      "days": 88.54838709677419,
+      "Lagadha_elongation_advance_deg": 0.0,
+      "elongation_fraction": "0",
+      "Lagadha_lunar_nakshatra_advance": 6.532258064516129,
+      "required_delta_min_exclusive_deg": 192,
+      "required_delta_max_exclusive_deg": 216,
+      "B_K_phase_pass": false
+    },
+    {
+      "convention": "civil",
+      "days_fraction": "90",
+      "days": 90.0,
+      "Lagadha_elongation_advance_deg": 17.704918032786885,
+      "elongation_fraction": "1080/61",
+      "Lagadha_lunar_nakshatra_advance": 7.967213114754099,
+      "required_delta_min_exclusive_deg": 192,
+      "required_delta_max_exclusive_deg": 216,
+      "B_K_phase_pass": false
+    },
+    {
+      "convention": "solar",
+      "days_fraction": "183/2",
+      "days": 91.5,
+      "Lagadha_elongation_advance_deg": 36.0,
+      "elongation_fraction": "36",
+      "Lagadha_lunar_nakshatra_advance": 9.45,
+      "required_delta_min_exclusive_deg": 192,
+      "required_delta_max_exclusive_deg": 216,
+      "B_K_phase_pass": false
+    }
+  ],
+  "calendar_counts": [
+    {
+      "month_scheme": "amanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "synodic",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 1,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "amanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "civil",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 2,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "amanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "solar",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 0,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "amanta",
+      "test": "named_month_index_shift",
+      "count_convention": "inclusive_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "amanta",
+      "test": "named_month_index_shift",
+      "count_convention": "elapsed_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "purnimanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "synodic",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 1,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "purnimanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "civil",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 3,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "purnimanta",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "solar",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 0,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "purnimanta",
+      "test": "named_month_index_shift",
+      "count_convention": "inclusive_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "purnimanta",
+      "test": "named_month_index_shift",
+      "count_convention": "elapsed_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "solar_proxy",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "synodic",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 1,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "solar_proxy",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "civil",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 3,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "solar_proxy",
+      "test": "exact_duration_K_to_A",
+      "count_convention": "solar",
+      "BK_same_named_month_pairs": null,
+      "KA_Phalguni_intervals": 0,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "solar_proxy",
+      "test": "named_month_index_shift",
+      "count_convention": "inclusive_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    },
+    {
+      "month_scheme": "solar_proxy",
+      "test": "named_month_index_shift",
+      "count_convention": "elapsed_three_labels",
+      "BK_same_named_month_pairs": 0,
+      "KA_Phalguni_intervals": null,
+      "KA_Phalguni_Phalguna_intervals": 0
+    }
+  ],
+  "families": [
+    {
+      "family": 1,
+      "seed": "145:1:172852269",
+      "witness_count": 132,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 2,
+      "witness_max_NAV": 4,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "Mercury,Jupiter,Rahu,Ketu": 132
+      },
+      "BK_witness_days": [
+        371.50257447972905,
+        371.538341877739
+      ],
+      "KA_witness_days": [
+        526.3774289893181,
+        527.4965345103569
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 8.810729923425242e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 2,
+      "max_NAV": 4,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -28.762531637650735,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 2,
+      "padded_grid_max_NAV": 4,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.008670884366779319
+    },
+    {
+      "family": 2,
+      "seed": "147:-1:166132968",
+      "witness_count": 204,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 204,
+      "witness_exaltation_patterns": {
+        "Mercury,Jupiter,Saturn,Rahu,Ketu": 204
+      },
+      "BK_witness_days": [
+        371.4984485796529,
+        371.5340708828851
+      ],
+      "KA_witness_days": [
+        525.7062628689201,
+        527.426518110696
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 4.604316927725449e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "D"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -35.48888262603504,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "D"
+      ],
+      "padded_grid_max_padding_deg": 0.008675142339598096
+    },
+    {
+      "family": 3,
+      "seed": "275:-1:70630",
+      "witness_count": 156,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 2,
+      "witness_max_NAV": 4,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "Mercury,Rahu,Ketu": 130,
+        "Mercury,Jupiter,Rahu,Ketu": 26
+      },
+      "BK_witness_days": [
+        371.4886151104246,
+        371.52352417595876
+      ],
+      "KA_witness_days": [
+        525.6512170772621,
+        527.3925477368689
+      ],
+      "fine_partition_stats": {
+        "roots": 2,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 7.389644451905042e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 4,
+      "max_classical": 2,
+      "max_NAV": 4,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -46.164663597443116,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 2,
+      "padded_grid_max_NAV": 4,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.00867305975873478
+    },
+    {
+      "family": 4,
+      "seed": "346:1:1380339642",
+      "witness_count": 80,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 2,
+      "witness_max_NAV": 4,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Rahu,Ketu": 80
+      },
+      "BK_witness_days": [
+        371.49605080831935,
+        371.52438633765
+      ],
+      "KA_witness_days": [
+        526.3855553592839,
+        527.4796207740037
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 1.028865881380625e-11
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 2,
+      "max_NAV": 4,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -46.99195636691917,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 2,
+      "padded_grid_max_NAV": 4,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.00867856947479595
+    },
+    {
+      "family": 5,
+      "seed": "391:-1:42692305",
+      "witness_count": 182,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 182,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Saturn,Rahu,Ketu": 182
+      },
+      "BK_witness_days": [
+        371.5086240131606,
+        371.55164088851046
+      ],
+      "KA_witness_days": [
+        525.6891095354299,
+        527.4266307528205
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 3.240074875066057e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "A"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -9.320948302635113,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "A"
+      ],
+      "padded_grid_max_padding_deg": 0.008677130679757283
+    },
+    {
+      "family": 6,
+      "seed": "433:-1:163880050",
+      "witness_count": 200,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 0,
+      "witness_max_NAV": 0,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "": 200
+      },
+      "BK_witness_days": [
+        371.50824732407546,
+        371.5367444251038
+      ],
+      "KA_witness_days": [
+        525.6750216444973,
+        527.3930277194381
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 5.087485988042317e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 2,
+      "max_classical": 0,
+      "max_NAV": 0,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -30.924926475527503,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 0,
+      "padded_grid_max_NAV": 0,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.008674916600170945
+    },
+    {
+      "family": 7,
+      "seed": "455:-1:1510153331",
+      "witness_count": 130,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 130,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Saturn,Rahu,Ketu": 130
+      },
+      "BK_witness_days": [
+        371.512013823135,
+        371.54063366635404
+      ],
+      "KA_witness_days": [
+        525.6980043291657,
+        527.4357061023835
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 6.338041202980094e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 2,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "A"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -25.134774419872407,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "A"
+      ],
+      "padded_grid_max_padding_deg": 0.008672679763321867
+    },
+    {
+      "family": 8,
+      "seed": "467:-1:976935451",
+      "witness_count": 182,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 182,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Saturn,Rahu,Ketu": 182
+      },
+      "BK_witness_days": [
+        371.488626856449,
+        371.53062505560297
+      ],
+      "KA_witness_days": [
+        525.6367798479578,
+        527.3707055684072
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 2.2453150450019166e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "A"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -37.74671771376648,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "A"
+      ],
+      "padded_grid_max_padding_deg": 0.008668358958630051
+    },
+    {
+      "family": 9,
+      "seed": "473:-1:606504996",
+      "witness_count": 182,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 182,
+      "witness_exaltation_patterns": {
+        "Mars,Mercury,Jupiter,Rahu,Ketu": 182
+      },
+      "BK_witness_days": [
+        371.48157433291027,
+        371.52248168119934
+      ],
+      "KA_witness_days": [
+        525.6254638614772,
+        527.3765614987041
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 6.0822458181064576e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 2,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "B"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -44.96533395223257,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "B"
+      ],
+      "padded_grid_max_padding_deg": 0.00867140398383981
+    },
+    {
+      "family": 10,
+      "seed": "565:-1:976935451",
+      "witness_count": 156,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 156,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Saturn,Rahu,Ketu": 156
+      },
+      "BK_witness_days": [
+        371.4932611477279,
+        371.5282192663596
+      ],
+      "KA_witness_days": [
+        525.635767081748,
+        527.369845846692
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 2.2453150450019166e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "A"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -41.29402876395557,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "A"
+      ],
+      "padded_grid_max_padding_deg": 0.008671781367297626
+    },
+    {
+      "family": 11,
+      "seed": "574:-1:166132968",
+      "witness_count": 204,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 204,
+      "witness_exaltation_patterns": {
+        "Mercury,Jupiter,Saturn,Rahu,Ketu": 204
+      },
+      "BK_witness_days": [
+        371.5002051036092,
+        371.53583970490723
+      ],
+      "KA_witness_days": [
+        525.7058863949417,
+        527.4262825363453
+      ],
+      "fine_partition_stats": {
+        "roots": 2,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 5.229594535194337e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "D"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -31.663169092706912,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "D"
+      ],
+      "padded_grid_max_padding_deg": 0.008678137302808864
+    },
+    {
+      "family": 12,
+      "seed": "726:-1:166527083",
+      "witness_count": 216,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 216,
+      "witness_exaltation_patterns": {
+        "Mars,Mercury,Jupiter,Rahu,Ketu": 216
+      },
+      "BK_witness_days": [
+        371.4969862123813,
+        371.5326258239488
+      ],
+      "KA_witness_days": [
+        525.7193450922703,
+        527.4375375304094
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 7.787548383930698e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 2,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "B"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -37.34331674602257,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "B"
+      ],
+      "padded_grid_max_padding_deg": 0.008679357458163395
+    },
+    {
+      "family": 13,
+      "seed": "770:1:404874128",
+      "witness_count": 156,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 2,
+      "witness_max_NAV": 4,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "Jupiter,Saturn,Rahu,Ketu": 156
+      },
+      "BK_witness_days": [
+        371.4948355556876,
+        371.52991916394996
+      ],
+      "KA_witness_days": [
+        525.648734911873,
+        527.397398947624
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 6.906475391588174e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 2,
+      "max_NAV": 4,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -38.49361277109128,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 2,
+      "padded_grid_max_NAV": 4,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.00867600822687109
+    },
+    {
+      "family": 14,
+      "seed": "897:-1:399900764",
+      "witness_count": 48,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 48,
+      "witness_exaltation_patterns": {
+        "Mercury,Jupiter,Saturn,Rahu,Ketu": 48
+      },
+      "BK_witness_days": [
+        371.5187485992091,
+        371.5257774291219
+      ],
+      "KA_witness_days": [
+        525.7342209382078,
+        527.4612052405614
+      ],
+      "fine_partition_stats": {
+        "roots": 3,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 3.694822225952521e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "D"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -43.89943481971734,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "D"
+      ],
+      "padded_grid_max_padding_deg": 0.00867756779427964
+    },
+    {
+      "family": 15,
+      "seed": "941:1:1087392253",
+      "witness_count": 182,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 182,
+      "witness_exaltation_patterns": {
+        "Mars,Jupiter,Saturn,Rahu,Ketu": 182
+      },
+      "BK_witness_days": [
+        371.4833214108905,
+        371.5249962162294
+      ],
+      "KA_witness_days": [
+        525.6229437526206,
+        527.3573928682123
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 4.632738637155853e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "A"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -43.42572597418575,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "A"
+      ],
+      "padded_grid_max_padding_deg": 0.008668706257708436
+    },
+    {
+      "family": 16,
+      "seed": "943:-1:981596884",
+      "witness_count": 28,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 0,
+      "witness_max_NAV": 2,
+      "witness_exact5_count": 0,
+      "witness_exaltation_patterns": {
+        "Rahu,Ketu": 28
+      },
+      "BK_witness_days": [
+        371.5341123938938,
+        371.54127683417005
+      ],
+      "KA_witness_days": [
+        526.3740244238799,
+        527.494730447913
+      ],
+      "fine_partition_stats": {
+        "roots": 2,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 8.611777957412414e-12
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 0,
+      "max_NAV": 2,
+      "conditional_combos": [],
+      "partition_stable": true,
+      "midnight_offset_minutes": -24.65190737727947,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": false,
+      "padded_grid_max_classical": 0,
+      "padded_grid_max_NAV": 2,
+      "padded_grid_combos": [],
+      "padded_grid_max_padding_deg": 0.00867103210566711
+    },
+    {
+      "family": 17,
+      "seed": "954:-1:374483137",
+      "witness_count": 132,
+      "replay_failures": 0,
+      "max_graha_residual_deg": 0.0,
+      "max_VJ_residual_deg": 0.0,
+      "witness_max_classical": 3,
+      "witness_max_NAV": 5,
+      "witness_exact5_count": 132,
+      "witness_exaltation_patterns": {
+        "Mercury,Jupiter,Saturn,Rahu,Ketu": 132
+      },
+      "BK_witness_days": [
+        371.48897657452665,
+        371.52431950451916
+      ],
+      "KA_witness_days": [
+        526.3826935665091,
+        527.4676071863113
+      ],
+      "fine_partition_stats": {
+        "roots": 1,
+        "extrema_checked": 0,
+        "near_tangencies": 0,
+        "segments": 0,
+        "boundary_candidates": 0,
+        "max_root_error": 6.536993168992922e-13
+      },
+      "B_days_checked": 106,
+      "B_days_with_VJ_projection": [
+        -372
+      ],
+      "partition_atoms": 1,
+      "max_classical": 3,
+      "max_NAV": 5,
+      "conditional_combos": [
+        "D"
+      ],
+      "partition_stable": true,
+      "midnight_offset_minutes": -46.61833071430964,
+      "exact_App_I_offsets_pass": false,
+      "all_constraints_pass": false,
+      "conditional_five_has_full_archived_witness": true,
+      "padded_grid_max_classical": 3,
+      "padded_grid_max_NAV": 5,
+      "padded_grid_combos": [
+        "D"
+      ],
+      "padded_grid_max_padding_deg": 0.00867311165393403
+    }
+  ]
+}

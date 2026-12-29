@@ -1,0 +1,3381 @@
+{
+  "scope": "frozen family 5, 24 illustrative sites, no global phase or continuous geography proof; K Mathura, B/D Vraja, P Himalaya grid, reception Hastinapura; constants unchanged; exact Phalguni cusp conditional",
+  "control": {
+    "lat": 27.49,
+    "lon": 77.67,
+    "B_lat": 27.49,
+    "B_lon": 77.67,
+    "base": 26,
+    "elapsed": 18,
+    "exact": 6,
+    "counts": {
+      "exact_natal": 6,
+      "fixed48_arrival": 763,
+      "seasonal_arrival": 763,
+      "first48_arrival": 763,
+      "old_native_death": 4,
+      "old_native_death_varana": 4,
+      "old_VJ_death": 2,
+      "fixed48_elapsed_native": 8,
+      "fixed48_local_day_native": 8,
+      "fixed48_local_day_native_varana": 8,
+      "seasonal_elapsed_native": 8,
+      "seasonal_local_day_native": 8,
+      "first48_elapsed_native": 8,
+      "first48_local_day_native": 8,
+      "fixed48_local_day_native_daylight": 6,
+      "fixed48_elapsed_VJ": 4,
+      "fixed48_local_day_VJ": 4,
+      "seasonal_elapsed_VJ": 4,
+      "seasonal_local_day_VJ": 4,
+      "first48_elapsed_VJ": 4,
+      "first48_local_day_VJ": 4
+    },
+    "branches": {
+      "exact_natal": [
+        1,
+        2,
+        3
+      ],
+      "fixed48_arrival": [
+        1,
+        2,
+        3
+      ],
+      "seasonal_arrival": [
+        1,
+        2,
+        3
+      ],
+      "first48_arrival": [
+        1,
+        2,
+        3
+      ],
+      "old_native_death": [
+        2,
+        3
+      ],
+      "old_native_death_varana": [
+        2,
+        3
+      ],
+      "old_VJ_death": [
+        2,
+        3
+      ],
+      "fixed48_elapsed_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native_varana": [
+        2,
+        3
+      ],
+      "seasonal_elapsed_native": [
+        2,
+        3
+      ],
+      "seasonal_local_day_native": [
+        2,
+        3
+      ],
+      "first48_elapsed_native": [
+        2,
+        3
+      ],
+      "first48_local_day_native": [
+        2,
+        3
+      ],
+      "fixed48_local_day_native_daylight": [
+        2,
+        3
+      ],
+      "fixed48_elapsed_VJ": [
+        2,
+        3
+      ],
+      "fixed48_local_day_VJ": [
+        2,
+        3
+      ],
+      "seasonal_elapsed_VJ": [
+        2,
+        3
+      ],
+      "seasonal_local_day_VJ": [
+        2,
+        3
+      ],
+      "first48_elapsed_VJ": [
+        2,
+        3
+      ],
+      "first48_local_day_VJ": [
+        2,
+        3
+      ]
+    },
+    "stats": {
+      "B_root_count": 1,
+      "B_extrema": 0,
+      "B_partitions": 1,
+      "B_cells_examined": 5,
+      "B_max_root_error_nano_deg": 1,
+      "B_feasible_cells": 1,
+      "DBM_calls": 256,
+      "DBM_negative_cycle": 100,
+      "monotonic_roots": 970,
+      "max_angular_nano_deg": 1
+    }
+  },
+  "site_coordinates": {
+    "K": [
+      27.49,
+      77.67
+    ],
+    "B": [
+      27.44,
+      77.72
+    ],
+    "Hastinapura": [
+      29.16,
+      78.02
+    ]
+  },
+  "K_relative_day": -0.008678549922466632,
+  "hashes_before_after": {
+    "native_model.py": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637",
+    "phase_model.py": "ceb1c62d5a737434981bb17c81fffbe5573ea8a2c7883d1caf3b6f85785d7d29",
+    "variable_phase.py": "98bc0c4f981d586719d1e61f212bd52480216067891433ffa17998449dde24a8",
+    "vj.py": "9945252eba0301539a059ffd5b2e85b35c22a6e4522e42a4d588e3d7a5d5b0d7",
+    "chronology.py": "c0335472b79d31a078862e8f181679fcd36f241476fc95c9bf01f60c4e7bd486",
+    "audit_scan.py": "1110c0947bfb741fdb696d83deb42f16f572502ded7dac766aa2bffbf137b94a",
+    "dbm.py": "db8845e4bc06c49157f9e1e34923507a95c3cc2c5b05bd6876b2aa1c91d8e293",
+    "constraint_rerun_witnesses.jsonl.gz": "44bbff89d9fd9bd5d2c9b09edd544e1e2801309984f33341d68210a446a54595",
+    "derived/appendix_exaltation_audit/results.json": "5c2c4f660fc321ba6f7c44cfe1d72f4eca0871ff86305000ccd6c4ed4c49cfa3"
+  },
+  "rows": [
+    {
+      "lat": 27,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 27,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 27,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 27,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 29,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 29,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 29,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 29,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 31,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 31,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 31,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 31,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 33,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 33,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 33,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 33,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 35,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 35,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 35,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 35,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 12,
+      "elapsed": 12,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 182,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 37,
+      "lon": 75,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 37,
+      "lon": 80,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 26,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 256,
+        "DBM_negative_cycle": 100,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 37,
+      "lon": 85,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 18,
+      "elapsed": 18,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 188,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    },
+    {
+      "lat": 37,
+      "lon": 90,
+      "B_lat": 27.44,
+      "B_lon": 77.72,
+      "base": 12,
+      "elapsed": 12,
+      "exact": 6,
+      "counts": {
+        "exact_natal": 6,
+        "fixed48_arrival": 763,
+        "seasonal_arrival": 763,
+        "first48_arrival": 763,
+        "old_native_death": 4,
+        "old_native_death_varana": 4,
+        "old_VJ_death": 2,
+        "fixed48_elapsed_native": 8,
+        "fixed48_local_day_native": 8,
+        "fixed48_local_day_native_varana": 8,
+        "seasonal_elapsed_native": 8,
+        "seasonal_local_day_native": 8,
+        "first48_elapsed_native": 8,
+        "first48_local_day_native": 8,
+        "fixed48_local_day_native_daylight": 6,
+        "fixed48_elapsed_VJ": 4,
+        "fixed48_local_day_VJ": 4,
+        "seasonal_elapsed_VJ": 4,
+        "seasonal_local_day_VJ": 4,
+        "first48_elapsed_VJ": 4,
+        "first48_local_day_VJ": 4
+      },
+      "branches": {
+        "exact_natal": [
+          1,
+          2,
+          3
+        ],
+        "fixed48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "seasonal_arrival": [
+          1,
+          2,
+          3
+        ],
+        "first48_arrival": [
+          1,
+          2,
+          3
+        ],
+        "old_native_death": [
+          2,
+          3
+        ],
+        "old_native_death_varana": [
+          2,
+          3
+        ],
+        "old_VJ_death": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_varana": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_native": [
+          2,
+          3
+        ],
+        "seasonal_local_day_native": [
+          2,
+          3
+        ],
+        "first48_elapsed_native": [
+          2,
+          3
+        ],
+        "first48_local_day_native": [
+          2,
+          3
+        ],
+        "fixed48_local_day_native_daylight": [
+          2,
+          3
+        ],
+        "fixed48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "fixed48_local_day_VJ": [
+          2,
+          3
+        ],
+        "seasonal_elapsed_VJ": [
+          2,
+          3
+        ],
+        "seasonal_local_day_VJ": [
+          2,
+          3
+        ],
+        "first48_elapsed_VJ": [
+          2,
+          3
+        ],
+        "first48_local_day_VJ": [
+          2,
+          3
+        ]
+      },
+      "stats": {
+        "B_root_count": 1,
+        "B_extrema": 0,
+        "B_partitions": 1,
+        "B_cells_examined": 5,
+        "B_max_root_error_nano_deg": 1,
+        "B_feasible_cells": 1,
+        "DBM_calls": 182,
+        "DBM_negative_cycle": 80,
+        "monotonic_roots": 970,
+        "max_angular_nano_deg": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+2026-12-25 08:30:28,645 table sign -1 694340 days 2798 nominal candidates
+2026-12-25 08:30:37,059 table -1 roots 4394 asc+core 1388 near 22–25 0 full 0
+2026-12-25 08:30:37,245 table sign +1 694340 days 2798 nominal candidates
+2026-12-25 08:30:46,278 table +1 roots 4394 asc+core 1379 near 22–25 42 full 1
+2026-12-25 08:30:46,464 smooth sign -1 694340 days 2797 nominal candidates
+2026-12-25 08:30:54,934 smooth -1 roots 4397 asc+core 1389 near 22–25 0 full 0
+2026-12-25 08:30:55,109 smooth sign +1 694340 days 2797 nominal candidates
+2026-12-25 08:31:02,673 smooth +1 roots 4397 asc+core 1380 near 22–25 42 full 1
+2026-12-25 08:31:04,922 summary (5000, 3100) count 15 full 0 dates []
+2026-12-25 08:31:04,922 summary (3500, 3100) count 0 full 0 dates []
+2026-12-25 08:31:04,922 summary (3228, 3227) count 0 full 0 dates []
+2026-12-25 08:31:04,922 traditional core exact roots [('3227 BCE 07-10', 'table', -1, 'geo', 7.739247385237832, True, False, False), ('3227 BCE 07-10', 'table', -1, 'limb', 8.926481997070368, True, False, False), ('3227 BCE 07-10', 'table', -1, 'center', 9.418343883764464, True, False, False), ('3227 BCE 07-10', 'table', 1, 'geo', 8.044618984975386, True, False, False), ('3227 BCE 07-10', 'table', 1, 'limb', 9.26109028578503, True, False, False), ('3227 BCE 07-10', 'table', 1, 'center', 9.764093741134275, True, False, False), ('3227 BCE 07-10', 'smooth', -1, 'geo', 7.740337509138044, True, False, False), ('3227 BCE 07-10', 'smooth', -1, 'limb', 8.927462651918177, True, False, False), ('3227 BCE 07-10', 'smooth', -1, 'center', 9.419279767374974, True, False, False), ('3227 BCE 07-10', 'smooth', 1, 'geo', 8.04575050593121, True, False, False), ('3227 BCE 07-10', 'smooth', 1, 'limb', 9.262107224261854, True, False, False), ('3227 BCE 07-10', 'smooth', 1, 'center', 9.765063969010953, True, False, False)]
