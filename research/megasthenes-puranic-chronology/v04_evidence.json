@@ -1,0 +1,638 @@
+{
+  "policy": {
+    "epoch": null,
+    "constants_changed": false,
+    "target_used_as_constraint": false,
+    "unknown_years": null,
+    "diagnostic_logging": true
+  },
+  "sources": {
+    "PARGITER": "https://griet.ac.in/images/rare/The%20Purana%20Text%20of%20the%20Dynasties%20of%20the%20Kali%20Age.pdf",
+    "MB89": "https://ambuda.org/texts/mahabharatam/1.89",
+    "MB90": "https://ambuda.org/texts/mahabharatam/1.90",
+    "MB213": "https://ambuda.org/texts/mahabharatam/2.13",
+    "MB214": "https://ambuda.org/texts/mahabharatam/2.14",
+    "MB222": "https://ambuda.org/texts/mahabharatam/2.22",
+    "MB231": "https://ambuda.org/texts/mahabharatam/2.31",
+    "BP922": "https://indike.org/pramana/in.purana.bhagavata.9.22",
+    "BP912": "https://indike.org/pramana/in.purana.bhagavata.9.12",
+    "BP107246": "https://vedabase.io/en/library/sb/10/72/46/",
+    "BP1073": "https://indike.org/pramana/in.purana.bhagavata.10.73",
+    "SR922": "https://indike.org/pramana/in.purana.bhagavata!bhavarthadipikaonbhagavata.36",
+    "BP92240": "https://vedabase.io/en/library/sb/9/22/40/",
+    "BP92241": "https://vedabase.io/en/library/sb/9/22/41/",
+    "BP92242": "https://vedabase.io/en/library/sb/9/22/42/",
+    "BP92243": "https://vedabase.io/en/library/sb/9/22/43/"
+  },
+  "duration_variants": {
+    "fixed": {
+      "Nanda": 100,
+      "Śuṅga": 112,
+      "Kāṇva": 45
+    },
+    "Maurya_individuals": {
+      "VA_26": [
+        24,
+        25,
+        26,
+        8,
+        8,
+        10,
+        7,
+        8,
+        7
+      ],
+      "VA_BD_36": [
+        24,
+        25,
+        36,
+        8,
+        8,
+        10,
+        7,
+        8,
+        7
+      ]
+    },
+    "Maurya_group": 137,
+    "Andhra_group": {
+      "VA_BD": 456,
+      "MT": 460
+    },
+    "interval_readings": [
+      836,
+      826
+    ],
+    "source_notes": [
+      "Pargiter 1913 printed pp.27–29, especially p.28 n.25: 26 is a restricted Vāyu reading, adopted in printed A Vā; 36 is more widely represented. Printed critical apparatus scan checked, not original manuscript folios.",
+      "Pargiter p.58 n.31 attests ṣaḍviṃśat in a subset of Vāyu/Matsya witnesses, yielding 826 if combined with the transmitted 800. Other corrupt readings not treated as numeric.",
+      "Pargiter p.58 notes 24–25: last Andhra Pulomat is his suggested normalization of unstable endpoint forms. The scope is an interval from Mahāpadma, not Chandragupta; no absolute date."
+    ]
+  },
+  "contemporary_groups": [
+    [
+      "Aikṣvākas",
+      24,
+      24
+    ],
+    [
+      "Pāñcālas",
+      27,
+      25
+    ],
+    [
+      "Kāśeyas",
+      24,
+      24
+    ],
+    [
+      "Haihayas",
+      28,
+      24
+    ],
+    [
+      "Kaliṅgas",
+      32,
+      32
+    ],
+    [
+      "Aśmakas",
+      25,
+      25
+    ],
+    [
+      "Kurus",
+      36,
+      36
+    ],
+    [
+      "Maithilas",
+      28,
+      28
+    ],
+    [
+      "Śūrasenas",
+      23,
+      23
+    ],
+    [
+      "Vītihotras",
+      20,
+      20
+    ]
+  ],
+  "paths": [
+    {
+      "id": "MB_Puru_Shantanu",
+      "source": "MB90",
+      "locus": "1.90.11–47",
+      "role": "descent, not individually proven reigns",
+      "names": [
+        "Pūru",
+        "Janamejaya (early)",
+        "Prācinvān",
+        "Saṃyāti",
+        "Ahaṃpāti",
+        "Sārvabhauma",
+        "Jayatsena",
+        "Arācīna",
+        "Mahābhauma",
+        "Ayutanāyī",
+        "Akrodhana",
+        "Devātithi",
+        "Ṛcaḥ",
+        "Ṛkṣa (early)",
+        "Matināra",
+        "Taṃsu",
+        "Ilina",
+        "Duḥṣanta",
+        "Bharata",
+        "Bhumanyu",
+        "Suhotra",
+        "Hastī",
+        "Vikuṇṭhana",
+        "Ajamīḍha",
+        "Saṃvaraṇa",
+        "Kuru",
+        "Viḍūratha",
+        "Arugvān",
+        "Parikṣit (early)",
+        "Bhīmasena (early)",
+        "Pratīpa",
+        "Śantanu"
+      ]
+    },
+    {
+      "id": "BP_Kuru_Jahnu_Shantanu",
+      "source": "BP922",
+      "locus": "9.22.4,9–13",
+      "role": "descent; Śantanu explicit king",
+      "names": [
+        "Kuru",
+        "Jahnu",
+        "Suratha",
+        "Vidūratha",
+        "Sārvabhauma",
+        "Jayasena",
+        "Rādhika",
+        "Ayutāyu",
+        "Akrodhana",
+        "Devātithi",
+        "Ṛkṣa",
+        "Dilīpa",
+        "Pratīpa",
+        "Śantanu"
+      ]
+    },
+    {
+      "id": "BP_Kuru_Sudhanus_Magadha",
+      "source": "BP922",
+      "locus": "9.22.4–9",
+      "role": "separate descent path; Sahadeva coronation also MB 2.22.41/BP 10.72.46",
+      "names": [
+        "Kuru",
+        "Sudhanus",
+        "Suhotra",
+        "Cyavana",
+        "Kṛtī",
+        "Uparicara Vasu",
+        "Bṛhadratha",
+        "Jarāsandha",
+        "Sahadeva (Magadha)",
+        "Somāpi",
+        "Śrutaśravā"
+      ]
+    },
+    {
+      "id": "BP_Brihadratha_Kushagra",
+      "source": "BP922",
+      "locus": "9.22.6–8",
+      "role": "collateral descent; Jarāsandha by another wife",
+      "names": [
+        "Bṛhadratha",
+        "Kuśāgra",
+        "Ṛṣabha",
+        "Satyahita",
+        "Puṣpavān",
+        "Jahu"
+      ]
+    },
+    {
+      "id": "BP_Panchala",
+      "source": "BP922",
+      "locus": "9.22.1–3",
+      "role": "separate descent; Somaka's other sons are siblings",
+      "names": [
+        "Divodāsa",
+        "Mitrāyu",
+        "Cyavana",
+        "Sudāsa",
+        "Sahadeva (Pāñcāla)",
+        "Somaka",
+        "Pṛṣata",
+        "Drupada",
+        "Dhṛṣṭadyumna",
+        "Dhṛṣṭaketu"
+      ]
+    },
+    {
+      "id": "BP_Bahlika",
+      "source": "BP922",
+      "locus": "9.22.12,18–19",
+      "role": "collateral descent",
+      "names": [
+        "Pratīpa",
+        "Bāhlīka",
+        "Somadatta"
+      ]
+    },
+    {
+      "id": "BP_Postwar_Paurava",
+      "source": "BP922",
+      "locus": "9.22.35–45",
+      "role": "variant-sensitive dynasty, parallel to Magadha; source-local name slots",
+      "names": [
+        "Parīkṣit (postwar)",
+        "Janamejaya (postwar)",
+        "Śatānīka (first)",
+        "Sahasrānīka",
+        "Aśvamedhaja",
+        "Asīmakṛṣṇa",
+        "Nemicakra",
+        "Citraratha",
+        "Śuciratha",
+        "Vṛṣṭimān",
+        "Suṣeṇa",
+        "Sunītha",
+        "Nṛcakṣu",
+        "Sukhīnala",
+        "Pariplava",
+        "Sunaya",
+        "Medhāvī",
+        "Nṛpañjaya",
+        "Dūrva",
+        "Timi",
+        "Bṛhadratha (Paurava)",
+        "Sudāsa",
+        "Śatānīka (second)",
+        "Durdamana",
+        "Mahīnara",
+        "Daṇḍapāṇi",
+        "Nimi",
+        "Kṣemaka"
+      ]
+    },
+    {
+      "id": "BP_Postwar_Ikshvaku",
+      "source": "BP912",
+      "locus": "9.12.8–16",
+      "role": "separate dynasty; Bṛhadbala killed by Abhimanyu",
+      "names": [
+        "Bṛhadbala",
+        "Bṛhadraṇa",
+        "Ūrukriya",
+        "Vatsavṛddha",
+        "Prativyoma",
+        "Bhānu",
+        "Divāka",
+        "Vāhinīpati",
+        "Sahadeva (Ikṣvāku)",
+        "Bṛhadaśva",
+        "Bhānumān",
+        "Pratīkāśva",
+        "Supratīka",
+        "Marudeva",
+        "Sunakṣatra",
+        "Puṣkara",
+        "Antarikṣa",
+        "Sutapas",
+        "Amitrajit",
+        "Bṛhadrāja",
+        "Barhis",
+        "Kṛtañjaya",
+        "Raṇañjaya",
+        "Sañjaya",
+        "Śākya",
+        "Śuddhoda",
+        "Lāṅgala",
+        "Prasenajit",
+        "Kṣudraka",
+        "Raṇaka",
+        "Suratha",
+        "Sumitra"
+      ]
+    }
+  ],
+  "path_variants": [
+    {
+      "path": "BP_Postwar_Paurava",
+      "name": "Ukta",
+      "after": "Nemicakra",
+      "delta": 1,
+      "source": "SR922",
+      "locus": "commentary segment 36.40 on 9.22.40",
+      "note": "The digitized commentary takes ukta as successor in one gloss; modern Vedabase takes as epithet. Another reported reading includes Ratha. No automatic insertion."
+    },
+    {
+      "path": "BP_Postwar_Paurava",
+      "name": "Mahīpati",
+      "after": "Suṣeṇa",
+      "delta": 1,
+      "source": "BP92241",
+      "locus": "9.22.41",
+      "note": "Vedabase reads title of Suṣeṇa; 1928 Subba Rau translation reads separate name. Preserve both."
+    },
+    {
+      "path": "BP_Kuru_Sudhanus_Magadha",
+      "name": "Mārjāri",
+      "replaces": "Somāpi",
+      "delta": 0,
+      "source": "BP922",
+      "locus": "9.22.9 vs 46; Śrīdhara 36.16,36.42",
+      "note": "Both precede Śrutaśravā; alternative readings/identity unresolved; not two successive reigns."
+    }
+  ],
+  "family_counts": [
+    {
+      "source": "MB90",
+      "locus": "1.90.39",
+      "count": 124,
+      "unit": "sons of Ajamīḍha; separate lineage-making rulers",
+      "serial": false
+    },
+    {
+      "source": "BP922",
+      "locus": "9.22.2",
+      "count": 100,
+      "unit": "sons of Somaka",
+      "serial": false
+    },
+    {
+      "source": "MB90",
+      "locus": "1.90.61",
+      "count": 100,
+      "unit": "sons of Dhṛtarāṣṭra",
+      "serial": false
+    },
+    {
+      "source": "MB214",
+      "locus": "2.14.19",
+      "count": 86,
+      "unit": "captured kings in Jarāsandha account; 14 remaining to envisaged hundred",
+      "serial": false
+    },
+    {
+      "source": "BP1073",
+      "locus": "10.73.1",
+      "count": 20800,
+      "unit": "released kings in Bhāgavata account",
+      "serial": false
+    }
+  ],
+  "identities": [
+    {
+      "source": "MB90",
+      "locus": "1.90.45",
+      "labels": [
+        "Paryaśravā",
+        "Pratīpa"
+      ],
+      "relation": "one person, explicit alternative name"
+    },
+    {
+      "source": "MB90",
+      "locus": "1.90.50",
+      "labels": [
+        "Devavrata",
+        "Bhīṣma"
+      ],
+      "relation": "one person, not two reigns"
+    },
+    {
+      "source": "MB90",
+      "locus": "1.90.47; BP 9.22.12–17",
+      "labels": [
+        "Devāpi",
+        "Śantanu"
+      ],
+      "relation": "brothers; Devāpi renounces realm, Śantanu becomes king"
+    },
+    {
+      "source": "MB90",
+      "locus": "1.90.60; BP 9.22.25–27",
+      "labels": [
+        "Dhṛtarāṣṭra",
+        "Pāṇḍu",
+        "Vidura"
+      ],
+      "relation": "siblings, not automatically three sequential sovereigns"
+    },
+    {
+      "source": "BP922",
+      "locus": "9.22.4,9,35",
+      "labels": [
+        "Parīkṣi (early)",
+        "Parīkṣit (postwar)"
+      ],
+      "relation": "distinct people; early Parīkṣi childless, later Parīkṣit father of Janamejaya"
+    },
+    {
+      "source": "BP922",
+      "locus": "9.22.1,9; BP 9.12.11; MB 1.90.72",
+      "labels": [
+        "Sahadeva (Pāñcāla)",
+        "Sahadeva (Magadha)",
+        "Sahadeva (Ikṣvāku)",
+        "Sahadeva (Pāṇḍava)"
+      ],
+      "relation": "distinct role/lineage contexts; not merge by spelling"
+    }
+  ],
+  "synchronisms": [
+    {
+      "id": "S1",
+      "source": "MB89",
+      "locus": "1.89.33–42",
+      "event": "Pāñcāla conflict and Saṃvaraṇa restoration",
+      "parallel": [
+        "Saṃvaraṇa",
+        "Pāñcāla realm"
+      ],
+      "note": "Narrative 1000-year exile is not a reign duration."
+    },
+    {
+      "id": "S2",
+      "source": "MB222",
+      "locus": "2.22.39–46; BP 10.72.46",
+      "event": "Sahadeva coronated after Jarāsandha, while Yudhiṣṭhira prepares Rājasūya",
+      "parallel": [
+        "Sahadeva (Magadha)",
+        "Yudhiṣṭhira"
+      ],
+      "note": "Independent textual cross-witness, not independent historical dating."
+    },
+    {
+      "id": "S3",
+      "source": "MB231",
+      "locus": "2.31.5–17",
+      "event": "Rājasūya assembly",
+      "parallel": [
+        "Yudhiṣṭhira",
+        "Śalya",
+        "Bhagadatta",
+        "Bṛhadbala",
+        "Śiśupāla",
+        "Jayadratha",
+        "Yajñasena (Drupada)",
+        "Śālva",
+        "Virāṭa",
+        "Pauṇḍraka Vāsudeva"
+      ],
+      "note": "Named ruler contexts, co-presence not full reign length."
+    },
+    {
+      "id": "S4",
+      "source": "BP912",
+      "locus": "9.12.8–9 and BP 9.22.32–35",
+      "event": "Bṛhadbala's death is tied to Abhimanyu; both dynasties have next-generation successors",
+      "parallel": [
+        "Bṛhadbala",
+        "Abhimanyu"
+      ],
+      "note": "Abhimanyu is a prince/warrior, not counted as proven monarch."
+    }
+  ],
+  "assembly_rows": [
+    {
+      "locus": "2.31.5",
+      "role": "Kuru royal family, not five sequential rulers",
+      "names": [
+        "Dhṛtarāṣṭra",
+        "Bhīṣma",
+        "Vidura",
+        "Duryodhana"
+      ]
+    },
+    {
+      "locus": "2.31.6–7",
+      "role": "king or royal person, direct role must be checked",
+      "names": [
+        "Subala",
+        "Śakuni",
+        "Acala",
+        "Vṛṣaka",
+        "Karṇa"
+      ]
+    },
+    {
+      "locus": "2.31.7–8",
+      "role": "royal persons, not all confirmed reigning",
+      "names": [
+        "Ṛta (reading)",
+        "Śalya",
+        "Bāhlīka",
+        "Somadatta",
+        "Bhūri",
+        "Bhūriśravas",
+        "Śala",
+        "Jayadratha"
+      ]
+    },
+    {
+      "locus": "2.31.8",
+      "role": "teachers/warriors, not assumed kings",
+      "names": [
+        "Aśvatthāman",
+        "Kṛpa",
+        "Droṇa"
+      ]
+    },
+    {
+      "locus": "2.31.9–11",
+      "role": "named ruler contexts",
+      "names": [
+        "Yajñasena (Drupada)",
+        "Śālva",
+        "Bhagadatta",
+        "Bṛhadbala",
+        "Pauṇḍraka Vāsudeva"
+      ]
+    },
+    {
+      "locus": "2.31.11–13",
+      "role": "regional descriptors or collective groups, not one personal identity each",
+      "names": [
+        "Vaṅga",
+        "Kāliṅga",
+        "Ākarṣa",
+        "Kuntala",
+        "Vānavāsya",
+        "Āndhraka",
+        "Draviḍa",
+        "Siṃhala",
+        "Kāśmīraka",
+        "Suhma",
+        "Bāhlīkas"
+      ]
+    },
+    {
+      "locus": "2.31.12–14",
+      "role": "named royal persons; separate from sons",
+      "names": [
+        "Kuntibhoja",
+        "Virāṭa",
+        "Māchella",
+        "Śiśupāla"
+      ]
+    },
+    {
+      "locus": "2.31.15–16",
+      "role": "Vṛṣṇi warriors/royal family; not assumed sovereigns",
+      "names": [
+        "Rāma",
+        "Aniruddha",
+        "Babhru",
+        "Sāraṇa",
+        "Gada",
+        "Pradyumna",
+        "Sāmba",
+        "Cārudeṣṇa",
+        "Ulmuka",
+        "Niśaṭha",
+        "Prādyumni"
+      ]
+    }
+  ],
+  "commentary_evidence": [
+    {
+      "source": "SR922",
+      "locus": "36.8, on BP 9.22.1–5",
+      "reading": "ajamīḍhasyaiva vaṃśāntaram",
+      "meaning": "Different lineage of Ajamīḍha; distinct from preceding Pañcāla branch."
+    },
+    {
+      "source": "SR922",
+      "locus": "36.16, on BP 9.22.9",
+      "reading": "kuroḥ putraḥ parīkṣidanapatyaḥ",
+      "meaning": "Kuru’s son Parīkṣit is childless; separate from the postwar king."
+    },
+    {
+      "source": "SR922",
+      "locus": "36.40, on BP 9.22.40",
+      "reading": "tato niṣkakroḥ uktaḥ, tata uktāccitrarathaḥ",
+      "meaning": "Digitized commentary treats Ukta as a name, with additional variant. Transcription not validated against folio."
+    },
+    {
+      "source": "SR922",
+      "locus": "36.41–42, on BP 9.22.42–46",
+      "reading": "tasmātpariplavātsunayaḥ, tasyātmajo medhāvī",
+      "meaning": "Sunaya is an implied separate predecessor; Sudāsa likewise separate in gloss on 43; Mārjāri follows Sahadeva."
+    },
+    {
+      "source": "SR922",
+      "locus": "36.49, on BP 9.22.49",
+      "reading": "tata paraṃ bhāvyān dvādaśaskandhe vakṣyati",
+      "meaning": "The subsequent rulers are to be described in Canto 12; this supports Magadha continuation, not concatenation of parallel Kuru kings."
+    }
+  ]
+}
