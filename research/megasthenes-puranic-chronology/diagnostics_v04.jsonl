@@ -1,0 +1,70 @@
+{"event": "prior_baseline_sha256", "file": "source_ledger.json", "sha256": "983bfa74739c90b94a89f509d3bfa0bacd1b2d975e43a987d99cc9b4b9300701"}
+{"event": "prior_baseline_sha256", "file": "v03_evidence.json", "sha256": "10fb3bb2f0dd5e6b897941fa0602505019e3c9292837545853aa392ded7b2e60"}
+{"event": "prior_baseline_sha256", "file": "hypothesis_153.csv", "sha256": "9035690868f1011c5d1e3ad543c3d9307e241befeb70a9a03be28eb94951308c"}
+{"event": "prior_baseline_sha256", "file": "hypothesis_154.csv", "sha256": "f6c5a7ad982711ddb6bf0c0e166f90a62ac4a1d95a91492faa61a149ee5e1456"}
+{"event": "maurya_sum", "reading": "VA_26", "residual_from_group": 14, "years": 123}
+{"event": "maurya_sum", "reading": "VA_BD_36", "residual_from_group": 4, "years": 133}
+{"event": "maurya_sum", "reading": "group", "residual_from_group": 0, "years": 137}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 836, "maurya": "VA_26", "residual": 0, "serial_sum": 836}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 826, "maurya": "VA_26", "residual": 10, "serial_sum": 836}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 836, "maurya": "VA_26", "residual": 4, "serial_sum": 840}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 826, "maurya": "VA_26", "residual": 14, "serial_sum": 840}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 836, "maurya": "VA_BD_36", "residual": 10, "serial_sum": 846}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 826, "maurya": "VA_BD_36", "residual": 20, "serial_sum": 846}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 836, "maurya": "VA_BD_36", "residual": 14, "serial_sum": 850}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 826, "maurya": "VA_BD_36", "residual": 24, "serial_sum": 850}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 836, "maurya": "group", "residual": 14, "serial_sum": 850}
+{"andhra": "VA_BD", "event": "interval_matrix", "interval_witness": 826, "maurya": "group", "residual": 24, "serial_sum": 850}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 836, "maurya": "group", "residual": 18, "serial_sum": 854}
+{"andhra": "MT", "event": "interval_matrix", "interval_witness": 826, "maurya": "group", "residual": 28, "serial_sum": 854}
+{"event": "interval_conclusion", "exact_tested_matches": 1, "matched": [{"andhra": "VA_BD", "interval_witness": 836, "maurya": "VA_26", "residual": 0, "serial_sum": 836}], "scope": "conditional textual arithmetic; not chronology proof"}
+{"collation_count": 24, "event": "parallel_dynasty", "lineage": "Aikṣvākas", "serial": false, "va_bd_variant_count": 24}
+{"collation_count": 27, "event": "parallel_dynasty", "lineage": "Pāñcālas", "serial": false, "va_bd_variant_count": 25}
+{"collation_count": 24, "event": "parallel_dynasty", "lineage": "Kāśeyas", "serial": false, "va_bd_variant_count": 24}
+{"collation_count": 28, "event": "parallel_dynasty", "lineage": "Haihayas", "serial": false, "va_bd_variant_count": 24}
+{"collation_count": 32, "event": "parallel_dynasty", "lineage": "Kaliṅgas", "serial": false, "va_bd_variant_count": 32}
+{"collation_count": 25, "event": "parallel_dynasty", "lineage": "Aśmakas", "serial": false, "va_bd_variant_count": 25}
+{"collation_count": 36, "event": "parallel_dynasty", "lineage": "Kurus", "serial": false, "va_bd_variant_count": 36}
+{"collation_count": 28, "event": "parallel_dynasty", "lineage": "Maithilas", "serial": false, "va_bd_variant_count": 28}
+{"collation_count": 23, "event": "parallel_dynasty", "lineage": "Śūrasenas", "serial": false, "va_bd_variant_count": 23}
+{"collation_count": 20, "event": "parallel_dynasty", "lineage": "Vītihotras", "serial": false, "va_bd_variant_count": 20}
+{"collation_slots": 267, "event": "parallel_counts", "scope": "pre-Nanda contemporary dynasties; no unique reign schedule", "serial": false, "va_bd_count_substitution": 261}
+{"event": "source_local_path", "path": "MB_Puru_Shantanu", "serial_reign_proven": false, "slots": 32, "transitions": 31, "years": null}
+{"event": "source_local_path", "path": "BP_Kuru_Jahnu_Shantanu", "serial_reign_proven": false, "slots": 14, "transitions": 13, "years": null}
+{"event": "source_local_path", "path": "BP_Kuru_Sudhanus_Magadha", "serial_reign_proven": false, "slots": 11, "transitions": 10, "years": null}
+{"event": "source_local_path", "path": "BP_Brihadratha_Kushagra", "serial_reign_proven": false, "slots": 6, "transitions": 5, "years": null}
+{"event": "source_local_path", "path": "BP_Panchala", "serial_reign_proven": false, "slots": 10, "transitions": 9, "years": null}
+{"event": "source_local_path", "path": "BP_Bahlika", "serial_reign_proven": false, "slots": 3, "transitions": 2, "years": null}
+{"event": "source_local_path", "path": "BP_Postwar_Paurava", "serial_reign_proven": false, "slots": 28, "transitions": 27, "years": null}
+{"event": "source_local_path", "path": "BP_Postwar_Ikshvaku", "serial_reign_proven": false, "slots": 32, "transitions": 31, "years": null}
+{"after": "Nemicakra", "delta": 1, "event": "path_variant", "locus": "commentary segment 36.40 on 9.22.40", "name": "Ukta", "note": "The digitized commentary takes ukta as successor in one gloss; modern Vedabase takes as epithet. Another reported reading includes Ratha. No automatic insertion.", "path": "BP_Postwar_Paurava", "source": "SR922"}
+{"after": "Suṣeṇa", "delta": 1, "event": "path_variant", "locus": "9.22.41", "name": "Mahīpati", "note": "Vedabase reads title of Suṣeṇa; 1928 Subba Rau translation reads separate name. Preserve both.", "path": "BP_Postwar_Paurava", "source": "BP92241"}
+{"delta": 0, "event": "path_variant", "locus": "9.22.9 vs 46; Śrīdhara 36.16,36.42", "name": "Mārjāri", "note": "Both precede Śrutaśravā; alternative readings/identity unresolved; not two successive reigns.", "path": "BP_Kuru_Sudhanus_Magadha", "replaces": "Somāpi", "source": "BP922"}
+{"after_parikshit": 27, "event": "paurava_parse_sensitivity", "include_mahipati": false, "include_ukta": false, "slots_inclusive_parikshit": 28}
+{"after_parikshit": 28, "event": "paurava_parse_sensitivity", "include_mahipati": true, "include_ukta": false, "slots_inclusive_parikshit": 29}
+{"after_parikshit": 28, "event": "paurava_parse_sensitivity", "include_mahipati": false, "include_ukta": true, "slots_inclusive_parikshit": 29}
+{"after_parikshit": 29, "event": "paurava_parse_sensitivity", "include_mahipati": true, "include_ukta": true, "slots_inclusive_parikshit": 30}
+{"count": 124, "event": "nonserial_group", "locus": "1.90.39", "serial": false, "source": "MB90", "unit": "sons of Ajamīḍha; separate lineage-making rulers"}
+{"count": 100, "event": "nonserial_group", "locus": "9.22.2", "serial": false, "source": "BP922", "unit": "sons of Somaka"}
+{"count": 100, "event": "nonserial_group", "locus": "1.90.61", "serial": false, "source": "MB90", "unit": "sons of Dhṛtarāṣṭra"}
+{"count": 86, "event": "nonserial_group", "locus": "2.14.19", "serial": false, "source": "MB214", "unit": "captured kings in Jarāsandha account; 14 remaining to envisaged hundred"}
+{"count": 20800, "event": "nonserial_group", "locus": "10.73.1", "serial": false, "source": "BP1073", "unit": "released kings in Bhāgavata account"}
+{"event": "commentary_reading", "locus": "36.8, on BP 9.22.1–5", "meaning": "Different lineage of Ajamīḍha; distinct from preceding Pañcāla branch.", "reading": "ajamīḍhasyaiva vaṃśāntaram", "source": "SR922"}
+{"event": "commentary_reading", "locus": "36.16, on BP 9.22.9", "meaning": "Kuru’s son Parīkṣit is childless; separate from the postwar king.", "reading": "kuroḥ putraḥ parīkṣidanapatyaḥ", "source": "SR922"}
+{"event": "commentary_reading", "locus": "36.40, on BP 9.22.40", "meaning": "Digitized commentary treats Ukta as a name, with additional variant. Transcription not validated against folio.", "reading": "tato niṣkakroḥ uktaḥ, tata uktāccitrarathaḥ", "source": "SR922"}
+{"event": "commentary_reading", "locus": "36.41–42, on BP 9.22.42–46", "meaning": "Sunaya is an implied separate predecessor; Sudāsa likewise separate in gloss on 43; Mārjāri follows Sahadeva.", "reading": "tasmātpariplavātsunayaḥ, tasyātmajo medhāvī", "source": "SR922"}
+{"event": "commentary_reading", "locus": "36.49, on BP 9.22.49", "meaning": "The subsequent rulers are to be described in Canto 12; this supports Magadha continuation, not concatenation of parallel Kuru kings.", "reading": "tata paraṃ bhāvyān dvādaśaskandhe vakṣyati", "source": "SR922"}
+{"event": "identity_classification", "labels": ["Paryaśravā", "Pratīpa"], "locus": "1.90.45", "relation": "one person, explicit alternative name", "source": "MB90"}
+{"event": "identity_classification", "labels": ["Devavrata", "Bhīṣma"], "locus": "1.90.50", "relation": "one person, not two reigns", "source": "MB90"}
+{"event": "identity_classification", "labels": ["Devāpi", "Śantanu"], "locus": "1.90.47; BP 9.22.12–17", "relation": "brothers; Devāpi renounces realm, Śantanu becomes king", "source": "MB90"}
+{"event": "identity_classification", "labels": ["Dhṛtarāṣṭra", "Pāṇḍu", "Vidura"], "locus": "1.90.60; BP 9.22.25–27", "relation": "siblings, not automatically three sequential sovereigns", "source": "MB90"}
+{"event": "identity_classification", "labels": ["Parīkṣi (early)", "Parīkṣit (postwar)"], "locus": "9.22.4,9,35", "relation": "distinct people; early Parīkṣi childless, later Parīkṣit father of Janamejaya", "source": "BP922"}
+{"event": "identity_classification", "labels": ["Sahadeva (Pāñcāla)", "Sahadeva (Magadha)", "Sahadeva (Ikṣvāku)", "Sahadeva (Pāṇḍava)"], "locus": "9.22.1,9; BP 9.12.11; MB 1.90.72", "relation": "distinct role/lineage contexts; not merge by spelling", "source": "BP922"}
+{"epoch": null, "event": "relative_event", "reign_duration": null, "synchronism": {"event": "Pāñcāla conflict and Saṃvaraṇa restoration", "id": "S1", "locus": "1.89.33–42", "note": "Narrative 1000-year exile is not a reign duration.", "parallel": ["Saṃvaraṇa", "Pāñcāla realm"], "source": "MB89"}}
+{"epoch": null, "event": "relative_event", "reign_duration": null, "synchronism": {"event": "Sahadeva coronated after Jarāsandha, while Yudhiṣṭhira prepares Rājasūya", "id": "S2", "locus": "2.22.39–46; BP 10.72.46", "note": "Independent textual cross-witness, not independent historical dating.", "parallel": ["Sahadeva (Magadha)", "Yudhiṣṭhira"], "source": "MB222"}}
+{"epoch": null, "event": "relative_event", "reign_duration": null, "synchronism": {"event": "Rājasūya assembly", "id": "S3", "locus": "2.31.5–17", "note": "Named ruler contexts, co-presence not full reign length.", "parallel": ["Yudhiṣṭhira", "Śalya", "Bhagadatta", "Bṛhadbala", "Śiśupāla", "Jayadratha", "Yajñasena (Drupada)", "Śālva", "Virāṭa", "Pauṇḍraka Vāsudeva"], "source": "MB231"}}
+{"epoch": null, "event": "relative_event", "reign_duration": null, "synchronism": {"event": "Bṛhadbala's death is tied to Abhimanyu; both dynasties have next-generation successors", "id": "S4", "locus": "9.12.8–9 and BP 9.22.32–35", "note": "Abhimanyu is a prince/warrior, not counted as proven monarch.", "parallel": ["Bṛhadbala", "Abhimanyu"], "source": "BP912"}}
+{"distinct_witness_contexts": 9, "event": "register", "rows": 190, "unique_king_count": null}
+{"baseline_rows": 142, "event": "prior_independent_chain_retained", "witness": "VP"}
+{"baseline_rows": 124, "event": "prior_independent_chain_retained", "witness": "BP"}
+{"absolute_epoch": null, "constants_changed": false, "event": "result", "king_count_153_verified": false, "king_count_154_verified": false, "reason": "different endpoints, branching/parallel states, missing names and incompatible readings; no unique serial route", "target_used_as_constraint": false}
