@@ -1,0 +1,280 @@
+{"absolute_epoch": null, "constants_changed": false, "event": "frozen_policy", "logging": true, "target_used_as_constraint": false, "unknown_years": null}
+{"event": "baseline_sha256", "file": "source_ledger.json", "sha256": "983bfa74739c90b94a89f509d3bfa0bacd1b2d975e43a987d99cc9b4b9300701"}
+{"event": "baseline_sha256", "file": "hypothesis_153.csv", "sha256": "9035690868f1011c5d1e3ad543c3d9307e241befeb70a9a03be28eb94951308c"}
+{"event": "baseline_sha256", "file": "hypothesis_154.csv", "sha256": "f6c5a7ad982711ddb6bf0c0e166f90a62ac4a1d95a91492faa61a149ee5e1456"}
+{"event": "baseline_sha256", "file": "v03_evidence.json", "sha256": "10fb3bb2f0dd5e6b897941fa0602505019e3c9292837545853aa392ded7b2e60"}
+{"event": "baseline_sha256", "file": "v04_evidence.json", "sha256": "47b152de79064d33a12a13e7f0f2b1ad3ad43caf5bbccb4fc0ffb122f4b3ccf4"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Aikṣvāka", "locus": "272.13–16", "raw": "Aikṣvāka", "serial": false, "witness": "MT"}
+{"count": 27, "event": "parallel_witness_slot", "group": "Pāñcāla", "locus": "272.13–16", "raw": "Pāñcāla", "serial": false, "witness": "MT"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Kāśeya / Kālaka", "locus": "272.13–16", "raw": "Kāśeya", "serial": false, "witness": "MT"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Haihaya", "locus": "272.13–16", "raw": "Haihaya", "serial": false, "witness": "MT"}
+{"count": 32, "event": "parallel_witness_slot", "group": "Kaliṅga", "locus": "272.13–16", "raw": "Kaliṅga", "serial": false, "witness": "MT"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Aśmaka / Śaka", "locus": "272.13–16", "raw": "Aśmaka", "serial": false, "witness": "MT"}
+{"count": 26, "event": "parallel_witness_slot", "group": "Kuru", "locus": "272.13–16", "raw": "Kuru", "serial": false, "witness": "MT"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Maithila", "locus": "272.13–16", "raw": "Maithila", "serial": false, "witness": "MT"}
+{"count": 23, "event": "parallel_witness_slot", "group": "Śūrasena", "locus": "272.13–16", "raw": "Śūrasena", "serial": false, "witness": "MT"}
+{"count": 20, "event": "parallel_witness_slot", "group": "Vītihotra", "locus": "272.13–16", "raw": "Vītihotra", "serial": false, "witness": "MT"}
+{"event": "parallel_witness_total", "raw_edition": true, "serial": false, "slots": 257, "witness": "MT"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Aikṣvāka", "locus": "37.316–319", "raw": "Aikṣvāka", "serial": false, "witness": "VA"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Pāñcāla", "locus": "37.316–319", "raw": "Pāñcāla", "serial": false, "witness": "VA"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Kāśeya / Kālaka", "locus": "37.316–319", "raw": "Kālaka", "serial": false, "witness": "VA"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Haihaya", "locus": "37.316–319", "raw": "Haihaya", "serial": false, "witness": "VA"}
+{"count": 32, "event": "parallel_witness_slot", "group": "Kaliṅga", "locus": "37.316–319", "raw": "Kaliṅga", "serial": false, "witness": "VA"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Aśmaka / Śaka", "locus": "37.316–319", "raw": "Śaka", "serial": false, "witness": "VA"}
+{"count": 26, "event": "parallel_witness_slot", "group": "Kuru", "locus": "37.316–319", "raw": "Kuru", "serial": false, "witness": "VA"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Maithila", "locus": "37.316–319", "raw": "Maithila", "serial": false, "witness": "VA"}
+{"count": 23, "event": "parallel_witness_slot", "group": "Śūrasena", "locus": "37.316–319", "raw": "Śūrasena", "serial": false, "witness": "VA"}
+{"count": 20, "event": "parallel_witness_slot", "group": "Vītihotra", "locus": "37.316–319", "raw": "Vītihotra", "serial": false, "witness": "VA"}
+{"event": "parallel_witness_total", "raw_edition": true, "serial": false, "slots": 251, "witness": "VA"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Aikṣvāka", "locus": "2.74.135–138", "raw": "Aikṣvāka", "serial": false, "witness": "BD"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Pāñcāla", "locus": "2.74.135–138", "raw": "Pāñcāla", "serial": false, "witness": "BD"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Kāśeya / Kālaka", "locus": "2.74.135–138", "raw": "Kālaka", "serial": false, "witness": "BD"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Haihaya", "locus": "2.74.135–138", "raw": "Haihaya", "serial": false, "witness": "BD"}
+{"count": 32, "event": "parallel_witness_slot", "group": "Kaliṅga", "locus": "2.74.135–138", "raw": "Kaliṅga", "serial": false, "witness": "BD"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Aśmaka / Śaka", "locus": "2.74.135–138", "raw": "Śaka", "serial": false, "witness": "BD"}
+{"count": 36, "event": "parallel_witness_slot", "group": "Kuru", "locus": "2.74.135–138", "raw": "Kuru", "serial": false, "witness": "BD"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Maithila", "locus": "2.74.135–138", "raw": "Maithila", "serial": false, "witness": "BD"}
+{"count": 23, "event": "parallel_witness_slot", "group": "Śūrasena", "locus": "2.74.135–138", "raw": "Śūrasena", "serial": false, "witness": "BD"}
+{"count": 20, "event": "parallel_witness_slot", "group": "Vītihotra", "locus": "2.74.135–138", "raw": "Vītihotra", "serial": false, "witness": "BD"}
+{"event": "parallel_witness_total", "raw_edition": true, "serial": false, "slots": 261, "witness": "BD"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Aikṣvāka", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Aikṣvāka", "serial": false, "witness": "PARGITER"}
+{"count": 27, "event": "parallel_witness_slot", "group": "Pāñcāla", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Pāñcāla", "serial": false, "witness": "PARGITER"}
+{"count": 24, "event": "parallel_witness_slot", "group": "Kāśeya / Kālaka", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Kāśeya", "serial": false, "witness": "PARGITER"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Haihaya", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Haihaya", "serial": false, "witness": "PARGITER"}
+{"count": 32, "event": "parallel_witness_slot", "group": "Kaliṅga", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Kaliṅga", "serial": false, "witness": "PARGITER"}
+{"count": 25, "event": "parallel_witness_slot", "group": "Aśmaka / Śaka", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Aśmaka", "serial": false, "witness": "PARGITER"}
+{"count": 36, "event": "parallel_witness_slot", "group": "Kuru", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Kuru", "serial": false, "witness": "PARGITER"}
+{"count": 28, "event": "parallel_witness_slot", "group": "Maithila", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Maithila", "serial": false, "witness": "PARGITER"}
+{"count": 23, "event": "parallel_witness_slot", "group": "Śūrasena", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Śūrasena", "serial": false, "witness": "PARGITER"}
+{"count": 20, "event": "parallel_witness_slot", "group": "Vītihotra", "locus": "1913 pp.23–24,69 (edited comparison)", "raw": "Vītihotra", "serial": false, "witness": "PARGITER"}
+{"event": "parallel_witness_total", "raw_edition": false, "serial": false, "slots": 267, "witness": "PARGITER"}
+{"description": "R04 261 was two-substitution sensitivity; actual VA has 26 Kurus (251 total), BD 36 (261); selected MT 26 (257) not edited 36 (267). Kālaka/Śaka labels retained as variants.", "event": "prior_correction"}
+{"BD": 36, "VA": 26, "event": "va_bd_count_difference", "group": "Kuru"}
+{"anchor": "Jarāsandha → Sahadeva installed before Rājasūya; Jayatsena named as Magadha ruler in war", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "No evidence Jayatsena = Sahadeva, or that both were sequential kings; BP's Somāpi/Mārjāri variation retained.", "locus": "MB 2.22.39–46, 5.19.8, 11.25.7; BP 10.72.46; 9.22.9,46–49", "name": "Magadha / Bārhadratha", "sources": ["MB222", "MB519", "MB1125", "BP107246", "BP922"], "status": "named event + identity open"}
+{"anchor": "Yudhiṣṭhira; Parīkṣit installed at succession episode with Vajra; Janamejaya follows genealogy", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "Early Parīkṣi distinct; postwar 28–30 inclusive source-local slots under R04 parsing, not precise dates.", "locus": "MB 17.1.7–9; BP 1.15.38–39, 9.22.35–45", "name": "Kuru / Paurava", "sources": ["MB171", "BP115", "BP922"], "status": "named event"}
+{"anchor": "King Bṛhadbala appears in pre-war narrative and postwar lament; son Bṛhadraṇa follows in BP", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "31 successor positions in BP vs 24 in parallel count: a scope/recension difference, not deletions.", "locus": "MB 2.27.1; 11.25.10–11; BP 9.12.8–16", "name": "Aikṣvāka / Kosala", "sources": ["MB227", "MB1125", "BP912"], "status": "named event"}
+{"anchor": "Drupada (Yajñasena) and descendants; death in war narrative", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "100 sons of Somaka are siblings; no one-by-one reign periods.", "locus": "MB 2.31.9, 5.19.11, 11.25.15; BP 9.22.1–3", "name": "Pāñcāla", "sources": ["MB231", "MB519", "MB1125", "BP922"], "status": "named event"}
+{"anchor": "Subandhu is king of Kāśī in MB; Śiśunāka appoints son at Vārāṇasī in MT", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "VA/BD Kālaka not automatically Kāśeya; no verified direct succession linking Subandhu to the son.", "locus": "MB 2.27.6; MT 272.5; BP 9.17.4–9", "name": "Kāśeya / Kālaka", "sources": ["MB227", "MT", "BP917"], "status": "named regional event"}
+{"anchor": "Haihaya genealogy in BP; Nīla explicitly rules Māhiṣmatī in epic", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "Māhiṣmatī place contact does not establish Nīla as a Haihaya descendant.", "locus": "BP 9.23.22–29; MB 2.28.11; 5.19.23", "name": "Haihaya", "sources": ["BP923", "MB228", "MB519"], "status": "regional candidate"}
+{"anchor": "Kaliṅga group at Rājasūya; Kaliṅga fighter in postwar lament; descent from Bali in BP", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "Do not invent personal name or link every Kaliṅga ruler.", "locus": "MB 2.31.11; 11.25.6; BP 9.23.5–6", "name": "Kaliṅga", "sources": ["MB231", "MB1125", "BP923"], "status": "regional event"}
+{"anchor": "Aśmaka heir and ruler designation in war; Aśmaka birth story earlier in BP", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "No personal name in battle passage; VA/BD Śaka reading not equated; birth story is another context.", "locus": "MB CE 7.36.21–23; BP 9.9.39–40", "name": "Aśmaka / Śaka", "sources": ["MB736", "BP9939"], "status": "regional role event"}
+{"anchor": "Janaka king of Videha in pre-Rājasūya episode", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "Janaka is recurring title; not automatically the Śīradhvaja of Sītā's narrative.", "locus": "MB 2.27.12; BP 9.13.13,17–20", "name": "Maithila / Videha", "sources": ["MB227", "BP913"], "status": "title anchor"}
+{"anchor": "Vajra installed with Parīkṣit after Yadu catastrophe", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "MB Śakraprastha and BP Mathurā; no automatic equivalence or date.", "locus": "MB 17.1.7–9; BP 1.15.38–39", "name": "Śūrasena / Yādava", "sources": ["MB171", "BP11539", "GANGA"], "status": "named event + seat variant"}
+{"anchor": "Vītihotra ancestor in BP; Matsya transition mentions Vītihotras at Avanti as Bārhadrathas pass", "epoch_group": "Epic / early", "event": "dynasty_anchor", "limit": "Vinda and Anuvinda present in Avanti epic, not proven Vītihotra identity.", "locus": "BP 9.23.29; MT 272.1; MB 2.28.10", "name": "Vītihotra / Avanti", "sources": ["BP923", "MT", "MB228"], "status": "regional / transition anchor"}
+{"anchor": "After Bārhadratha Ripuñjaya; MT at Avanti transition; BP 12.1.1–3 installs Pradyota", "epoch_group": "Magadha bridge", "event": "dynasty_anchor", "limit": "No common chronometric start; geographical scope differs.", "locus": "MT 272.1–4; BP 12.1.1–3", "name": "Pradyota", "sources": ["MT", "BP121"], "status": "dynastic succession claim"}
+{"anchor": "MT son placed in Vārāṇasī; Girivraja; 10/12 aggregate variants", "epoch_group": "Magadha bridge", "event": "dynasty_anchor", "limit": "No appointed son's verified name from MT 272.5; no inferred year.", "locus": "MT 272.5–12; VA 37.309–316; BD 2.74.128–135", "name": "Śiśunāga", "sources": ["MT", "VA", "BD"], "status": "dynastic + regional claim"}
+{"anchor": "Mahāpadma proclaimed sole ruler; 8 sons collectively, seven unnamed", "epoch_group": "Magadha bridge", "event": "dynasty_anchor", "limit": "Ekarāṭ is a sovereignty claim, not proof every regional house physically ceased.", "locus": "MT 272.17–21; VA 37.320–324; BP 12.1.7–11", "name": "Nanda", "sources": ["MT", "VA", "BP121"], "status": "transition / scope change"}
+{"anchor": "Kauṭilya installs Candragupta; 123/133 individual sums vs 137 aggregate", "epoch_group": "Later bridge", "event": "dynasty_anchor", "limit": "Greek endpoint comparison primary; no epoch.", "locus": "VA 37.325–330; Pargiter pp.27–29; BP 12.1.11–14", "name": "Maurya", "sources": ["VA", "PARGITER", "BP121"], "status": "duration variant"}
+{"anchor": "Puṣyamitra follows Mauryas", "epoch_group": "Later bridge", "event": "dynasty_anchor", "limit": "112 aggregate selected in R04 comparison, not universal.", "locus": "VP 4.24.8–10; BP 12.1.15–17", "name": "Śuṅga", "sources": ["VP", "BP121"], "status": "succession claim"}
+{"anchor": "Vasudeva takes throne; four rulers in VP", "epoch_group": "Later bridge", "event": "dynasty_anchor", "limit": "45 vs BP electronic 345; no harmonization.", "locus": "VP 4.24.11; BP 12.1.18–19", "name": "Kāṇva", "sources": ["VP", "BP121"], "status": "succession claim"}
+{"anchor": "After Kāṇva, named/duration variants; last Andhra endpoint", "epoch_group": "Later bridge", "event": "dynasty_anchor", "limit": "456/460; 836/826; 30 stated vs differing enumerations.", "locus": "VP 4.24.11; VA 37.410–411; Pargiter p.58", "name": "Āndhra", "sources": ["VP", "VA", "PARGITER"], "status": "duration / endpoint variant"}
+{"anchor": "VA describes Nāgas, Guptavaṃśaja, Maṇidhānya, Devarakṣita, Guha, Kanaka as contemporary; VP parallel formulation", "epoch_group": "Late parallel", "event": "dynasty_anchor", "limit": "Not a simple Andhra-to-Gupta accession; raw BD saptavaṃśajā vs VA guptavaṃśajā.", "locus": "VA 37.376–381; BD 2.74.194–199; VP 4.24.15", "name": "Nāga, Gupta and regional houses", "sources": ["VA", "BD", "VP"], "status": "explicit concurrent groups"}
+{"event": "late_contemporary_lane", "lineage": "Nāga", "locus": "VA 37.376–377", "region": "Campāvatī / Mathurā", "serial": false}
+{"event": "late_contemporary_lane", "lineage": "Guptavaṃśaja", "locus": "VA 37.377; BD alternate saptavaṃśajā", "region": "Gaṅgā, Prayāga, Sāketa, Magadha", "serial": false}
+{"event": "late_contemporary_lane", "lineage": "Maṇidhānya", "locus": "VA 37.378", "region": "Niṣadha, Yaduka and other regions", "serial": false}
+{"event": "late_contemporary_lane", "lineage": "Devarakṣita", "locus": "VA 37.379", "region": "Kosala, Andhra/Puṇḍra, Tāmralipta, Campā", "serial": false}
+{"event": "late_contemporary_lane", "lineage": "Guha", "locus": "VA 37.380", "region": "Kaliṅga, Mahiṣa, Mahendra", "serial": false}
+{"event": "late_contemporary_lane", "lineage": "Kanaka", "locus": "VA 37.381", "region": "Strīrāṣṭra and other region", "serial": false}
+{"after": "D", "before": "J", "event": "order_constraint", "evidence": "MB 2.22 then 2.27–29"}
+{"after": "R", "before": "D", "event": "order_constraint", "evidence": "MB 2.27–31"}
+{"after": "W", "before": "R", "event": "order_constraint", "evidence": "MB narrative sequence"}
+{"after": "P", "before": "W", "event": "order_constraint", "evidence": "BP 9.22.32–35 generation sequence; post-war birth context"}
+{"after": "G", "before": "W", "event": "order_constraint", "evidence": "MB 15.1.4–6"}
+{"after": "Y", "before": "G", "event": "order_constraint", "evidence": "MB 15.4.12 and 16.1.1; narrative sequence"}
+{"after": "Y", "before": "W", "event": "order_constraint", "evidence": "MB 11.25.41; 16.1.1"}
+{"after": "K", "before": "Y", "event": "order_constraint", "evidence": "MB 17.1; BP 1.15.37–39"}
+{"after": "K", "before": "P", "event": "order_constraint", "evidence": "birth before coronation"}
+{"after": "N", "before": "P", "event": "order_constraint", "evidence": "BP 12.2.26"}
+{"after": "S", "before": "B", "event": "order_constraint", "evidence": "BP 12.1.1–7; MT 272.1–5"}
+{"after": "N", "before": "S", "event": "order_constraint", "evidence": "BP 12.1.7–10"}
+{"after": "M", "before": "N", "event": "order_constraint", "evidence": "VA 37.324–325"}
+{"after": "U", "before": "M", "event": "order_constraint", "evidence": "VP 4.24"}
+{"after": "C", "before": "U", "event": "order_constraint", "evidence": "VP 4.24"}
+{"after": "A", "before": "C", "event": "order_constraint", "evidence": "VP 4.24"}
+{"after": "E", "before": "A", "event": "order_constraint", "evidence": "VA 37.410–411"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "D"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "R"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "W"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "P"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "G"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "Y"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "J", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "J", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "J", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "J", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "R"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "W"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "P"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "G"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "Y"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "D", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "D", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "D", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "D", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "W"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "P"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "G"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "Y"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "R", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "R", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "R", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "R", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "P"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "G"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "Y"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "W", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "W", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "W", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "W", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "P", "relation": "UNORDERED", "right": "G"}
+{"event": "event_pair", "left": "P", "relation": "UNORDERED", "right": "Y"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "P", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "P", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "P", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "P", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "G", "relation": "BEFORE", "right": "Y"}
+{"event": "event_pair", "left": "G", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "N"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "M"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "U"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "C"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "A"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "E"}
+{"event": "event_pair", "left": "G", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "Y", "relation": "BEFORE", "right": "K"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "N"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "M"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "U"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "C"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "A"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "E"}
+{"event": "event_pair", "left": "Y", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "B"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "S"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "N"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "M"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "U"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "C"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "A"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "E"}
+{"event": "event_pair", "left": "K", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "S"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "B", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "B", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "N"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "S", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "S", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "N", "relation": "BEFORE", "right": "M"}
+{"event": "event_pair", "left": "N", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "N", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "N", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "N", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "N", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "M", "relation": "BEFORE", "right": "U"}
+{"event": "event_pair", "left": "M", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "M", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "M", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "M", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "U", "relation": "BEFORE", "right": "C"}
+{"event": "event_pair", "left": "U", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "U", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "U", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "C", "relation": "BEFORE", "right": "A"}
+{"event": "event_pair", "left": "C", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "C", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "A", "relation": "BEFORE", "right": "E"}
+{"event": "event_pair", "left": "A", "relation": "UNORDERED", "right": "L"}
+{"event": "event_pair", "left": "E", "relation": "UNORDERED", "right": "L"}
+{"absolute_dates": 0, "cycles": 0, "direct_edges": 17, "event": "graph_result", "nodes": 17, "ordered_pairs": 84, "unresolved_pairs": 52}
+{"event": "relative_interval", "from": "W", "kind": "observed duration of postwar consultation", "locus": "15.1.4–6; 15.4.12", "note": "Fifteen-year shared administration, not a separate reign.", "source": "MB151", "to": "G", "value": 15}
+{"event": "relative_interval", "from": "W", "kind": "ordinal", "locus": "11.25.41; 16.1.1; 16.2.2", "note": "Thirty-sixth year; if conventional ordinal interpretation, interval [35,36) relative to reference anniversary, not an exact timestamp.", "source": "MB161", "to": "Y", "value": 36}
+{"event": "relative_interval", "from": "P", "kind": "exact textual interval candidate", "locus": "4.24.24", "note": "VP says birth to coronation.", "source": "VP", "to": "N", "value": 1015}
+{"event": "relative_interval", "from": "P", "kind": "exact textual interval candidate", "locus": "12.2.26", "note": "BP includes śatam.", "source": "BP12226", "to": "N", "value": 1115}
+{"event": "relative_interval", "from": "P", "kind": "edited interval candidate", "locus": "p.58", "note": "Edited endpoint Mahāpadma, variant raw endpoints.", "source": "PARGITER", "to": "N", "value": 1050}
+{"event": "relative_interval", "from": "N", "kind": "conditional dynastic aggregate", "locus": "272.19–21", "note": "If Nanda group aggregate starts at coronation and ends at transition.", "source": "MT", "to": "M", "value": 100}
+{"event": "relative_interval", "from": "N", "kind": "interval reading", "locus": "37.410–411", "note": "826 variant in apparatus preserved.", "source": "VA", "to": "E", "value": 836}
+{"event": "relative_interval", "from": "N", "kind": "interval reading", "locus": "58 n.31", "note": "Minor twenty-six reading, conditional with 800 base.", "source": "PARGITER", "to": "E", "value": 826}
+{"birth_to_nanda": 1015, "event": "conditional_interval_composition", "from_event": "P", "nanda_group": 100, "note": "shared endpoint and scope required; not an epoch", "source": "VP", "to_event": "M", "years": 1115}
+{"birth_to_nanda": 1015, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 836, "note": "cross-witness sensitivity not chronology assignment", "sources": ["VP", "VA"], "to_event": "E", "years": 1851}
+{"birth_to_nanda": 1015, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 826, "note": "cross-witness sensitivity not chronology assignment", "sources": ["VP", "PARGITER"], "to_event": "E", "years": 1841}
+{"birth_to_nanda": 1115, "event": "conditional_interval_composition", "from_event": "P", "nanda_group": 100, "note": "shared endpoint and scope required; not an epoch", "source": "BP12226", "to_event": "M", "years": 1215}
+{"birth_to_nanda": 1115, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 836, "note": "cross-witness sensitivity not chronology assignment", "sources": ["BP12226", "VA"], "to_event": "E", "years": 1951}
+{"birth_to_nanda": 1115, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 826, "note": "cross-witness sensitivity not chronology assignment", "sources": ["BP12226", "PARGITER"], "to_event": "E", "years": 1941}
+{"birth_to_nanda": 1050, "event": "conditional_interval_composition", "from_event": "P", "nanda_group": 100, "note": "shared endpoint and scope required; not an epoch", "source": "PARGITER", "to_event": "M", "years": 1150}
+{"birth_to_nanda": 1050, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 836, "note": "cross-witness sensitivity not chronology assignment", "sources": ["PARGITER", "VA"], "to_event": "E", "years": 1886}
+{"birth_to_nanda": 1050, "event": "conditional_interval_composition", "from_event": "P", "nanda_to_andhra": 826, "note": "cross-witness sensitivity not chronology assignment", "sources": ["PARGITER", "PARGITER"], "to_event": "E", "years": 1876}
+{"aggregate": 1498, "event": "conditional_excess_reign_years", "excess": 483, "interval": 1015, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"aggregate": 1498, "event": "conditional_excess_reign_years", "excess": 448, "interval": 1050, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"aggregate": 1498, "event": "conditional_excess_reign_years", "excess": 383, "interval": 1115, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"aggregate": 1500, "event": "conditional_excess_reign_years", "excess": 485, "interval": 1015, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"aggregate": 1500, "event": "conditional_excess_reign_years", "excess": 450, "interval": 1050, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"aggregate": 1500, "event": "conditional_excess_reign_years", "excess": 385, "interval": 1115, "note": "identity only if equal scope, no gaps and same units; not unique overlap duration", "unit": "reign-years"}
+{"conventional_elapsed_range": "[35,36)", "event": "ordinal_guard", "nanda_offset_from_accession": null, "parikshit_birth_to_accession": null, "year_ordinal": 36}
+{"distinct_reigning_kings": null, "end": "first Maurya", "event": "source_path", "inclusive_slots": 80, "intermediate_slots": 78, "start": "Pūru", "witness": "VP"}
+{"distinct_reigning_kings": null, "end": "first Maurya", "event": "source_path", "inclusive_slots": 79, "intermediate_slots": 77, "start": "Pūru", "witness": "BP"}
+{"event": "mixed_prthu_path", "inclusive_slots": 94, "intermediate_slots": 92, "warning": "mixed maternal genealogy; not serial reigns"}
+{"before_first_maurya": 99, "event": "endpoint_audit", "extra_post_nanda_positions": 54, "full_hypothesis_slots": 153, "hypothesis_154_extra": "Bharadvāja", "including_first_maurya": 100, "warning": "153 only with Gupta endpoint substitution; late contemporaneity forbids simple serial inference"}
+{"endpoint": "Sandrakottos", "event": "classical_witness", "id": "Arrian Greek", "kings": 153, "locus": "Indica 9", "months": 0, "qualifier": "three republic interruptions within interval; third duration unavailable; two durations 300,120.", "raw": "τρεῖς καὶ πεντήκοντα καὶ ἑκατόν", "source": "ARRIAN", "type": "Greek edition", "years": 6042}
+{"endpoint": "Alexander", "event": "classical_witness", "id": "Pliny Latin", "kings": 153, "locus": "Naturalis historia 6.59", "months": 3, "qualifier": "CLIII explicitly; also Monumenta Latin edition and Bostock/Riley translation.", "raw": "reges eorum CLIII", "source": "PLINY_LATIN", "type": "Latin edition", "years": 6451}
+{"endpoint": "Alexander", "event": "classical_witness", "id": "Pliny McCrindle", "kings": 154, "locus": "1877 Fragm. L.C.", "months": 3, "qualifier": "Not verified in a Latin manuscript/critical apparatus; retain as transmission variant, not extra Sanskrit king.", "raw": "154 (English translation)", "source": "MCCRINDLE", "type": "translation witness", "years": 6451}
+{"endpoint": "Alexander", "event": "classical_witness", "id": "Solinus Latin", "kings": 153, "locus": "Collectanea 52.5", "months": 3, "qualifier": "additis et amplius tribus mensibus = wording may imply more than 3 months; 3 used as nominal floor for comparison.", "raw": "centum quinquaginta tres", "source": "SOLINUS", "type": "Latin edition", "years": 6451}
+{"assumption": "same start, same year units, same elapsed definition; Alexander before Sandrakottos king per independent historical identification", "earlier_endpoint_months": 77415, "earlier_minus_later_months": 4911, "earlier_minus_later_years": 409, "event": "greek_endpoint_order_test", "feasible": false, "later_endpoint_months": 72504, "note": "if assumptions hold, reversal cannot be repaired by counting parallel kings; Pliny 154 translation variant is not required", "remaining_months": 3}
+{"added_or_subtracted": false, "event": "republic_guard", "known_interruption_years": [300, 120], "third": null, "within_arrian_interval": true}
+{"bharata_years": 27000, "event": "literal_duration_guard", "feasible_if_same_literal_serial_scope": false, "greek_max_nominal_years": 6451.25}
+{"author": "Gaṅgāsahāya", "en": "He installed Vajra, son of Aniruddha, as lord of the Śūrasena country.", "event": "commentary", "finding": "Confirms succession role, identity and region in this gloss; does not fix the MB–BP seat discrepancy.", "locus": "BP 1.15.39 (digital section 24.38)", "sa": "vajranāmakamaniruddhasya putraṃ śūrasenadeśasya patiṃ patitvenābhyaṣiñcat", "source": "GANGA", "work": "Anvitārthaprakāśikā"}
+{"author": "Śrīdhara Svāmin", "en": "He describes another lineage of Ajamīḍha.", "event": "commentary", "finding": "Branches are distinguished; do not concatenate Pāñcāla with Magadha and Kuru.", "locus": "BP 9.22.1–5 (digital section 36.8)", "sa": "ajamīḍhasyaiva vaṃśāntaramāha", "source": "SR922", "work": "Bhāvārthadīpikā"}
+{"author": "Śrīdhara Svāmin", "en": "The interval of Parīkṣit and Nanda is actually 1500 less two years.", "event": "commentary", "finding": "Uses 1000+138+360=1498; competing interpretation, not imposed on verse.", "locus": "BP 12.2.26 (R03 verified transcription)", "sa": "वस्तुतस् तु परीक्षिन्-नन्दयोर् अन्तरं द्वाभ्यां न्यूनं वर्षाणां सार्ध-सहस्रं भवति ।", "source": "BP_COMMENT", "work": "Bhāvārthadīpikā"}
+{"author": "Viśvanātha Cakravartī", "en": "This stated year count is to be taken as authoritative.", "event": "commentary", "finding": "Distinguishes regional kings counted in succession from elapsed verse interval.", "locus": "BP 12.2.26 (R03 verified transcription)", "sa": "एतद्-वर्ष-सहस्रम् इत्य् एषैव सङ्ख्या प्रमाणी कर्तव्या ।", "source": "BP_COMMENT", "work": "Sārārthadarśinī"}
+{"author": "Śrīdhara Svāmin", "en": "Three times nine thousand years: twenty-seven thousand years.", "event": "commentary", "finding": "Literal same-unit single timeline including Bharata cannot fit either Greek total; no conversion made.", "locus": "BP 9.20.32 (R03 verified transcription)", "sa": "त्रिणवसाहस्रीः समाः सप्तविंशतिसहस्रं वत्सरान् ।", "source": "BP_BHARATA_COMMENT", "work": "Bhāvārthadīpikā"}
+{"event": "open_issue", "issue": "Dionysus/Indian ruler identity remains unestablished."}
+{"event": "open_issue", "issue": "No original Latin manuscript apparatus for 154; 1877 translation is attested."}
+{"event": "open_issue", "issue": "Jayatsena/Sahadeva relationship in Magadha; separate labels."}
+{"event": "open_issue", "issue": "Vajra's seat Śakraprastha versus Mathurā; geographic variant not collapsed."}
+{"event": "open_issue", "issue": "Direct manuscript/e-text variants Kāśeya/Kālaka, Aśmaka/Śaka and 26/36 Kuru."}
+{"event": "open_issue", "issue": "No reign start/end dates for individual parallel rulers, no complete king lists for all houses."}
+{"event": "open_issue", "issue": "Seven unnamed Nanda princes; variable lists after Sahadeva and Andhra."}
+{"event": "open_issue", "issue": "153 exact in Greek/Latin editions does not identify a unique Sanskrit succession; full source/manuscript coverage remains open."}
+{"absolute_epoch": null, "alternate_translation_count": 154, "constants_changed": false, "event": "result", "independent_sanskrit_153_reigns_established": false, "independent_sanskrit_154_reigns_established": false, "primary_classical_editions_count": 153, "unique_elapsed_chronology": false}
