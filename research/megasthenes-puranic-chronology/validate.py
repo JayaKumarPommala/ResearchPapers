@@ -67,6 +67,7 @@ emit('published_hypothesis', counts=dict(n), intermediate_slots=len(hyp),
 
 for witness,seg,total in [('MT','bārhadratha_postwar',1000),
                           ('MT','śiśunāga_raw',360),
+                          ('MT','āndhra_raw',460),
                           ('PARGITER_COLLATION','bārhadratha_postwar',1000),
                           ('PARGITER_COLLATION','āndhra',460)]:
     rs=group(witness,seg); x=sum_known(rs); missing=sum(r['reign_years'] is None for r in rs)
@@ -90,5 +91,7 @@ for key,greek in data['greek'].items():
         emit('literal_duration_incompatibility', witness='BP 9.20.32', greek=key,
              bharata_years=27000, greek_years=greek['years'],
              excess=27000-greek['years'], status='FAIL conditional on literal same-year-unit serial chronology')
+emit('direct_garuda_postwar', named_after_sahadeva=count('GARUDA','bārhadratha')-1, source='1.141.9–11')
+emit('matsya_andhra_count', explicit_name_or_descriptor_positions=count('MT','āndhra_raw'), stated=19, status='OPEN; Saumya uncertain')
 emit('verdict', named_153_154_continuous_kings='NOT_ESTABLISHED', absolute_epoch=None,
      text_corrections=0, remaining='missing names, incompatible duration witnesses, endpoint, parallel rulers, full manuscript coverage')
