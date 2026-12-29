@@ -1,4 +1,4 @@
-{"constants_changed": false, "epoch": null, "event": "policy", "interpolations": 0, "rows": 373}
+{"constants_changed": false, "epoch": null, "event": "policy", "interpolations": 0, "rows": 496}
 {"end": "Candragupta Maurya", "event": "source_path", "inclusive_slots": 80, "intermediate_slots": 78, "named_or_collective_slots": 73, "puru_to_jarasandha": 33, "role": "genealogical and dynastic slots; NOT verified reigning monarchs", "sahadeva_to_ripunjaya": 22, "start": "Pūru", "witness": "VP"}
 {"collective_pracetases": 1, "endpoint": "Candragupta Maurya", "event": "prthu_maternal_descent_candidate", "inclusive_slots": 94, "intermediate_slots": 92, "roles_warning": "female ancestors, divine beings, collective, adopted son; not all kings", "witness": "VP"}
 {"event": "name_count", "explicit_rows": 9, "name_gap": 7, "named": 2, "segment": "nanda", "stated": 9, "status": "OPEN", "witness": "VP"}
@@ -11,6 +11,7 @@
 {"before_maurya": 99, "counts": {"bārhadratha_postwar": 22, "early_genealogy": 53, "kāṇva": 4, "maurya": 10, "nanda": 9, "pradyota": 5, "āndhra": 30, "śiśunāga": 10, "śuṅga": 10}, "event": "published_hypothesis", "intermediate_slots": 153, "missing_to_153": 54, "nonempty_labels": 146, "status": "ARITHMETIC_ONLY; endpoint change and mixed witness selection", "unnamed": 7, "with_separate_bharadvaja": 154}
 {"arithmetic_difference": 165, "declared_or_collated_total": 1000, "event": "duration_comparison", "explicit_slots": 19, "known_reign_sum": 835, "missing_durations": 0, "segment": "bārhadratha_postwar", "status": "NOT a reconciliation; differing scope or readings", "witness": "MT"}
 {"arithmetic_difference": 16, "declared_or_collated_total": 360, "event": "duration_comparison", "explicit_slots": 12, "known_reign_sum": 344, "missing_durations": 0, "segment": "śiśunāga_raw", "status": "NOT a reconciliation; differing scope or readings", "witness": "MT"}
+{"arithmetic_difference": 95.5, "declared_or_collated_total": 460, "event": "duration_comparison", "explicit_slots": 28, "known_reign_sum": 364.5, "missing_durations": 3, "segment": "āndhra_raw", "status": "NOT a reconciliation; differing scope or readings", "witness": "MT"}
 {"arithmetic_difference": 60, "declared_or_collated_total": 1000, "event": "duration_comparison", "explicit_slots": 22, "known_reign_sum": 940, "missing_durations": 0, "segment": "bārhadratha_postwar", "status": "NOT a reconciliation; differing scope or readings", "witness": "PARGITER_COLLATION"}
 {"arithmetic_difference": 10.5, "declared_or_collated_total": 460, "event": "duration_comparison", "explicit_slots": 30, "known_reign_sum": 449.5, "missing_durations": 1, "segment": "āndhra", "status": "NOT a reconciliation; differing scope or readings", "witness": "PARGITER_COLLATION"}
 {"caution": "dynasty scopes and overlap unproven; not epoch dates", "event": "hypothetical_serial_sums", "vp_before_nanda": 1500, "vp_nanda_to_andhra": 850, "vp_total": 2350}
@@ -22,4 +23,6 @@
 {"bharata_years": 27000, "event": "literal_duration_incompatibility", "excess": 20958, "greek": "Arrian", "greek_years": 6042, "status": "FAIL conditional on literal same-year-unit serial chronology", "witness": "BP 9.20.32"}
 {"bharata_years": 27000, "event": "literal_duration_incompatibility", "excess": 20548.75, "greek": "Pliny", "greek_years": 6451.25, "status": "FAIL conditional on literal same-year-unit serial chronology", "witness": "BP 9.20.32"}
 {"bharata_years": 27000, "event": "literal_duration_incompatibility", "excess": 20548.75, "greek": "Solinus", "greek_years": 6451.25, "status": "FAIL conditional on literal same-year-unit serial chronology", "witness": "BP 9.20.32"}
+{"event": "direct_garuda_postwar", "named_after_sahadeva": 21, "source": "1.141.9–11"}
+{"event": "matsya_andhra_count", "explicit_name_or_descriptor_positions": 28, "stated": 19, "status": "OPEN; Saumya uncertain"}
 {"absolute_epoch": null, "event": "verdict", "named_153_154_continuous_kings": "NOT_ESTABLISHED", "remaining": "missing names, incompatible duration witnesses, endpoint, parallel rulers, full manuscript coverage", "text_corrections": 0}
