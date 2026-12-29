@@ -1,0 +1,960 @@
+{"event":"freeze","file":"source_ledger.json","sha256":"983bfa74739c90b94a89f509d3bfa0bacd1b2d975e43a987d99cc9b4b9300701"}
+{"event":"freeze","file":"v03_evidence.json","sha256":"10fb3bb2f0dd5e6b897941fa0602505019e3c9292837545853aa392ded7b2e60"}
+{"event":"freeze","file":"v04_evidence.json","sha256":"47b152de79064d33a12a13e7f0f2b1ad3ad43caf5bbccb4fc0ffb122f4b3ccf4"}
+{"event":"freeze","file":"v05_evidence.json","sha256":"a453e905dd300b26bbe98dbc1227099eed89f21305b558a9b63c85d38631f906"}
+{"event":"freeze","file":"v06_evidence.json","sha256":"4bc4e410c4dd57ccdff531c177b47676d9507c4594794e94bdc07973d82fc906"}
+{"event":"policy","epoch":null,"constants_changed":false,"count_target_fitting":false,"unknown_reigns":null,"criterion":"Exact adjacent individually attested reigns, source-local succession, father–son, no skipped unknowns; unknown is not rejection by invented duration."}
+{"event":"nonserial_not_paired","context":"BP_Postwar_Paurava","name":"Ukta"}
+{"event":"nonserial_not_paired","context":"BP_Postwar_Paurava","name":"Mahīpati"}
+{"event":"nonserial_not_paired","context":"BP_Kuru_Sudhanus_Magadha","name":"Mārjāri"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Dhṛtarāṣṭra"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bhīṣma"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Vidura"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Duryodhana"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Subala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Śakuni"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Acala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Vṛṣaka"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Karṇa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Ṛta (reading)"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Śalya"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bāhlīka"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Somadatta"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bhūri"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bhūriśravas"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Śala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Jayadratha"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Aśvatthāman"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Kṛpa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Droṇa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Yajñasena (Drupada)"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Śālva"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bhagadatta"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bṛhadbala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Pauṇḍraka Vāsudeva"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Vaṅga"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Kāliṅga"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Ākarṣa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Kuntala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Vānavāsya"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Āndhraka"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Draviḍa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Siṃhala"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Kāśmīraka"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Suhma"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Bāhlīkas"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Kuntibhoja"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Virāṭa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Māchella"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Śiśupāla"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Rāma"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Aniruddha"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Babhru"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Sāraṇa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Gada"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Pradyumna"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Sāmba"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Cārudeṣṇa"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Ulmuka"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Niśaṭha"}
+{"event":"nonserial_not_paired","context":"MB_Rajasuya","name":"Prādyumni"}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":1,"a":"Pṛthu","b":"Antardhāna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":2,"a":"Antardhāna","b":"Havirdhāna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":3,"a":"Havirdhāna","b":"Prācīnabarhis","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":4,"a":"Prācīnabarhis","b":"Pracetases (ten brothers)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":5,"a":"Pracetases (ten brothers)","b":"Dakṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":6,"a":"Dakṣa","b":"Aditi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":7,"a":"Aditi","b":"Vivasvat","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":8,"a":"Vivasvat","b":"Vaivasvata Manu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":9,"a":"Vaivasvata Manu","b":"Ilā/Sudyumna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":10,"a":"Ilā/Sudyumna","b":"Purūravas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":11,"a":"Purūravas","b":"Āyus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":12,"a":"Āyus","b":"Nahuṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / early_genealogy","i":13,"a":"Nahuṣa","b":"Yayāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":1,"a":"Pūru","b":"Janamejaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":2,"a":"Janamejaya","b":"Pracinvān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":3,"a":"Pracinvān","b":"Pravīra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":4,"a":"Pravīra","b":"Manasyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":5,"a":"Manasyu","b":"Abhayada","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":6,"a":"Abhayada","b":"Sudyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":7,"a":"Sudyu","b":"Bahugava","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":8,"a":"Bahugava","b":"Saṃyāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":9,"a":"Saṃyāti","b":"Ahaṃyāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":10,"a":"Ahaṃyāti","b":"Raudrāśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":11,"a":"Raudrāśva","b":"Ṛteyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":12,"a":"Ṛteyu","b":"Rantināra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":13,"a":"Rantināra","b":"Apratiratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":14,"a":"Apratiratha","b":"Ailīna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":15,"a":"Ailīna","b":"Duṣyanta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":16,"a":"Duṣyanta","b":"Bharata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":17,"a":"Bharata","b":"Bharadvāja/Vitatha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":18,"a":"Bharadvāja/Vitatha","b":"Bhavanmanyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":19,"a":"Bhavanmanyu","b":"Bṛhatkṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":20,"a":"Bṛhatkṣatra","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":21,"a":"Suhotra","b":"Hastin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":22,"a":"Hastin","b":"Ajamīḍha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":23,"a":"Ajamīḍha","b":"Ṛkṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":24,"a":"Ṛkṣa","b":"Saṃvaraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":25,"a":"Saṃvaraṇa","b":"Kuru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":26,"a":"Kuru","b":"Sudhanus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":27,"a":"Sudhanus","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":28,"a":"Suhotra","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":29,"a":"Cyavana","b":"Kṛtaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":30,"a":"Kṛtaka","b":"Uparicara Vasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":31,"a":"Uparicara Vasu","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / puru_genealogy","i":32,"a":"Bṛhadratha","b":"Jarāsaṃdha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":1,"a":"Pūru","b":"Janamejaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":2,"a":"Janamejaya","b":"Pracinvān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":3,"a":"Pracinvān","b":"Pravīra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":4,"a":"Pravīra","b":"Manusyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":5,"a":"Manusyu","b":"Cārupada","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":6,"a":"Cārupada","b":"Sudyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":7,"a":"Sudyu","b":"Bahugava","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":8,"a":"Bahugava","b":"Saṃyāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":9,"a":"Saṃyāti","b":"Ahaṃyāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":10,"a":"Ahaṃyāti","b":"Raudrāśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":11,"a":"Raudrāśva","b":"Ṛteyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":12,"a":"Ṛteyu","b":"Rantināva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":13,"a":"Rantināva","b":"Sumati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":14,"a":"Sumati","b":"Rebhi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":15,"a":"Rebhi","b":"Duṣmanta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":16,"a":"Duṣmanta","b":"Bharata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":17,"a":"Bharata","b":"Bharadvāja/Vitatha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":18,"a":"Bharadvāja/Vitatha","b":"Manyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":19,"a":"Manyu","b":"Bṛhatkṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":20,"a":"Bṛhatkṣatra","b":"Hastin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":21,"a":"Hastin","b":"Ajamīḍha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":22,"a":"Ajamīḍha","b":"Ṛkṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":23,"a":"Ṛkṣa","b":"Saṃvaraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":24,"a":"Saṃvaraṇa","b":"Kuru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":25,"a":"Kuru","b":"Sudhanus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":26,"a":"Sudhanus","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":27,"a":"Suhotra","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":28,"a":"Cyavana","b":"Kṛtī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":29,"a":"Kṛtī","b":"Uparicara Vasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":30,"a":"Uparicara Vasu","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / puru_genealogy","i":31,"a":"Bṛhadratha","b":"Jarāsaṃdha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":1,"a":"Sahadeva","b":"Somāpi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":2,"a":"Somāpi","b":"Śrutavat","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":3,"a":"Śrutavat","b":"Ayutāyus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":4,"a":"Ayutāyus","b":"Niramitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":5,"a":"Niramitra","b":"Sukṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":6,"a":"Sukṣatra","b":"Bṛhatkarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":7,"a":"Bṛhatkarman","b":"Senajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":8,"a":"Senajit","b":"Śrutañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":9,"a":"Śrutañjaya","b":"Vipra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":10,"a":"Vipra","b":"Śuci","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":11,"a":"Śuci","b":"Kṣemya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":12,"a":"Kṣemya","b":"Suvrata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":13,"a":"Suvrata","b":"Dharma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":14,"a":"Dharma","b":"Suśrama","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":15,"a":"Suśrama","b":"Dṛḍhasena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":16,"a":"Dṛḍhasena","b":"Sumati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":17,"a":"Sumati","b":"Subala","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":18,"a":"Subala","b":"Sunīta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":19,"a":"Sunīta","b":"Satyajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":20,"a":"Satyajit","b":"Viśvajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / bārhadratha","i":21,"a":"Viśvajit","b":"Ripuñjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / pradyota","i":1,"a":"Pradyota","b":"Pālaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / pradyota","i":2,"a":"Pālaka","b":"Viśākhayūpa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / pradyota","i":3,"a":"Viśākhayūpa","b":"Janaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / pradyota","i":4,"a":"Janaka","b":"Nandivardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":1,"a":"Śiśunāga","b":"Kākavarṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":2,"a":"Kākavarṇa","b":"Kṣemadharman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":3,"a":"Kṣemadharman","b":"Kṣatraujas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":4,"a":"Kṣatraujas","b":"Vidhisāra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":5,"a":"Vidhisāra","b":"Ajātaśatru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":6,"a":"Ajātaśatru","b":"Darbhaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":7,"a":"Darbhaka","b":"Udayana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":8,"a":"Udayana","b":"Nandivardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śiśunāga","i":9,"a":"Nandivardhana","b":"Mahānandin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":1,"a":"Mahāpadma Nanda","b":"Sumālya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":2,"a":"Sumālya","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":3,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":4,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":5,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":6,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":7,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / nanda","i":8,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":1,"a":"Candragupta Maurya","b":"Bindusāra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":2,"a":"Bindusāra","b":"Aśokavardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":3,"a":"Aśokavardhana","b":"Suyaśas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":4,"a":"Suyaśas","b":"Daśaratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":5,"a":"Daśaratha","b":"Saṃgata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":6,"a":"Saṃgata","b":"Śāliśūka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":7,"a":"Śāliśūka","b":"Somaśarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":8,"a":"Somaśarman","b":"Śatadhanvan","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / maurya","i":9,"a":"Śatadhanvan","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":1,"a":"Puṣyamitra","b":"Agnimitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":2,"a":"Agnimitra","b":"Sujyeṣṭha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":3,"a":"Sujyeṣṭha","b":"Vasumitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":4,"a":"Vasumitra","b":"Ardraka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":5,"a":"Ardraka","b":"Pulindaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":6,"a":"Pulindaka","b":"Ghoṣavasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":7,"a":"Ghoṣavasu","b":"Vajramitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":8,"a":"Vajramitra","b":"Bhāgavata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / śuṅga","i":9,"a":"Bhāgavata","b":"Devabhūti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / kāṇva","i":1,"a":"Vasudeva","b":"Bhūmitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / kāṇva","i":2,"a":"Bhūmitra","b":"Nārāyaṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / kāṇva","i":3,"a":"Nārāyaṇa","b":"Suśarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":1,"a":"Śipraka","b":"Kṛṣṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":2,"a":"Kṛṣṇa","b":"Śrīśātakarṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":3,"a":"Śrīśātakarṇi","b":"Pūrṇotsaṅga","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":4,"a":"Pūrṇotsaṅga","b":"Śātakarṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":5,"a":"Śātakarṇi","b":"Lambodara","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":6,"a":"Lambodara","b":"Divīlaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":7,"a":"Divīlaka","b":"Meghasvāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":8,"a":"Meghasvāti","b":"Paṭumān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":9,"a":"Paṭumān","b":"Ariṣṭakarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":10,"a":"Ariṣṭakarman","b":"Hāla","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":11,"a":"Hāla","b":"Pattalaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":12,"a":"Pattalaka","b":"Pravillasena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":13,"a":"Pravillasena","b":"Sundara Śātakarṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":14,"a":"Sundara Śātakarṇi","b":"Cakora Śātakarṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":15,"a":"Cakora Śātakarṇi","b":"Śivasvāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":16,"a":"Śivasvāti","b":"Gomatīputra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":17,"a":"Gomatīputra","b":"Pulimān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":18,"a":"Pulimān","b":"Śātakarṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":19,"a":"Śātakarṇi","b":"Śivaśrī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":20,"a":"Śivaśrī","b":"Śivaskandha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":21,"a":"Śivaskandha","b":"Yajñaśrī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":22,"a":"Yajñaśrī","b":"Vijaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":23,"a":"Vijaya","b":"Candraśrī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"VP / āndhra","i":24,"a":"Candraśrī","b":"Pulomāvi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":1,"a":"Sahadeva","b":"Mārjāri","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":2,"a":"Mārjāri","b":"Śrutaśravas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":3,"a":"Śrutaśravas","b":"Yutāyus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":4,"a":"Yutāyus","b":"Niramitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":5,"a":"Niramitra","b":"Sunakṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":6,"a":"Sunakṣatra","b":"Bṛhatsena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":7,"a":"Bṛhatsena","b":"Karmajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":8,"a":"Karmajit","b":"Sutañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":9,"a":"Sutañjaya","b":"Vipra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":10,"a":"Vipra","b":"Śuci","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":11,"a":"Śuci","b":"Kṣema","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":12,"a":"Kṣema","b":"Suvrata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":13,"a":"Suvrata","b":"Dharmasūtra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":14,"a":"Dharmasūtra","b":"Sama","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":15,"a":"Sama","b":"Dyumatsena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":16,"a":"Dyumatsena","b":"Sumati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":17,"a":"Sumati","b":"Subala","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":18,"a":"Subala","b":"Sunītha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":19,"a":"Sunītha","b":"Satyajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":20,"a":"Satyajit","b":"Viśvajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / bārhadratha","i":21,"a":"Viśvajit","b":"Ripuñjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / pradyota","i":1,"a":"Pradyota","b":"Pālaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / pradyota","i":2,"a":"Pālaka","b":"Viśākhayūpa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / pradyota","i":3,"a":"Viśākhayūpa","b":"Rājaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / pradyota","i":4,"a":"Rājaka","b":"Nandivardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":1,"a":"Śiśunāga","b":"Kākavarṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":2,"a":"Kākavarṇa","b":"Kṣemadharman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":3,"a":"Kṣemadharman","b":"Kṣetrajña","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":4,"a":"Kṣetrajña","b":"Vidhisāra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":5,"a":"Vidhisāra","b":"Ajātaśatru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":6,"a":"Ajātaśatru","b":"Darbhaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":7,"a":"Darbhaka","b":"Ajaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":8,"a":"Ajaya","b":"Nandivardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śiśunāga","i":9,"a":"Nandivardhana","b":"Mahānandin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":1,"a":"Mahāpadma Nanda","b":"Sumālya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":2,"a":"Sumālya","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":3,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":4,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":5,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":6,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":7,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / nanda","i":8,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":1,"a":"Candragupta Maurya","b":"Vārisāra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":2,"a":"Vārisāra","b":"Aśokavardhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":3,"a":"Aśokavardhana","b":"Suyaśas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":4,"a":"Suyaśas","b":"Saṅgata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":5,"a":"Saṅgata","b":"Śāliśūka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":6,"a":"Śāliśūka","b":"Somaśarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":7,"a":"Somaśarman","b":"Śatadhanvan","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / maurya","i":8,"a":"Śatadhanvan","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":1,"a":"Puṣyamitra","b":"Agnimitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":2,"a":"Agnimitra","b":"Sujyeṣṭha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":3,"a":"Sujyeṣṭha","b":"Vasumitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":4,"a":"Vasumitra","b":"Bhadraka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":5,"a":"Bhadraka","b":"Pulinda","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":6,"a":"Pulinda","b":"Ghoṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":7,"a":"Ghoṣa","b":"Vajramitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":8,"a":"Vajramitra","b":"Bhāgavata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / śuṅga","i":9,"a":"Bhāgavata","b":"Devabhūti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / kāṇva","i":1,"a":"Vasudeva","b":"Bhūmitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / kāṇva","i":2,"a":"Bhūmitra","b":"Nārāyaṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / kāṇva","i":3,"a":"Nārāyaṇa","b":"Suśarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":1,"a":"Unnamed Andhra founder (balī, epithet)","b":"Kṛṣṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":2,"a":"Kṛṣṇa","b":"Śrīśāntakarṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":3,"a":"Śrīśāntakarṇa","b":"Paurṇamāsa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":4,"a":"Paurṇamāsa","b":"Lambodara","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":5,"a":"Lambodara","b":"Cibilaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":6,"a":"Cibilaka","b":"Meghasvāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":7,"a":"Meghasvāti","b":"Aṭamāna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":8,"a":"Aṭamāna","b":"Aniṣṭakarman","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":9,"a":"Aniṣṭakarman","b":"Hāleya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":10,"a":"Hāleya","b":"Talaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":11,"a":"Talaka","b":"Purīṣabhīru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":12,"a":"Purīṣabhīru","b":"Sunandana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":13,"a":"Sunandana","b":"Cakora","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":14,"a":"Cakora","b":"Śivasvāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":15,"a":"Śivasvāti","b":"Gomatīputra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":16,"a":"Gomatīputra","b":"Purīmān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":17,"a":"Purīmān","b":"Medaśiras","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":18,"a":"Medaśiras","b":"Śivaskanda","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":19,"a":"Śivaskanda","b":"Yajñaśrī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":20,"a":"Yajñaśrī","b":"Vijaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":21,"a":"Vijaya","b":"Candravijña","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"BP / āndhra","i":22,"a":"Candravijña","b":"Lomadhi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":1,"a":"Somādhi","b":"Śrutaśravas","x":58,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":2,"a":"Śrutaśravas","b":"Apratīpin","x":64,"y":36,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":3,"a":"Apratīpin","b":"Niramitra","x":36,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":4,"a":"Niramitra","b":"Surakṣa","x":40,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":5,"a":"Surakṣa","b":"Bṛhatkarman","x":56,"y":23,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":6,"a":"Bṛhatkarman","b":"Senājit","x":23,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":7,"a":"Senājit","b":"Śrutañjaya","x":50,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":8,"a":"Śrutañjaya","b":"Vibhu","x":40,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":9,"a":"Vibhu","b":"Śuci","x":28,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":10,"a":"Śuci","b":"Kṣema","x":64,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":11,"a":"Kṣema","b":"Anuvrata","x":28,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":12,"a":"Anuvrata","b":"Sunetra","x":64,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":13,"a":"Sunetra","b":"Nirvṛti","x":35,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":14,"a":"Nirvṛti","b":"Trinetra","x":58,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":15,"a":"Trinetra","b":"Dyumatsena","x":28,"y":48,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":16,"a":"Dyumatsena","b":"Mahīnetra","x":48,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":17,"a":"Mahīnetra","b":"Acala","x":33,"y":32,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bārhadratha_postwar","i":18,"a":"Acala","b":"Ripuñjaya","x":32,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / pradyota","i":1,"a":"Bālaka (description disputed)","b":"Pālaka","x":23,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / pradyota","i":2,"a":"Pālaka","b":"Viśākhayūpa","x":28,"y":53,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / pradyota","i":3,"a":"Viśākhayūpa","b":"Sūryaka","x":53,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":1,"a":"Śiśunāka","b":"Kākavarṇa","x":40,"y":26,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":2,"a":"Kākavarṇa","b":"Kṣemadharman","x":26,"y":36,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":3,"a":"Kṣemadharman","b":"Kṣemajit","x":36,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":4,"a":"Kṣemajit","b":"Vindhyasena","x":24,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":5,"a":"Vindhyasena","b":"Kāṇvāyana","x":28,"y":9,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":6,"a":"Kāṇvāyana","b":"Bhūmimitra","x":9,"y":14,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":7,"a":"Bhūmimitra","b":"Ajātaśatru","x":14,"y":27,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":8,"a":"Ajātaśatru","b":"Vaṃśaka","x":27,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":9,"a":"Vaṃśaka","b":"Udāsin","x":24,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":10,"a":"Udāsin","b":"Nandivardhana","x":33,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / śiśunāga_raw","i":11,"a":"Nandivardhana","b":"Mahānandin","x":40,"y":43,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":1,"a":"Mahāpadma Nanda","b":"Sukalpa","x":88,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":2,"a":"Sukalpa","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":3,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":4,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":5,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":6,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":7,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / nanda","i":8,"a":"","b":"","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":1,"a":"Bṛhadratha","b":"Kuśāgra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":2,"a":"Kuśāgra","b":"Vṛṣabha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":3,"a":"Vṛṣabha","b":"Satyahita","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":4,"a":"Satyahita","b":"Sudhanvan","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":5,"a":"Sudhanvan","b":"Ūrja","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":6,"a":"Ūrja","b":"Sambhava","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":7,"a":"Sambhava","b":"Jarāsaṃdha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":8,"a":"Jarāsaṃdha","b":"Sahadeva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":9,"a":"Sahadeva","b":"Udāpi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"AGNI / bṛhadratha_genealogy","i":10,"a":"Udāpi","b":"Śrutakarmaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":1,"a":"Somādhi","b":"Śrutaśravas","x":58,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":2,"a":"Śrutaśravas","b":"Ayutāyus","x":64,"y":26,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":3,"a":"Ayutāyus","b":"Niramitra","x":26,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":4,"a":"Niramitra","b":"Sukṣatra","x":40,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":5,"a":"Sukṣatra","b":"Bṛhatkarman","x":56,"y":23,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":6,"a":"Bṛhatkarman","b":"Senājit","x":23,"y":23,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":7,"a":"Senājit","b":"Śrutañjaya","x":23,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":8,"a":"Śrutañjaya","b":"Vibhu","x":40,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":9,"a":"Vibhu","b":"Śuci","x":28,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":10,"a":"Śuci","b":"Kṣema","x":58,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":11,"a":"Kṣema","b":"Suvrata","x":28,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":12,"a":"Suvrata","b":"Dharmanetra/Sunetra","x":64,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":13,"a":"Dharmanetra/Sunetra","b":"Nirvṛti","x":35,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":14,"a":"Nirvṛti","b":"Suśrama/Trinetra","x":58,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":15,"a":"Suśrama/Trinetra","b":"Dṛḍhasena","x":28,"y":48,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":16,"a":"Dṛḍhasena","b":"Sumati/Mahīnetra","x":48,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":17,"a":"Sumati/Mahīnetra","b":"Sucala","x":33,"y":32,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":18,"a":"Sucala","b":"Sunetra","x":32,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":19,"a":"Sunetra","b":"Satyajit","x":40,"y":83,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":20,"a":"Satyajit","b":"Viśvajit","x":83,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / bārhadratha_postwar","i":21,"a":"Viśvajit","b":"Ripuñjaya","x":25,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":1,"a":"Simuka","b":"Kṛṣṇa","x":23,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":2,"a":"Kṛṣṇa","b":"Śrī-Śātakarṇi","x":10,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":3,"a":"Śrī-Śātakarṇi","b":"Pūrṇotsaṅga","x":10,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":4,"a":"Pūrṇotsaṅga","b":"Skandhastambhi","x":18,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":5,"a":"Skandhastambhi","b":"Śātakarṇi","x":18,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":6,"a":"Śātakarṇi","b":"Lambodara","x":56,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":7,"a":"Lambodara","b":"Āpilaka","x":18,"y":12,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":8,"a":"Āpilaka","b":"Meghasvāti","x":12,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":9,"a":"Meghasvāti","b":"Svāti","x":18,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":10,"a":"Svāti","b":"Skandasvāti","x":18,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":11,"a":"Skandasvāti","b":"Mṛgendra","x":7,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":12,"a":"Mṛgendra","b":"Kuntala","x":3,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":13,"a":"Kuntala","b":"Svātivarṇa","x":8,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":14,"a":"Svātivarṇa","b":"Pulomāvi","x":1,"y":36,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":15,"a":"Pulomāvi","b":"Ariṣṭakarṇa","x":36,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":16,"a":"Ariṣṭakarṇa","b":"Hāla","x":25,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":17,"a":"Hāla","b":"Mantalaka/Pattalaka","x":5,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":18,"a":"Mantalaka/Pattalaka","b":"Purīndrasena","x":5,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":19,"a":"Purīndrasena","b":"Sundara Śātakarṇi","x":21,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":20,"a":"Sundara Śātakarṇi","b":"Cākora","x":1,"y":0,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":21,"a":"Cākora","b":"Śivasvāti","x":0,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":22,"a":"Śivasvāti","b":"Gautamīputra","x":28,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":23,"a":"Gautamīputra","b":"Pulomā","x":21,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":24,"a":"Pulomā","b":"Śivaśrī","x":28,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":25,"a":"Śivaśrī","b":"Śivaskandha","x":7,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":26,"a":"Śivaskandha","b":"Yajñaśrī","x":null,"y":29,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":27,"a":"Yajñaśrī","b":"Vijaya","x":29,"y":6,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":28,"a":"Vijaya","b":"Candaśrī","x":6,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"PARGITER_COLLATION / āndhra","i":29,"a":"Candaśrī","b":"Pulomāvi","x":10,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":1,"a":"Pūru","b":"Janamejaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":2,"a":"Janamejaya","b":"Prācītvata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":3,"a":"Prācītvata","b":"Manasyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":4,"a":"Manasyu","b":"Pītāyudha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":5,"a":"Pītāyudha","b":"Dhundhu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":6,"a":"Dhundhu","b":"Bahuvidha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":7,"a":"Bahuvidha","b":"Sampāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":8,"a":"Sampāti","b":"Raṃhavarcas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":9,"a":"Raṃhavarcas","b":"Bhadrāśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":10,"a":"Bhadrāśva","b":"Auceyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / early_puru_genealogy_fragment","i":11,"a":"Auceyu","b":"Antināra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":1,"a":"Duṣyanta","b":"Bharata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":2,"a":"Bharata","b":"Bharadvāja/Vitatha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":3,"a":"Bharadvāja/Vitatha","b":"Bhuvamanyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":4,"a":"Bhuvamanyu","b":"Bṛhatkṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":5,"a":"Bṛhatkṣatra","b":"Hastin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / bharata_genealogy_fragment","i":6,"a":"Hastin","b":"Ajamīḍha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":1,"a":"Ajamīḍha","b":"Ṛkṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":2,"a":"Ṛkṣa","b":"Saṃvaraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":3,"a":"Saṃvaraṇa","b":"Kuru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":4,"a":"Kuru","b":"Sudhanvan","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":5,"a":"Sudhanvan","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":6,"a":"Cyavana","b":"Kṛmi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":7,"a":"Kṛmi","b":"Caidyoparicara Vasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":8,"a":"Caidyoparicara Vasu","b":"Bṛhadratha I","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":9,"a":"Bṛhadratha I","b":"Kuśāgra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":10,"a":"Kuśāgra","b":"Vṛṣabha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":11,"a":"Vṛṣabha","b":"Puṇyavat","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":12,"a":"Puṇyavat","b":"Puṇya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":13,"a":"Puṇya","b":"Satyadhṛti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":14,"a":"Satyadhṛti","b":"Dhanuṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":15,"a":"Dhanuṣa","b":"Sarva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":16,"a":"Sarva","b":"Sambhava","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":17,"a":"Sambhava","b":"Bṛhadratha II","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":18,"a":"Bṛhadratha II","b":"Jarāsaṃdha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":19,"a":"Jarāsaṃdha","b":"Sahadeva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":20,"a":"Sahadeva","b":"Somavit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / kuru_brihadratha_genealogy","i":21,"a":"Somavit","b":"Śrutaśravas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":1,"a":"Śiśuka","b":"Śrīmallakarṇi","x":23,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":2,"a":"Śrīmallakarṇi","b":"Pūrṇotsaṅga","x":10,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":3,"a":"Pūrṇotsaṅga","b":"Śāntakarṇi","x":18,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":4,"a":"Śāntakarṇi","b":"Lambodara","x":56,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":5,"a":"Lambodara","b":"Āpītaka","x":18,"y":12,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":6,"a":"Āpītaka","b":"Medhasvāti","x":12,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":7,"a":"Medhasvāti","b":"Svāti","x":18,"y":18,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":8,"a":"Svāti","b":"Skandasvāti","x":18,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":9,"a":"Skandasvāti","b":"Mṛgendra Svātikarṇa","x":7,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":10,"a":"Mṛgendra Svātikarṇa","b":"Kuntala Svātikarṇa","x":3,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":11,"a":"Kuntala Svātikarṇa","b":"Svātivarṇa","x":8,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":12,"a":"Svātivarṇa","b":"Riktavarṇa","x":1,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":13,"a":"Riktavarṇa","b":"Hāla","x":25,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":14,"a":"Hāla","b":"Mandulaka","x":5,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":15,"a":"Mandulaka","b":"Purīndrasena","x":5,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":16,"a":"Purīndrasena","b":"Saumya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":17,"a":"Saumya","b":"Sundara Śāntikarṇa","x":null,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":18,"a":"Sundara Śāntikarṇa","b":"Cakora Svātikarṇa","x":1,"y":0,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":19,"a":"Cakora Svātikarṇa","b":"Śivasvāti","x":0,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":20,"a":"Śivasvāti","b":"Gautamīputra","x":28,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":21,"a":"Gautamīputra","b":"Sulomā I","x":21,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":22,"a":"Sulomā I","b":"Śivaśrī","x":28,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":23,"a":"Śivaśrī","b":"Śivaskanda","x":7,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":24,"a":"Śivaskanda","b":"Yajñaśrī Śāntikarṇika","x":null,"y":29,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":25,"a":"Yajñaśrī Śāntikarṇika","b":"Dvijaya","x":29,"y":6,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":26,"a":"Dvijaya","b":"Caṇḍaśrī Śāntikarṇa","x":6,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"MT / āndhra_raw","i":27,"a":"Caṇḍaśrī Śāntikarṇa","b":"Sulomā II","x":10,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":1,"a":"Pūru","b":"Janamejaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":2,"a":"Janamejaya","b":"Namasyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":3,"a":"Namasyu","b":"Abhayada","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":4,"a":"Abhayada","b":"Sudyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":5,"a":"Sudyu","b":"Bahugati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":6,"a":"Bahugati","b":"Saṃjāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":7,"a":"Saṃjāti","b":"Vatsajāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":8,"a":"Vatsajāti","b":"Raudrāśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":9,"a":"Raudrāśva","b":"Ṛteyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":10,"a":"Ṛteyu","b":"Ratināra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":11,"a":"Ratināra","b":"Pratiratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":12,"a":"Pratiratha","b":"Medhātithi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":13,"a":"Medhātithi","b":"Ainila","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":14,"a":"Ainila","b":"Duṣyanta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":15,"a":"Duṣyanta","b":"Bharata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":16,"a":"Bharata","b":"Vitatha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":17,"a":"Vitatha","b":"Manyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":18,"a":"Manyu","b":"Vyūhakṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":19,"a":"Vyūhakṣatra","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":20,"a":"Suhotra","b":"Hastin","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":21,"a":"Hastin","b":"Ajamīḍha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":22,"a":"Ajamīḍha","b":"Ṛkṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":23,"a":"Ṛkṣa","b":"Saṃvaraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":24,"a":"Saṃvaraṇa","b":"Kuru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":25,"a":"Kuru","b":"Sudhanus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":26,"a":"Sudhanus","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":27,"a":"Suhotra","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":28,"a":"Cyavana","b":"Kṛtaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":29,"a":"Kṛtaka","b":"Uparicara Vasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":30,"a":"Uparicara Vasu","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / puru_genealogy_candidate","i":31,"a":"Bṛhadratha","b":"Jarāsaṃdha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":1,"a":"Sahadeva","b":"Somāpi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":2,"a":"Somāpi","b":"Śrutaśravas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":3,"a":"Śrutaśravas","b":"Ayutāyus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":4,"a":"Ayutāyus","b":"Niramitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":5,"a":"Niramitra","b":"Sukṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":6,"a":"Sukṣatra","b":"Bahukarmaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":7,"a":"Bahukarmaka","b":"Śrutañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":8,"a":"Śrutañjaya","b":"Senajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":9,"a":"Senajit","b":"Bhūri","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":10,"a":"Bhūri","b":"Śuci","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":11,"a":"Śuci","b":"Kṣemya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":12,"a":"Kṣemya","b":"Suvrata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":13,"a":"Suvrata","b":"Dharma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":14,"a":"Dharma","b":"Śmaśrula","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":15,"a":"Śmaśrula","b":"Dṛḍhasenaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":16,"a":"Dṛḍhasenaka","b":"Sumati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":17,"a":"Sumati","b":"Subala","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":18,"a":"Subala","b":"Nīta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":19,"a":"Nīta","b":"Satyajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":20,"a":"Satyajit","b":"Viśvajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R01 Sanskrit","g":"GARUDA / bārhadratha","i":21,"a":"Viśvajit","b":"Iṣuñjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":1,"a":"Somāpi","b":"Śrutaśravas","x":58,"y":67,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":2,"a":"Śrutaśravas","b":"Ayutāyu","x":67,"y":26,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":3,"a":"Ayutāyu","b":"Nirāmitra","x":26,"y":100,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":4,"a":"Nirāmitra","b":"Sukṣatra","x":100,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":5,"a":"Sukṣatra","b":"Bṛhatkarmā","x":56,"y":23,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":6,"a":"Bṛhatkarmā","b":"Senājit","x":23,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":7,"a":"Senājit","b":"Śrutañjaya","x":null,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":8,"a":"Śrutañjaya","b":"Ripuñjaya (early occurrence)","x":40,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":9,"a":"Ripuñjaya (early occurrence)","b":"Śuci","x":35,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":10,"a":"Śuci","b":"Kṣema","x":58,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":11,"a":"Kṣema","b":"Suvrata","x":28,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":12,"a":"Suvrata","b":"Dharmanetra","x":64,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":13,"a":"Dharmanetra","b":null,"x":5,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":14,"a":null,"b":"Suśrama","x":58,"y":38,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":15,"a":"Suśrama","b":"Dṛḍhasena","x":38,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":16,"a":"Dṛḍhasena","b":"Sumati","x":58,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":17,"a":"Sumati","b":"Sunetra","x":33,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":18,"a":"Sunetra","b":"Satyajit","x":40,"y":83,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":19,"a":"Satyajit","b":"Viśvajit","x":83,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Bārhadratha after Sahadeva","i":20,"a":"Viśvajit","b":"Ariñjaya","x":25,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":1,"a":"Somādhi","b":"Śrutaśravas","x":58,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":2,"a":"Śrutaśravas","b":"Ayutāyu","x":64,"y":26,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":3,"a":"Ayutāyu","b":"Nirāmitra","x":26,"y":100,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":4,"a":"Nirāmitra","b":"Sukṛtta","x":100,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":5,"a":"Sukṛtta","b":"Bṛhatkarmā","x":56,"y":23,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":6,"a":"Bṛhatkarmā","b":"Senājit","x":23,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":7,"a":"Senājit","b":"Śrutañjaya","x":null,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":8,"a":"Śrutañjaya","b":null,"x":40,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":9,"a":null,"b":"Śuci","x":35,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":10,"a":"Śuci","b":"Kṣema","x":null,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":11,"a":"Kṣema","b":"Bhuvata","x":28,"y":64,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":12,"a":"Bhuvata","b":"Dharmanetra","x":64,"y":5,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":13,"a":"Dharmanetra","b":null,"x":5,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":14,"a":null,"b":"Suvrata","x":58,"y":38,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":15,"a":"Suvrata","b":"Dṛḍhasena","x":38,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":16,"a":"Dṛḍhasena","b":"Sumati","x":58,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":17,"a":"Sumati","b":"Sucala","x":33,"y":22,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":18,"a":"Sucala","b":"Sunetra","x":22,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":19,"a":"Sunetra","b":"Satyajit","x":40,"y":83,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":20,"a":"Satyajit","b":"Vīrajit","x":83,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Bārhadratha after Sahadeva","i":21,"a":"Vīrajit","b":"Arīñjaya","x":35,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Pradyota","i":1,"a":"Pradyoti","b":"Pālaka","x":23,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Pradyota","i":2,"a":"Pālaka","b":"Viśākhayūpa","x":24,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Pradyota","i":3,"a":"Viśākhayūpa","b":"Ajaka","x":50,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Pradyota","i":4,"a":"Ajaka","b":"Nandivardhana","x":21,"y":20,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Pradyota","i":1,"a":"Pradyota","b":"Pālaka","x":23,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Pradyota","i":2,"a":"Pālaka","b":"Viśākhayūpa","x":24,"y":50,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Pradyota","i":3,"a":"Viśākhayūpa","b":"Ajaka","x":50,"y":31,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Pradyota","i":4,"a":"Ajaka","b":"Vartivardhana","x":31,"y":20,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":1,"a":"Śiśunāga","b":"Kākavarṇa","x":40,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":2,"a":"Kākavarṇa","b":"Kṣemadharmā","x":null,"y":20,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":3,"a":"Kṣemadharmā","b":"Kṣatraujas","x":20,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":4,"a":"Kṣatraujas","b":"Vidhisāra","x":40,"y":38,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":5,"a":"Vidhisāra","b":"Ajātaśatru","x":38,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":6,"a":"Ajātaśatru","b":"Darbhaka","x":25,"y":35,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":7,"a":"Darbhaka","b":"Udayī","x":35,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":8,"a":"Udayī","b":"Nandivardhana","x":33,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śiśunāga","i":9,"a":"Nandivardhana","b":"Sahānandi","x":40,"y":43,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":1,"a":"Śiśunāka","b":"Śakavarṇa","x":40,"y":36,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":2,"a":"Śakavarṇa","b":"Kṣemavarmā","x":36,"y":20,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":3,"a":"Kṣemavarmā","b":"Ajātaśatru","x":20,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":4,"a":"Ajātaśatru","b":"Kṣatraujas","x":25,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":5,"a":"Kṣatraujas","b":"Vivisāra","x":40,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":6,"a":"Vivisāra","b":"Darśaka","x":28,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":7,"a":"Darśaka","b":"Udayī","x":25,"y":33,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":8,"a":"Udayī","b":"Nandivardhana","x":33,"y":42,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śiśunāga","i":9,"a":"Nandivardhana","b":"Mahānandī","x":42,"y":43,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":1,"a":"Candragupta","b":"Bhadrasāra","x":24,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":2,"a":"Bhadrasāra","b":"Aśoka","x":25,"y":36,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":3,"a":"Aśoka","b":"Kulāla","x":36,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":4,"a":"Kulāla","b":"Bandhupālita","x":8,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":5,"a":"Bandhupālita","b":"Indrapālita","x":8,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":6,"a":"Indrapālita","b":"Devavarmā","x":null,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":7,"a":"Devavarmā","b":"Śatadhanu","x":7,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Maurya","i":8,"a":"Śatadhanu","b":"Bṛhadratha","x":null,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":1,"a":"Candragupta","b":"Bhadrasāra","x":24,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":2,"a":"Bhadrasāra","b":"Aśoka","x":25,"y":26,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":3,"a":"Aśoka","b":"Kunāla","x":26,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":4,"a":"Kunāla","b":"Bandhupālita","x":8,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":5,"a":"Bandhupālita","b":"Indrapālita","x":8,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":6,"a":"Indrapālita","b":"Devavarmā","x":10,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":7,"a":"Devavarmā","b":"Śatadhara","x":7,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Maurya","i":8,"a":"Śatadhara","b":"Bṛhadaśva","x":8,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":1,"a":"Puṣpamitra","b":null,"x":60,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":2,"a":null,"b":null,"x":null,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":3,"a":null,"b":"Vasumitra","x":7,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":4,"a":"Vasumitra","b":"Dhruka","x":10,"y":2,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":5,"a":"Dhruka","b":"Pulindaka","x":2,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":6,"a":"Pulindaka","b":"Ghoṣasuta","x":3,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":7,"a":"Ghoṣasuta","b":"Vikramitra","x":3,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":8,"a":"Vikramitra","b":"Bhāgavata","x":null,"y":32,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Śuṅga","i":9,"a":"Bhāgavata","b":"Kṣemabhūmi","x":32,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":1,"a":"Puṣpamitra","b":"Agnimitra","x":60,"y":8,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":2,"a":"Agnimitra","b":"Sujyeṣṭha","x":8,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":3,"a":"Sujyeṣṭha","b":"Vasumitra","x":7,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":4,"a":"Vasumitra","b":"Bhadra","x":10,"y":2,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":5,"a":"Bhadra","b":"Pulindaka","x":2,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":6,"a":"Pulindaka","b":"Ghoṣa","x":3,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":7,"a":"Ghoṣa","b":"Vajramitra","x":3,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":8,"a":"Vajramitra","b":"Bhāgavata","x":7,"y":32,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Śuṅga","i":9,"a":"Bhāgavata","b":"Devabhūmi","x":32,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Kāṇva","i":1,"a":"Vasudeva","b":"Bhūmimitra","x":5,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Kāṇva","i":2,"a":"Bhūmimitra","b":"Nārāyaṇa","x":24,"y":12,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Kāṇva","i":3,"a":"Nārāyaṇa","b":"Suśarmā","x":12,"y":4,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Kāṇva","i":1,"a":"Unnamed Kāṇṭhāyana","b":"Bhūmitra","x":9,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Kāṇva","i":2,"a":"Bhūmitra","b":"Nārāyaṇa","x":24,"y":12,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Kāṇva","i":3,"a":"Nārāyaṇa","b":"Suśarmā","x":12,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":1,"a":"Siṃdhuka","b":"Kṛṣṇa","x":23,"y":10,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":2,"a":"Kṛṣṇa","b":"Śāntakarṇi","x":10,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":3,"a":"Śāntakarṇi","b":"Āpolava","x":56,"y":12,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":4,"a":"Āpolava","b":"Paṭumān","x":12,"y":24,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":5,"a":"Paṭumān","b":"Aniṣṭakarmā","x":24,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":6,"a":"Aniṣṭakarmā","b":"Hāla","x":25,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":7,"a":"Hāla","b":"Paṭṭallaka","x":1,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":8,"a":"Paṭṭallaka","b":"Purīṣabhīru","x":null,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":9,"a":"Purīṣabhīru","b":"Śātakarṇi","x":21,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":10,"a":"Śātakarṇi","b":"Śivasvāti","x":1,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":11,"a":"Śivasvāti","b":"Gautamīputra","x":28,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":12,"a":"Gautamīputra","b":"Yajña Śrī Śātakarṇi","x":21,"y":19,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":13,"a":"Yajña Śrī Śātakarṇi","b":"Vijaya","x":19,"y":6,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":14,"a":"Vijaya","b":"Deḍaśrī Śātakarṇi","x":6,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"BD / Āndhra","i":15,"a":"Deḍaśrī Śātakarṇi","b":"Pulomāri","x":3,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":1,"a":"Sindhuka","b":null,"x":23,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":2,"a":null,"b":"Śātakarṇi","x":null,"y":56,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":3,"a":"Śātakarṇi","b":"Āpādabaddha","x":56,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":4,"a":"Āpādabaddha","b":null,"x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":5,"a":null,"b":"Nemikṛṣṇa","x":null,"y":25,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":6,"a":"Nemikṛṣṇa","b":"Hāla","x":25,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":7,"a":"Hāla","b":null,"x":1,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":8,"a":null,"b":"Putrikaṣeṇa","x":null,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":9,"a":"Putrikaṣeṇa","b":"Śātakarṇi","x":21,"y":1,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":10,"a":"Śātakarṇi","b":"Śivasvāmī","x":1,"y":28,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":11,"a":"Śivasvāmī","b":"Gautamīputra","x":28,"y":21,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":12,"a":"Gautamīputra","b":"Yajñaśrī Śātakarṇi","x":21,"y":19,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":13,"a":"Yajñaśrī Śātakarṇi","b":"Vijaya","x":19,"y":6,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":14,"a":"Vijaya","b":"Daṇḍaśrī Śātakarṇi","x":6,"y":3,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R03 individual","g":"VA / Āndhra","i":15,"a":"Daṇḍaśrī Śātakarṇi","b":"Pulovā","x":3,"y":7,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":1,"a":"Pūru","b":"Janamejaya (early)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":2,"a":"Janamejaya (early)","b":"Prācinvān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":3,"a":"Prācinvān","b":"Saṃyāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":4,"a":"Saṃyāti","b":"Ahaṃpāti","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":5,"a":"Ahaṃpāti","b":"Sārvabhauma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":6,"a":"Sārvabhauma","b":"Jayatsena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":7,"a":"Jayatsena","b":"Arācīna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":8,"a":"Arācīna","b":"Mahābhauma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":9,"a":"Mahābhauma","b":"Ayutanāyī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":10,"a":"Ayutanāyī","b":"Akrodhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":11,"a":"Akrodhana","b":"Devātithi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":12,"a":"Devātithi","b":"Ṛcaḥ","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":13,"a":"Ṛcaḥ","b":"Ṛkṣa (early)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":14,"a":"Ṛkṣa (early)","b":"Matināra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":15,"a":"Matināra","b":"Taṃsu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":16,"a":"Taṃsu","b":"Ilina","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":17,"a":"Ilina","b":"Duḥṣanta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":18,"a":"Duḥṣanta","b":"Bharata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":19,"a":"Bharata","b":"Bhumanyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":20,"a":"Bhumanyu","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":21,"a":"Suhotra","b":"Hastī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":22,"a":"Hastī","b":"Vikuṇṭhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":23,"a":"Vikuṇṭhana","b":"Ajamīḍha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":24,"a":"Ajamīḍha","b":"Saṃvaraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":25,"a":"Saṃvaraṇa","b":"Kuru","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":26,"a":"Kuru","b":"Viḍūratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":27,"a":"Viḍūratha","b":"Arugvān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":28,"a":"Arugvān","b":"Parikṣit (early)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":29,"a":"Parikṣit (early)","b":"Bhīmasena (early)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":30,"a":"Bhīmasena (early)","b":"Pratīpa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"MB_Puru_Shantanu","i":31,"a":"Pratīpa","b":"Śantanu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":1,"a":"Kuru","b":"Jahnu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":2,"a":"Jahnu","b":"Suratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":3,"a":"Suratha","b":"Vidūratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":4,"a":"Vidūratha","b":"Sārvabhauma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":5,"a":"Sārvabhauma","b":"Jayasena","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":6,"a":"Jayasena","b":"Rādhika","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":7,"a":"Rādhika","b":"Ayutāyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":8,"a":"Ayutāyu","b":"Akrodhana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":9,"a":"Akrodhana","b":"Devātithi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":10,"a":"Devātithi","b":"Ṛkṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":11,"a":"Ṛkṣa","b":"Dilīpa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":12,"a":"Dilīpa","b":"Pratīpa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Jahnu_Shantanu","i":13,"a":"Pratīpa","b":"Śantanu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":1,"a":"Kuru","b":"Sudhanus","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":2,"a":"Sudhanus","b":"Suhotra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":3,"a":"Suhotra","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":4,"a":"Cyavana","b":"Kṛtī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":5,"a":"Kṛtī","b":"Uparicara Vasu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":6,"a":"Uparicara Vasu","b":"Bṛhadratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":7,"a":"Bṛhadratha","b":"Jarāsandha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":8,"a":"Jarāsandha","b":"Sahadeva (Magadha)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":9,"a":"Sahadeva (Magadha)","b":"Somāpi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Kuru_Sudhanus_Magadha","i":10,"a":"Somāpi","b":"Śrutaśravā","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Brihadratha_Kushagra","i":1,"a":"Bṛhadratha","b":"Kuśāgra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Brihadratha_Kushagra","i":2,"a":"Kuśāgra","b":"Ṛṣabha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Brihadratha_Kushagra","i":3,"a":"Ṛṣabha","b":"Satyahita","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Brihadratha_Kushagra","i":4,"a":"Satyahita","b":"Puṣpavān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Brihadratha_Kushagra","i":5,"a":"Puṣpavān","b":"Jahu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":1,"a":"Divodāsa","b":"Mitrāyu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":2,"a":"Mitrāyu","b":"Cyavana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":3,"a":"Cyavana","b":"Sudāsa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":4,"a":"Sudāsa","b":"Sahadeva (Pāñcāla)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":5,"a":"Sahadeva (Pāñcāla)","b":"Somaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":6,"a":"Somaka","b":"Pṛṣata","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":7,"a":"Pṛṣata","b":"Drupada","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":8,"a":"Drupada","b":"Dhṛṣṭadyumna","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Panchala","i":9,"a":"Dhṛṣṭadyumna","b":"Dhṛṣṭaketu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Bahlika","i":1,"a":"Pratīpa","b":"Bāhlīka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Bahlika","i":2,"a":"Bāhlīka","b":"Somadatta","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":1,"a":"Parīkṣit (postwar)","b":"Janamejaya (postwar)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":2,"a":"Janamejaya (postwar)","b":"Śatānīka (first)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":3,"a":"Śatānīka (first)","b":"Sahasrānīka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":4,"a":"Sahasrānīka","b":"Aśvamedhaja","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":5,"a":"Aśvamedhaja","b":"Asīmakṛṣṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":6,"a":"Asīmakṛṣṇa","b":"Nemicakra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":7,"a":"Nemicakra","b":"Citraratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":8,"a":"Citraratha","b":"Śuciratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":9,"a":"Śuciratha","b":"Vṛṣṭimān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":10,"a":"Vṛṣṭimān","b":"Suṣeṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":11,"a":"Suṣeṇa","b":"Sunītha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":12,"a":"Sunītha","b":"Nṛcakṣu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":13,"a":"Nṛcakṣu","b":"Sukhīnala","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":14,"a":"Sukhīnala","b":"Pariplava","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":15,"a":"Pariplava","b":"Sunaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":16,"a":"Sunaya","b":"Medhāvī","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":17,"a":"Medhāvī","b":"Nṛpañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":18,"a":"Nṛpañjaya","b":"Dūrva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":19,"a":"Dūrva","b":"Timi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":20,"a":"Timi","b":"Bṛhadratha (Paurava)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":21,"a":"Bṛhadratha (Paurava)","b":"Sudāsa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":22,"a":"Sudāsa","b":"Śatānīka (second)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":23,"a":"Śatānīka (second)","b":"Durdamana","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":24,"a":"Durdamana","b":"Mahīnara","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":25,"a":"Mahīnara","b":"Daṇḍapāṇi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":26,"a":"Daṇḍapāṇi","b":"Nimi","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Paurava","i":27,"a":"Nimi","b":"Kṣemaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":1,"a":"Bṛhadbala","b":"Bṛhadraṇa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":2,"a":"Bṛhadraṇa","b":"Ūrukriya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":3,"a":"Ūrukriya","b":"Vatsavṛddha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":4,"a":"Vatsavṛddha","b":"Prativyoma","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":5,"a":"Prativyoma","b":"Bhānu","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":6,"a":"Bhānu","b":"Divāka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":7,"a":"Divāka","b":"Vāhinīpati","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":8,"a":"Vāhinīpati","b":"Sahadeva (Ikṣvāku)","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":9,"a":"Sahadeva (Ikṣvāku)","b":"Bṛhadaśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":10,"a":"Bṛhadaśva","b":"Bhānumān","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":11,"a":"Bhānumān","b":"Pratīkāśva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":12,"a":"Pratīkāśva","b":"Supratīka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":13,"a":"Supratīka","b":"Marudeva","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":14,"a":"Marudeva","b":"Sunakṣatra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":15,"a":"Sunakṣatra","b":"Puṣkara","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":16,"a":"Puṣkara","b":"Antarikṣa","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":17,"a":"Antarikṣa","b":"Sutapas","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":18,"a":"Sutapas","b":"Amitrajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":19,"a":"Amitrajit","b":"Bṛhadrāja","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":20,"a":"Bṛhadrāja","b":"Barhis","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":21,"a":"Barhis","b":"Kṛtañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":22,"a":"Kṛtañjaya","b":"Raṇañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":23,"a":"Raṇañjaya","b":"Sañjaya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":24,"a":"Sañjaya","b":"Śākya","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":25,"a":"Śākya","b":"Śuddhoda","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":26,"a":"Śuddhoda","b":"Lāṅgala","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":27,"a":"Lāṅgala","b":"Prasenajit","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":28,"a":"Prasenajit","b":"Kṣudraka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":29,"a":"Kṣudraka","b":"Raṇaka","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":30,"a":"Raṇaka","b":"Suratha","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R04 epic","g":"BP_Postwar_Ikshvaku","i":31,"a":"Suratha","b":"Sumitra","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":1,"a":"Bhūmigupta","b":"Jayagupta","x":86,"y":73,"m":0,"n":3,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":2,"a":"Jayagupta","b":"Dharmagupta","x":73,"y":91,"m":3,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":3,"a":"Dharmagupta","b":"Harṣagupta","x":91,"y":67,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":4,"a":"Harṣagupta","b":"Bhīmagupta","x":67,"y":34,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":5,"a":"Bhīmagupta","b":"Maṇigupta","x":34,"y":37,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":6,"a":"Maṇigupta","b":"Viṣṇugupta","x":37,"y":46,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Gopāla","i":7,"a":"Viṣṇugupta","b":"Jinagupta","x":46,"y":71,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Mahiṣapāla","i":9,"a":"Varasiṃha","b":"Jayasiṃha","x":49,"y":71,"m":0,"n":2,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Mahiṣapāla","i":10,"a":"Jayasiṃha","b":"Bhuvanasiṃha","x":71,"y":41,"m":2,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":12,"a":"Elam","b":"Pelam","x":90,"y":81,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":13,"a":"Pelam","b":"Melam","x":81,"y":89,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":14,"a":"Melam","b":"Cammim","x":89,"y":42,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":15,"a":"Cammim","b":"Dhaskam","x":42,"y":37,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":16,"a":"Dhaskam","b":"Valumca","x":37,"y":31,"m":0,"n":6,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":17,"a":"Valumca","b":"Humtim","x":31,"y":40,"m":6,"n":8,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":18,"a":"Humtim","b":"Hurmā","x":40,"y":50,"m":8,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":19,"a":"Hurmā","b":"Tuske","x":50,"y":41,"m":0,"n":8,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":20,"a":"Tuske","b":"Prasaphum","x":41,"y":38,"m":8,"n":6,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":21,"a":"Prasaphum","b":"Pava","x":38,"y":46,"m":6,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":22,"a":"Pava","b":"Dāsti","x":46,"y":40,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":23,"a":"Dāsti","b":"Camba","x":40,"y":71,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":24,"a":"Camba","b":"Kamkam","x":71,"y":54,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":25,"a":"Kamkam","b":"Syananda","x":54,"y":40,"m":0,"n":6,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":26,"a":"Syananda","b":"Phukom","x":40,"y":58,"m":6,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":27,"a":"Phukom","b":"Simghu","x":58,"y":49,"m":0,"n":6,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":28,"a":"Simghu","b":"Julam","x":49,"y":73,"m":6,"n":3,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":29,"a":"Julam","b":"Lukam","x":73,"y":40,"m":3,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":30,"a":"Lukam","b":"Thoram","x":40,"y":71,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":31,"a":"Thoram","b":"Thuko","x":71,"y":83,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":32,"a":"Thuko","b":"Varmma","x":83,"y":73,"m":0,"n":6,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":33,"a":"Varmma","b":"Gumjam","x":73,"y":72,"m":6,"n":7,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":34,"a":"Gumjam","b":"Puska","x":72,"y":81,"m":7,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":35,"a":"Puska","b":"Tyapami","x":81,"y":54,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":36,"a":"Tyapami","b":"Mugamam","x":54,"y":58,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":37,"a":"Mugamam","b":"Śasaru","x":58,"y":63,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":38,"a":"Śasaru","b":"Guṇṇam","x":63,"y":74,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":39,"a":"Guṇṇam","b":"Khimbun","x":74,"y":71,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":40,"a":"Khimbun","b":"Girijam","x":71,"y":81,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":41,"a":"Girijam","b":"Khuramja","x":81,"y":78,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Nepal provisional","g":"Kirāta","i":42,"a":"Khuramja","b":"Khigu","x":78,"y":85,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":1,"a":"大同意王","b":"意樂","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":2,"a":"意樂","b":"善德","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":3,"a":"善德","b":"最勝","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":4,"a":"最勝","b":"長淨","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":5,"a":"長淨","b":"持養","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":6,"a":"持養","b":"端嚴","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":7,"a":"端嚴","b":"近端嚴","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":8,"a":"近端嚴","b":"有端嚴","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":9,"a":"有端嚴","b":"極端嚴","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":10,"a":"極端嚴","b":"愛樂","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":11,"a":"愛樂","b":"善樂","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":12,"a":"善樂","b":"能捨","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":13,"a":"能捨","b":"極捨","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":14,"a":"極捨","b":"支車","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":15,"a":"支車","b":"嚴車","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":16,"a":"嚴車","b":"小海","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":17,"a":"小海","b":"中海","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":18,"a":"中海","b":"大海","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":19,"a":"大海","b":"瑞鳥","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":20,"a":"瑞鳥","b":"大瑞鳥","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":21,"a":"大瑞鳥","b":"香草","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":22,"a":"香草","b":"近香草","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":23,"a":"近香草","b":"大香草","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":24,"a":"大香草","b":"善見","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":25,"a":"善見","b":"大善見","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":26,"a":"大善見","b":"極愛","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":27,"a":"極愛","b":"大愛","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":28,"a":"大愛","b":"妙聲","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":29,"a":"妙聲","b":"大妙聲","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":30,"a":"大妙聲","b":"作光","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":31,"a":"作光","b":"有威","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":32,"a":"有威","b":"廣大","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":33,"a":"廣大","b":"大彌樓","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":34,"a":"大彌樓","b":"有彌樓","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":35,"a":"有彌樓","b":"廣慧","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":36,"a":"廣慧","b":"艷光","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":37,"a":"艷光","b":"有艷","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"pair_scan","r":"R06 Chinese","g":"T1450","i":38,"a":"有艷","b":"有大艷","x":null,"y":null,"m":0,"n":0,"exact":false}
+{"event":"control","label":"Greek target","first_years":52,"second_years":20,"residual_first":0,"residual_second":0,"scope":"target","exact_numeric":true,"eligible":false,"reason":"Also names Kradeuas as Boudyas’s son; his term is unspecified. Source report, not independently verified."}
+{"event":"control","label":"Lunar dynasty candidate","first_years":null,"second_years":null,"residual_first":null,"residual_second":null,"scope":"genealogy","exact_numeric":false,"eligible":false,"reason":"Brahmā appoints Soma over specified celestial/priestly domains; Budha fathers Purūravas. No term or serial royal succession asserted."}
+{"event":"control","label":"Sri Lanka Pāli control","first_years":52,"second_years":32,"residual_first":0,"residual_second":12,"scope":"individual","exact_numeric":false,"eligible":false,"reason":"52 matches; 32 differs by 12. Dīpavaṃsa parallel is related Buddhist transmission."}
+{"event":"control","label":"Median control","first_years":53,"second_years":22,"residual_first":1,"residual_second":2,"scope":"individual","exact_numeric":false,"eligible":false,"reason":"Both differ (+1,+2). Cyaxares succeeds Phraortes. Deioces was elected, not appointed by Dionysus."}
+{"event":"control","label":"Hebrew actual succession","first_years":52,"second_years":16,"residual_first":0,"residual_second":-4,"scope":"individual","exact_numeric":false,"eligible":false,"reason":"2 Kings 15:2,32–33: Judah, not India."}
+{"event":"control","label":"Hebrew number coincidence","first_years":52,"second_years":20,"residual_first":0,"residual_second":0,"scope":"parallel","exact_numeric":true,"eligible":false,"reason":"2 Kings 15:2,27; Judah vs Israel. An exact pair of numbers does not imply succession."}
+{"event":"control","label":"Persian epic control","first_years":40,"second_years":30,"residual_first":-12,"residual_second":10,"scope":"individual","exact_numeric":false,"eligible":false,"reason":"Compare Tahmuras opening; Persian civilizing traditions do not supply the target reigns."}
+{"event":"control","label":"Matsya scope control","first_years":52,"second_years":null,"residual_first":0,"residual_second":null,"scope":"aggregate","exact_numeric":false,"eligible":false,"reason":"52 as group duration in this reading, not an individual reign. Variant traditions must remain separate."}
+{"event":"control","label":"Kashmir scope control","first_years":null,"second_years":null,"residual_first":null,"residual_second":null,"scope":"aggregate","exact_numeric":false,"eligible":false,"reason":"1.54: 1266 years assigned to 52 missing kings; 52 is a count, not a reign."}
+{"event":"identities","candidate":"Brahmā → Soma → Budha → Purūravas","basis":"BP 9.14.3, 13–15; VP 4.6","structural":"Appointment + two successive father–son edges","reigns":"52 / 20 not attested","test":"Appointment is over Brahmins, plants and stars; friend and Indian kingship not attested; names not independently equivalent.","status":"STRUCTURAL LEAD ONLY","source":"BP 9.14"}
+{"event":"identities","candidate":"Boudyas = Budha; Kradeuas = Purūravas","basis":"Max Duncker, History of Antiquity, vol. IV (1879 English ed.)","structural":"Genealogical proposal independently pre-dates this study","reigns":"No 52/20 proof","test":"Kradeuas identification depends on conjectural Greek-name alteration; retain the transmitted form.","status":"UNPROVEN; NO EMENDATION","source":"Duncker 1879"}
+{"event":"identities","candidate":"Indra / Aśvatthāman","basis":"Kosambi (1952), Ancient Kosala and Magadha","structural":"Historical interpretation, not a source-local succession","reigns":"MB Aśvatthāman exile ≠ reign","test":"No Budha son or exact reign pair. MB 10.16 is a punitive narrative.","status":"NOT ESTABLISHED","source":"Kosambi 1952"}
+{"event":"identities","candidate":"Spatembas / Saptāmbhas","basis":"Published Purana Bulletin discussion","structural":"Conjectural Sanskrit compound; not an attested king","reigns":"No individual terms","test":"Neither spelling reconstruction nor seven/saptarṣi association establishes a ruler.","status":"NOT ESTABLISHED","source":"Purana Bulletin"}
+{"event":"identities","candidate":"Pṛthu / Balarāma / Manu and remaining R06 candidates","basis":"Retain all prior comparisons","structural":"Civilizing or genealogical motifs","reigns":"No exact pair established","test":"No accepted four-node correspondence with exact source terms and 153 serial rulers.","status":"OPEN","source":"Arrian 8"}
+{"event":"ethnonyms","people":"Kamboja / Sudakṣiṇa","locus":"MB 5.19.21; 7.6","role":"Named king with Śakas and Yavanas; Kauravas","external":"Iranian-language frontier association; exact territory disputed","status":"Textual participation, modern boundary not inferred","source":"MB 5.19"}
+{"event":"ethnonyms","people":"Śaka","locus":"MB 5.19.21; 6.20.13","role":"Named people in Kaurava contingents","external":"Old Persian Sakā","status":"Ethnonym correspondence, not national identity","source":"DNa"}
+{"event":"ethnonyms","people":"Yavana","locus":"MB 5.19.21; 6.20.13","role":"Named people in Kaurava contingents","external":"Old Persian Yaunā (Ionians)","status":"Semantic history wider than one Greek polity","source":"DNa"}
+{"event":"ethnonyms","people":"Pahlava","locus":"MB 6.20.13","role":"Named with Kṛpa’s contingent","external":"Old Persian Parthava, compare Middle Persian Pahlaw","status":"Iranian-linked ethnonym; no named Parthian sovereign in this verse","source":"MB 6.20"}
+{"event":"ethnonyms","people":"Bāhlīka","locus":"MB 6.20.10","role":"Portion of Bāhlīka people; also distinct epic name","external":"Old Persian Bāxtriš, Bactria","status":"Plausible geographic/ethnonym comparison; not personal identity","source":"DNa"}
+{"event":"ethnonyms","people":"Gāndhāra / Śakuni","locus":"MB 7.6","role":"Named Gandhāra contingent / king","external":"DNa Gadāra","status":"Northwest frontier; not automatically modern Iran","source":"MB 7.6"}
+{"event":"ethnonyms","people":"Cīna / Kirāta / Bhagadatta","locus":"MB 5.19.14–15","role":"Contingent described with Bhagadatta","external":"Chinese/Himalayan associations debated","status":"Textual groups; no independent Chinese chronicle confirmation","source":"MB 5.19"}
+{"event":"ethnonyms","people":"Sindhu-Sauvīra / Jayadratha","locus":"MB 5.19.19","role":"Named ruler and force","external":"Indus region","status":"Not automatically Iranian","source":"MB 5.19"}
+{"event":"ethnonyms","people":"Pārada","locus":"Harivaṃśa 14.3–4","role":"Sagara episode (not war)","external":"Iranian frontier associations possible","status":"Do not introduce as war participant from another event","source":"Harivamsa"}
+{"event":"rivers","form":"Rasā","language":"Vedic Sanskrit","locus":"RV 10.75.6","source":"RV 10.75 Sayana","referent":"River in Sindhu hymn","status":"Named river; location unresolved"}
+{"event":"rivers","form":"Raŋhā","language":"Avestan","locus":"Vd 1.19","source":"Avesta Vd 1","referent":"Waters of Raŋhā","status":"Cognate comparison; geography unresolved"}
+{"event":"rivers","form":"Arang","language":"Middle Persian (translated witness)","locus":"Bundahišn ch. 1","source":"Bundahishn","referent":"Cosmological river","status":"Related name tradition; translation only here"}
+{"event":"rivers","form":"Ῥᾶ / Rha","language":"Greek","locus":"Ptolemy Geog. 6.14","source":"Ptolemy Geography","referent":"Conventionally Volga, Caspian geography","status":"Geographic identification; no proof of same Vedic referent"}
+{"event":"rivers","form":"phalarasaḥ (फलरसः)","language":"Sanskrit","locus":"MB CE 6.8.23","source":"MB 6.8","referent":"Jambū fruit juice becomes a river","status":"Not the proper noun Rasā; do not equate with Rha"}
+{"event":"rivers","form":"Uttarakuru","language":"Sanskrit","locus":"MB 2.25.11–15","source":"MB 2.25","referent":"Northern Kurus, no entry or battle","status":"Not a demonstrated Russian polity"}
+{"event":"rivers","form":"Волга / Двина / Днѣпръ","language":"Old East Slavic","locus":"Primary Chronicle, introduction","source":"Primary Chronicle","referent":"Volga, Dvina, Dnieper","status":"Independent regional geographic text; not an epic synchronism"}
+{"event":"rivers","form":"媯水 (Gui)","language":"Classical Chinese","locus":"Shiji 123","source":"Shiji 123","referent":"River north of Daxia; conventionally Oxus/Amu Darya","status":"Geographical comparison; not a demonstrated link to Cakṣus"}
+{"event":"rivers","form":"Cakṣus / Sītā / Bhadrā / Alakanandā","language":"Sanskrit","locus":"BP 5.17.4–8","source":"BP 5.17","referent":"Four cosmographic branches","status":"Exact modern river mapping open"}
+{"event":"coverage","region":"India: 18 Purāṇas + Vāyu, Narasiṃha; epic","review":"R01–R06 corpus, R07 targeted Sanskrit additions","limit":"Selected verses/registers; manuscript and commentary collation not exhaustive"}
+{"event":"coverage","region":"Sri Lanka","review":"Pāli Mahāvaṃsa and Dīpavaṃsa comparison","limit":"52/32 rejection; related traditions, not independent witnesses"}
+{"event":"coverage","region":"Iran, Afghanistan, Central Asia","review":"Avesta; Old Persian DNa; Greek Median history; Persian epic; Chinese Shiji","limit":"Ethnonym/river controls; no 153 sequence"}
+{"event":"coverage","region":"China","review":"Shiji 123; R06 T1450 register","limit":"Chinese-language geographical and genealogical witnesses, not war confirmation"}
+{"event":"coverage","region":"Nepal, Tibet, Singapore","review":"R06 source-local registers and catalogue leads","limit":"43 Nepal reign entries (translation/provisional); Tibetan/Singapore limited"}
+{"event":"coverage","region":"Greece and Latin Europe","review":"Arrian; R05 classical textual witnesses; Herodotus; Ptolemy","limit":"153 classical report; no full surviving list"}
+{"event":"coverage","region":"Russia / East Europe","review":"Old East Slavic Primary Chronicle; Greek Rha; Avestan cognates","limit":"Actual regional names, no war identification"}
+{"event":"coverage","region":"West Asia","review":"Hebrew Kings; Sumerian King List Oxford translation and prism catalogue","limit":"Parallel monarchies and independent dynasties; no matching sequence established"}
+{"event":"coverage","region":"Other European and Asian corpora","review":"Not exhaustively accessible / not independently collated","limit":"Japan, Korea, Southeast Asia beyond R06, Caucasus, Baltic, Norse, other Slavic and European archives remain open"}
+{"event":"commentaries","author":"Sāyaṇa","work":"Ṛgveda Bhāṣya","locus":"10.75.6","source":"RV 10.75 Sayana","sa":"paścāt susartvā rasayā śvetyā tyā kubhayā mehatnvā ca saha sajūrbhava","en":"Be united with Susartu, Rasā, Śvetyā, Tyā, Kubhā and Mehatnu.","finding":"Places the named Rasā in the river hymn; does not name the Volga. Do not confuse with epic phalarasaḥ."}
+{"event":"commentaries","author":"Viśvanātha Cakravartin (quotation in later purport)","work":"BP 9.14.3 gloss, quoted witness only","locus":"9.14.3","source":"Visvanatha quotation","sa":"dṛgbhya ānandāśrubhya ata evāmṛtamayaḥ","en":"From the eyes, from tears of joy; hence filled with nectar.","finding":"Birth of Soma interpretation; not a reign-length gloss. Full original commentary edition not collated."}
+{"event":"commentaries","author":"R07 research note (not traditional commentary)","work":"Succession and chronology","locus":"Arrian 8; BP 9.14; VP 4.6","source":"BP 9.14","sa":"Soma → Budha → Purūravas","en":"Compare appointment and descent, never replace the transmitted Greek names.","finding":"Duncker proposed a partial reconciliation; the candidate lacks both reign terms and proof of royal succession. 72 years applies to two rulers, not 153 generations."}
+{"event":"commentaries","author":"R07 research note (not traditional commentary)","work":"War and textual geography","locus":"MB 5.19; 6.20; 6.8; 2.25","source":"MB 6.20","sa":"शकैः किरातैर्यवनैः पह्लवैश्च","en":"The epic names Pahlavas, Śakas, Kirātas and Yavanas.","finding":"External ethnonyms do not independently establish the historical event; phalarasaḥ is not Rasā."}
+{"event":"commentaries","author":"R07 research note (not traditional commentary)","work":"Exact and rejected matches","locus":"Matsya 273.23; Mahāvaṃsa 2; Herodotus 1.102; 2 Kings 15","source":"Arrian 8","sa":"52 + 20 = 72","en":"Only adjacent individual rulers, with the same relationship and documentary scope, qualify.","finding":"The Matsya aggregate, 52/32 Buddhist pair, 53/22 Median pair and 52/20 separate Hebrew kingdoms are not valid matches."}
+{"event":"passages","region":"Greek","language":"Greek","source":"Arrian 8","locus":"8.1–3","raw":"πεντήκοντα καὶ δύο ἔτεα … τὸν πατέρα … τὸν δὲ παῖδα εἴκοσιν ἔτεα","en":"Spatembas ruled 52 years; his son Boudyas 20; Boudyas’s son Kradeuas followed.","finding":"72 years for the two reigns only. No generational constant, founder epoch or reign for Kradeuas."}
+{"event":"passages","region":"India","language":"Sanskrit","source":"BP 9.14","locus":"9.14.3, 14–15","raw":"viprauṣadhyuḍugaṇānāṃ brahmaṇā kalpitaḥ patiḥ … tasyātmayonirakṛta budha ityabhidhāṃ nṛpa … tataḥ purūravā jajñe ilāyāṃ ya udāhṛtaḥ","en":"Brahmā appoints Soma lord over Brahmins, plants and stars; the boy is named Budha; Purūravas is born to Budha and Ilā.","finding":"Structural succession candidate, not explicitly the three successive kings or reign years in Arrian."}
+{"event":"passages","region":"India","language":"Sanskrit","source":"Matsya 273.23","locus":"273.23","raw":"आन्ध्राः श्रीपार्व्वतीयाश्च ते द्विपञ्चाशतं समाः","en":"The Āndhras / Śrīparvatīyas are assigned fifty-two years in this reading.","finding":"Collective interval, not the individual term of Spatembas."}
+{"event":"passages","region":"Sri Lanka","language":"Pāli","source":"Mahavamsa Pali","locus":"2.28–31","raw":"Dvāpaññāseva vassāni … Rajjaṃ dvattiṃsavassāni","en":"Bimbisāra reigned 52 years; his son Ajātasattu ruled 32.","finding":"Fails exact pair by 12 years."}
+{"event":"passages","region":"Iran / Media","language":"Greek","source":"Herodotus 1.102","locus":"1.102–103","raw":"τρία καὶ πεντήκοντα ἔτεα … δύο καὶ εἴκοσι ἔτεα","en":"Deioces 53 years; Phraortes 22; Cyaxares succeeds.","finding":"Same succession shape, different durations; no evidence of Indian identity."}
+{"event":"passages","region":"West Asia","language":"Hebrew","source":"Hebrew 2 Kings 15","locus":"15:2,27,32–33","raw":"חמשים ושתים שנה … עשרים שנה … שש עשרה שנה","en":"52 years for Uzziah; 20 for Pekah of Israel; 16 for Jotham of Judah.","finding":"52 and 20 belong to different kingdoms; no serial match."}
+{"event":"passages","region":"Iran & Central Asia","language":"Sanskrit","source":"MB 5.19","locus":"5.19.21","raw":"सुदक्षिणश्च काम्बोजो यवनैश्च शकैस्तथा । उपाजगाम कौरव्यमक्षौहिण्या विशां पते ॥","en":"Kamboja Sudakṣiṇa arrived with Yavanas and Śakas to join the Kaurava side.","finding":"A named Kamboja ruler and named ethnonyms, not modern nationality."}
+{"event":"passages","region":"East / Himalayan Asia","language":"Sanskrit","source":"MB 5.19","locus":"5.19.14–15","raw":"तस्य चीनैः किरातैश्च","en":"Bhagadatta is described with Cīnas and Kirātas.","finding":"Epic participation, not a Chinese-annal confirmation of the war."}
+{"event":"passages","region":"Iran & Central Asia","language":"Sanskrit","source":"MB 6.20","locus":"6.20.13","raw":"शकैः किरातैर्यवनैः पह्लवैश्च","en":"Śakas, Kirātas, Yavanas and Pahlavas are associated with Kṛpa’s contingent.","finding":"Explicit Pahlava ethnonym; does not name an Iranian king."}
+{"event":"passages","region":"Northwest","language":"Sanskrit","source":"MB 6.20","locus":"6.20.10","raw":"बाह्लीकानामेकदेशः","en":"A portion of the Bāhlīkas is named.","finding":"Bāhlīka people/place and the epic royal personal name must not be conflated."}
+{"event":"passages","region":"Iran & Central Asia","language":"Sanskrit","source":"Harivamsa","locus":"14.3–4","raw":"शका यवनकाम्बोजाः पह्लवाः पारदैः सह","en":"Śakas, Yavanas, Kambojas, Pahlavas and Pāradas.","finding":"Sagara narrative, not the Mahābhārata battle roster."}
+{"event":"passages","region":"Iran","language":"Old Persian (transliteration)","source":"DNa","locus":"22–29","raw":"Parthava · Bāxtriš · Gadāra · Sakā · Yaunā · Suguda · Hiduš","en":"Darius’s inscription lists Parthia, Bactria, Gandhāra, Saka, Ionians, Sogdia, India.","finding":"External ethnonym corroboration only; no Kamboja name and no war or 153 list."}
+{"event":"passages","region":"China / Central Asia","language":"Classical Chinese","source":"Shiji 123","locus":"Dayuan account","raw":"大夏在大宛西南二千餘里媯水南","en":"Daxia (Bactria) lies southwest of Dayuan, south of the Gui river.","finding":"A geographical witness to Central Asian regions; not a king list or war record."}
+{"event":"passages","region":"Northern Eurasia","language":"Vedic Sanskrit","source":"RV 10.75 Sayana","locus":"10.75.6","raw":"susártvā rasáyā śvetyā́ tyā́","en":"Rasā appears with other rivers in the Sindhu hymn.","finding":"An actual river name. Specific identification with the Volga is not established by the hymn."}
+{"event":"passages","region":"Iran / Eurasia","language":"Avestan","source":"Avesta Vd 1","locus":"1.19","raw":"upa. aoδaēṣ̌u. raŋhaiiā̊.","en":"By the waters of Raŋhā.","finding":"Compare cognate Rasā; a linguistic relation is not a fixed common ancient river."}
+{"event":"passages","region":"European / Eurasian geography","language":"Greek","source":"Ptolemy Geography","locus":"6.14.1–4","raw":"Ῥᾶ ποταμοῦ","en":"The Rha river in Caspian geography (conventionally identified with Volga).","finding":"Actual geographical witness, not evidence of a Kurukṣetra war link."}
+{"event":"passages","region":"Northern Eurasia proposal","language":"Sanskrit","source":"MB 6.8","locus":"6.8.23 (CE)","raw":"तस्या जम्ब्वाः फलरसो नदी भूत्वा जनाधिप । मेरुं प्रदक्षिणं कृत्वा संप्रयात्युत्तरान्कुरून् ॥","en":"The fruit juice of that Jambū tree becomes a river, circles Meru and travels to the northern Kurus.","finding":"phalarasaḥ = fruit juice; not the feminine proper name Rasā, nor an explicit Russia/Volga toponym."}
+{"event":"passages","region":"Northern Eurasia proposal","language":"Sanskrit","source":"MB 2.25","locus":"2.25.11–15","raw":"उत्तराः कुरवो ह्येते नात्र युद्धं प्रवर्तते … न प्रवेक्ष्यामि वो देशं","en":"These are the northern Kurus; no battle is conducted here. Arjuna says he will not enter their country.","finding":"Separate conquest narrative: no combat here; no modern Russia identification or war attendance."}
+{"event":"passages","region":"Purāṇic geography","language":"Sanskrit","source":"BP 5.17","locus":"5.17.4–8","raw":"sītā … alakanandā … cakṣuḥ … bhadrā","en":"Four branches in Purāṇic cosmography.","finding":"Cakṣus/Oxus and other proposed real-world mappings need distinct philological and geographic proof."}
+{"event":"passages","region":"Russia / East Europe","language":"Old East Slavic","source":"Primary Chronicle","locus":"Geographic introduction","raw":"на верхъ Волгы, и на вѣрхъ Двины и на вѣрхъ Днѣпра","en":"The upper Volga, Dvina and Dnieper.","finding":"Local geographic witness, not an independent witness to the epic or the Greek king list."}
+{"event":"prior_purana_coverage","purana":"Brahma","status":"direct Sanskrit subset","detail":"4.117 ādirāja; not complete serial witness"}
+{"event":"prior_purana_coverage","purana":"Padma","status":"direct Sanskrit subset","detail":"1.8.120–124 Ilā / Sudyumna / Purūravas; no complete Magadha chain extracted"}
+{"event":"prior_purana_coverage","purana":"Viṣṇu","status":"direct Sanskrit","detail":"1.14–15; 4.1,6,10,19,23–24; core independent path"}
+{"event":"prior_purana_coverage","purana":"Śiva","status":"screened index only","detail":"Sanskrit Wikisource index and target-name search; no complete chain extracted"}
+{"event":"prior_purana_coverage","purana":"Bhāgavata","status":"direct Sanskrit","detail":"9.20–22; 12.1; core independent path"}
+{"event":"prior_purana_coverage","purana":"Nārada","status":"screened index only","detail":"Sanskrit Wikisource index and topic search; no complete chain extracted"}
+{"event":"prior_purana_coverage","purana":"Mārkaṇḍeya","status":"indexed lead / screening","detail":"Pargiter translation ch.101 genealogy; Sanskrit index located, chapter not fully accessed"}
+{"event":"prior_purana_coverage","purana":"Agni","status":"direct Sanskrit subset","detail":"278.28–31 variant genealogy; not entire dynasty list"}
+{"event":"prior_purana_coverage","purana":"Bhaviṣya","status":"direct Sanskrit subset + apparatus","detail":"3.1.6.21 Magadha naming; no complete target chain; Pargiter intro §§7–8,34,52"}
+{"event":"prior_purana_coverage","purana":"Brahmavaivarta","status":"screened passage lead","detail":"1.15 indexed candidate not target genealogy; no exhaustive review"}
+{"event":"prior_purana_coverage","purana":"Liṅga","status":"direct Sanskrit subset","detail":"1.67.1–13 Yayāti partition; distinct contemporaneous branches; no complete Magadha chain extracted"}
+{"event":"prior_purana_coverage","purana":"Varāha","status":"direct Sanskrit subset","detail":"17 local king narrative; not target chain"}
+{"event":"prior_purana_coverage","purana":"Skanda","status":"screened passage lead","detail":"Avanti Reva 155 unrelated Ikṣvāku Cāṇakya; no target chain"}
+{"event":"prior_purana_coverage","purana":"Vāmana","status":"screened passage lead","detail":"79 indexed narrative, not complete royal chain"}
+{"event":"prior_purana_coverage","purana":"Kūrma","status":"direct Sanskrit subset","detail":"1.22 lunar / Haihaya material; no complete Magadha chain extracted"}
+{"event":"prior_purana_coverage","purana":"Matsya","status":"direct Sanskrit + apparatus","detail":"49–50; 271–273; selected e-text; full manuscript collation pending"}
+{"event":"prior_purana_coverage","purana":"Garuḍa","status":"direct Sanskrit subset + apparatus","detail":"1.140.1–29; 1.141.9–11; no later named succession here"}
+{"event":"prior_purana_coverage","purana":"Brahmāṇḍa","status":"direct Sanskrit e-text + apparatus","detail":"GRETIL mirror 2.74.109–241; Venkateśvara Press OCR; no folio collation"}
+{"event":"prior_purana_coverage","purana":"Vāyu (alternate Mahāpurāṇa lists)","status":"direct Sanskrit e-text + apparatus","detail":"Wikisource Uttarārdha 37.289–422 (continuous ch.99); source edition unidentified; no folio collation"}
+{"event":"prior_purana_coverage","purana":"Narasiṃha (supplement)","status":"secondary index lead","detail":"22 distinctive lunar genealogy; not independently extracted"}
+{"event":"open_issue","finding":"No verified exact 52 → 20 father–son pair in scanned independent registers; neither Soma nor Budha has the required term in the cited passages."}
+{"event":"open_issue","finding":"Dionysus, Spatembas, Boudyas and Kradeuas remain unidentified in Sanskrit; no emendation or phonetic resemblance treated as proof."}
+{"event":"open_issue","finding":"153 is a classical reported total, not a reconstructed, individually documented Sanskrit sequence. Conditional R06 slots and 154 textual/translation variant remain frozen."}
+{"event":"open_issue","finding":"Iranian-linked and Central Asian ethnonyms are attested in epic and foreign texts; no dated independent foreign confirmation of the war is established."}
+{"event":"open_issue","finding":"Rasā–Raŋhā–Rha cognacy is a lead, not identity of all rivers or proof of Russia in the epic. Cakṣus/Oxus unresolved."}
+{"event":"open_issue","finding":"Full manuscript-by-manuscript collation, additional Asian/European scripts and unexamined reigns are outstanding; do not convert missing values to zero."}
+{"event":"result","groups":60,"nonserial_epic":54,"positions":867,"known_pairs":254,"incomplete_pairs":553,"gaps":0,"exact_numeric":0,"independent_exact_pairs":0,"greek_report_153":true,"verified_full_sanskrit_sequence":false,"identity":null}
