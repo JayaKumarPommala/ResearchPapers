@@ -1,6 +1,8 @@
-# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.3 — supplementary six-issue audit)
+# Megasthenes and Purāṇic chronological reconstruction — R05 synchronized chronology
 
-**Status: open; arithmetic reconstruction reproduced, independent 153/154 reigning monarchs not demonstrated.**
+**Latest: [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
+
+Earlier sections retain their original findings and witness labels; R05 supersedes the simplified Greek/Latin and parallel-count comparison without changing the baseline files.
 
 **Latest investigation: [v0.3 six-issue audit](investigation_v03.md).** Direct Vāyu/Brahmāṇḍa Sanskrit editions and verse-specific classical commentaries are now included in a supplementary ledger. The exact 14-year post-Nanda discrepancy has a witness-local numerical explanation: VA Maurya terms total 123 rather than 137, yielding the counterfactual 836-year sum. Classical commentaries establish distinct serial/elapsed-year readings and the relative Saptarṣi algorithm. No manuscript folios were independently collated; the baseline below is preserved as the historical v0.2 record. See v0.3 for current coverage and corrected source-specific interval readings.
 
@@ -148,3 +150,11 @@ Mahābhārata 1.89–90, 2.13–14, 2.22 and 2.31, Bhāgavata 9.12, 9.22, 10.72�
 - [epic_king_register.csv](epic_king_register.csv) — role-classified name and descriptor positions.
 - [validate_v04.py](validate_v04.py) — exhaustive defined variant matrix and deterministic diagnostics.
 - [diagnostics_v04.jsonl](diagnostics_v04.jsonl) — generated audit log.
+
+## 12. R05 — Synchronized chronology and classical transmission audit
+
+- [Report](investigation_v05.md) · [source/constraint register](v05_evidence.json) · [dynasty lanes](synchronized_dynasties.csv) · [event graph](event_constraints.csv).
+- Original-language editions of Arrian, Pliny (CLIII), Solinus (centum quinquaginta tres) agree on **153**; McCrindle's 1877 English Pliny has 154. The Latin manuscript origin of 154 is unverified. Neither count establishes a Sanskrit king sequence.
+- Direct MT/VA/BD counts of ten contemporary lines are 257/251/261, while Pargiter's edited comparison is 267. Kāśeya/Kālaka and Aśmaka/Śaka are retained as raw variants.
+- Seventeen relative event nodes, 17 edges, 84 ordered pairs, 52 unresolved pairs. Parīkṣit–Vajra paired installation; 15 years consultation with Dhṛtarāṣṭra; ordinal 36th year Yādava catastrophe. No absolute dates.
+- Run [validator](validate_v05.py) to reproduce [280 diagnostic events](diagnostics_v05.jsonl). [Static atlas](index.html) integrates the complete R01–R05 data and distinct commentary viewer.
