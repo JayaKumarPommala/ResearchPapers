@@ -1,4 +1,4 @@
-# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.1)
+# Megasthenes and Purāṇic chronological reconstruction — primary-text audit (v0.2)
 
 **Status: open; arithmetic reconstruction reproduced, independent 153/154 reigning monarchs not demonstrated.**  
 **Frozen constraints:** no epoch (including 6777 BCE or 3102 BCE), no change to text constants, no invented ruler, no inferred average reign, no fitting to the target count. Diagnostic logging is mandatory. All numbers are relative intervals and raw witness counts.
@@ -89,12 +89,12 @@ Literal same-unit, sequential-duration hypothesis including Bharata cannot match
 
 ## 7. Coverage and source limits
 
-The source register inventories 18 Mahāpurāṇas plus Vāyu and supplementary Narasiṃha. Direct Sanskrit extraction is strongest in VP, BP, Mt, Agni and Brahma. Vāyu, Brahmāṇḍa and Garuḍa are represented via Pargiter's published Sanskrit apparatus; they were not re-collated from manuscript images. He argues several dynasty witnesses share ancestral material and also regards the surviving Bhaviṣya edition as corrupt for this purpose (introduction §§7–8, 34, 52). This is his textual-historical assessment, not seven independent confirmations. Other Purāṇas are explicitly marked not audited instead of making a negative claim about their contents. The Bhāgavata commentary index was located, but the verse-specific classical Sanskrit glosses were not accessible in this run; no commentary interpretation is claimed as verified. The 1928 translation and 1913 apparatus corroborate parsing, not absolute history.
+The source register inventories 18 Mahāpurāṇas plus Vāyu and supplementary Narasiṃha. Direct Sanskrit extraction is strongest in VP, BP, Mt, Agni, Brahma and Garuḍa. Vāyu and Brahmāṇḍa are represented via Pargiter's published Sanskrit apparatus; they were not re-collated from manuscript images. He argues several dynasty witnesses share ancestral material and also regards the surviving Bhaviṣya edition as corrupt for this purpose (introduction §§7–8, 34, 52). This is his textual-historical assessment, not seven independent confirmations. Other Purāṇas are explicitly marked not audited instead of making a negative claim about their contents. The Bhāgavata commentary index was located, but the verse-specific classical Sanskrit glosses were not accessible in this run; no commentary interpretation is claimed as verified. The 1928 translation and 1913 apparatus corroborate parsing, not absolute history.
 
 ## 8. Reproducibility
 
 * `source_ledger.json`: all witness-specific slots, durations, intervals, evidence keys and coverage.
-* `witness_ledger.csv`: 373 records, with overlapping witnesses deliberately not deduplicated.
+* `witness_ledger.csv`: 496 records, with overlapping witnesses deliberately not deduplicated.
 * `hypothesis_153.csv` and `hypothesis_154.csv`: historical arithmetic audit only; all 153/154 slots.
 * `validate.py` and `diagnostics.jsonl`: deterministic checks and result log; Python stdlib only.
 * `source_coverage.csv`: audit coverage, pending source work.
@@ -124,3 +124,12 @@ Run `python3 validate.py` in this directory. A validation pass proves counts and
 - **HISTORICAL_ENDPOINT**: https://discovery.ucl.ac.uk/id/eprint/10170898/1/Chandragupta-Maurya.pdf
 - Pargiter, *The Purāṇa Text of the Dynasties of the Kali Age* (1913), printed pp.13–43, 67–76 and introduction. His normalized text is a collation, not a single manuscript.
 - K.D. Sethna, *Megasthenes and the Indian Chronology*, *Purāṇa* VIII(1) (1966), pp.30–34. Audit of argument, not adopted historical conclusion.
+
+## 10. Extended direct Sanskrit verification (v0.2)
+
+- Matsya 49.32 explicitly calls Bharadvāja King Vitatha, while 49.34 treats Bharadvāja as a seer who anoints his son when Vitatha is born. This is an internal variant/contradiction, not an excuse to add one to VP's explicit alias. The 49.9–10 connection from Antināra to Duṣyanta is not clear enough to manufacture a complete chronological chain. Additional partial genealogy records therefore preserve the discontinuity.
+- Matsya 50.28–34 presents a longer Bṛhadratha line through Kuśāgra, Vṛṣabha, Puṇyavat, Puṇya, Satyadhṛti, Dhanuṣa, Sarva, Sambhava, a second Bṛhadratha, Jarāsaṃdha and Sahadeva. This is an actual alternative to the direct VP/BP/Garuḍa parent link, and differs from Agni and Sethna. The second Bṛhadratha must not be silently removed. Mt 50.24 is syntactically uncertain; no normalized complete path asserted.
+- Garuḍa 1.140.27–29 corroborates VP's parallel Kuśāgra branch and Jarāsaṃdha as direct son of Bṛhadratha. 1.141.9–11 gives 21 post-Sahadeva names (22 inclusive Sahadeva). Its order of Śrutañjaya and Senajit is inverted relative to VP/BP. The later dynasties are not enumerated in this chapter. This third direct Bārhadratha list supports 21 explicit names, not automatic insertion of a 22nd, although Nirvṛti remains attested in Mt. Early 1.140 compressed ancestry is included separately as a candidate, not a definitive succession.
+- Matsya 273.2–17 gives 28 name/descriptor positions as transcribed, including ambiguous Saumya, but states 19 Andhra rulers (*ekonaviṃśatiḥ*) and 460 years. The 25 known duration terms sum to 364.5; 3 are unknown. Difference from aggregate: 95.5 years, not allocated to missing rulers. The first ruler Śiśuka and final Sulomā are kept as witnessed. No invented Kṛṣṇa or Skandhastambhi entries placed in this direct witness. The Pargiter collation remains separate.
+
+Sources: [Matsya 49](https://nithinpalal.com/granthalaya/purana/matsya/49), [Matsya 50](https://nithinpalal.com/granthalaya/purana/matsya/50), [Matsya 273](https://nithinpalal.com/granthalaya/purana/matsya/273), [Garuḍa Sanskrit text](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_garuDapurANa.htm), [Garuḍa 1.141](https://vmlt.in/books/garudapurana/garpur-1-141).
