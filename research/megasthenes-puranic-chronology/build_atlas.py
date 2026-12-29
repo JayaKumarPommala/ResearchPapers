@@ -13,7 +13,7 @@ def read_log(name):
         except json.JSONDecodeError: continue
     return rows
 s=read_json('source_ledger.json')
-r3=read_json('v03_evidence.json');r4=read_json('v04_evidence.json');r5=read_json('v05_evidence.json')
+r3=read_json('v03_evidence.json');r4=read_json('v04_evidence.json');r5=read_json('v05_evidence.json');r6=read_json('v06_evidence.json')
 datasets={
  'Sanskrit witness ledger (496)':s['rows'],
  'Epic context register (190)':read_csv('epic_king_register.csv'),
@@ -27,14 +27,18 @@ datasets={
  'R04 name variants':r4['path_variants'],
  'R05 classical witnesses':r5['greek_witnesses'],
  'R05 relative intervals':r5['relative_intervals'],
+ 'R06 conditional king slots (306)':read_csv('r06_king_slots.csv'),
+ 'R06 genealogy edges':read_csv('r06_path_edges.csv'),
+ 'R06 Nepal reigns (43)':read_csv('r06_nepal_reigns.csv'),
+ 'R06 Chinese names (39)':read_csv('r06_chinese_names.csv'),
  'Corpus coverage':read_csv('source_coverage.csv')
 }
-logs={k:read_log(n) for k,n in [('R01','diagnostics.jsonl'),('R03','diagnostics_v03.jsonl'),('R04','diagnostics_v04.jsonl'),('R05','diagnostics_v05.jsonl')]}
+logs={k:read_log(n) for k,n in [('R01','diagnostics.jsonl'),('R03','diagnostics_v03.jsonl'),('R04','diagnostics_v04.jsonl'),('R05','diagnostics_v05.jsonl'),('R06','diagnostics_v06.jsonl')]}
 assert len(datasets['Sanskrit witness ledger (496)'])==496
 assert len(datasets['Epic context register (190)'])==190
 assert len(logs['R05'])==280
 # Script literal must not contain a closing HTML-script tag.
-payload=json.dumps({'r5':r5,'r4':r4,'sources':{**s['policy']['citation_keys'],**r3['sources']},'datasets':datasets,'logs':logs},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+payload=json.dumps({'r5':r5,'r4':r4,'r6':r6,'sources':{**s['policy']['citation_keys'],**r3['sources']},'datasets':datasets,'logs':logs},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 template=(P/'atlas.template.html').read_text(encoding='utf-8')
 assert template.count('__RESEARCH_DATA__')==1
 (P/'index.html').write_text(template.replace('__RESEARCH_DATA__',payload),encoding='utf-8')
