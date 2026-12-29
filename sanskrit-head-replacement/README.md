@@ -346,6 +346,8 @@ Each commentary is maintained independently.
 - [Śaṅkara](commentaries/shankara.md)
 - [Cakrapāṇi](commentaries/cakrapani.md)
 
+- [Gaṅgāsahāya Śarman](commentaries/gangasahaya.md)
+
 ### Reading the evidence
 
 The Aśvins act on Dadhyañc and restore his original head. The Devī Bhāgavata assigns Viṣṇu’s replacement to Tvaṣṭṛ. The Śiva Purāṇa and Bhāgavata describe different restorations under Śiva’s authority. The Śiva Purāṇa’s wording at 2.4.17.50 distinguishes joining the head from assembling the gods. Other accounts describe a manifested form without a donor. No passage examined establishes a common historical surgical technique or a chain of transmission.
@@ -353,3 +355,103 @@ The Aśvins act on Dadhyañc and restore his original head. The Devī Bhāgavata
 ### Coverage limits
 
 The register samples relevant passages and variants. It does not collate all Purāṇas, manuscripts or commentaries. Further work remains on the Brahmavaivarta, Liṅga, Skanda, Matsya and Viṣṇu Purāṇas and on original medical commentaries such as Dalhaṇa and Cakrapāṇi. References in chapter ranges identify context, and excerpts are not substitutes for full editions. The sources do not describe a verified whole-head transplant.
+
+## Additional Purāṇic witnesses
+
+These entries preserve the distinctions among the linked editions. Sanskrit excerpts may be partial. The Skanda entries use IAST from the online edition. English is an editorial rendering.
+
+### Gaṇeśa — Brahmavaivarta 3.12.6–7
+
+**Group:** Head replacement
+
+> At Śani’s mere glance the head was severed. The head went to Goloka and entered Kṛṣṇa.
+
+**English:** Śani’s gaze is the cause. The original head is not restored to the child in this account.
+
+**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+
+[Source](undefined)
+
+### Gaṇeśa — Brahmavaivarta 3.12.17–18
+
+**Group:** Head replacement
+
+> The Lord, pleased by her praise, granted a boon, providing another elephant’s head and reviving it.
+
+**English:** The preceding verses describe the elephant and its mate. The wording of 17–18 varies in the online transcription. Consult 20–21 for the child’s restoration.
+
+**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+
+[Source](undefined)
+
+### Gaṇeśa — Brahmavaivarta 3.12.20–21
+
+**Group:** Head replacement
+
+> Taking the child from Pārvatī, the Lord joined that head to the child and revived him by uttering a sound.
+
+**English:** Viṣṇu performs the joining and revival. Verse 21 specifies huṃkāra, an utterance.
+
+**Context:** https://admin.dharmasthan.in/books/brahma-vaivarta-purana/ganapati-khanda/adhyaya-12
+
+[Source](undefined)
+
+### Vināyaka — Liṅga 1.105.9–10
+
+**Group:** Variant
+
+> इभाननाश्रितं वरं त्रिशूलपाशधारिणम् … गजाननं तदाम्बिका
+
+**English:** The child appears elephant-faced. No donor-head attachment is narrated in this passage. Excerpt from 9; read 7–14 for the sequence.
+
+**Context:** https://dharmasthan.in/books/linga-purana/purva-bhaga/adhyaya-105
+
+[Source](undefined)
+
+### Gāṅgeya — Matsya 154.502–505
+
+**Group:** Variant
+
+> Taking the bodily rubbings, she made a man with an elephant’s face.
+
+**English:** The goddess forms the figure from the material. The account calls him Gāṅgeya and grants him lordship over the Vināyakas. Do not infer a separate donor head.
+
+**Context:** https://nithinpalal.com/granthalaya/purana/matsya/154
+
+[Source](undefined)
+
+### Vināyaka — Varāha 23.17
+
+**Group:** Variant
+
+> kumāra gajavaktras tvaṃ pralambajaṭharas tathā
+
+**English:** Śiva’s curse describes the future form. The passage does not specify a donor-head operation.
+
+**Context:** https://vedapath.app/en/varaha-purana/23/17
+
+[Source](undefined)
+
+### Hayagrīva — Skanda, Dharmāraṇya 15.3, 6–10
+
+**Group:** Head replacement
+
+> tadviṣṇośca śirastāvatsaṃdhatsvāmaravarddhaka | viśvakarmābravīddevānānayadhvaṃ śirastviti || 7 ||
+
+**English:** Brahmā asks Viśvakarman to act. In 8–10 the horse is drawn from the Sun’s chariot and the head joined to Viṣṇu’s body. Numbering follows the linked edition.
+
+**Context:** https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc762309.html
+
+[Source](undefined)
+
+### Hayagrīva — Skanda, Dharmāraṇya 15.24–25
+
+**Group:** Head replacement
+
+> sūryāśvaśīrṣamānīya viśva karmāticāturaḥ | samadhatta śiro viṣṇo hayagrīvo'syataḥ prabho || 24 ||
+
+**English:** Viśvakarman brought the Sun’s horse’s head and fitted it to Viṣṇu.
+
+**Context:** Verse 25 identifies the resulting form as Hayagrīva. The transcription separates viśva karma; check compound spelling against the print edition.
+
+[Source](undefined)
