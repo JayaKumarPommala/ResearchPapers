@@ -10,7 +10,7 @@ The chapter colophon names Śāntanu. His explanation distinguishes the timing o
 
 Śāntanu calls the lion a product of māyā. He reads the cutting as impending. In that same interval the swordsman comes into view. This reading leaves no completed lion decapitation at this point.
 
-[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_santanu/01.md?plain=1#L361>) · [Mārkaṇḍeya Purāṇa 83.29–33](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)
+[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_santanu/01.md?plain=1#L361>) · [Mārkaṇḍeya Purāṇa 83.30](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)
 
 ## 3.39 · What is half outside?
 

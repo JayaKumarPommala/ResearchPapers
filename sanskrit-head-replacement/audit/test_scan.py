@@ -13,7 +13,7 @@ class CorpusTest(unittest.TestCase):
             ('tacchiraś ca', ['head']),
             ('śi<orig>̍</orig>raḥ', ['head']),
             ('यज्ञस्य हि शिरश्छिन्नं पुनस्ताभ्यां समाहितम्', ['head','rite','cut','join']),
-            ('अश्विनौ', []), ('परकायप्रवेशनम्',['form']),
+            ('अश्विनौ', []),
             ('śiraḥ kāyena saṃdhāya',['head','join'])]:
             self.assertEqual({k for k,r in RX.items() if r.search(norm(raw))},set(keys))
 
@@ -37,34 +37,31 @@ class CorpusTest(unittest.TestCase):
                 near={v for v in map(int,r[k].split()) for v in range(v-5,v+6)}
                 self.assertEqual(set(map(int,r['head_'+k].split())),set(map(int,r['head'].split())) & near)
 
-    def test_forms(self):
+    def test_reader_links_and_counts(self):
         html=(HOME.parent/'index.html').read_text(encoding='utf8')
-        catalog=readcsv('form-context.csv')
-        self.assertEqual(len(catalog),149)
-        subset={4,9,10,11,12,15,16,17,18,19,20,22,23,24,27,28,29,30,31,79,80,81}|set(range(388,1137))
-        expected=[(int(r['source_id']),int(n)) for r in readcsv('hits.csv')
-                  if int(r['source_id']) in subset and r['layer'] in ('edition','base')
-                  for n in r['form'].split() if (int(r['source_id']),int(n)) not in {(20,11912),(20,11946)}]
-        self.assertEqual(expected,[(int(r['source_id']),int(r['line'])) for r in catalog])
-        raw=json.loads(re.search('id="form-data">(.*?)</script>',html)[1])
-        src={int(r['id']):r for r in readcsv('sources.csv')}
-        for a,b in zip(catalog,raw,strict=True):
-            self.assertEqual(list(a.values()),list(map(str,b)))
-            f=src[b[1]]
-            url='https://github.com/{repository}/blob/{revision}/{path}'.format(**f)
-            if url.endswith('.md'):url+='?plain=1'
-            self.assertEqual(b[6],url+'#L'+str(b[2]))
-            if b[5]:self.assertIn('"id":"entry-'+str(b[5])+'"',html)
-        self.assertTrue(all(b[3] and b[4] for b in raw))
+        data=json.loads(re.search('id="data">(.*?)</script>',html)[1])
+        expected={}
+        for row in data:
+            expected[row['work']]=expected.get(row['work'],0)+len(row['full'])
+        self.assertEqual(expected,{w:int(n) for w,n in re.findall(r'<tr><th scope="row">([^<]+)</th><td>([0-9]+)</td>',html)})
+        self.assertEqual(list(readcsv('hits.csv')[0]),['source_id','layer','searchable_lines','head','join','cut','sage','animal','rite','head_join','head_cut'])
+        md=(HOME.parent/'README.md').read_text(encoding='utf8')
+        ids={int(d['id'][6:]) for d in data}
+        self.assertEqual(ids,{int(n) for n in re.findall(r'^### ([0-9]+)\. ',md,re.M)})
+        for a,b in re.findall(r'#compare/([0-9]+)/([0-9]+)',md):
+            self.assertTrue({int(a),int(b)} <= ids)
+        for entry in data:
+            for v in entry['full']:
+                self.assertIn('> '+v['text'].replace('\n','  \n> '),md)
 
     def test_commentaries(self):
         root=HOME.parent
         pages=list((root/'commentaries').glob('*.html'))
-        self.assertEqual(len(pages),15)
+        self.assertEqual(len(pages),14)
         main=(root/'index.html').read_text(encoding='utf8')
         data=json.loads(re.search('id="data">(.*?)</script>',main)[1])
         ids={r['id'] for r in data}
-        self.assertEqual(len({r['work'] for r in data if int(r['id'][6:])>=149}),23)
+        self.assertEqual(len({r['work'] for r in data if int(r['id'][6:])>=149}),16)
         for f in pages:
             page=f.read_text(encoding='utf8')
             self.assertTrue(f.with_suffix('.md').exists())
@@ -99,11 +96,11 @@ class CorpusTest(unittest.TestCase):
                 previously+=1
         self.assertEqual(previously,len(rows))
         data=payload('data')
-        self.assertEqual(len(data),201)
+        self.assertEqual(len(data),159)
         self.assertEqual(len({d['work'] for d in data}),41)
-        self.assertEqual(sum(len(d['full']) for d in data),625)
+        self.assertEqual(sum(len(d['full']) for d in data),502)
         ids={int(d['id'][6:]) for d in data}
-        self.assertEqual(ids,set(range(1,207))-{53,54,133,134,148})
+        self.assertEqual(ids,set(range(1,207))-{24, 43, 45, 52, 53, 54, 55, 61, 64, 66, 82, 85, 89, 91, 117, 118, 119, 121, 133, 134, 148, 159, 160, 163, 164, 168, 170, 171, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 188, 189, 192, 193, 194, 195, 196, 202})
         self.assertEqual(cat['ids'],[int(f['id']) for f in readcsv('sources.csv')])
         self.assertEqual(set(cat['ids']),set(range(1,1137))-{21,25,26})
         for a,b in re.findall(r'href="#compare/(\d+)/(\d+)"',html):

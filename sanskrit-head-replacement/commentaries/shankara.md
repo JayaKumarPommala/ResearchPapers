@@ -25,13 +25,3 @@ The detailed gloss belongs to the second of the two quotations, at 2.5.17. It de
 Śaṅkara relates the cut head of the sacrifice to Tvaṣṭṛ and its restoration to the Pravargya. He also distinguishes the secret knowledge concerning the supreme Self from the ritual teaching.
 
 [Commentary source](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)
-
-## 2.5.19 · Why so many forms?
-
-> स एव हि परमेश्वरो नामरूपे व्याकुर्वाणो रूपं रूपं प्रतिरूपो बभूव ।
-
-Śaṅkara explains corresponding forms through the Lord’s differentiation of name and form. This passage is part of his interpretation of the Self and its many appearances.
-
-[Commentary source](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-43)
-
-[Second transcription for 2.5.16–17](https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/)
