@@ -2,11 +2,65 @@
 
 [Research atlas](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#overview) · [Text survey](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#survey) · [Sanskrit reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader) · [Source index and CSV](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#sources)
 
-This register contains 94 entries covering 260 selected Sanskrit verses and prose units from 31 works. It includes passages from each of the eighteen Purāṇas listed in [Bhāgavata 12.13.4–9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94). The list defines the group for this survey. The traditional verse totals are separate from the counts below.
+This register contains 127 entries covering 325 selected Sanskrit verses and prose units from 37 works. It includes passages from each of the eighteen Purāṇas listed in [Bhāgavata 12.13.4–9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94). The list defines the group for this survey. The traditional verse totals are separate from the counts below.
 
 The English summaries and contextual notes are editorial. Sanskrit from the linked digital editions appears in Devanāgarī. For some sources the script has been converted. Vedic accents are generally omitted. Spaces, line breaks, punctuation and numbering have been normalised for reading. Repeated quotations count as units where they occur. The review covers the listed passages and leaves other chapters, variants and manuscript readings open.
 
+## Search coverage
+
+[Explore the search results](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#concordance) · [Reproduce the search](audit/README.md)
+
+The search inspected 1,136 files. Ten are empty chapter placeholders. The other 1,126 contain searchable lines. The file list includes parallel versions, shorter selections and commentaries. The register above counts reviewed passages only.
+
 ## Key comparisons
+
+### What did Prajāpati teach the twins?
+
+Caraka names Ayurveda. Suśruta gives the same sequence through Indra. Neither account specifies a separate course in exchanging heads. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/102/101)
+
+### How does ritual enter medical writing?
+
+The gods enlist the Aśvins in both accounts. Suśruta explicitly cites the head of the sacrifice in arguing for the priority of surgery. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/40/99)
+
+### What do the two medical accounts share?
+
+Suśruta cites the precedent for surgery. Caraka uses it in praise of physicians. Both refer to the sacrifice. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/99/100)
+
+### Do both horse heads have the same fate?
+
+In the same Purāṇa the sage’s own head returns. Viṣṇu recalls acquiring the horse head and the name Hayānana. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/95/96)
+
+### Which account specifies a horse?
+
+Indra describes holding Viṣṇu’s body and the rejoining of a head. Viṣṇu’s account in the Devī Bhāgavata explicitly mentions a horse. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/98/96)
+
+### Does the numeral recur in the epic?
+
+The closing phrase recurs word for word. The epic names Daitya and Dānava warriors where the hymn names Vṛtras. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/9/111)
+
+### Does joining imply revival?
+
+The battlefield scene concerns identification. The Jamadagni account later describes recovery of his body and awareness. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/114/113)
+
+### What happens when the heads are switched?
+
+The goddess grants life. In the riddle that follows, the king locates recognition in the head. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/115/116)
+
+### Is choosing a form the same as entering a body?
+
+Two consecutive verses describe different acts. The catalogue in 11.15.6 also lists them separately. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/118/119)
+
+### What does “head of the sacrifice” mean?
+
+Gopatha identifies it with Pravargya in one context and the rice offering accompanied by a mantra in another. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/108/123)
+
+### Does the same Purāṇa preserve two descriptions?
+
+The Lalitā narrative describes an appearance. An explanation of the name Gajānana refers to joining with an elephant’s head. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/81/124)
+
+### Who constructs the mixed form?
+
+Kūrma describes two halves of a form. Narasiṃha Purāṇa calls it Hari’s own form. Neither account introduces a donor. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/83/121)
 
 ### What do the Aśvins learn?
 
@@ -59,18 +113,21 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 | Work | Units | Register entries |
 | --- | ---: | --- |
 | Ṛgveda | 8 | [5](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-5) · [6](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-6) · [7](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-7) · [9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-9) · [10](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-10) · [45](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-45) · [46](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-46) · [49](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-49) |
-| Atharvaveda | 9 | [47](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-47) · [48](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-48) |
+| Atharvaveda | 10 | [47](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-47) · [48](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-48) · [122](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-122) |
 | Taittirīya Saṃhitā | 2 | [40](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-40) · [41](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-41) |
-| Śatapatha Brāhmaṇa | 13 | [1](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-1) · [2](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-2) · [3](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-3) · [4](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-4) · [11](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-11) · [37](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-37) · [38](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-38) · [39](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-39) |
+| Śatapatha Brāhmaṇa | 14 | [1](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-1) · [2](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-2) · [3](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-3) · [4](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-4) · [11](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-11) · [37](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-37) · [38](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-38) · [39](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-39) · [107](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-107) |
 | Bṛhadāraṇyaka Upaniṣad | 5 | [8](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-8) · [42](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42) · [43](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-43) · [44](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-44) |
 | Śarabha Upaniṣad | 3 | [77](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-77) |
+| Pañcaviṃśa Brāhmaṇa | 4 | [104](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-104) · [105](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-105) · [106](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-106) |
+| Gopatha Brāhmaṇa | 5 | [108](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-108) · [123](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-123) |
 
 ### Epics
 
 | Work | Units | Register entries |
 | --- | ---: | --- |
-| Mahābhārata | 12 | [50](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-50) · [51](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-51) · [52](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-52) |
+| Mahābhārata | 28 | [50](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-50) · [51](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-51) · [52](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-52) · [110](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-110) · [111](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-111) · [112](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-112) · [114](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-114) · [126](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-126) · [127](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-127) |
 | Rāmāyaṇa | 3 | [53](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-53) · [54](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-54) |
+| Harivaṃśa | 2 | [98](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-98) |
 
 ### Eighteen Purāṇas in Bhāgavata 12.13
 
@@ -80,7 +137,7 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 | Padma | 1 | [82](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-82) |
 | Viṣṇu | 1 | [90](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-90) |
 | Śiva | 51 | [15](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-15) · [16](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-16) · [17](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-17) · [21](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-21) · [25](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-25) · [71](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-71) · [72](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-72) · [73](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-73) · [74](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-74) · [75](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-75) |
-| Bhāgavata | 61 | [14](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-14) · [18](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-18) · [19](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19) · [20](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20) · [22](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-22) · [23](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-23) · [24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-24) · [55](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-55) · [56](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-56) · [57](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-57) · [58](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-58) · [59](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-59) · [60](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-60) · [61](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-61) · [62](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62) · [63](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-63) · [64](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-64) · [65](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-65) · [66](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-66) · [67](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-67) · [68](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-68) · [69](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-69) · [70](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-70) · [94](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94) |
+| Bhāgavata | 67 | [14](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-14) · [18](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-18) · [19](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19) · [20](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20) · [22](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-22) · [23](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-23) · [24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-24) · [55](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-55) · [56](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-56) · [57](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-57) · [58](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-58) · [59](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-59) · [60](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-60) · [61](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-61) · [62](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62) · [63](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-63) · [64](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-64) · [65](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-65) · [66](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-66) · [67](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-67) · [68](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-68) · [69](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-69) · [70](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-70) · [94](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94) · [109](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-109) · [113](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113) · [117](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-117) · [118](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-118) · [119](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-119) |
 | Nārada | 3 | [87](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-87) |
 | Mārkaṇḍeya | 4 | [88](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-88) · [89](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-89) |
 | Agni | 2 | [85](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-85) |
@@ -93,25 +150,35 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 | Kūrma | 2 | [83](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-83) |
 | Matsya | 4 | [33](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-33) |
 | Garuḍa | 1 | [86](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-86) |
-| Brahmāṇḍa | 6 | [81](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-81) |
+| Brahmāṇḍa | 7 | [81](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-81) · [124](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-124) |
 
 ### Additional Purāṇas
 
 | Work | Units | Register entries |
 | --- | ---: | --- |
-| Devī Bhāgavata | 3 | [12](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-12) · [13](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-13) |
+| Devī Bhāgavata | 13 | [12](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-12) · [13](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-13) · [95](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-95) · [96](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-96) · [97](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-97) · [125](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-125) |
 | Vāyu | 4 | [92](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-92) |
 | Gaṇeśa | 2 | [93](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-93) |
+| Narasiṃha Purāṇa | 4 | [120](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-120) · [121](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-121) |
 
 ### Medical works
 
 | Work | Units | Register entries |
 | --- | ---: | --- |
-| Suśruta Saṃhitā | 7 | [26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-26) · [27](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-27) |
-| Caraka Saṃhitā | 4 | [28](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-28) |
+| Suśruta Saṃhitā | 9 | [26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-26) · [27](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-27) · [99](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-99) · [101](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-101) |
+| Caraka Saṃhitā | 9 | [28](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-28) · [100](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-100) · [102](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-102) |
+| Aṣṭāṅgahṛdaya | 1 | [103](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-103) |
+
+### Narrative literature
+
+| Work | Units | Register entries |
+| --- | ---: | --- |
+| Kathāsaritsāgara | 7 | [115](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-115) · [116](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-116) |
 
 ## Separate commentary pages
 
+- [Ḍalhaṇa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/dalhana.html)
+- [Śivadāsa Sena](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sivadasa.html)
 - [Sāyaṇa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
 - [Śaṅkara](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/shankara.html)
 - [Gaṅgāsahāya](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/gangasahaya.html)
@@ -919,6 +986,8 @@ The first five verses concern repair of the nose. The sixth compares lip repair 
 This is a comparison of external tissue repair. The witness texts vary in spelling and show possible transcription errors, especially in 29–30. Consult the original edition before citing.
 
 [Choukhamba · 16.47–52](<https://thevyasa.in/granth/sushruta-samhita-choukhamba/p-241-250/>) · [Second text · 16.27–32](<https://vishvasa.github.io/kalpAntaram/AyurvedaH/sushruta-saMhitA/sarva-prastutiH/01_sUtrasthAnam/16/>) · [Separate commentary](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/cakrapani.html)
+
+[Ḍalhaṇa on 16.27–32](commentaries/dalhana.md)
 
 ### 28. Repair — Caraka Saṃhitā Cikitsāsthāna 25.40–43
 
@@ -3202,3 +3271,908 @@ Sūta names the Purāṇas and gives their traditional verse counts. The catalog
 **Context**
 
 This catalogue defines the eighteen used for this survey. Vāhna and Sauparṇa correspond here to Agni and Garuḍa. Traditional totals are not counts of verses checked in this atlas.
+
+### 95. The sage receives his own head — Devī Bhāgavata 7.36.28–30
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-95)
+
+The three-line ending follows the numbered Devanāgarī text. The GRETIL Devī Gītā places the closing line after its marker for 6.30.
+
+**Devī Bhāgavata 7.36.28**
+
+> अन्यथा तु कृतघ्नः स्यात्कृतघ्ने नास्ति निष्कृतिः ।  
+> इन्द्रेणाथर्वणायोक्ता शिरश्छेदप्रतिज्ञया ॥ २८ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/07/36.md?plain=1#L587>)
+
+**Devī Bhāgavata 7.36.29**
+
+> अश्विभ्यां कथने तस्य शिरश्छिन्नं च वज्रिणा ।  
+> अश्वीयं तच्छिरो नष्टं दृष्ट्वा वैद्यौ सुरोत्तमौ ॥ २९ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/07/36.md?plain=1#L602>)
+
+**Devī Bhāgavata 7.36.30**
+
+> पुनः संयोजितं स्वीयं ताभ्यां मुनिशिरस्तदा ।  
+> इति सङ्कटसम्पाद्या ब्रह्मविद्या नगाधिप ।  
+> लब्धा येन स धन्यः स्यात्कृतकृत्यश्च भूधर ॥ ३० ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/07/36.md?plain=1#L619>)
+
+**English summary**
+
+Indra teaches the Ātharvaṇa under threat of beheading. When the sage teaches the Aśvins, the thunderbolt bearer cuts off the horse’s head. The two physicians rejoin the sage’s own head.
+
+**Context**
+
+The teaching is called knowledge of Brahman. The recipient is called the Ātharvaṇa. The initial fitting is explicit in the Śatapatha. These verses focus on the threat, the loss of the horse’s head and the return of the sage’s head.
+
+[Devī Gītā 6.28–30](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/dbhp_dgu.htm#L1165>) · [Second edition](<https://sanskritdocuments.org/doc_purana/devIbhAgavatam07.html>)
+
+### 96. Viṣṇu remembers his horse head — Devī Bhāgavata 1.4.59–61
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-96)
+
+**Devī Bhāgavata 1.4.59**
+
+> पुरा पुरस्तेऽज शिरो मदीयं  
+> गतं धनुर्ज्यास्खलनात्क्व चापि ।  
+> त्वया तदा वाजिशिरो गृहीत्वा  
+> संयोजितं शिल्पिवरेण भूयः ॥ ५९ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/04.md?plain=1#L960>)
+
+**Devī Bhāgavata 1.4.60**
+
+> हयाननोऽहं परिकीर्तितश्च  
+> प्रत्यक्षमेतत्तव लोककर्तः ।  
+> विडम्बनेयं किल लोकमध्ये  
+> कथं भवेदात्मपरो यदि स्याम् ॥ ६० ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/04.md?plain=1#L979>)
+
+**Devī Bhāgavata 1.4.61**
+
+> तस्मान्नाहं स्वतन्त्रोऽस्मि शक्त्यधीनोऽस्मि सर्वथा ।  
+> तामेव शक्तिं सततं ध्यायामि च निरन्तरम् ॥ ६१ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/04.md?plain=1#L994>)
+
+**English summary**
+
+Addressing Brahmā, Viṣṇu recalls the loss of his head when the bowstring slipped. A horse’s head was fitted, and he became known as horse-faced. He cites the episode to explain his dependence on Śakti.
+
+**Context**
+
+The first-person recollection precedes the detailed story. It addresses the creator and mentions a skilled artisan. The next chapter names Tvaṣṭṛ.
+
+[Continuous text](<https://sanskritdocuments.org/doc_purana/devIbhAgavatam01.html>) · [Both horse heads](<https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/95/96>)
+
+### 97. The gods commission the work — Devī Bhāgavata 1.5.105–107
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-97)
+
+**Devī Bhāgavata 1.5.105**
+
+> हयग्रीवोऽथ भगवान्हनिष्यति तमासुरम् ।  
+> पापिष्ठं दानवं क्रूरं देवानां हितकाम्यया ॥ १०५ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/05.md?plain=1#L1821>)
+
+**Devī Bhāgavata 1.5.106**
+
+> सूत उवाच  
+> एवं सुरांस्तदाभाष्य शर्वाणी विरराम ह ।  
+> देवास्तदातिसन्तुष्टास्तमूचुर्देवशिल्पिनम् ॥ १०६ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/05.md?plain=1#L1843>)
+
+**Devī Bhāgavata 1.5.107**
+
+> देवा ऊचुः  
+> कुरु कार्यं सुराणां वै विष्णोः शीर्षाभियोजनम् ।  
+> दानवप्रवरं दैत्यं हयग्रीवो हनिष्यति ॥ १०७ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/01/05.md?plain=1#L1860>)
+
+**English summary**
+
+The goddess predicts Hayagrīva’s victory. The gods then address the divine craftsman and ask him to join a head to Viṣṇu.
+
+**Context**
+
+These verses connect the prediction in verse 104 with the action in verses 108–109. A collective request and the craftsman’s act have different subjects.
+
+[Continuous text](<https://sanskritdocuments.org/doc_purana/devIbhAgavatam01.html>)
+
+### 98. Indra recalls holding Viṣṇu’s body — Harivaṃśa · Viṣṇuparvan 2.70.30–31
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-98)
+
+The received chapter and the critical edition’s Appendix I have different locations. The text here follows the received chapter. The appendix records an alternative for line 675. Line 675 has धन्विभिरमराणां in the appendix text and धनुर्भिरसुराणां in the variant assigned to T1–3, G1, G3–6 and M4. These are editorial reports of manuscript readings.
+
+**Harivaṃśa · Viṣṇuparvan 2.70.30**
+
+> धनुर्ज्यायां मुनिश्रेष्ठ छिन्नायां हि पुरानघ ।  
+> धन्वीभिरमराणां च वरदानान्महामते ॥ ३० ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/हरिवंशपुराणम्/पर्व_२_(विष्णुपर्व)/अध्यायः_०७०>)
+
+**Harivaṃśa · Viṣṇuparvan 2.70.31**
+
+> उत्कृत्तशिरसो विष्णोः पुरा देहो धृतो मया ।  
+> सन्धितं च शिरो यत्नाच्छिन्नं रौद्रेण तेजसा ॥ ३१ ॥
+
+[Source edition](<https://sa.wikisource.org/wiki/हरिवंशपुराणम्/पर्व_२_(विष्णुपर्व)/अध्यायः_०७०>)
+
+**English summary**
+
+Indra recalls a broken bowstring. He says he held Viṣṇu’s headless body and describes the severed head being joined with care.
+
+**Context**
+
+Indra speaks to Nārada during the Pārijāta dispute. Holding the body is explicit. The passive wording of the joining does not identify a horse or a second head.
+
+[Appendix I · 29, lines 674–677](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_harivaMza-app1.xml#L14583>) · [Variant at line 675](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_harivaMza-app1.xml#L14588>)
+
+### 99. Why surgery comes first — Suśruta Saṃhitā · Sūtrasthāna 1.17
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-99)
+
+**Suśruta Saṃhitā · Sūtrasthāna 1.17**
+
+> एतद्ध्यङ्गं प्रथमं, प्रागभिघातव्रणसंरोहाद्यज्ञशिरःसन्धानाच्च । श्रूयते हि यथा—“रुद्रेण यज्ञस्य शिरश्छिन्नमिति, ततो देवा अश्विनावभिगम्योचुः—भगवन्तौ नः श्रेष्ठतमौ युवां भविष्यथः, भवद्भ्यां यज्ञस्य शिरः सन्धातव्यमिति । तावूचतुरेवमस्त्विति । अथ तयोरर्थे देवा इन्द्रं यज्ञभागेन प्रासादयन् । ताभ्यां यज्ञस्य शिरः संहितम्” इति ॥१७॥
+
+[Source edition](<https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/vedotpattyadhyayah/?commentary=show>)
+
+**English summary**
+
+Suśruta explains the priority of surgery by the early healing of wounds and the rejoining of the head of the sacrifice. Rudra severs it. The gods request the Aśvins’ help, win Indra over with a sacrificial share, and the twins restore the head.
+
+**Context**
+
+The passage introduces an inherited account with “it is heard”. It ties a ritual precedent to medicine without naming a donor, describing an operation or identifying the head as an animal’s.
+
+[Separate commentary](commentaries/dalhana.md)
+
+### 100. The twins as exemplars for physicians — Caraka Saṃhitā · Cikitsāsthāna 1.4.40–42
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-100)
+
+**Caraka Saṃhitā · Cikitsāsthāna 1.4.40**
+
+> प्राणाचार्यं बुधस्तस्माद्धीमन्तं वेदपारगम् ।  
+> अश्विनाविव देवेन्द्रः पूजयेदतिशक्तितः ॥ ४० ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agniveza-carakasaMhitA-parts-comm.xml#L5128>)
+
+**Caraka Saṃhitā · Cikitsāsthāna 1.4.41**
+
+> अश्विनौ देवभिषजौ यज्ञवाहाविति स्मृतौ ।  
+> यज्ञस्य हि शिरश्छिन्नं पुनस्ताभ्यां समाहितम् ॥ ४१ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agniveza-carakasaMhitA-parts-comm.xml#L5130>)
+
+**Caraka Saṃhitā · Cikitsāsthāna 1.4.42**
+
+> प्रशीर्णा दशनाः पूष्णो नेत्रे नष्टे भगस्य च ।  
+> वज्रिणश्च भुजस्तम्भस्ताभ्यामेव चिकित्सितः ॥ ४२ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agniveza-carakasaMhitA-parts-comm.xml#L5130>)
+
+**English summary**
+
+The wise should honour the physician as Indra honours the Aśvins. The twins restored the severed head of the sacrifice and treated Pūṣan’s damaged teeth, Bhaga’s lost eyes and Indra’s stiff arm.
+
+**Context**
+
+The verse praises the physicians. The word for sacrifice is preserved here exactly as in the base text. The separate commentary raises a question about its wording.
+
+[Cikitsā 1.4.41](<https://ayureader.in/CS/Ci/1/4.41>) · [Separate commentary](commentaries/cakrapani.md)
+
+### 101. How the Aśvins learn medicine — Suśruta Saṃhitā · Sūtrasthāna 1.20
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-101)
+
+**Suśruta Saṃhitā · Sūtrasthāna 1.20**
+
+> ब्रह्मा प्रोवाच ततः प्रजापतिरधिजगे, तस्मादश्विनौ, अश्विभ्यामिन्द्रः, इन्द्रादहं, मया त्विह प्रदेयमर्थिभ्यः प्रजाहितहेतोः ॥२०॥
+
+[Source edition](<https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/vedotpattyadhyayah/?commentary=show>)
+
+**English summary**
+
+Brahmā taught. Prajāpati learned, then the Aśvins learned from him, Indra from the twins and the speaker from Indra. He is to teach those who seek it for the welfare of living beings.
+
+**Context**
+
+The chain concerns medicine. The short account does not enumerate a lesson on substitution. The Aśvins teach Indra here, while Dadhyañc teaches the twins in the ritual account.
+
+[Caraka alongside Suśruta](<https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/102/101>) · [Separate commentary](commentaries/dalhana.md)
+
+### 102. Prajāpati, the twins and Indra — Caraka Saṃhitā · Sūtrasthāna 1.4–5
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-102)
+
+**Caraka Saṃhitā · Sūtrasthāna 1.4**
+
+> ब्रह्मणा हि यथाप्रोक्तमायुर्वेदं प्रजापतिः ।  
+> जग्राह निखिलेनादावश्विनौ तु पुनस्ततः ॥ ४ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agniveza-carakasaMhitA-parts-comm.xml#L437>)
+
+**Caraka Saṃhitā · Sūtrasthāna 1.5**
+
+> अश्विभ्यां भगवाञ्छक्रः प्रतिपेदे ह केवलम् ।  
+> ऋषिप्रोक्तो भरद्वाजस्तस्माच्छक्रमुपागमत् ॥ ५ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agniveza-carakasaMhitA-parts-comm.xml#L437>)
+
+**English summary**
+
+Prajāpati received the whole of Ayurveda as taught by Brahmā. The Aśvins received it from Prajāpati, and Śakra from them. At the sages’ request Bharadvāja approached Śakra.
+
+**Context**
+
+The text names the field explicitly. It distinguishes the knowledge received from the subsequent approach to Indra.
+
+[Devanāgarī edition](<https://vishvasa.github.io/kalpAntaram/AyurvedaH/charaka-saMhitA/sarva-prastutiH/01_sUtrasthAnam/01/>) · [Separate commentary](commentaries/sivadasa.md)
+
+### 103. A third teaching lineage — Aṣṭāṅgahṛdaya · Sūtrasthāna 1.3
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-103)
+
+**Aṣṭāṅgahṛdaya · Sūtrasthāna 1.3**
+
+> ब्रह्मा स्मृत्वायुषो वेदं प्रजापतिमजिग्रहत् ।  
+> सोऽश्विनौ तौ सहस्राक्षं सोऽत्रिपुत्रादिकान् मुनीन् ॥ ३ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_vAgbhaTa-aSTAGgahRdayasUtra.xml#L327>)
+
+**English summary**
+
+Brahmā recalled the science of life and taught Prajāpati. He taught the Aśvins, the twins taught the thousand-eyed Indra, and Indra taught sages including Atri’s son.
+
+**Context**
+
+The sequence through Indra agrees with Caraka and Suśruta. The human recipients are described differently.
+
+[Separate commentary](commentaries/cakrapani.md)
+
+### 104. When the chant breaks off — Pañcaviṃśa Brāhmaṇa 6.7.13
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-104)
+
+**Pañcaviṃśa Brāhmaṇa 6.7.13**
+
+> यदि प्रस्तोतावच्छिद्यते यज्ञस्य शिरश्छिद्यते ब्रह्मणे वरं दत्त्वा स एव पुनर्वर्तव्यश्छिन्नमेव तत् प्रतिदधाति ।
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_paJcaviMzabrAhmaNa.xml#L1020>)
+
+**English summary**
+
+If the initiating chanter breaks off, the head of the sacrifice is cut off. After a gift to the supervising priest, the same performance is to be resumed. This restores what was severed.
+
+**Context**
+
+Here ritual interruption and resumption supply the meaning of cutting and restoration. There is no bodily patient.
+
+### 105. Makha and the bow — Pañcaviṃśa Brāhmaṇa 7.5.6
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-105)
+
+The unusual reading तेऽब्रुव्स्न् follows the digital text. It needs comparison with a printed edition.
+
+**Pañcaviṃśa Brāhmaṇa 7.5.6**
+
+> देवा वै यशस्कामाः सत्त्रमासताग्निरिन्द्रो वायुर्मखस्तेऽब्रुव्स्न् यन्नो यश ऋच्छात् तन्नः सहासदिति तेषा मखं यश आर्च्छत् तदादायापाक्रामत् तदस्य प्रासहादित्सन्त तं पर्ययतन्त स्वधनुः प्रतिष्ठाभ्यातिष्ठत् तस्य धनुरार्त्निरूर्ध्वा पतित्वा शिरोऽच्छिनत् स प्रवर्ग्योऽभवद्यज्ञो वै मखो यत् प्रवर्ग्यं प्रवृञ्जन्ति यज्ञस्यैव तच्छिरः प्रतिदधति ।
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_paJcaviMzabrAhmaNa.xml#L1164>)
+
+**English summary**
+
+Makha goes away with the glory the gods had agreed to share. The rising tip of the bow severs his head. The passage identifies Makha with the sacrifice and the Pravargya rite with restoring its head.
+
+**Context**
+
+The bow recalls the Śatapatha account. The name here is Makha. No horse is specified.
+
+### 106. A second lineage name — Pañcaviṃśa Brāhmaṇa 12.8.5–6
+
+Teaching · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-106)
+
+**Pañcaviṃśa Brāhmaṇa 12.8.5**
+
+> इन्द्रो दधीचो अस्थभिरिति दाधीचस्तृचो भवति ।
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_paJcaviMzabrAhmaNa.xml#L1981>)
+
+**Pañcaviṃśa Brāhmaṇa 12.8.6**
+
+> दध्यङ् वा आङ्गिरसो देवानां पुरोधानीय आसीदन्नं वै ब्रह्मणः पुरोधा अन्नाद्यस्यावरुध्यै ।
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_paJcaviMzabrAhmaNa.xml#L1981>)
+
+**English summary**
+
+The text identifies a three-verse group by the opening words about Indra and Dadhīci’s bones. It then calls Dadhyañc an Āṅgirasa associated with priestly service for the gods.
+
+**Context**
+
+The explicit citation ties this passage to Ṛgveda 1.84.13. Keep the lineage designation here distinct from Ātharvaṇa in the horse-head hymn.
+
+### 107. Where the head is placed — Śatapatha Brāhmaṇa 14.3.1.15
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-107)
+
+**Śatapatha Brāhmaṇa 14.3.1.15**
+
+> उत्तरवेदौ त्वेवोत्सादयेत् । यज्ञो वा उत्तरवेदिः शिरः प्रवर्ग्यो यज्ञ एवैतच्छिरः प्रतिदधाति ।
+
+[Source edition](<https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१४/अध्यायः_३/ब्राह्मण_१>)
+
+**English summary**
+
+The upper altar is identified with the sacrifice and the Pravargya with its head. Placing it on the altar restores the head to the sacrifice.
+
+**Context**
+
+This is the same book that recounts the exchange of the sage’s head. It identifies a specific ritual referent for the teaching.
+
+[GRETIL text](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_14_u.htm#L1460>)
+
+### 108. A headless sacrifice — Gopatha Brāhmaṇa 2.2.6hh–ii
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-108)
+
+The clause labels follow GRETIL. The last word of the second clause is displayed in pause form.
+
+**Gopatha Brāhmaṇa 2.2.6hh**
+
+> अपशिरसा ह वा एष यज्ञेन यजते योऽप्रवर्ग्येण यजते ।
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/gopbra_u.htm#L3403>)
+
+**Gopatha Brāhmaṇa 2.2.6ii**
+
+> शिरो ह वा एतद् यज्ञस्य यत् प्रवर्ग्यः ।
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/gopbra_u.htm#L3404>)
+
+**English summary**
+
+One who sacrifices without the Pravargya performs a headless sacrifice. The text calls the Pravargya the head of that sacrifice.
+
+**Context**
+
+These two prose clauses give an explicit ritual definition. The same work uses the expression in another setting in 1.2.16.
+
+### 109. Dadhyañc in a genealogy — Bhāgavata 4.1.42
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-109)
+
+**Bhāgavata 4.1.42**
+
+> चित्तिस्त्वथर्वणः पत्नी लेभे पुत्रं धृतव्रतम् ।  
+> दध्यञ्चमश्वशिरसं भृगोर्वंशं निबोध मे ॥ ४२ ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/4/1/42/>)
+
+**English summary**
+
+Citti, wife of Atharvan, bore the steadfast Dadhyañc, called horse-headed. The narrator then turns to the line of Bhṛgu.
+
+**Context**
+
+A description within a genealogy cannot establish that he was born with this head. It gives neither the onset nor the duration of that condition.
+
+### 110. What Indra asks for — Mahābhārata 9.50.27–30
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-110)
+
+**Mahābhārata 9.50.27**
+
+> ततोऽब्रवीत्सुराञ् शक्रो न मे शक्या महासुराः ।  
+> ऋतेऽस्थिभिर्दधीचस्य निहन्तुं त्रिदशद्विषः ॥ २७ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm>)
+
+**Mahābhārata 9.50.28**
+
+> तस्माद्गत्वा ऋषिश्रेष्ठो याच्यतां सुरसत्तमाः ।  
+> दधीचास्थीनि देहीति तैर्वधिष्यामहे रिपून् ॥ २८ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm>)
+
+**Mahābhārata 9.50.29**
+
+> स देवैर्याचितोऽस्थीनि यत्नादृषिवरस्तदा ।  
+> प्राणत्यागं कुरुष्वेति चकारैवाविचारयन् ।  
+> स लोकानक्षयान्प्राप्तो देवप्रियकरस्तदा ॥ २९ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm>)
+
+**Mahābhārata 9.50.30**
+
+> तस्यास्थिभिरथो शक्रः संप्रहृष्टमनास्तदा ।  
+> कारयामास दिव्यानि नानाप्रहरणान्युत ।  
+> वज्राणि चक्राणि गदा गुरुदण्डांश्च पुष्कलान् ॥ ३० ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm>)
+
+**English summary**
+
+Indra says the gods need Dadhīca’s bones. The sage gives up his life at their request. Indra has thunderbolts, discs, maces and heavy clubs made from the bones.
+
+**Context**
+
+The causative verb means that Indra has the weapons made. This catalogue gives several kinds of weapons and leaves the artisan unnamed.
+
+[Text at 9.50.27](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm#L6509>)
+
+### 111. The Vedic closing words recur — Mahābhārata 9.50.33
+
+Bones · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-111)
+
+**Mahābhārata 9.50.33**
+
+> तेन वज्रेण भगवान्मन्त्रयुक्तेन भारत ।  
+> भृशं क्रोधविसृष्टेन ब्रह्मतेजोभवेन च ।  
+> दैत्यदानववीराणां जघान नवतीर्नव ॥ ३३ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm>)
+
+**English summary**
+
+The wielder of the mantra-charged thunderbolt strikes down warriors of the Daityas and Dānavas. The verse closes with the same sequence of words as Ṛgveda 1.84.13.
+
+**Context**
+
+The hymn names Vṛtras. This epic passage names the opposing warriors. Repetition of the same numeral leaves its competing interpretations unresolved.
+
+[Text at 9.50.33](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm#L6523>)
+
+### 112. Dadhīci and Dakṣa’s sacrifice — Mahābhārata 12.330.42–43
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-112)
+
+**Mahābhārata 12.330.42**
+
+> तत्कालसमयं चैव दक्षयज्ञो बभूव ह ।  
+> न चाकल्पयद्भागं दक्षो रुद्रस्य भारत ॥ ४२ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm>)
+
+**Mahābhārata 12.330.43**
+
+> ततो दधीचिवचनाद्दक्षयज्ञमपाहरत् ।  
+> ससर्ज शूलं क्रोधेन प्रज्वलन्तं मुहुर्मुहुः ॥ ४३ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm>)
+
+**English summary**
+
+Dakṣa assigns no share to Rudra. Following Dadhīci’s words, Rudra disrupts the sacrifice and hurls a blazing spear.
+
+**Context**
+
+The sage participates in the narrative of the sacrifice. These verses give him no role in fitting Dakṣa’s new head.
+
+[Text at 12.330.42](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm#L32804>)
+
+### 113. Jamadagni’s own head — Bhāgavata 9.16.20 and 24
+
+Bodily repair · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113)
+
+**Bhāgavata 9.16.20**
+
+> पितुः कायेन सन्धाय शिर आदाय बर्हिषि ।  
+> सर्वदेवमयं देवमात्मानमयजन्मखैः ॥ २० ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/9/16/20/>)
+
+**Bhāgavata 9.16.24**
+
+> स्वदेहं जमदग्निस्तु लब्ध्वा संज्ञानलक्षणम् ।  
+> ऋषीणां मण्डले सोऽभूत् सप्तमो रामपूजितः ॥ २४ ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/9/16/24/>)
+
+**English summary**
+
+Paraśurāma takes the head, joins it to his father’s body and performs sacrifices. Later Jamadagni regains his own body with signs of awareness and becomes the seventh in the circle of sages.
+
+**Context**
+
+Verses 21–23 intervene. The text attributes restoration of his own body to Jamadagni. It supplies no animal donor or timing for a physical operation.
+
+### 114. Matching heads after the battle — Mahābhārata 11.16.49–53
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-114)
+
+**Mahābhārata 11.16.49**
+
+> शिरोभिः पतितैर्हस्तैः सर्वाङ्गैर्यूथशः कृतैः ।  
+> इतरेतरसंपृक्तैराकीर्णा भाति मेदिनी ॥ ४९ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm>)
+
+**Mahābhārata 11.16.50**
+
+> विशिरस्कानथो कायान्दृष्ट्वा घोराभिनन्दिनः ।  
+> मुह्यन्त्यनुचिता नार्यो विदेहानि शिरांसि च ॥ ५० ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm>)
+
+**Mahābhārata 11.16.51**
+
+> शिरः कायेन संधाय प्रेक्षमाणा विचेतसः ।  
+> अपश्यन्त्यो परं तत्र नेदमस्येति दुःखिताः ॥ ५१ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm>)
+
+**Mahābhārata 11.16.52**
+
+> बाहूरुचरणानन्यान्विशिखोन्मथितान्पृथक् ।  
+> संदधत्योऽसुखाविष्टा मूर्छन्त्येताः पुनः पुनः ॥ ५२ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm>)
+
+**Mahābhārata 11.16.53**
+
+> उत्कृत्तशिरसश्चान्यान्विजग्धान्मृगपक्षिभिः ।  
+> दृष्ट्वा काश्चिन्न जानन्ति भर्तॄन्भरतयोषितः ॥ ५३ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm>)
+
+**English summary**
+
+Among the fallen, women try matching a head to a body. They see that the pieces do not belong together. Some cannot recognise their husbands.
+
+**Context**
+
+The expression for joining a head and a body closely resembles Bhāgavata 9.16.20. The surrounding verses establish identification of the dead. They report no revival.
+
+[Text at 11.16.49](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm#L1112>)
+
+### 115. Two heads exchanged by mistake — Kathāsaritsāgara 12.13.45–48
+
+Head replacement · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-115)
+
+**Kathāsaritsāgara 12.13.45**
+
+> संश्लेषय शिरः स्वं स्वं भर्तृभ्रातृकबन्धयोः ।  
+> उत्तिष्ठतां ते जीवन्तावेतौ द्वावपि मद्वरात् ॥ ४५ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169599>)
+
+**Kathāsaritsāgara 12.13.46**
+
+> एतच्छ्रुत्वैव संत्यज्य पाशं हर्षादुपेत्य सा ।  
+> अविभाव्यातिरभसाद्भ्रान्ता मदनसुन्दरी ॥ ४६ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169599>)
+
+**Kathāsaritsāgara 12.13.47**
+
+> बाला भर्तृशिरो भ्रातृदेहेन समयोजयत् ।  
+> भर्तृदेहेन च भ्रातृशिरो विधिनियोगतः ॥ ४७ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169599>)
+
+**Kathāsaritsāgara 12.13.48**
+
+> ततोऽक्षताङ्गौ जीवन्तावुभावुत्तस्थतुश्च तौ ।  
+> शिरोविनिमयाज्जातसंकरौ काययोर्मिथः ॥ ४८ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169599>)
+
+**English summary**
+
+The goddess directs Madanasundarī to restore each man’s own head and promises revival by her boon. In her haste the woman puts her husband’s head on her brother’s body and vice versa. Both rise alive.
+
+**Context**
+
+The woman joins the parts. The goddess grants life. This tale specifies two human heads, two bodies and a mistaken exchange. It is a narrative riddle.
+
+[Chapter in Devanāgarī](<https://www.sanskritsahitya.org/kathasaritsagara/12.13>) · [Separate Vetāla text](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgaravetAlapaJcaviMzatikA.xml#L6246>)
+
+### 116. Which man is her husband? — Kathāsaritsāgara 12.13.51–53
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-116)
+
+The digital text prints a short initial vowel in the second line of 51. The reader regularises it to पूर्वोक्तः.
+
+**Kathāsaritsāgara 12.13.51**
+
+> तद्ब्रूहि राजन्को भर्ता तस्याः संकीर्णयोस्तयोः ।  
+> पूर्वोक्तः स्यात्स शापस्ते जानानो न ब्रवीषि चेत् ॥ ५१ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169665>)
+
+**Kathāsaritsāgara 12.13.52**
+
+> इत्याकर्ण्य कथाप्रश्नं राजा वेतालतस्ततः ।  
+> स त्रिविक्रमसेनोऽत्र तमेवं प्रत्यभाषत ॥ ५२ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169665>)
+
+**Kathāsaritsāgara 12.13.53**
+
+> यत्संस्थं तत्पतिशिरः सैष तस्याः पतिस्तयोः ।  
+> प्रधानं च शिरोऽङ्गेषु प्रत्यभिज्ञा च तद्गता ॥ ५३ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_somadeva-kathAsaritsAgara.xml#L169665>)
+
+**English summary**
+
+The Vetāla asks which man is the husband. King Trivikramasena answers that it is the person who bears the husband’s head, because the head is foremost among the limbs and recognition depends on it.
+
+**Context**
+
+This is the king’s answer to the riddle. Applying that rule to Gaṇeśa or Dadhyañc would require evidence from their own narratives.
+
+[Verse 53](<https://www.wisdomlib.org/hinduism/book/kathasaritsagara-sanskrit/d/doc1932657.html>)
+
+### 117. Two distinct powers — Bhāgavata 11.15.6
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-117)
+
+**Bhāgavata 11.15.6**
+
+> अनूर्मिमत्त्वं देहेऽस्मिन् दूरश्रवणदर्शनम् ।  
+> मनोजवः कामरूपं परकायप्रवेशनम् ॥ ६ ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/11/15/6-7/>)
+
+**English summary**
+
+Among the powers listed are freedom from bodily disturbances, distant hearing and sight, speed of mind, assuming a chosen form and entering another body.
+
+**Context**
+
+The last two expressions appear as separate items. Verses 22 and 23 discuss them in sequence. No replacement head appears in this list.
+
+[Compare chosen form and entry](<https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/118/119>)
+
+### 118. Assuming a chosen form — Bhāgavata 11.15.22
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-118)
+
+**Bhāgavata 11.15.22**
+
+> यदा मन उपादाय यद्यद्रूपं बुभूषति ।  
+> तत्तद्भवेन्मनोरूपं मद्योगबलमाश्रयः ॥ २२ ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/11/15/22/>)
+
+**English summary**
+
+The practitioner takes the form desired in the mind, relying on the power of yoga in connection with the speaker.
+
+**Context**
+
+The subject’s own desired form is central. The verse supplies no second body and no act of joining.
+
+### 119. Entering another body — Bhāgavata 11.15.23
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-119)
+
+**Bhāgavata 11.15.23**
+
+> परकायं विशन् सिद्ध आत्मानं तत्र भावयेत् ।  
+> पिण्डं हित्वा विशेत्प्राणो वायुभूतः षडङ्घ्रिवत् ॥ २३ ॥
+
+[Source edition](<https://vedabase.io/en/library/sb/11/15/23/>)
+
+**English summary**
+
+The accomplished practitioner contemplates the self in another body. The vital breath leaves the first body and enters like a bee, becoming like air.
+
+**Context**
+
+A change of bodily residence is the subject. The passage makes no claim about a severed head or a transfer of limbs.
+
+### 120. The form emerges from the pillar — Narasiṃha Purāṇa 44.14–16
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-120)
+
+**Narasiṃha Purāṇa 44.14**
+
+> अतिरौद्रं महाकायं दानवानां भयंकरम् ।  
+> महानेत्रं महावक्त्रं महादंष्ट्रं महाभुजम् ॥ १४ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_narasiMhapurANa.xml#L9464>)
+
+**Narasiṃha Purāṇa 44.15**
+
+> महानखं महापादं कालाग्निसदृशाननम् ।  
+> कर्णान्तकृतविस्तारवदनं चातिभीषणम् ॥ १५ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_narasiMhapurANa.xml#L9464>)
+
+**Narasiṃha Purāṇa 44.16**
+
+> कृत्वेत्थं नारसिंहं तु ययौ विष्णुस्त्रिविक्रमः ।  
+> नरसिंहः स्तम्भमध्यान्निर्गत्य प्रणनाद च ॥ १६ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_narasiMhapurANa.xml#L9464>)
+
+**English summary**
+
+The narrator describes the large eyes, face, fangs, arms, claws and feet of the terrible form. Narasiṃha steps out of the pillar and roars.
+
+**Context**
+
+These details describe a complete appearance. The passage contains no separate donor lion.
+
+### 121. Hari makes his own form — Narasiṃha Purāṇa 53.20
+
+Divine form · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-121)
+
+**Narasiṃha Purāṇa 53.20**
+
+> कृत्वा नृसिंहं वपुरात्मनः परं हिताय लोकस्य सनातनो हरिः ।  
+> जघान यस्तीक्ष्णनखैर्दितेः सुतं तं नारसिंहं पुरुषं नमामि ॥ २० ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_narasiMhapurANa.xml#L14278>)
+
+**English summary**
+
+The speaker bows to the eternal Hari who, having made a supreme man-lion form of his own for the world’s benefit, killed Diti’s son with sharp claws.
+
+**Context**
+
+This praise verse explicitly relates the form to Hari’s own person. It gives no sequence of removal or attachment.
+
+### 122. Knowing the head of the sacrifice — Atharvaveda · Śaunaka 10.10.2
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-122)
+
+**Atharvaveda · Śaunaka 10.10.2**
+
+> यो विद्यात्सप्त प्रवतः सप्त विद्यात्परावतः ।  
+> शिरो यज्ञस्य यो विद्यात्स वशां प्रति गृह्णीयात् ॥ २ ॥
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm#L9623>)
+
+**English summary**
+
+The one who knows the seven descents, the seven distant regions and the head of the sacrifice may receive the cow.
+
+**Context**
+
+This verse sets out a qualification for receiving the cow. Gopatha 1.2.16 quotes the wording and explains it in a particular ritual setting.
+
+### 123. A different ritual referent — Gopatha Brāhmaṇa 1.2.16q–s
+
+Ritual restoration · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-123)
+
+Three complete prose clauses from a longer section. The clause letters follow GRETIL.
+
+**Gopatha Brāhmaṇa 1.2.16q**
+
+> शिरो यज्ञस्य यो विद्यादित्येतद्वै यज्ञस्य शिरो यन्मन्त्रवान् ब्रह्मौदनः ।
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/gopbra_u.htm#L1092>)
+
+**Gopatha Brāhmaṇa 1.2.16r**
+
+> यो ह वा एतममन्त्रवन्तं ब्रह्मौदनमुपेयादपशिरसा ह वा अस्य यज्ञमुपेतो भवति ।
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/gopbra_u.htm#L1093>)
+
+**Gopatha Brāhmaṇa 1.2.16s**
+
+> तस्मान्मन्त्रवन्तमेव ब्रह्मौदनमुपेयान्नामन्त्रवन्तमिति ब्राह्मणम् ॥१६॥
+
+[Source edition](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/gopbra_u.htm#L1094>)
+
+**English summary**
+
+Quoting the words about knowing the head of the sacrifice, the passage identifies it here with the Brahmaudana rice offering accompanied by a mantra. Its absence leaves the sacrifice headless.
+
+**Context**
+
+The same Brāhmaṇa elsewhere identifies the head with Pravargya. Context determines what the phrase refers to.
+
+### 124. Why he is called Gajānana — Brahmāṇḍa Purāṇa 2.42.35
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-124)
+
+GRETIL reads यः स्थिरो. The separately transmitted hymn prints यः शिरो. The first reading is difficult. Its wording is retained here, with a word break after देवि.
+
+**Brahmāṇḍa Purāṇa 2.42.35**
+
+> यः स्थिरो देवयोगेन च्छिन्नं संयोजितं पुनः ।  
+> गजस्य शिरसा देवि तेन प्रोक्तो गजाननः ॥ ३५ ॥
+
+[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_brahmANDapurANa.xml#L36060>)
+
+**English summary**
+
+An explanation of the name Gajānana connects it with something severed and joined again with an elephant’s head.
+
+**Context**
+
+The first words differ across the digital texts. The phrase about the elephant’s head is present in both. The Lalitā account elsewhere in this Purāṇa describes a separate appearance.
+
+[Embedded hymn · verse 3](<https://sanskritdocuments.org/doc_ganesha/gaNeshanAmAShTakastotram.html>)
+
+### 125. A name for one who rejoins the head — Devī Bhāgavata 12.6.146
+
+Variant · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-125)
+
+**Devī Bhāgavata 12.6.146**
+
+> शोभावती शिवाकारा शङ्‌करार्धशरीरिणी ।  
+> शोणा शुभाशया शुभ्रा शिरःसन्धानकारिणी ॥ १४६ ॥
+
+[Source edition](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/12/06.md?plain=1#L2273>)
+
+**English summary**
+
+Among the names of Gāyatrī are one describing her as sharing half of Śaṅkara’s body and another describing her as one who effects the joining of a head.
+
+**Context**
+
+An epithet can bring two concepts together in a single verse. The list provides no patient, donor, sequence of events or teaching lineage.
+
+[Continuous text](<https://sanskritdocuments.org/doc_purana/devIbhAgavatam12.html>)
+
+### 126. Jarā joins two living halves — Mahābhārata 2.16.38–40
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-126)
+
+**Mahābhārata 2.16.38**
+
+> ते चतुष्पथनिक्षिप्ते जरा नामाथ राक्षसी ।  
+> जग्राह मनुजव्याघ्र मांसशोणितभोजना ॥ ३८ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm>)
+
+**Mahābhārata 2.16.39**
+
+> कर्तुकामा सुखवहे शकले सा तु राक्षसी ।  
+> संघट्टयामास तदा विधानबलचोदिता ॥ ३९ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm>)
+
+**Mahābhārata 2.16.40**
+
+> ते समानीतमात्रे तु शकले पुरुषर्षभ ।  
+> एकमूर्तिकृते वीरः कुमारः समपद्यत ॥ ४० ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm>)
+
+**English summary**
+
+Jarā picks up the two pieces left at the crossroads and brings them together to carry them more easily. As soon as they meet, they become one boy.
+
+**Context**
+
+The earlier description in 2.16.34–36 gives each half one eye, arm and leg and half a face. The halves are already alive. No animal head or physician is involved.
+
+[Context from 2.16.34](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm#L1863>)
+
+### 127. Why the boy is named Jarāsandha — Mahābhārata 2.17.6
+
+Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-127)
+
+**Mahābhārata 2.17.6**
+
+> तस्य नामाकरोत्तत्र प्रजापतिसमः पिता ।  
+> जरया संधितो यस्माज्जरासंधस्ततोऽभवत् ॥ ६ ॥
+
+[Source edition](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm>)
+
+**English summary**
+
+The father names the child Jarāsandha because Jarā joined him.
+
+**Context**
+
+The naming verse confirms the action. The preceding chapter explains why Jarā brought the parts together.
+
+[Text at 2.17.6](<https://github.com/INDOLOGY/GRETIL-mirror/blob/0baf718d8e450821eb0403c03aacc9a4a82316d7/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm#L1928>)
