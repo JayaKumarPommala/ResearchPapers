@@ -46,7 +46,7 @@ The first half of 99 places the elephant’s head on the child. A new clause abo
 
 The review covers the linked digital Sanskrit editions. It does not establish a complete census of manuscripts or recensions. A narrative can identify an actor or describe a result without documenting a medical technique.
 
-Sāyaṇa, Śaṅkara and Gaṅgāsahāya each have their own page. A fourth page documents a fragment from the edition labelled Śrīdhara. Attribution of that fragment remains uncertain pending a check of the printed page. The commentary excerpts are excluded from every primary count.
+Sāyaṇa, Śaṅkara and Gaṅgāsahāya each have their own page. A fourth page documents a fragment from the edition labelled Śrīdhara. Attribution of that fragment remains uncertain pending a check of the printed page. Two further pages separate Cakrapāṇidatta’s direct explanations of Caraka from Śivadāsa Sena’s general vocabulary. The commentary excerpts are excluded from every primary count.
 
 Run `python3 audit/test_scan.py` from the atlas directory to check references, passage counts, Devanāgarī, cross-links and the CSV against the published reader. This consistency check does not re-fetch the editions.
 
@@ -73,3 +73,34 @@ python3 audit/test_scan.py
 The script checks the two source blob identifiers, chapter boundaries and continuity of base verse labels. Its search uses the XML transcription with markup, spaces and punctuation removed. The optional context output is for local inspection. Candidate detection cannot decide whether an episode occurred. The website supplies selected complete Devanāgarī units, English editorial readings and separate links to the sources. No Sanskrit commentary specific to these selections was verified.
 
 GRETIL credits Jun Takashima for [Agni](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm) based on Rajendralal Mitra, and SANSKNET for [Garuḍa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm) based on the Veṅkaṭeśvara Steam Press edition or a reprint. The source transcriptions carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The displayed readings follow the linked Sanskrit Wikisource chapters with light punctuation and spacing normalization.
+
+## Medical Saṃhitās
+
+[Read the comparison](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas) · [Search register](samhitas.csv) · [Script](samhitas.py)
+
+The register gives candidate locations for every file searched. Each result is a label within its file, with the fourth witness using chapter and physical line. References follow the electronic sources, including their spelling, duplicate numbers and gaps. An empty field only records the absence of a pattern.
+
+| Sanskrit source | Digital scope | Blocks or lines with मृतसञ्जीव or मृतसंजीव |
+| --- | --- | --- |
+| Caraka, 1981, via SARIT | 120 files, 10,896 base blocks | Cikitsā 23.37, 58, 60 |
+| Bhela, 1977, via SARIT | 8 files, 2,973 base blocks | None |
+| Kāśyapa, Vṛddhajīvakīya, via Vedic Reserve | 8 files, 5,002 base blocks | None |
+| Kāśyapa, snakebite work, 1933 | Chapters 1–13, 1,902 lines | 8 at lines 2219, 2225 and 2230, 10 at 2735 |
+
+In the first three sources the scanner reads only blocks marked मूलम्. For the fourth it reads Devanāgarī-bearing lines within the chapter boundaries, dropping standalone footnotes. Headings, inline variants and some editorial matter remain in those lines. Printed counters, spacing, verse punctuation and inline footnotes have been regularized for display. Excerpts preserve doubtful readings and identify the second edition at Caraka 23.58–60. Caraka and Bhela excerpts via SARIT and Pramāṇa are shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+The search ignores punctuation, spaces and digits. It normalizes the irregular स्ंजीव at 23.58 for matching. The name and closing label in 23.60 count once. Agni comparisons include the ordered syllables and three ingredient strings in 286.21–22. The script also checks those strings and the revival compound across unit boundaries in each file. It does not infer botanical identities or reconstruct missing text.
+
+Head terms and action stems can occur up to two units apart in the same file. Nearby terms include false positives such as the plant शिरीष and applications to the head. Mortality matches include unrelated compounds with अमृत and स्मृति. The decisive evidence is the described action in context. Head restoration in Caraka 1.4.41 and the scalp site in 23.65–67 were checked separately. An absent digital match does not exclude a lost passage or variant.
+
+The commentary pages link to individual source passages. [Cakrapāṇidatta](../commentaries/cakrapani.md) directly discusses the Caraka passages. [Śivadāsa Sena](../commentaries/sivadasa.md) is cited only for terminology. No direct Sanskrit gloss for the selected Bhela or Kāśyapa passages was verified.
+
+### Repeat the search
+
+From the study directory use a [kalpAntaram checkout](https://github.com/vishvAsa/kalpAntaram/tree/09af89d8bc885e521ee0c1cd199cf02c1ff9881e) containing the pinned revision and its AyurvedaH files. Python 3 and Git are sufficient. The optional context log includes snippets of every match for review.
+
+```sh
+python3 audit/samhitas.py /path/to/kalpAntaram --context > /tmp/samhitas.csv 2> /tmp/samhitas-context.tsv
+diff -u audit/samhitas.csv /tmp/samhitas.csv
+python3 audit/test_scan.py
+```
