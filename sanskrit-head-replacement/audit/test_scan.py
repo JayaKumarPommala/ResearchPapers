@@ -36,8 +36,8 @@ for num, d in by_num.items():
 for pair in re.findall(r'href="#compare/(\d+)/(\d+)"', page):
     assert all(int(x) in by_num for x in pair)
 glosses = list((root / 'commentaries').glob('*.html'))
-assert len(glosses) == 7
-assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 19
+assert len(glosses) == 8
+assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 23
 for p in glosses + [root / 'index.html']:
     text = p.read_text(encoding='utf-8')
     ids = re.findall(r' id="([^"]+)"', text)
@@ -47,7 +47,7 @@ for p in glosses + [root / 'index.html']:
     for local in re.findall(r'href="([^"#]+)', text):
         if not local.startswith('https:') and not (p.parent == root and local == '../index.html'):
             assert (p.parent / local).is_file(), local
-print('25 selections, 54 primary units, 7 separate commentary pages and all internal references checked.')
+print('25 selections, 54 primary units, 8 separate commentary pages and all internal references checked.')
 
 # The medical reports have separate navigation and no primary passage IDs.
 findings = re.search(r'<section id="findings" hidden>(.*?)</section>', page, re.S)[1]
@@ -57,7 +57,7 @@ assert len(cases) == 6
 assert {year for year, kind, _ in cases if kind == 'human'} == {'2017', '2023'}
 assert {year for year, kind, _ in cases if kind == 'animals'} == {'1908', '1954', '1970', '2025'}
 assert all('href="https://' in body for _, _, body in cases)
-assert '["Findings", ["findings", "findings-susruta", "findings-texts", "findings-revival", "findings-samhitas"]]' in page
+assert '["Findings", ["findings", "findings-susruta", "findings-yuga", "findings-texts", "findings-revival", "findings-samhitas"]]' in page
 routes = {'animals', 'human'} | {year for year, _, _ in cases}
 assert set(re.findall(r'href="#findings/([^"]+)"',page)) == routes
 assert comparisons.count('class="f-parallel"') == 4
@@ -104,7 +104,7 @@ assert sum('मृतसञ्जीवनं परम्' in c or 'मृत�
 assert any('हिलिमिलि' in c and 'महागन्धहस्ती' in c for c in cards)
 assert any('शिरश्छिन्नं पुनस्ताभ्यां समाहितम्' in c for c in cards)
 assert 'मृत इति मृत इव' not in medical and 'दक्षस्य हीत्यादि' not in medical
-for name,n in [('cakrapani',5),('sivadasa',3)]:
+for name,n in [('cakrapani',6),('sivadasa',3)]:
     html = (root/'commentaries'/f'{name}.html').read_text(encoding='utf-8')
     md = (root/'commentaries'/f'{name}.md').read_text(encoding='utf-8')
     quotes = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',html,re.S)
@@ -148,7 +148,7 @@ assert 'journaljpri.com/index.php/JPRI/article/view/2945' in susruta
 assert all(f'href="#findings/{y}"' in susruta for y in (1970,2017,2023,2025))
 gloss = (root/'commentaries/dalhana.html').read_text(encoding='utf-8')
 excerpts = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',gloss,re.S)
-assert len(excerpts)==4 and 'पारम्पर्योपदेश' in excerpts[0] and 'निःशेषतश्छिन्नम्' in excerpts[2]
+assert len(excerpts)==6 and 'पारम्पर्योपदेश' in excerpts[0] and 'निःशेषतश्छिन्नम्' in excerpts[2]
 assert all('> '+q.replace(chr(10),chr(10)+'> ') in (root/'commentaries/dalhana.md').read_text(encoding='utf-8') for q in excerpts)
 for anchor in re.findall('commentaries/dalhana.html#([^"]+)',page):
     assert f'id="{anchor}"' in gloss
@@ -159,9 +159,40 @@ for p in [root/'index.html',*glosses]:
     if p in glosses:
         nav=html.split('</nav>')[0]
         names=re.findall(r'<a href="([a-z]+.html)"(?: aria-current="true")?>([^<]+)</a>',nav)
-        assert len(names)==len(set(n for _,n in names))==7
+        assert len(names)==len(set(n for _,n in names))==8
         assert dict(names)['gangasahaya.html']=='Gaṅgāsahāya Śarman'
-        assert dict(names)['cakrapani.html']=='Cakrapāṇidatta'
+        assert dict(names)['cakrapani.html']=='Cakrapāṇidatta · Āyurvedadīpikā'
+        assert dict(names)['bhanumati.html']=='Bhānumatī'
         assert dict(names)['dalhana.html']=='Ḍalhaṇa'
         assert f'href="{p.name}" aria-current="true"' in nav
-print('Suśruta comparison, nine Sanskrit units, four separate glosses and commentary menus checked.')
+print('Suśruta comparison, nine Sanskrit units, six separate glosses and commentary menus checked.')
+
+# Yuga findings are supplementary and carry their own numbered source register.
+chron = re.search(r'<section id="findings-yuga" hidden>(.*?)</section>', page, re.S)[1]
+parts = re.findall(r'<div id="yu-([^"]+)" hidden>', chron)
+assert parts == ['overview', 'family', 'kasi', 'sages', 'cycles', 'sources']
+assert re.findall('data-part="([^"]+)"',chron) == parts
+assert json.loads(re.search(r'const yugaParts=(.*?);',page)[1]) == parts
+with (root/'audit/yuga.csv').open(encoding='utf-8-sig',newline='') as stream:
+    units=list(csv.DictReader(stream))
+assert len(units)==len(set(r['Reference'] for r in units))==75
+assert [r['Sanskrit'] for r in units]==re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',chron,re.S)
+assert [r['English'] for r in units]==re.findall(r'<p class="translation">(.*?)</p>',chron,re.S)
+for r in units:
+    assert r['Source'].startswith('https://') and r['Source'] in chron
+    assert r['Reference'] in chron and r['English']
+    assert not re.search(r'[^\u0900-\u097f \n,()–\-]',r['Sanskrit'])
+    assert r['Sanskrit'].endswith('॥ '+r['Reference'].split()[-1].split('.')[-1].translate(str.maketrans('0123456789','०१२३४५६७८९'))+' ॥')
+assert 'द्वापरे सुश्रुतो मतः' in units[0]['Sanskrit']
+assert 'एकोनविंश्यां त्रेतायां' in chron and 'अत्रिरेकोनविंशे' in chron
+assert 'द्वितीये द्वापरे' in chron and 'विश्वामित्रसुतं शिष्यमृषिं' in chron
+assert 'आयुर्व्वेदपारदर्शी' not in chron and 'परमकारुणिको' not in chron
+for p in [root/'index.html',*glosses,*(root/'references').glob('*.html')]:
+    text=p.read_text(encoding='utf-8')
+    for part in re.findall(r'href="[^"]*#findings-yuga/([^"]+)',text):
+        assert part in parts
+    for file,anchor in re.findall(r'href="((?:references|commentaries)/[^"#]+\.html)#([^"]+)"',text):
+        assert 'id="'+anchor+'"' in (root/file).read_text(encoding='utf-8')
+assert (root/'references/sen.html').exists() and (root/'references/sabdakalpadruma.html').exists()
+assert 'परमकारुणिको' in (root/'commentaries/bhanumati.html').read_text(encoding='utf-8')
+print('75 chronology units, six topic routes, separate commentary and reference pages checked.')

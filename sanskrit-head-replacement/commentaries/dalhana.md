@@ -1,6 +1,6 @@
 # Ḍalhaṇa · Nibandhasaṅgraha
 
-Four excerpts from the Nibandhasaṅgraha explain the wording of three Suśruta passages. The last two excerpts come from a single comment covering verses 31–33. The English explanations are editorial.
+Six excerpts from the Nibandhasaṅgraha explain the teacher’s identity, the account of Yajña, the nasal repair and the neck injury. The two wound excerpts come from one comment covering verses 31–33.
 
 ## Sūtrasthāna 1.17 · An account passed down
 
@@ -35,3 +35,19 @@ He begins with the ear and glosses “removed from its place” as “completely
 He locates the injury at the back of the neck, up to the region called कृकाटिका. His explanation continues with suturing and how to keep that region still. He describes care of a wound without identifying the patient as decapitated.
 
 [Sanskrit commentary](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/cikitsasthanam/sadyovranacikitsitam/?commentary=show) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta/neck)
+
+## Sūtrasthāna 1.3 · Which king of Kāśī?
+
+> काशिराजानामनेकत्वाद्विशेषणमाह- दिवोदासम् ।
+
+Since Kāśī has had many kings, the commentator takes Divodāsa as the name that specifies which one is speaking. His gloss then discusses Dhanvantari as another designation. He supplies no place in a numbered cycle.
+
+[Source edition](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/vedotpattyadhyayah/?commentary=show) · [Chronology study](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/kasi)
+
+## Sūtrasthāna 1.21 · The king’s self-identification
+
+> आदिदेवत्वेऽपि काशिराजत्वमुपपन्नमवतारान्तरमापन्नत्वात् ।
+
+Ḍalhaṇa explains how the primordial deity can also be king of Kāśī by referring to another incarnation. This is his explanation of the speaker’s two identities. It gives no generation count or date for the student.
+
+[Source edition](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/vedotpattyadhyayah/?commentary=show) · [Chronology study](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/kasi)

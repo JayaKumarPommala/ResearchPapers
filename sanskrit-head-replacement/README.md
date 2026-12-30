@@ -22,6 +22,14 @@ In Sūtrasthāna 1.17 the Aśvins restore Yajña’s head. Sūtrasthāna 16.27�
 
 The [2021 antidote study protocol](https://journaljpri.com/index.php/JPRI/article/view/2945) proposes measuring survival after poisoning. It reports expected outcomes and supplies no head surgery data. It is listed separately from the six surgical reports.
 
+### Suśruta’s Yuga
+
+[Attribution](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga) · [Family and teacher](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/family) · [Kings of Kāśī](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/kasi) · [Bharadvāja](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sages) · [Numbered cycles](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/cycles) · [Search the passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sources) · [CSV](audit/yuga.csv)
+
+The Hārīta Saṃhitā appendix, verse 8, associates the physician with Dvāpara without identifying a cycle. The study compares the second, twelfth, nineteenth and twenty-eighth proposals. Its 75 numbered units are a separate chronology register. The head-fitting register remains unchanged.
+
+The commentaries on [Suśruta’s father](commentaries/bhanumati.md), [the sage assembly](commentaries/cakrapani.md) and [the king’s identity](commentaries/dalhana.md) are separate from the [dictionary entries](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/references/sabdakalpadruma.html) and [modern introduction](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/references/sen.html).
+
 ### Dhanvantari and Suśruta
 
 [मृतसञ्जीवनी and the severed head](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival) · [Agni](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/agni) · [Garuḍa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/garuda) · [Chapter register](audit/revival.csv)
