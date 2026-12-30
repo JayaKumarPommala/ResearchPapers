@@ -1,27 +1,19 @@
-# Gaṅgāsahāya Śarman — Anvitārthaprakāśikā
+# Gaṅgāsahāya Śarman
 
-## Bhāgavata Purāṇa 4.7.8–9
+Selected Sanskrit commentary excerpts. English explanations are editorial. Digital readings may differ from print.
 
-### Sanskrit commentary
+## 4.7.8 · Joining the head
 
-**On 4.7.8** (IAST, excerpt)
+> भवाज्ञया सवनीयपशोः शिरः कस्य दक्षस्य कायेन देहेन संदधुः योजितवन्तः ।
 
-> bhavājñayā savanīyapaśoḥ śiraḥ kasya dakṣasya kāyena dehena saṃdadhuḥ yojitavantaḥ
+The pronoun refers to Dakṣa. Under Bhava’s orders they joined the sacrificial animal’s head to Dakṣa’s body. The gloss preserves a plural subject.
 
-### English rendering
+[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19)
 
-By Bhava’s command they joined the sacrificial animal’s head to the body of Ka, that is, Dakṣa. The gloss explains *saṃdadhuḥ* with *yojitavantaḥ*, “they joined.”
+## 4.7.9 · Dakṣa rises
 
-**On 4.7.9** (IAST, excerpt)
+> रुद्रेणामृताभिवर्षिण्या कृपादृष्ट्याऽभिवीक्षितो दृष्टो दक्षः
 
-> rudreṇāmṛtābhivarṣiṇyā kṛpādṛṣṭyābhivīkṣito dṛṣṭo dakṣaḥ
+As the gods join the head, Rudra looks upon Dakṣa with a compassionate gaze that showers nectar. His rising is compared to the awakening of a sleeper. The online transcription is uncertain around the word for gaze.
 
-Dakṣa was looked upon by Rudra with a compassionate gaze, described as showering nectar. The commentary compares his rising to a sleeping person being awakened.
-
-### Source
-
-[Anvitārthaprakāśikā, section 79.7–8](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.79)
-
-The excerpts follow the online OCR. They require comparison with a printed edition for a critical transcription. English is an editorial translation.
-
-[Primary passage reader](../index.html#reader/entry-19)
+[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20)
