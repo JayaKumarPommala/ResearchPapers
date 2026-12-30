@@ -6,18 +6,144 @@
 @media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.shell,.shell.compact{display:block}.rail{position:sticky;height:auto;max-height:85dvh;padding:8px 16px;border-bottom:1px solid var(--line);border-right:0}.shell.compact .rail{visibility:visible;padding:8px 16px}.rail .logo{margin:0}.rail .logo small{display:none}.monogram{width:38px;height:38px;font-size:24px}.brandrow{display:flex;justify-content:space-between;align-items:center}.mobile-toggle{display:inline-block;padding:5px 10px;font-size:.8rem}.shell:not(.mobile-open) .rail nav,.shell:not(.mobile-open) .railfooter{display:none}.top{top:55px;padding:8px 14px}.top .actions #collapse{display:none}.container{padding:18px 13px}.hero{padding:25px 20px}.grid2{grid-template-columns:1fr}.cards{gap:8px}.card{padding:13px}.metric{font-size:1.7rem}.barrow{grid-template-columns:90px minmax(80px,1fr) 33px;font-size:.8rem}.heading{display:block}.phasegrid{grid-template-columns:1fr}.verselist .verse{padding:14px}.top .crumb{font-size:.75rem}}
 @media print{.shell{display:block}.rail,.top,.controls,.pager,.footer,button{display:none!important}.container{padding:0}.hero{color:var(--ink);background:white}.hero p,.hero .meta{color:var(--ink)}.page[hidden]{display:block!important;break-before:page}.tablewrap,.sheet{overflow:visible;max-height:none}table{min-width:0;font-size:9pt}a{color:inherit}.log{max-height:none;background:white;color:black}.panel,.verse{break-inside:avoid}}
+/* Historical Association */
+.ha{overflow-wrap:anywhere;scroll-margin-top:200px}
+.ha a,.ha-lead a{text-decoration-thickness:1px}
+.ha .panel+.panel{margin-top:18px}
+.ha-lead{display:flex;gap:18px;align-items:center;justify-content:space-between;background:#e6edde;border:1px solid #cad8c3;border-radius:10px;padding:16px 21px;margin:19px 0}
+.ha-lead p{margin:2px 0}.ha-lead a{font-weight:650;flex:none}
+.ha-tabs{display:flex;flex-wrap:wrap;gap:6px 20px;padding:11px 0 15px;border-bottom:1px solid var(--line);margin-bottom:24px;font-size:.86rem}
+.ha-tabs [aria-current]{font-weight:750;color:var(--ink);text-decoration:underline 2px var(--accent);text-underline-offset:6px}
+.ha-banner{background:var(--dark);color:var(--panel);padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:20px;border-radius:13px}
+.ha-banner h2{font-size:clamp(1.9rem,3.5vw,3rem);margin:8px 0 12px}
+.ha-banner .eyebrow{color:#edd3a2}.ha-banner p{color:#e0eae3;margin:0;line-height:1.56}
+.ha-banner dl{margin:0;padding:0 0 0 24px;border-left:1px solid #719180}
+.ha-banner dl div{display:flex;gap:12px;align-items:center;margin:6px 0}
+.ha-banner dt{font:2rem/1.15 Georgia,serif;min-width:1ch;color:#f1d09b}
+.ha-banner dd{margin:0;font-size:.9rem;line-height:1.35}
+.ha-index{background:var(--panel);border:1px solid var(--line);border-radius:11px}
+.ha-person{display:grid;grid-template-columns:minmax(110px, .68fr) 1.65fr 1.6fr;gap:20px;padding:22px}
+.ha-person+.ha-person,.ha-extract+.ha-extract{border-top:1px solid var(--line)}
+.ha-person h3,.ha-extract h3{margin:0 0 5px;line-height:1.2}
+.ha-person p,.ha-extract p{margin:0 0 8px;font-size:.94rem;line-height:1.53}
+.ha-skt{display:block;font-size:1.22rem;margin-bottom:8px;color:var(--accent)}
+.ha-refs{display:flex;flex-wrap:wrap;gap:4px 13px;font-size:.83rem}
+.ha-name{font-size:1rem;font-weight:650;line-height:1.48;margin-bottom:5px}
+.ha-person p:last-child,.ha-extract p:last-child{margin-bottom:0}
+.ha-name small{font-weight:450}
+.ha h3+blockquote,.ha blockquote{border-left:3px solid #bca477;margin:14px 0;padding:4px 0 4px 15px;font:1.19rem/1.62 Georgia,"Noto Serif Devanagari",serif}
+.ha-extract{display:grid;grid-template-columns:1fr 2.4fr;gap:25px;padding:22px}
+.ha-extract blockquote{margin:0 0 9px}.ha-extract h3{font-size:1.2rem;margin-top:8px}
+.ha-strip{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.ha-strip>div{background:#e6eddf;padding:14px;flex:1 1 115px;border-radius:8px;text-align:center}
+.ha-strip>div:nth-child(2){background:#f1e5cf}
+.ha-strip b{display:block;font:1.45rem Georgia,serif;line-height:1.35}
+.ha-sequence{list-style:none;counter-reset:step;margin:0;padding:0}
+.ha-sequence li{counter-increment:step;border-top:1px solid var(--line);position:relative;padding:18px 0 18px 46px}
+.ha-sequence li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:18px;color:var(--accent);font:1.2rem Georgia,serif}
+.ha-sequence p{margin:4px 0 2px}.ha .grid2 .panel{margin:0}
+.ha [role=status]{margin:8px 0;font-size:.88rem;color:var(--muted)}
+.ha .controls{gap:12px}.ha .controls .grow{min-width:0;flex:2 1 200px}
+.ha .controls label{max-width:100%}
+.ha .controls button{min-height:43px}
+.ha a[target=_blank]:after{content:" ↗";font-size:.74em}
+.ha .ha-refs a:after{content:none}
+@media(max-width:1060px){.ha-person{grid-template-columns:1fr 1fr;gap:12px 22px}.ha-person>div:first-child{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.ha-skt,.ha-person h3{margin:0}.ha-banner{grid-template-columns:1fr}.ha-banner dl{border-left:0;padding:12px 0 0;display:flex;gap:18px;border-top:1px solid #719180}.ha-banner dl div{flex:1}}
+@media(max-width:660px){.ha-person,.ha-extract{grid-template-columns:1fr;padding:16px;gap:15px}.ha-lead,.ha-banner dl{display:block}.ha-lead p{margin-bottom:8px}.ha-tabs{gap:9px 14px}.ha-banner dl div{margin:4px 0}.ha-banner dt{font-size:1.45rem}.ha .ha-strip{gap:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ha-strip>div{padding:10px 0;font-size:.78rem}.ha-strip b{font-size:1.05rem}.ha-strip [lang=grc]{font-size:.83rem}.ha .controls select{width:100%}.ha .controls label{flex:1 1 165px}}
+@media print{.ha-tabs,.ha-lead{display:none}.ha-banner{color:var(--ink);background:white;border:1px solid var(--line)}.ha-banner :is(p,.eyebrow,dt){color:var(--ink)}.ha-person,.ha-extract{break-inside:avoid}}
 </style></head>
 <body><div class="shell" id="shell">
-<aside class="rail" aria-label="Research navigation"><div class="brandrow"><a class="logo" href="#overview"><span class="monogram" lang="sa">वं</span><span><b>Vaṃśāvalī</b><small>Royal chronology · Research atlas</small></span></a><button class="mobile-toggle" id="mobileMenu" aria-expanded="false">☰ Menu</button></div><nav id="nav"><label class="control"><span class="caption">Find a topic</span><input type="search" id="navSearch" placeholder="e.g. Kuru, 836, Sanskrit"></label><div id="navGroups"></div><p id="navEmpty" hidden class="caption">No matching topic.</p></nav><div class="railfooter">R07 · 29 Dec 2026<br><a href="https://jayakumarpommala.github.io/ResearchPapers/index.html#overview">ResearchPapers atlas</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology" target="_blank" rel="noopener">Source branch</a></div></aside>
+<aside class="rail" aria-label="Research navigation"><div class="brandrow"><a class="logo" href="#overview"><span class="monogram" lang="sa">वं</span><span><b>Vaṃśāvalī</b><small>Royal chronology · Research atlas</small></span></a><button class="mobile-toggle" id="mobileMenu" aria-expanded="false">☰ Menu</button></div><nav id="nav"><label class="control"><span class="caption">Find a topic</span><input type="search" id="navSearch" placeholder="e.g. Kuru, 836, Sanskrit"></label><div id="navGroups"></div><p id="navEmpty" hidden class="caption">No matching topic.</p></nav><div class="railfooter">30 Dec 2026 · Historical Association<br><a href="https://jayakumarpommala.github.io/ResearchPapers/index.html#overview">ResearchPapers atlas</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology" target="_blank" rel="noopener">Source branch</a></div></aside>
 <div class="content"><div class="top"><span class="crumb" id="crumb">Research / Overview</span><div class="actions"><button id="collapse" aria-label="Toggle sidebar">☷ Sidebar</button><button id="copyLink">Copy link</button><button id="printBtn">Print</button></div><div class="progress" id="progress"></div></div><main class="container" id="main">
 <section class="page" id="overview">
 <div class="hero"><div class="eyebrow">Chronology · Sanskrit evidence · Megasthenes</div><h1>Who were the 153 kings?</h1><p>Investigate the royal genealogies in the Mahābhārata and Purāṇas, synchronize the dynasties and compare the surviving classical reports—without assigning an absolute epoch or changing a transmitted constant.</p><div class="meta"><span>R07 evidence freeze</span><span>Primary-text edition comparison</span><span>Diagnostic logging enabled</span></div></div>
+<div class="ha-lead"><div><div class="eyebrow">Historical Association</div><p>Seven groups fought on the Kaurava side in the epic. Do Greek or Iranian sources describe the same war?</p></div><a href="#historical-association">Compare the evidence →</a></div>
 <div id="overviewCards" class="cards"></div>
 <div class="grid2"><article class="panel"><h3>52 → 20 succession test</h3><p>807 source-local adjacent pairs tested; 254 have both terms. No exact numeric match in the extracted independent registers. Soma → Budha → Purūravas is a structural lead only.</p><a href="#succession52">Examine the exact comparison</a></article><article class="panel"><h3>Iranian and northern river evidence</h3><p>Pahlavas, Śakas, Kambojas and Yavanas appear in epic contexts. Rasā–Raŋhā–Rha is a separate linguistic lead, not proof of a Russian war contingent.</p><a href="#warpeoples">War peoples</a> · <a href="#riverpaths">River names</a></article></div>
 <div class="grid2"><article class="panel"><span class="tag">R06 finding</span><h3>15 or 12 genealogical links</h3><p>Śrīdhara preserves alternative Vidūratha antecedents; a second ancestor gives fifteen. No unique Dionysus identity.</p><a href="#generation15">Test the lineage →</a></article><article class="panel"><span class="tag warn">Cross-language audit</span><h3>43 Nepalese and 39 Chinese names</h3><p>Separate source-local records, not additions to the Greek count. Tibetan and Singaporean witnesses are documented with limitations.</p><a href="#external">Explore the evidence →</a></article></div><div class="grid2"><article class="panel"><span class="tag">Edition finding</span><h3>153, not an imposed target</h3><p>Arrian's Greek, Pliny's Latin and Solinus's Latin have 153. McCrindle's 1877 English Pliny has 154. The Sanskrit identities remain unproved.</p><a href="#classical">Examine the original readings →</a></article><article class="panel"><span class="tag warn">Conditional result</span><h3>836 years, one exact match</h3><p>100 + 123 + 112 + 45 + 456 = 836, using the restricted 26-year Aśoka variant. Retain 36, 137 and 826 as competing source readings.</p><a href="#interval836">Reproduce the calculation →</a></article></div>
 <div class="panel"><h3>Relative chronology: what the sources actually connect</h3><div class="phasegrid"><div class="phase"><h3>Epic generation</h3><p>Magadha, Kuru, Kosala, Pāñcāla and named contemporaries</p><a href="#events">Rājasūya and war</a></div><div class="phase"><h3>Early ruling houses</h3><p>Ten contemporary houses and Magadha succession</p><a href="#parallel">Source-specific counts</a></div><div class="phase"><h3>Later ruling houses</h3><p>Nanda to Andhra; concurrent regional houses in later passages</p><a href="#late">Late parallel rulers</a></div></div><p class="caption">These are literary phases, not evenly spaced dates. Events are ordered only where the text supports an edge.</p></div>
 <div class="note"><strong>Scope:</strong> Published Sanskrit and classical-text witnesses, selected commentaries and a scanned critical apparatus. Full original manuscript folio collation and a unique king-by-king chronology are outstanding.</div>
 </section>
+<section class="page ha" id="historical-association" hidden>
+<div class="ha-banner">
+ <div><div class="eyebrow">Historical Association · Mahābhārata</div><h2>Seven contingents at Kurukṣetra</h2>
+ <p>The epic places all seven groups on the Kaurava side in the passages below. The Greek, Old Persian and Avestan sources examined here give no independent account of their participation at Kurukṣetra.</p></div>
+ <dl><div><dt>7</dt><dd>Groups named in the fighting</dd></div><div><dt>4</dt><dd>Possible name or regional parallels</dd></div><div><dt>0</dt><dd>Independent matches for the war</dd></div></dl>
+</div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<h3>Who fought, and where do their names recur?</h3>
+<p>Each entry pairs an action in the epic with names found in the other languages. The seven groups are a selection from the narrative. The seven Pāṇḍava army divisions are a separate count.</p>
+<div class="controls"><label class="control grow">Find a group or a place<input type="search" id="haSearch" placeholder="Yavana, पारद, Σάκαι, Bactria…"></label><label class="control">External comparison<select id="haStatus"><option value="">All comparisons</option><option>Name comparison</option><option>Regional comparison</option><option>Unresolved</option></select></label><button id="haExport">Export CSV</button></div>
+<div id="haCount" role="status"></div><div id="haGroups" class="ha-index"></div>
+<h3>Three passages bring all seven into view</h3>
+<div class="panel">
+ <div id="haKey"></div>
+ <p class="caption">The first passage describes a guard formation. The second and third describe attacks. Together they identify all seven groups in this study. They do not place all seven in a single formation.</p>
+</div>
+<p class="note"><strong>Why the Pāradas are included.</strong> The older <a href="#warpeoples">War peoples &amp; Iran</a> entry cites a separate Sagara episode. The direct evidence for this war comes from the charge described in Mahābhārata 7.97.13–14.</p>
+</section>
+
+<section class="page ha" id="greek-campaigns" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Greek</div><h2>Who stood together at Plataea?</h2><p>Herodotus gives the clearest external account of several relevant groups fighting together. His description also identifies the battlefield and the troops facing them.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns" aria-current="page">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<article class="panel"><h3>One part of the Persian line</h3>
+<div class="ha-strip" aria-label="Adjacent troops in the order described by Herodotus">
+<div><b lang="grc">Βάκτριοι</b>Bactrians</div><div><b lang="grc">Ἰνδοί</b>Indians</div><div><b lang="grc">Σάκαι</b>Sakas</div></div>
+<p class="caption">The sequence follows the text. The boxes show adjacency and carry no information about troop strength.</p>
+<div id="haPlataea"></div>
+<p>The word <span lang="grc">Ἰνδοί</span> means Indians here. The text gives no basis for assigning those troops to the Kauravas or Pāṇḍavas. It places Greek contingents opposite them at Plataea.</p></article>
+<h3>How the larger campaign fits together</h3>
+<p>Four names invite comparison with the epic. The infantry review, the fleet catalogue and the battle lines describe different moments. Reading them separately prevents an expedition roster from becoming an invented battlefield roster.</p>
+<div class="ha-index" id="haGreek"></div>
+<h3>A Greek inscription names a different conflict</h3><div class="ha-index" id="haKalinga"></div>
+<p class="note"><strong>Result.</strong> The Greek sources support comparisons of names and military roles. The named conflicts do not supply the <a href="#war-comparison">eighteen days and opposing armies</a> of the epic.</p>
+</section>
+
+<section class="page ha" id="iranian-passages" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Iranian languages</div><h2>Territories, peoples and victory prayers</h2><p>The Old Persian inscriptions place several relevant names in the same lists. The Avestan passages describe lands or invoke success against an adversary. Each has a different bearing on the war question.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages" aria-current="page">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<h3>Four Old Persian lists</h3>
+<p>The extracts give selected forms in inscription order. <i>Hiduš</i> helps locate the comparison. Listing an Indian territory alongside <i>Bāxtriš</i> and <i>Sakā</i> leaves open whether their troops fought together.</p>
+<div class="ha-index" id="haPersian"></div>
+<div class="note"><strong>Three names to keep distinct.</strong> The Pahlavas guard a flank in 6.20.13. The Pāradas charge Sātyaki in 7.97.13–14. The Pārasīkas appear in the regional list at <a target="_blank" rel="noopener" href="https://ambuda.org/texts/mahabharatam/6.10">6.10.51</a>. That list gives no evidence of their role in this battle.</div>
+<h3>Avestan land names and conflict passages</h3><div class="ha-index" id="haAvesta"></div>
+<h3>What does eighteen measure?</h3><div class="ha-index" id="haIranNumbers"></div>
+<p class="caption">The Old Persian forms follow TITUS transliteration. The Avestan words are given in transliteration as well. These languages preserve distinct witnesses.</p>
+</section>
+
+<section class="page ha" id="war-comparison" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Comparing events</div><h2>Could the war have another name?</h2><p>A different title could still describe the same event. We compared the sides, the units being counted, the duration and the setting of each candidate passage.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<div class="panel"><h3>The epic’s three numbers</h3>
+<div class="ha-strip"><div><b>11</b>Kaurava divisions</div><div><b>18</b>Days of fighting</div><div><b>7</b>Pāṇḍava divisions</div></div>
+<p>Both sides count <i>akṣauhiṇīs</i>, large army formations. Eleven plus seven gives eighteen formations. The text states the duration independently in the Śalya Parvan.</p>
+<div id="haCounts"></div></div>
+<h3>What the closest passages actually count</h3>
+<p>Matching numerals can refer to very different things. The words beside each number determine whether the passage describes opposing armies or the duration of a battle.</p>
+<div id="haNumbers" class="ha-index"></div>
+<h3>How the comparison was made</h3>
+<ol class="ha-sequence">
+<li><strong>Find names across languages.</strong><p>Compare original spellings and inflected forms. Keep a geographical name, a collective name and a personal name separate.</p></li>
+<li><strong>Check the event around each occurrence.</strong><p>Check the surrounding lines for a battle, an opponent, a place and a common side. Treat a muster, a prayer and a battle description as separate kinds of evidence.</p></li>
+<li><strong>Read numbers with their units.</strong><p>Check cardinals, ordinals and compound forms. Look for an eighteen-day engagement and two opposing forces of eleven and seven comparable formations in the same account.</p></li>
+</ol>
+<div class="note good"><strong>No independent identification in the sources checked.</strong> None connects these groups to the same war under another name. This finding is limited to the surviving passages reviewed. It cannot establish that no other account ever existed.</div>
+<p>No calendar date, reign length or additional royal position follows from this comparison. The atlas retains its <a href="#slots153">153 positions</a> and all chronology constants.</p>
+</section>
+
+<section class="page ha" id="war-passages" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Primary sources</div><h2>Read the original passages</h2><p>Find the wording behind each comparison. The links open the text or inscription edition. English notes give the reading used here.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
+<div class="controls"><label class="control grow">Search the passages<input id="haQuery" type="search" placeholder="Sātyaki, 9.31, Sakā, armies…"></label><label class="control">Language<select id="haLanguage"></select></label><label class="control">Subject<select id="haTopic"></select></label><button id="haReset">Clear filters</button><button id="haDownload">Export CSV</button></div>
+<div id="haTotal" role="status"></div><div id="haReader" class="ha-index"></div>
+<h3>What was checked</h3>
+<p>The reader contains selected passages that bear on the comparison. The search also covered texts in which no qualifying episode was identified.</p>
+<ul><li><strong>Sanskrit.</strong> The Mahābhārata passages use critical-edition numbering. The links open the corresponding chapters at Ambuda.</li>
+<li><strong>Greek.</strong> The <i>Iliad</i>, <i>Odyssey</i>, Aeschylus’ <i>Persians</i>, Herodotus’ <i>Histories</i>, Thucydides’ history, Xenophon’s <i>Anabasis</i> and <i>Hellenica</i> were searched in the <a href="https://github.com/PerseusDL/canonical-greekLit/tree/master/data" target="_blank" rel="noopener">Perseus Greek corpus</a>. The reader links to Greek editions and to the published Kandahar inscription.</li>
+<li><strong>Iranian languages.</strong> Searches used the TITUS <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avestt.htm" target="_blank" rel="noopener">Avesta</a> and <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/aperst.htm" target="_blank" rel="noopener">Old Persian corpus</a>.</li></ul>
+<p class="caption">A middle dot separates selected names. An ellipsis marks omitted words or intervening lines. The comparison excludes later retellings and commentaries as evidence for participation. Spelling variants, damaged texts and losses in transmission limit the search.</p>
+</section>
+
 <section class="page" id="method" hidden><div class="heading"><div><div class="eyebrow">Method</div><h2>Frozen evidence rules</h2><p>The reconstruction is independent of absolute chronology and target counts.</p></div></div><div class="grid2"><article class="panel"><h3>Counting contracts</h3><ul class="listclean"><li>Descent, alias, sibling, coronation, sovereignty and attendance are separate relationships.</li><li>One name spelling is not one identity; one genealogical slot is not a verified reign.</li><li>Unknown durations remain blank, not zero; no invented king names.</li><li>Distinct recension figures coexist. No averaging or tuning.</li></ul></article><article class="panel"><h3>Relative time</h3><ul class="listclean"><li>Order events through explicit text relations, not assumed epochs.</li><li>Same episode is not a mathematically exact date.</li><li>Compare interval sums only with the same endpoint and unit assumptions.</li><li>Greek 153/154 checked after Sanskrit extraction.</li></ul></article></div><h3>Coverage and provenance</h3><p>The research preserves the original 496-row source register, later manuscript-apparatus variants, the 190-context epic register and the synchronized R05 constraint audit. All records show their source and status.</p><div class="note">A passing validator confirms graph acyclicity, arithmetic and freeze invariants, not historical truth.</div><a href="#coverage">See all corpus coverage →</a></section>
 <section class="page" id="events" hidden><div class="heading"><div><div class="eyebrow">Chronology explorer</div><h2>Relative event network</h2><p>Select an event to read its participants, original locus and direct ordering relations.</p></div></div><div class="phasegrid" id="eventGrid"></div><div class="panel event-detail" id="eventDetail" aria-live="polite"></div><h3>Compare two events</h3><div class="controls"><label class="control grow">First event<select id="eventA"></select></label><label class="control grow">Second event<select id="eventB"></select></label></div><div class="eq" id="eventRelation" aria-live="polite"></div><div class="note">The graph has 17 event nodes and 17 direct edges, 84 ordered pairs and 52 unresolved pairs. The lack of an order is a finding, not permission to invent one.</div><div id="eventTable"></div></section>
 <section class="page" id="dynasties" hidden><div class="heading"><div><div class="eyebrow">Synchronized evidence</div><h2>All investigated dynasty lanes</h2><p>Filter named accession events, regional candidates and later succession claims. Includes all ten labels in the early comparison, plus Magadha and the later parallel houses.</p></div></div><div class="controls"><label class="control grow">Search names or evidence<input id="laneSearch" type="search" placeholder="Subandhu, Aśmaka, Vajra…"></label><label class="control">Phase<select id="lanePhase"></select></label><button id="laneDownload">Download CSV</button></div><p class="summaryline" id="laneCount"></p><div id="lanes"></div></section>
@@ -43,6 +169,7 @@
 <div class="panel"><h3>Potential numeric edges in extracted registers</h3><p>All 20/52 occurrences in either position; incomplete remains incomplete. No dynasty or witness concatenation.</p><div class="controls"><button id="r07PairDownload">Export candidate edges CSV</button><button id="r07ScanDownload">Export scan summary CSV</button></div><div id="r07EdgeTable"></div></div>
 <div class="panel"><h3>Open issues</h3><ul id="r07Issues"></ul></div></section>
 <section class="page" id="warpeoples" hidden><div class="heading"><div><div class="eyebrow">R07 · Epic and external ethnonyms</div><h2>Iranian-linked and Asian peoples in the war narrative</h2><p>Distinguish the Sanskrit descriptions, ethnonym comparisons, and independently verified historical participation. Modern country boundaries are not inferred.</p></div></div>
+<div class="ha-lead"><div><div class="eyebrow">Historical Association · New evidence</div><p>Mahābhārata 7.97.13–14 names the Pāradas in battle. The R07 entry below records the separate Sagara episode. The new comparison also includes Tukhāras from 8.64.16.</p></div><a href="#historical-association">Read all seven entries →</a></div>
 <div class="panel"><h3>Names of rulers and peoples</h3><div class="controls"><input id="r07PeopleSearch" placeholder="Search Kamboja, Pahlava, Bactria…" aria-label="Search war peoples"><button id="r07PeopleDownload">Export CSV</button></div><div id="r07PeopleTable"></div></div>
 <div class="panel"><h3>Cross-language source reader</h3><div class="controls"><select id="r07Region" aria-label="Source region"></select><input id="r07PassageSearch" placeholder="Search text, locus or finding" aria-label="Search extracts"></div><div id="r07Passages"></div></div>
 <div class="panel"><h3>Coverage and limits across Asia and Europe</h3><div id="r07Coverage"></div></div></section>
@@ -56,7 +183,7 @@
 <section class="page" id="datasets" hidden><div class="heading"><div><div class="eyebrow">Research library</div><h2>Dataset viewer</h2><p>Search and download the original registers, variants, historical hypotheses and synchronized event constraints. All data are embedded; no external service is needed.</p></div></div><div class="controls"><label class="control grow">Dataset<select id="dataset"></select></label><label class="control grow">Filter rows<input id="dataSearch" type="search" placeholder="Search any field…"></label><label class="control">Rows per page<select id="pageSize"><option>25</option><option selected>50</option><option>100</option><option>250</option></select></label><button id="downloadData">CSV ↓</button><button id="downloadJson">JSON ↓</button></div><div class="pagination"><span id="dataCount" class="summaryline"></span><div><button id="prevRows">← Previous</button> <button id="nextRows">Next →</button></div></div><div id="datasetTable"></div></section>
 <section class="page" id="diagnostics" hidden><div class="heading"><div><div class="eyebrow">Reproducibility</div><h2>Diagnostic logs</h2><p>Raw deterministic JSONL from each validation run. The logger records variants, graph constraints, preserved baselines and unresolved questions.</p></div></div><div class="controls"><label class="control">Run<select id="logRun"></select></label><label class="control grow">Search event or value<input id="logSearch" type="search" placeholder="source_path, graph_result, residual…"></label><button id="logDownload">JSONL ↓</button></div><p class="summaryline" id="logCount"></p><pre class="log" id="logOutput"></pre></section>
 <section class="page" id="sources" hidden><div class="heading"><div><div class="eyebrow">Research library</div><h2>Source links and research papers</h2><p>Original texts, commentary editions, Greek and Latin witnesses, and the reproducible code are linked below.</p></div></div><div class="controls"><label class="control grow">Find source<input id="sourceSearch" type="search" placeholder="Pargiter, BP, Pliny, Ambuda…"></label></div><div id="sourceLinks" class="panel"></div><h3>Reports and code on the same branch</h3><div id="artifactLinks" class="panel"></div></section>
-<div class="pager" id="pager"></div><footer class="footer"><span>Vaṃśāvalī · ResearchPapers · R07</span><span>Epoch unspecified · Constants frozen · <a href="#diagnostics">Diagnostics</a></span></footer>
+<div class="pager" id="pager"></div><footer class="footer"><span>Vaṃśāvalī · ResearchPapers · R07 chronology</span><span>Epoch unspecified · Constants frozen · <a href="#diagnostics">Diagnostics</a></span></footer>
 </main></div></div>
 <script id="research-data" type="application/json">__RESEARCH_DATA__</script>
 <script>
@@ -64,6 +191,7 @@
 const D=JSON.parse(document.getElementById('research-data').textContent), R=D.r5, R4=D.r4, R6=D.r6, R7=D.r7, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])), norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(), matches=(x,q)=>norm(typeof x==='string'?x:JSON.stringify(x)).includes(norm(q)), integer=n=>Number(n).toLocaleString('en-US'), repo='https://github.com/JayaKumarPommala/ResearchPapers/blob/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology/';
 const navModel=[
  ["Start here",[['overview','Overview','153 dynasty 836'],['method','Research methodology','freeze evidence']]],
+ ["Historical Association", [["historical-association", "Seven war contingents", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Kalinga"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Sanskrit sources CSV"]]],
  ["Synchronized chronology",[['events','Event network','war rajasuya coronation Vajra Parikshit'],['dynasties','Dynasty lanes','all kingdoms Kuru Magadha'],['parallel','Early parallel houses','Matsya Vayu Brahmanda 257 251 261'],['late','Late parallel houses','Gupta Andhra Naga'],['genealogy','Genealogical paths','names alias Puru'],['interval836','836-year calculation','Maurya Ashoka 826 duration'],['clocks','Relative calendar intervals','Saptarsi Kali Yudhisthira Shaka']]],
  ["Megasthenes & patterns",[['classical','Greek & Latin evidence','153 154 Dionysus Pliny Arrian'],['counts','King count audit','Sethna Chandragupta hypothesis'],['dionysus','Dionysus identity','Pṛthu Balarāma Manu Sātvata'],['generation15','Fifteen-generation test','Śrīdhara Anu path 15 12'],['succession52','52 & 20-year succession','Soma Budha Pururavas Bimbisara Median Pali'],['slots153','153 king positions','Greek names unknown'],['patterns','Patterns & open questions','findings']]],
  ["Cross-language witnesses",[['external','China, Nepal, Tibet, Singapore','Chinese Tibetan Malay Sanskrit script genealogy'],['warpeoples','War peoples & Iran','Pahlava Persia Kamboja Saka Yavana DNa'],['riverpaths','Rivers & northern Eurasia','Russia Volga Rasa Ranha Rha Uttarakuru Oxus Slavic']]],
@@ -76,7 +204,7 @@ function options(el,items,all=null){el.innerHTML=(all===null?'':'<option value="
 function download(name,content,type='text/plain'){const url=URL.createObjectURL(new Blob([content],{type:type+';charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 function csv(rows){if(!rows.length)return '';const keys=[...new Set(rows.flatMap(r=>Object.keys(r)))];const q=v=>'"'+String(v==null?'':typeof v==='object'?JSON.stringify(v):v).replace(/"/g,'""')+'"';return [keys.map(q).join(','),...rows.map(r=>keys.map(k=>q(r[k])).join(','))].join('\r\n')}
 function objectTable(rows,cols){if(!rows.length)return '<div class="noresults">No matching records.</div>';const ks=cols||[...new Set(rows.flatMap(r=>Object.keys(r)))];return table(ks,rows.map(r=>ks.map(k=>r[k]==null?'—':typeof r[k]==='object'?JSON.stringify(r[k]):r[k])),{sheet:true})}
-function renderNav(){const q=$('navSearch').value;let count=0;$('navGroups').innerHTML=navModel.map(([g,arr],idx)=>{const f=arr.filter(p=>matches(g+' '+p.join(' '),q));count+=f.length;if(!f.length)return '';return '<div class="navgroup"><button class="group" aria-expanded="true" data-group="'+idx+'">'+esc(g)+'</button><div class="navlinks">'+f.map(([id,label])=>'<a href="#'+id+'"'+(id===active?' aria-current="page"':'')+'>'+esc(label)+'</a>').join('')+'</div></div>'}).join('');$('navEmpty').hidden=count!==0;document.querySelectorAll('.group').forEach(b=>b.onclick=()=>{const show=b.getAttribute('aria-expanded')==='false';b.setAttribute('aria-expanded',String(show));b.nextElementSibling.hidden=!show})}
+function renderNav(){const q=$('navSearch').value;let count=0;$('navGroups').innerHTML=navModel.map(([g,arr],idx)=>{const f=arr.filter(p=>matches(g+' '+p.join(' '),q));count+=f.length;if(!f.length)return '';return '<div class="navgroup"><button class="group" aria-label="'+esc(g)+'" aria-expanded="true"  data-group="'+idx+'">'+esc(g)+'</button><div class="navlinks">'+f.map(([id,label])=>'<a href="#'+id+'"'+(id===active?' aria-current="page"':'')+'>'+esc(label)+'</a>').join('')+'</div></div>'}).join('');$('navEmpty').hidden=count!==0;document.querySelectorAll('.group').forEach(b=>b.onclick=()=>{const show=b.getAttribute('aria-expanded')==='false';b.setAttribute('aria-expanded',String(show));b.nextElementSibling.hidden=!show})}
 let active='overview';
 function navigate(){const id=decodeURIComponent(location.hash.slice(1))||'overview';active=pages.some(p=>p.id===id)?id:'overview';document.querySelectorAll('.page').forEach(p=>p.hidden=p.id!==active);const p=pages.find(p=>p.id===active),i=pages.indexOf(p);$('crumb').textContent=p.group+' / '+p.label;document.title=p.label+' | Vaṃśāvalī research atlas';$('pager').innerHTML=(i?'<a href="#'+pages[i-1].id+'">← '+esc(pages[i-1].label)+'</a>':'')+(i<pages.length-1?'<a href="#'+pages[i+1].id+'">'+esc(pages[i+1].label)+' →</a>':'');renderNav();$('shell').classList.remove('mobile-open');$('mobileMenu').setAttribute('aria-expanded','false');window.scrollTo(0,0);updateProgress()}
 function updateProgress(){const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;$('progress').style.width=(max>0?Math.min(100,100*h.scrollTop/max):100)+'%'}
@@ -105,7 +233,8 @@ $('coverTable').innerHTML=objectTable(D.datasets['Corpus coverage'],['purana','s
 options($('dataset'),Object.keys(D.datasets));let offset=0;function filteredData(){return D.datasets[$('dataset').value].filter(x=>matches(x,$('dataSearch').value))}function renderData(){let rows=filteredData(),size=+$('pageSize').value;offset=Math.min(offset,Math.max(0,Math.floor((rows.length-1)/size)*size));let current=rows.slice(offset,offset+size);$('dataCount').textContent=(rows.length?offset+1:0)+'–'+Math.min(offset+size,rows.length)+' of '+rows.length+' records';$('datasetTable').innerHTML=objectTable(current);$('prevRows').disabled=offset===0;$('nextRows').disabled=offset+size>=rows.length}
 ['dataset','dataSearch','pageSize'].forEach(id=>$(id).addEventListener('input',()=>{offset=0;renderData()}));$('prevRows').onclick=()=>{offset=Math.max(0,offset-(+$('pageSize').value));renderData()};$('nextRows').onclick=()=>{offset+=+$('pageSize').value;renderData()};$('downloadData').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.csv',csv(filteredData()),'text/csv');$('downloadJson').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.json',JSON.stringify(filteredData(),null,2),'application/json');renderData();
 options($('logRun'),Object.keys(D.logs));$('logRun').value='R07';function lf(){return D.logs[$('logRun').value].filter(x=>matches(x,$('logSearch').value))}function renderLogs(){const rows=lf();$('logCount').textContent=rows.length+' diagnostic records';$('logOutput').textContent=rows.map(x=>JSON.stringify(x)).join('\n')} $('logRun').onchange=$('logSearch').oninput=renderLogs;$('logDownload').onclick=()=>download('diagnostics_'+$('logRun').value+'.jsonl',lf().map(x=>JSON.stringify(x)).join('\n')+'\n','application/x-ndjson');renderLogs();
-const allSources={...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
+const haSources=Object.fromEntries(D.datasets['Historical Association · Source passages'].map(r=>[r.work+' '+r.locus,r.url]));
+const allSources={...haSources,...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','historical_association.csv','historical_passages.csv','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
 $('greekR06').innerHTML=table(['Greek label','Role','Reign years','Source'],R6.greek.map(g=>[esc(g.name),esc(g.role),esc(g.years??'Unknown'),g.source.split('/').map(k=>link(k,k)).join(' · ')]),{html:true});
 function candidates(){const rows=R6.candidates.filter(x=>matches(x,$('candidateSearch').value));$('candidateTable').innerHTML=table(['Candidate','Cultural comparison','Generation test','Succession / reigns','Conclusion / sources'],rows.map(x=>[esc(x.name),esc(x.theme),esc(x.generation),esc(x.succession)+'<br>'+esc(x.reigns),esc(x.verdict)+'<br>'+x.sources.map(k=>link(k,k)).join(' · ')]),{html:true})}
 $('candidateSearch').oninput=candidates;candidates();
@@ -148,6 +277,63 @@ function r07RiverRows(){return R7.rivers.filter(x=>matches(x,$('r07RiverSearch')
 function r07RiverRender(){$('r07RiverTable').innerHTML=table(['Form','Language','Locus','Referent','Conclusion'],r07RiverRows().map(x=>[link(x.source,x.form),esc(x.language),esc(x.locus),esc(x.referent),esc(x.status)]),{html:true})}
 $('r07RiverSearch').oninput=r07RiverRender;$('r07RiverDownload').onclick=()=>download('r07_rivers.csv',csv(r07RiverRows()),'text/csv');r07RiverRender();
 $('r07RiverPassages').innerHTML=r07PassageHtml(R7.passages.filter(x=>R7.rivers.some(r=>r.source===x.source)));
+
+// Each historical comparison retains its own source and unit.
+const haGroupsData=D.datasets['Historical Association · Seven contingents'];
+const haTexts=D.datasets['Historical Association · Source passages'];
+const haLanguages={'Sanskrit':'sa','Greek':'grc','Avestan':'ae','Old Persian':'peo'};
+function haLink(url,text){
+  return '<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(text)+'</a>';
+}
+function haExtract(x){
+  return '<article class="ha-extract"><div><span class="tag">'+esc(x.language)+'</span><h3>'+esc(x.work)+'</h3>'+haLink(x.url,x.locus)+'</div><div><blockquote lang="'+haLanguages[x.language]+'">'+esc(x.original)+'</blockquote><p>'+esc(x.reading)+'</p></div></article>';
+}
+function haSelection(id,refs){
+  $(id).innerHTML=refs.map(ref=>haExtract(haTexts.find(t=>t.locus===ref))).join('');
+}
+// Remove accents in Greek and Romanized text while keeping Indic vowel signs.
+function haMatch(s,q){
+  const folded=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  return folded(s).includes(folded(q.trim()));
+}
+function haPeopleRows(){
+  const status=$('haStatus').value;
+  return haGroupsData.filter(x=>(!status||x.status===status)&&haMatch([x.group,x.sanskrit,x.greek,x.old_persian,x.avestan,x.comparison,x.passages].join(' '),$('haSearch').value));
+}
+function haGroup(x){
+  const names=[['Greek','greek'],['Old Persian','old_persian'],['Avestan','avestan']].filter(([,k])=>x[k]).map(([lang,k])=>'<div class="ha-name"><small>'+lang+' </small><span lang="'+haLanguages[lang]+'">'+esc(x[k])+'</span></div>').join('');
+  const refs=x.passages.split(' ').map(ref=>haLink(haTexts.find(r=>r.language==='Sanskrit'&&r.locus===ref).url,ref)).join('');
+  return '<article class="ha-person"><div><h3>'+esc(x.group)+'</h3><span class="ha-skt" lang="sa">'+esc(x.sanskrit)+'</span><span class="tag'+(x.status==='Unresolved'?' warn':'')+'">'+esc(x.status)+'</span></div><div><p>'+esc(x.role)+'</p><div class="ha-refs">'+refs+'</div></div><div>'+names+'<p>'+(x.comparison?'<strong>'+esc(x.comparison)+'. </strong>':'')+esc(x.assessment)+'</p></div></article>';
+}
+function haDraw(id,count,button,rows,total,noun,view){
+  $(id).innerHTML=rows.map(view).join('');
+  $(id).hidden=!rows.length;
+  $(count).textContent=rows.length?rows.length+' of '+total+' '+noun:'No matches. Try another spelling or clear the filters.';
+  $(button).disabled=!rows.length;
+}
+function haRender(){haDraw('haGroups','haCount','haExport',haPeopleRows(),haGroupsData.length,'groups',haGroup)}
+function haPassageRows(){
+  const lang=$('haLanguage').value,topic=$('haTopic').value;
+  return haTexts.filter(x=>(!lang||x.language===lang)&&(!topic||x.topic===topic)&&haMatch([x.work,x.locus,x.original,x.reading,x.language,x.topic].join(' '),$('haQuery').value.trim()));
+}
+function haRead(){haDraw('haReader','haTotal','haDownload',haPassageRows(),haTexts.length,'passages',haExtract)}
+options($('haLanguage'),Object.keys(haLanguages),'All languages');
+options($('haTopic'),[...new Set(haTexts.map(x=>x.topic))].sort(),'All subjects');
+$('haQuery').oninput=$('haLanguage').onchange=$('haTopic').onchange=haRead;
+$('haReset').onclick=()=>{$('haQuery').value=$('haLanguage').value=$('haTopic').value='';haRead()};
+$('haSearch').oninput=$('haStatus').onchange=haRender;
+$('haExport').onclick=()=>download('historical_association.csv',csv(haPeopleRows()),'text/csv');
+$('haDownload').onclick=()=>download('historical_passages.csv',csv(haPassageRows()),'text/csv');
+haRender();haRead();
+haSelection('haKey',['6.20.13','7.97.12–14','8.64.16']);
+haSelection('haPlataea',['9.31.3–5']);
+haSelection('haGreek',['7.64–66','7.86.1','7.94–96','8.85.1']);
+haSelection('haKalinga',['Edict XIII, line 12']);
+haSelection('haPersian',['DNa 17–29','DPe 7–18','DSe 15–29','XPh 15–27']);
+haSelection('haAvesta',['1.6','1.18','9.30–31','17.50–51']);
+haSelection('haIranNumbers',['DB II.39–42','1.7–8']);
+haSelection('haCounts',['5.19.27','9.23.16','5.19.13']);
+haSelection('haNumbers',['9.29–30','9.41.1','2.713, 719','5.278–279, 7.267–268','24.63–65','DB II.39–42','1.7–8']);
 
 navigate();
 </script></body></html>

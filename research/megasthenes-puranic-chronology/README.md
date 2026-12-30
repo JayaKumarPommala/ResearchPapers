@@ -1,6 +1,14 @@
-# Megasthenes and Purāṇic chronological reconstruction — R05 synchronized chronology
+# Megasthenes and Purāṇic chronological reconstruction
 
-**Latest: [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
+## Historical Association
+
+[Open the seven-contingent comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#historical-association) · [Greek campaigns](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#greek-campaigns) · [Iranian texts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#iranian-passages) · [The war comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-comparison) · [Original passages](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-passages)
+
+The [seven entries](historical_association.csv) describe Kaurava-side participation in the cited epic episodes. Four have possible name or regional parallels. The [34 source records](historical_passages.csv) distinguish military encounters, names of lands, counts and calendar expressions. None independently identifies an eighteen-day Kurukṣetra war with eleven divisions opposing seven. The Pāradas occur in Mahābhārata 7.97.13–14 independently of the Sagara episode cited in R07. No chronology registers or constants changed.
+
+Build with `python build_atlas.py` and test with `node test_atlas.mjs` in this directory. The self-contained HTML embeds both CSV files.
+
+**Earlier work · [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
 
 Earlier sections retain their original findings and witness labels; R05 supersedes the simplified Greek/Latin and parallel-count comparison without changing the baseline files.
 
