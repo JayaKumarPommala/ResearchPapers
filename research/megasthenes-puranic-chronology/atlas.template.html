@@ -51,6 +51,18 @@
 @media(max-width:1060px){.ha-person{grid-template-columns:1fr 1fr;gap:12px 22px}.ha-person>div:first-child{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.ha-skt,.ha-person h3{margin:0}.ha-banner{grid-template-columns:1fr}.ha-banner dl{border-left:0;padding:12px 0 0;display:flex;gap:18px;border-top:1px solid #719180}.ha-banner dl div{flex:1}}
 @media(max-width:660px){.ha-person,.ha-extract{grid-template-columns:1fr;padding:16px;gap:15px}.ha-lead,.ha-banner dl{display:block}.ha-lead p{margin-bottom:8px}.ha-tabs{gap:9px 14px}.ha-banner dl div{margin:4px 0}.ha-banner dt{font-size:1.45rem}.ha .ha-strip{gap:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ha-strip>div{padding:10px 0;font-size:.78rem}.ha-strip b{font-size:1.05rem}.ha-strip [lang=grc]{font-size:.83rem}.ha .controls select{width:100%}.ha .controls label{flex:1 1 165px}}
 @media print{.ha-tabs,.ha-lead{display:none}.ha-banner{color:var(--ink);background:white;border:1px solid var(--line)}.ha-banner :is(p,.eyebrow,dt){color:var(--ink)}.ha-person,.ha-extract{break-inside:avoid}}
+
+.ha-evidence{padding:0;margin:0}
+.ha-evidence summary{padding:15px 20px;cursor:pointer;font-size:1rem;font-weight:650;line-height:1.5;color:var(--dark)}
+.ha-evidence summary:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.ha-evidence summary:hover,.ha-evidence[open] summary{background:var(--rail);border-radius:9px}
+.ha-evidence summary small{display:block;padding-left:18px;font-weight:450;margin-top:3px}
+.ha-evidence+.ha-evidence{border-top:1px solid var(--line)}
+.ha-comment{padding:10px 20px 18px}
+.ha-pair>div{padding:16px;border:1px solid var(--line);border-radius:10px}
+.ha-pair p{margin-bottom:0;font-size:.88rem}
+.ha-pair h3{margin:0}
+@media(max-width:970px){.ha-pair{grid-template-columns:1fr}}
 </style></head>
 <body><div class="shell" id="shell">
 <aside class="rail" aria-label="Research navigation"><div class="brandrow"><a class="logo" href="#overview"><span class="monogram" lang="sa">वं</span><span><b>Vaṃśāvalī</b><small>Royal chronology · Research atlas</small></span></a><button class="mobile-toggle" id="mobileMenu" aria-expanded="false">☰ Menu</button></div><nav id="nav"><label class="control"><span class="caption">Find a topic</span><input type="search" id="navSearch" placeholder="e.g. Kuru, 836, Sanskrit"></label><div id="navGroups"></div><p id="navEmpty" hidden class="caption">No matching topic.</p></nav><div class="railfooter">30 Dec 2026 · Historical Association<br><a href="https://jayakumarpommala.github.io/ResearchPapers/index.html#overview">ResearchPapers atlas</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology" target="_blank" rel="noopener">Source branch</a></div></aside>
@@ -70,7 +82,8 @@
  <p>The epic places all seven groups on the Kaurava side in the passages below. The Greek, Old Persian and Avestan sources examined here give no independent account of their participation at Kurukṣetra.</p></div>
  <dl><div><dt>7</dt><dd>Groups named in the fighting</dd></div><div><dt>4</dt><dd>Possible name or regional parallels</dd></div><div><dt>0</dt><dd>Independent matches for the war</dd></div></dl>
 </div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Contingents</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<div class="ha-lead"><div><div class="eyebrow">Independent accounts</div><p>Herodotus and the epic both describe mounted Sakas. Do the battlefields and opponents agree?</p></div><a href="#war-identification">Check the two accounts →</a></div>
 <h3>Who fought, and where do their names recur?</h3>
 <p>Each entry pairs an action in the epic with names found in the other languages. The seven groups are a selection from the narrative. The seven Pāṇḍava army divisions are a separate count.</p>
 <div class="controls"><label class="control grow">Find a group or a place<input type="search" id="haSearch" placeholder="Yavana, पारद, Σάκαι, Bactria…"></label><label class="control">External comparison<select id="haStatus"><option value="">All comparisons</option><option>Name comparison</option><option>Regional comparison</option><option>Unresolved</option></select></label><button id="haExport">Export CSV</button></div>
@@ -83,9 +96,56 @@
 <p class="note"><strong>Why the Pāradas are included.</strong> The older <a href="#warpeoples">War peoples &amp; Iran</a> entry cites a separate Sagara episode. The direct evidence for this war comes from the charge described in Mahābhārata 7.97.13–14.</p>
 </section>
 
+<section class="page ha" id="war-identification" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Independent evidence</div><h2>Do the accounts describe the same war?</h2>
+<p>Śaka cavalry is the strongest shared detail. The Mahābhārata places Śaka horsemen in an attack on Arjuna. Herodotus singles out Saka cavalry at Plataea. Their military role agrees, but the Greek account identifies a different battlefield and opposing force.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<section class="panel">
+<div class="eyebrow">The closest military parallel</div>
+<div class="grid2 ha-pair">
+<div><h3>Kurukṣetra</h3><blockquote lang="sa">शकास्तुखारा यवनाश्च सादिनः</blockquote>Śakas, Tukhāras and Yavanas fight on horseback.<p><a href="https://ambuda.org/texts/mahabharatam/8.64" target="_blank" rel="noopener">Mahābhārata 8.64.16</a></p></div>
+<div><h3>Plataea</h3><blockquote lang="grc">ἵππος δὲ ἡ Σακέων</blockquote>The Sakas stand out among the cavalry on the Persian side.<p><a href="https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=226&amp;text_id=30" target="_blank" rel="noopener">Herodotus 9.71.1</a></p></div>
+</div>
+<p>Herodotus also puts Sakas and Bactrians alongside Indians. His account follows them from selection in Thessaly to deployment at Plataea. These passages come from the same author and describe one campaign.</p>
+<details class="ha-evidence"><summary>Follow the groups through three Greek passages</summary><div id="haDeployment"></div></details>
+</section>
+<h3>How to recognize the war under another name</h3>
+<p>The Sanskrit text gives a second place name, identifies the camps, and records the order of the fighting. These details make it possible to compare accounts even when a text uses different names or omits the army totals.</p>
+<div class="ha-index">
+<details class="ha-evidence"><summary>Where the armies met <small>Samantapañcaka and Kurukṣetra</small></summary><div id="haLocal"></div></details>
+<details class="ha-evidence"><summary>Where they camped <small>Hiraṇvatī, the western sector and the final duel</small></summary><div id="haCamp"></div></details>
+<details class="ha-evidence"><summary>What happened in sequence <small>10 days, 5 days, 2 days, then the final day and night</small></summary><div id="haOrder"></div></details>
+</div>
+<h3>Which other accounts come close?</h3>
+<p>Open an entry to compare the source wording. A brief reference to a conquest can leave the question open. A named battlefield elsewhere can rule out that particular account.</p>
+<div class="ha-index">
+<details class="ha-evidence" open><summary>The Indus expedition <small>Herodotus gives too little detail</small></summary><div id="haIndus"></div></details>
+<details class="ha-evidence"><summary>About 11,000 Sakas and a journey of six or seven days <small>Xenophon counts troops and travel time</small></summary><div id="haCyr"></div></details>
+<details class="ha-evidence"><summary>Parthians, Bactria and Sakas <small>Separate campaigns in the Bīsotūn inscription</small></summary><div id="haDB"></div></details>
+<details class="ha-evidence"><summary>Arachosia and the Sarasvatī question <small>Related names alone cannot locate the fighting</small></summary><div id="haArachosia"></div></details>
+<details class="ha-evidence"><summary>Opposing prayers and accounts of victory <small>The Yašts name other adversaries</small></summary><div id="haYasts"></div></details>
+</div>
+<h3>Seventeen similar spellings, checked in context</h3>
+<p>The search used variants of eight names across fourteen Greek works, the Avesta and the Old Persian corpus. It returned seventeen word occurrences for review. None names a participant in this war in context.</p>
+<div class="ha-index">
+<details class="ha-evidence" open><summary>6 occurrences of <i>kauruuahe</i> <small>Why the Kaurava comparison fails</small></summary>
+<div id="haHorse"></div></details>
+<details class="ha-evidence"><summary>8 other Avestan occurrences <small>Repeated wording and parts of words</small></summary>
+<div class="ha-comment"><p>Four matches for <i>kārauuaiti</i> come from a repeated formula in Vīdēvdād 21.7, 11 and 15 and Vyt 7.49. The search also found <i>barata</i> in Yašt 19.29, 33 and 34 and the second part of <i>fra.barəta</i> in N 67f. None functions as the name of a Bhārata or Kaurava army.</p><p>TITUS text anchors follow the edition’s abbreviations.</p><div id="haAvRefs" class="ha-refs"></div></div></details>
+<details class="ha-evidence"><summary>3 Greek occurrences <small>A descriptive word in Xenophon</small></summary>
+<div class="ha-comment"><p>The broad Pāñcāla search returned <span lang="grc">παγκάλας, πάγκαλαι, πάγκαλα</span> in <a href="https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0032/tlg001/tlg0032.tlg001.perseus-grc2.xml" target="_blank" rel="noopener">Hellenica 3.2.10, 4.1.15 and 4.1.39</a>. All three are forms of a Greek adjective meaning very beautiful or fine. The first describes pastures.</p></div></details>
+</div>
+<h3>Inspect the search</h3>
+<p>The eight targets were Kurukṣetra, Samantapañcaka, Hiraṇvatī, Kaurava, Pāṇḍava, Bhārata, Mahābhārata and Pāñcāla. The spelling patterns are hypotheses. The separate comparison of battles above also tests passages that contain none of these names.</p>
+<div class="controls"><button id="haScanCSV">Export search results</button><a id="haAuditSource" target="_blank" rel="noopener">View the search code</a></div>
+<details class="ha-evidence ha-index"><summary>All 16 sources and match counts</summary><div class="ha-comment" id="haScreen"></div></details>
+<div class="note good"><strong>What remains open.</strong> An independent text could support identification by connecting the opposing forces to the same place or by recounting a distinctive sequence such as the final duel followed by the night attack. None of the accounts reviewed makes that connection. The search cannot rule out a lost account, a different spelling or another oral tradition.</div>
+<p class="caption">The count covers matching word occurrences, including repetitions. It excludes editorial notes in the Greek XML and uses the tagged transliterations in TITUS. The CSV lists the source URLs, file checksums and candidate locations. The search does not date the war.</p>
+</section>
+
 <section class="page ha" id="greek-campaigns" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Greek</div><h2>Who stood together at Plataea?</h2><p>Herodotus gives the clearest external account of several relevant groups fighting together. His description also identifies the battlefield and the troops facing them.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns" aria-current="page">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <article class="panel"><h3>One part of the Persian line</h3>
 <div class="ha-strip" aria-label="Adjacent troops in the order described by Herodotus">
 <div><b lang="grc">Βάκτριοι</b>Bactrians</div><div><b lang="grc">Ἰνδοί</b>Indians</div><div><b lang="grc">Σάκαι</b>Sakas</div></div>
@@ -95,13 +155,14 @@
 <h3>How the larger campaign fits together</h3>
 <p>Four names invite comparison with the epic. The infantry review, the fleet catalogue and the battle lines describe different moments. Reading them separately prevents an expedition roster from becoming an invented battlefield roster.</p>
 <div class="ha-index" id="haGreek"></div>
+<h3>The earlier Saka formation at Marathon</h3><div class="ha-index" id="haMarathon"></div>
 <h3>A Greek inscription names a different conflict</h3><div class="ha-index" id="haKalinga"></div>
 <p class="note"><strong>Result.</strong> The Greek sources support comparisons of names and military roles. The named conflicts do not supply the <a href="#war-comparison">eighteen days and opposing armies</a> of the epic.</p>
 </section>
 
 <section class="page ha" id="iranian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Iranian languages</div><h2>Territories, peoples and victory prayers</h2><p>The Old Persian inscriptions place several relevant names in the same lists. The Avestan passages describe lands or invoke success against an adversary. Each has a different bearing on the war question.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages" aria-current="page">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages" aria-current="page">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Four Old Persian lists</h3>
 <p>The extracts give selected forms in inscription order. <i>Hiduš</i> helps locate the comparison. Listing an Indian territory alongside <i>Bāxtriš</i> and <i>Sakā</i> leaves open whether their troops fought together.</p>
 <div class="ha-index" id="haPersian"></div>
@@ -113,7 +174,7 @@
 
 <section class="page ha" id="war-comparison" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Comparing events</div><h2>Could the war have another name?</h2><p>A different title could still describe the same event. We compared the sides, the units being counted, the duration and the setting of each candidate passage.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="panel"><h3>The epic’s three numbers</h3>
 <div class="ha-strip"><div><b>11</b>Kaurava divisions</div><div><b>18</b>Days of fighting</div><div><b>7</b>Pāṇḍava divisions</div></div>
 <p>Both sides count <i>akṣauhiṇīs</i>, large army formations. Eleven plus seven gives eighteen formations. The text states the duration independently in the Śalya Parvan.</p>
@@ -133,13 +194,13 @@
 
 <section class="page ha" id="war-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Primary sources</div><h2>Read the original passages</h2><p>Find the wording behind each comparison. The links open the text or inscription edition. English notes give the reading used here.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Contingents</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek campaigns</a><a href="#iranian-passages">Iranian texts</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
 <div class="controls"><label class="control grow">Search the passages<input id="haQuery" type="search" placeholder="Sātyaki, 9.31, Sakā, armies…"></label><label class="control">Language<select id="haLanguage"></select></label><label class="control">Subject<select id="haTopic"></select></label><button id="haReset">Clear filters</button><button id="haDownload">Export CSV</button></div>
 <div id="haTotal" role="status"></div><div id="haReader" class="ha-index"></div>
 <h3>What was checked</h3>
-<p>The reader contains selected passages that bear on the comparison. The search also covered texts in which no qualifying episode was identified.</p>
+<p>The reader contains 67 selected passages. The <a href="#war-identification">independent accounts</a> section reports the separate name search. The search also covered texts in which no qualifying episode was identified.</p>
 <ul><li><strong>Sanskrit.</strong> The Mahābhārata passages use critical-edition numbering. The links open the corresponding chapters at Ambuda.</li>
-<li><strong>Greek.</strong> The <i>Iliad</i>, <i>Odyssey</i>, Aeschylus’ <i>Persians</i>, Herodotus’ <i>Histories</i>, Thucydides’ history, Xenophon’s <i>Anabasis</i> and <i>Hellenica</i> were searched in the <a href="https://github.com/PerseusDL/canonical-greekLit/tree/master/data" target="_blank" rel="noopener">Perseus Greek corpus</a>. The reader links to Greek editions and to the published Kandahar inscription.</li>
+<li><strong>Greek.</strong> The <i>Iliad</i>, <i>Odyssey</i>, Aeschylus’ <i>Persians</i>, Herodotus’ <i>Histories</i>, Thucydides’ history, Xenophon’s <i>Anabasis</i>, <i>Hellenica</i>, <i>Cyropaedia</i>, <i>Agesilaus</i> and <i>Memorabilia</i>, the Hippocratic <i>Airs, Waters, Places</i>, Aristotle’s <i>Politics</i> and Plato’s <i>Republic</i> and <i>Laws</i> were searched in the <a href="https://github.com/PerseusDL/canonical-greekLit/tree/master/data" target="_blank" rel="noopener">Perseus Greek corpus</a>. The reader links to Greek editions and to the published Kandahar inscription.</li>
 <li><strong>Iranian languages.</strong> Searches used the TITUS <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avestt.htm" target="_blank" rel="noopener">Avesta</a> and <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/aperst.htm" target="_blank" rel="noopener">Old Persian corpus</a>.</li></ul>
 <p class="caption">A middle dot separates selected names. An ellipsis marks omitted words or intervening lines. The comparison excludes later retellings and commentaries as evidence for participation. Spelling variants, damaged texts and losses in transmission limit the search.</p>
 </section>
@@ -191,7 +252,7 @@
 const D=JSON.parse(document.getElementById('research-data').textContent), R=D.r5, R4=D.r4, R6=D.r6, R7=D.r7, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])), norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(), matches=(x,q)=>norm(typeof x==='string'?x:JSON.stringify(x)).includes(norm(q)), integer=n=>Number(n).toLocaleString('en-US'), repo='https://github.com/JayaKumarPommala/ResearchPapers/blob/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology/';
 const navModel=[
  ["Start here",[['overview','Overview','153 dynasty 836'],['method','Research methodology','freeze evidence']]],
- ["Historical Association", [["historical-association", "Seven war contingents", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Kalinga"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Sanskrit sources CSV"]]],
+ ["Historical Association", [["historical-association", "Seven war contingents", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Kalinga"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Sanskrit sources CSV"]]],
  ["Synchronized chronology",[['events','Event network','war rajasuya coronation Vajra Parikshit'],['dynasties','Dynasty lanes','all kingdoms Kuru Magadha'],['parallel','Early parallel houses','Matsya Vayu Brahmanda 257 251 261'],['late','Late parallel houses','Gupta Andhra Naga'],['genealogy','Genealogical paths','names alias Puru'],['interval836','836-year calculation','Maurya Ashoka 826 duration'],['clocks','Relative calendar intervals','Saptarsi Kali Yudhisthira Shaka']]],
  ["Megasthenes & patterns",[['classical','Greek & Latin evidence','153 154 Dionysus Pliny Arrian'],['counts','King count audit','Sethna Chandragupta hypothesis'],['dionysus','Dionysus identity','Pṛthu Balarāma Manu Sātvata'],['generation15','Fifteen-generation test','Śrīdhara Anu path 15 12'],['succession52','52 & 20-year succession','Soma Budha Pururavas Bimbisara Median Pali'],['slots153','153 king positions','Greek names unknown'],['patterns','Patterns & open questions','findings']]],
  ["Cross-language witnesses",[['external','China, Nepal, Tibet, Singapore','Chinese Tibetan Malay Sanskrit script genealogy'],['warpeoples','War peoples & Iran','Pahlava Persia Kamboja Saka Yavana DNa'],['riverpaths','Rivers & northern Eurasia','Russia Volga Rasa Ranha Rha Uttarakuru Oxus Slavic']]],
@@ -234,7 +295,7 @@ options($('dataset'),Object.keys(D.datasets));let offset=0;function filteredData
 ['dataset','dataSearch','pageSize'].forEach(id=>$(id).addEventListener('input',()=>{offset=0;renderData()}));$('prevRows').onclick=()=>{offset=Math.max(0,offset-(+$('pageSize').value));renderData()};$('nextRows').onclick=()=>{offset+=+$('pageSize').value;renderData()};$('downloadData').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.csv',csv(filteredData()),'text/csv');$('downloadJson').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.json',JSON.stringify(filteredData(),null,2),'application/json');renderData();
 options($('logRun'),Object.keys(D.logs));$('logRun').value='R07';function lf(){return D.logs[$('logRun').value].filter(x=>matches(x,$('logSearch').value))}function renderLogs(){const rows=lf();$('logCount').textContent=rows.length+' diagnostic records';$('logOutput').textContent=rows.map(x=>JSON.stringify(x)).join('\n')} $('logRun').onchange=$('logSearch').oninput=renderLogs;$('logDownload').onclick=()=>download('diagnostics_'+$('logRun').value+'.jsonl',lf().map(x=>JSON.stringify(x)).join('\n')+'\n','application/x-ndjson');renderLogs();
 const haSources=Object.fromEntries(D.datasets['Historical Association · Source passages'].map(r=>[r.work+' '+r.locus,r.url]));
-const allSources={...haSources,...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','historical_association.csv','historical_passages.csv','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
+const allSources={...haSources,...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','audit_war_names.py','war_name_screen.csv','historical_association.csv','historical_passages.csv','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
 $('greekR06').innerHTML=table(['Greek label','Role','Reign years','Source'],R6.greek.map(g=>[esc(g.name),esc(g.role),esc(g.years??'Unknown'),g.source.split('/').map(k=>link(k,k)).join(' · ')]),{html:true});
 function candidates(){const rows=R6.candidates.filter(x=>matches(x,$('candidateSearch').value));$('candidateTable').innerHTML=table(['Candidate','Cultural comparison','Generation test','Succession / reigns','Conclusion / sources'],rows.map(x=>[esc(x.name),esc(x.theme),esc(x.generation),esc(x.succession)+'<br>'+esc(x.reigns),esc(x.verdict)+'<br>'+x.sources.map(k=>link(k,k)).join(' · ')]),{html:true})}
 $('candidateSearch').oninput=candidates;candidates();
@@ -327,13 +388,30 @@ $('haDownload').onclick=()=>download('historical_passages.csv',csv(haPassageRows
 haRender();haRead();
 haSelection('haKey',['6.20.13','7.97.12–14','8.64.16']);
 haSelection('haPlataea',['9.31.3–5']);
-haSelection('haGreek',['7.64–66','7.86.1','7.94–96','8.85.1']);
+haSelection('haGreek',['7.64–66','7.86.1','7.94–96','8.85.1','8.113.2','9.71.1']);
 haSelection('haKalinga',['Edict XIII, line 12']);
 haSelection('haPersian',['DNa 17–29','DPe 7–18','DSe 15–29','XPh 15–27']);
-haSelection('haAvesta',['1.6','1.18','9.30–31','17.50–51']);
+haSelection('haAvesta',['1.6','1.12','1.18','10.104','9.30–31','17.50–51','19.87']);
 haSelection('haIranNumbers',['DB II.39–42','1.7–8']);
-haSelection('haCounts',['5.19.27','9.23.16','5.19.13']);
-haSelection('haNumbers',['9.29–30','9.41.1','2.713, 719','5.278–279, 7.267–268','24.63–65','DB II.39–42','1.7–8']);
+haSelection('haCounts',['5.19.27','9.23.16','5.19.13','1.2.234','1.2.26–28']);
+haSelection('haNumbers',['5.3.24','5.3.28','9.29–30','9.41.1','2.713, 719','5.278–279, 7.267–268','24.63–65','DB II.39–42','1.7–8']);
+
+haSelection('haMarathon',['6.113.1']);
+const haScreenRows=D.datasets['Historical Association · Name search'];
+$('haAuditSource').href=repo+'audit_war_names.py';
+$('haScanCSV').onclick=()=>download('war_name_screen.csv',csv(haScreenRows),'text/csv');
+$('haScreen').innerHTML=table(['Source edition','Language','Matching words'],haScreenRows.map(r=>[haLink(r.source_url,r.work),esc(r.language),esc(r.candidate_tokens)]),{html:true,numeric:[2]});
+$('haAvRefs').innerHTML=['Vd_21_7_a','Vd_21_11_a','Vd_21_15_a','Vyt_7_49_f','Yt_19_29_d','Yt_19_33_h','Yt_19_34_c','N__67_f'].map(k=>haLink('https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avestt.htm#Avest._'+k,k.replace(/_+/g,' '))).join('');
+haSelection('haDeployment',['8.113.2','9.31.3–5','9.71.1']);
+haSelection('haLocal',['1.2.9–10','9.52.20','6.1.6']);
+haSelection('haCamp',['5.149.72–75','5.157.1','5.196.7–11','9.54.5–13']);
+haSelection('haOrder',['1.2.234','1.2.26–28','9.23.16','5.19.27','5.19.13']);
+haSelection('haIndus',['4.44.1–3']);
+haSelection('haCyr',['2.4.7','5.3.24','5.3.28','6.2.9']);
+haSelection('haDB',['DB II.92–98','DB III.1–9','DB III.11–19','DB V.21–28','DB IV.3–6']);
+haSelection('haArachosia',['9.54.5–13','1.12','DSf 43–45','DB III.54–64','DB III.64–69']);
+haSelection('haYasts',['5.53–55','5.57–59','13.37–38','19.87']);
+haSelection('haHorse',['8.21–22','8.27–28']);
 
 navigate();
 </script></body></html>

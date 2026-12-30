@@ -4,9 +4,17 @@
 
 [Open the seven-contingent comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#historical-association) · [Greek campaigns](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#greek-campaigns) · [Iranian texts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#iranian-passages) · [The war comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-comparison) · [Original passages](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-passages)
 
-The [seven entries](historical_association.csv) describe Kaurava-side participation in the cited epic episodes. Four have possible name or regional parallels. The [34 source records](historical_passages.csv) distinguish military encounters, names of lands, counts and calendar expressions. None independently identifies an eighteen-day Kurukṣetra war with eleven divisions opposing seven. The Pāradas occur in Mahābhārata 7.97.13–14 independently of the Sagara episode cited in R07. No chronology registers or constants changed.
+The [seven entries](historical_association.csv) describe Kaurava-side participation in the cited epic episodes. Four have possible name or regional parallels. The [67 source records](historical_passages.csv) distinguish military encounters, names of lands, counts and calendar expressions. None independently identifies an eighteen-day Kurukṣetra war with eleven divisions opposing seven. The Pāradas occur in Mahābhārata 7.97.13–14 independently of the Sagara episode cited in R07. No chronology registers or constants changed.
 
-Build with `python build_atlas.py` and test with `node test_atlas.mjs` in this directory. The self-contained HTML embeds both CSV files.
+Build with `python build_atlas.py` and test with `node test_atlas.mjs` in this directory. The self-contained HTML embeds all three CSV files.
+
+### [Independent accounts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-identification)
+
+The same military role is attested in Mahābhārata 8.64.16 and Herodotus 9.71.1. The Greek narrative places Saka cavalry at Plataea. The Indus expedition in Herodotus 4.44 lacks the details needed to identify the battle. The independent account test compares place, force composition, duration and the sequence in Mahābhārata 1.2.26–28. It treats mentions within a single campaign as related evidence.
+
+[Search results](war_name_screen.csv) and [search script](audit_war_names.py) cover eight proposed names across fourteen Greek texts and two TITUS collections. The scan recorded 17 possible word matches. Reading them in context yielded no named participant in this war. The search patterns are provisional. Other spellings, translations, lost accounts and texts outside these editions remain outside the test.
+
+To repeat the spelling search with Python 3 and lxml, run `python audit_war_names.py /tmp/war-editions --output /tmp/war-name-check.csv`. Add `--offline` for an existing cache. Compare the source file checksums before comparing counts. The script only screens text. The unit and narrative comparisons in the reader require interpretation. The source links point to modern editions of early texts.
 
 **Earlier work · [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
 
