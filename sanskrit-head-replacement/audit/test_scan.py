@@ -57,10 +57,33 @@ assert len(cases) == 6
 assert {year for year, kind, _ in cases if kind == 'human'} == {'2017', '2023'}
 assert {year for year, kind, _ in cases if kind == 'animals'} == {'1908', '1954', '1970', '2025'}
 assert all('href="https://' in body for _, _, body in cases)
-assert '["Findings", ["findings", "findings-texts"]]' in page
+assert '["Findings", ["findings", "findings-texts", "findings-revival"]]' in page
 routes = {'animals', 'human'} | {year for year, _, _ in cases}
 assert set(re.findall(r'href="#findings/([^"]+)"',page)) == routes
 assert comparisons.count('class="f-parallel"') == 4
 texts = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',comparisons,re.S)
 assert len(texts) == 2 and all('यज्ञस्य' in t and not re.search('[a-zA-Z0-9]', t) for t in texts)
 print('Six sourced medical reports and four Sanskrit comparisons checked separately.')
+
+# Supplemental medical readings are isolated from the primary register.
+revival = re.search(r'<section id="findings-revival" hidden>(.*?)</section>', page, re.S)[1]
+passages = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',revival,re.S)
+assert len(passages) == 18
+assert all(re.search('[अ-ह]',p) and not re.search(r'[a-zA-Z0-9]',p) for p in passages)
+assert sum('मृतसञ्जीवनी' in p for p in passages)==4
+assert any('छिन्नभिन्नच्युतास्थीनां सन्धानमचिराद्भवेत्' in p for p in passages)
+assert revival.count('>Devanāgarī chapter</a>') == len(passages)
+assert revival.count('>GRETIL source lines</a>') == len(passages)
+assert 'href="#commentaries"' in revival
+with (root/'audit/revival.csv').open(encoding='utf-8') as f:
+    coverage = list(csv.DictReader(f))
+assert [(r['Work'],int(r['Chapter'])) for r in coverage] == (
+    [('Agni',i) for i in range(278,292)] + [('Garuda I',i) for i in range(142,205)])
+assert sum(int(r['Distinct base numbers']) for r in coverage)==2639
+for start,end,total in [(0,8,322),(8,14,230),(14,18,133),(18,40,779),(40,47,368),(47,77,807)]:
+    assert sum(int(r['Distinct base numbers']) for r in coverage[start:end])==total
+assert [(r['Work'],r['Chapter'],r['Compound']) for r in coverage if r['Compound']] == [
+    ('Agni','278','1 2'),('Agni','284','1'),('Agni','285','24')]
+assert [(r['Work'],r['Chapter'],r['Union stems']) for r in coverage if r['Union stems']] == [
+    ('Agni','291','30'),('Garuda I','171','11')]
+print('Revival findings checked across 77 chapters, four compound matches and 18 Sanskrit units.')
