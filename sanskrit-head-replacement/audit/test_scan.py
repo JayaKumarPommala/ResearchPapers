@@ -36,8 +36,8 @@ for num, d in by_num.items():
 for pair in re.findall(r'href="#compare/(\d+)/(\d+)"', page):
     assert all(int(x) in by_num for x in pair)
 glosses = list((root / 'commentaries').glob('*.html'))
-assert len(glosses) == 6
-assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 15
+assert len(glosses) == 7
+assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 19
 for p in glosses + [root / 'index.html']:
     text = p.read_text(encoding='utf-8')
     ids = re.findall(r' id="([^"]+)"', text)
@@ -47,7 +47,7 @@ for p in glosses + [root / 'index.html']:
     for local in re.findall(r'href="([^"#]+)', text):
         if not local.startswith('https:') and not (p.parent == root and local == '../index.html'):
             assert (p.parent / local).is_file(), local
-print('25 selections, 54 primary units, 6 separate commentary pages and all internal references checked.')
+print('25 selections, 54 primary units, 7 separate commentary pages and all internal references checked.')
 
 # The medical reports have separate navigation and no primary passage IDs.
 findings = re.search(r'<section id="findings" hidden>(.*?)</section>', page, re.S)[1]
@@ -57,7 +57,7 @@ assert len(cases) == 6
 assert {year for year, kind, _ in cases if kind == 'human'} == {'2017', '2023'}
 assert {year for year, kind, _ in cases if kind == 'animals'} == {'1908', '1954', '1970', '2025'}
 assert all('href="https://' in body for _, _, body in cases)
-assert '["Findings", ["findings", "findings-texts", "findings-revival", "findings-samhitas"]]' in page
+assert '["Findings", ["findings", "findings-susruta", "findings-texts", "findings-revival", "findings-samhitas"]]' in page
 routes = {'animals', 'human'} | {year for year, _, _ in cases}
 assert set(re.findall(r'href="#findings/([^"]+)"',page)) == routes
 assert comparisons.count('class="f-parallel"') == 4
@@ -130,3 +130,38 @@ assert all(not r['Agni syllables'] and not r['Agni ingredient strings'] for r in
 assert [r['Syllable pair'] for r in medical_rows if r['Syllable pair']] == ['6.23.94','8.6.79.p32']
 assert any('6.1.4.41' in r['Head near action'].split() for r in medical_rows)
 print('Medical findings checked across 137 source files, 28 Sanskrit selections and two separate commentators.')
+
+# Compare the three Suśruta passages without mixing their genres or their glosses.
+susruta = re.search(r'<section id="findings-susruta" hidden>(.*?)</section>', page, re.S)[1]
+parts = re.findall(r'<div id="su-([^"]+)" hidden>', susruta)
+assert parts == ['overview','yajna','nose','neck','studies']
+assert re.findall('data-part="([^"]+)"',susruta) == parts
+assert json.loads(re.search(r'const susrutaParts=(.*?);',page)[1]) == parts
+verses = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',susruta,re.S)
+assert len(verses) == 9 and verses[0] == texts[1]
+assert all(re.search('[अ-ह]',v) and not re.search('[a-zA-Z0-9āīūṛṣś]',v) for v in verses)
+assert [v.split()[-2] for v in verses[1:]] == ['२७','२८','२९','३०','३१','३१','३२','३३']
+assert 'ताभ्यां यज्ञस्य शिरः संहितम्' in verses[0] and 'गण्डपार्श्वादुत्कृत्य' in verses[2]
+assert verses[6].startswith('कर्णं') and verses[7].startswith('कृकाटिकान्ते')
+assert 'निःशेषतश्छिन्नम्' not in susruta
+assert 'journaljpri.com/index.php/JPRI/article/view/2945' in susruta
+assert all(f'href="#findings/{y}"' in susruta for y in (1970,2017,2023,2025))
+gloss = (root/'commentaries/dalhana.html').read_text(encoding='utf-8')
+excerpts = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',gloss,re.S)
+assert len(excerpts)==4 and 'पारम्पर्योपदेश' in excerpts[0] and 'निःशेषतश्छिन्नम्' in excerpts[2]
+assert all('> '+q.replace(chr(10),chr(10)+'> ') in (root/'commentaries/dalhana.md').read_text(encoding='utf-8') for q in excerpts)
+for anchor in re.findall('commentaries/dalhana.html#([^"]+)',page):
+    assert f'id="{anchor}"' in gloss
+for p in [root/'index.html',*glosses]:
+    html = p.read_text(encoding='utf-8')
+    for ref in re.findall('href="[^"]*#findings-susruta/([^"]+)"',html):
+        assert ref in parts
+    if p in glosses:
+        nav=html.split('</nav>')[0]
+        names=re.findall(r'<a href="([a-z]+.html)"(?: aria-current="true")?>([^<]+)</a>',nav)
+        assert len(names)==len(set(n for _,n in names))==7
+        assert dict(names)['gangasahaya.html']=='Gaṅgāsahāya Śarman'
+        assert dict(names)['cakrapani.html']=='Cakrapāṇidatta'
+        assert dict(names)['dalhana.html']=='Ḍalhaṇa'
+        assert f'href="{p.name}" aria-current="true"' in nav
+print('Suśruta comparison, nine Sanskrit units, four separate glosses and commentary menus checked.')

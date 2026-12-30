@@ -14,6 +14,14 @@ The review covers the linked digital Sanskrit editions. It does not establish a 
 
 The six records cover four animal experiments, a rehearsal on human cadavers and treatment of a severe neck injury. Each record links to its sources and states the limits of the observations. The comparison page also gives the Caraka and Suśruta references to Yajña. These supplementary findings leave the primary counts and source export unchanged.
 
+### Suśruta and surgery
+
+[Comparison](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta) · [Yajña’s head](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta/yajna) · [Nasal reconstruction](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta/nose) · [Ear and neck injuries](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta/neck) · [Modern studies](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta/studies)
+
+In Sūtrasthāna 1.17 the Aśvins restore Yajña’s head. Sūtrasthāna 16.27–31 describes a reconstructive method using tissue from the patient’s cheek. Cikitsāsthāna 2.31–33 moves from an injured ear to a wound at the back of the neck. [Ḍalhaṇa’s commentary](commentaries/dalhana.md) distinguishes the body parts. These passages give no procedure for transplanting a whole head.
+
+The [2021 antidote study protocol](https://journaljpri.com/index.php/JPRI/article/view/2945) proposes measuring survival after poisoning. It reports expected outcomes and supplies no head surgery data. It is listed separately from the six surgical reports.
+
 ### Dhanvantari and Suśruta
 
 [मृतसञ्जीवनी and the severed head](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival) · [Agni](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/agni) · [Garuḍa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/garuda) · [Chapter register](audit/revival.csv)
@@ -78,6 +86,7 @@ In Matsya the report follows the sprinkling. Brahmāṇḍa reports life returni
 - [Śrīdhara edition](commentaries/sridhara.md) · Bhāgavata 9.16.20 · Attribution provisional
 - [Cakrapāṇidatta](commentaries/cakrapani.md) · Caraka · Cikitsā 1.4 and 23 · Direct glosses
 - [Śivadāsa Sena](commentaries/sivadasa.md) · Caraka · Sūtra 4 and 11 · Medical vocabulary
+- [Ḍalhaṇa](commentaries/dalhana.md) · Suśruta · Sūtra 1.17, 16.27–31 and Cikitsā 2.31–33
 
 ## Purāṇic passages
 
