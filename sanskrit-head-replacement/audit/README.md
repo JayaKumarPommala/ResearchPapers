@@ -104,3 +104,17 @@ python3 audit/samhitas.py /path/to/kalpAntaram --context > /tmp/samhitas.csv 2> 
 diff -u audit/samhitas.csv /tmp/samhitas.csv
 python3 audit/test_scan.py
 ```
+
+## Suśruta and the history of surgery
+
+[Findings](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-susruta) present one complete prose unit and eight numbered verses as supplementary readings. The first is also quoted on the earlier comparison page. No primary selection or surgical case was added.
+
+| Passage | Source | What the text identifies |
+| --- | --- | --- |
+| Sūtrasthāna 1.17 | [Chapter](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/vedotpattyadhyayah/) | The Aśvins join Yajña’s head. |
+| Sūtrasthāna 16.27–31 | [Chapter](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/sutrasthanam/karnavyadhabandhavidhyadhyayah/) · [Parallel text](https://github.com/vishvAsa/kalpAntaram/blob/09af89d8bc885e521ee0c1cd199cf02c1ff9881e/AyurvedaH/sushruta-saMhitA/sarva-prastutiH/01_sUtrasthAnam/16.md?plain=1#L686-L756) | Cheek tissue provides the material for a nasal repair. |
+| Cikitsāsthāna 2.31–33 | [Chapter](https://ayanaayurveda.com/learn/classical-texts/sushruta-samhita/cikitsasthanam/sadyovranacikitsitam/) · [Parallel text](https://github.com/vishvAsa/kalpAntaram/blob/09af89d8bc885e521ee0c1cd199cf02c1ff9881e/AyurvedaH/sushruta-saMhitA/sarva-prastutiH/04_chikitsAsthAnam/02.md?plain=1#L604-L641) | An ear and the back of the neck occur in consecutive verses. |
+
+Display readings follow the Ayana Ayurveda chapters, including प्रतिसन्दधीत, प्रोन्नम्य, सञ्छाद्य, तैलेन and सर्पिषा where the SARIT transcription differs. The parallel text via Pramāṇa carries [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Spacing, punctuation and numerals were regularized. The separate [Nibandhasaṅgraha page](../commentaries/dalhana.md) identifies each gloss by the verse it explains. The grouping of 2.31–33 under one comment must not obscure the change of subject from the ear to the neck.
+
+For comparison see the [history of nasal reconstruction](https://pubmed.ncbi.nlm.nih.gov/34074876/), the [review of ophthalmic surgery](https://www.aao.org/lifetime-engaged-ophthalmologist/perspective/article/sushruta) and the original reports linked from the six surgical findings. The [antidote protocol](https://journaljpri.com/index.php/JPRI/article/view/2945) cites Caraka 23 in its [references](https://journaljpri.com/index.php/JPRI/article/download/2945/5899/4656#page=10). It is a proposal for a poisoning study. No completed outcome data were verified for that protocol.
