@@ -1,6 +1,6 @@
 # Cakrapāṇidatta · Āyurvedadīpikā
 
-These excerpts explain specific Caraka passages. The Sanskrit comes from the commentary panel of the linked edition. Each English explanation gives the scope of the quoted words.
+These excerpts from the Āyurvedadīpikā explain Caraka’s gathering of sages, the terminology of revival and the account of the Aśvins. Each link identifies the edition used.
 
 ## Cikitsā 23.35–37 · The category of revival
 
@@ -41,3 +41,11 @@ He identifies the mark as a wound shaped like a crow’s foot. In verses 65–67
 He explains the twins as bearers of sacrifice, then cites an opening that names Dakṣa. The base text printed on the same page at 1.4.41 reads यज्ञस्य. The difference is preserved here. A short quotation alone cannot establish which reading is earlier or whether a particular antidote was involved.
 
 [Sanskrit commentary](https://ayureader.in/CS/Ci/1/4.41) · [Medical findings](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/head)
+
+## Sūtrasthāna 1.8–14 · Why list so many sages?
+
+> बह्वृषीणाम् अत्र कीर्तनं ग्रन्थादौ पापक्षयहेतुत्वेन तथायुर्वेदस्यैवंविधमहापुरुषसेवितत्वेन सेव्यत्वोपदर्शनार्थं चेति ।
+
+Cakrapāṇidatta gives two reasons for listing the sages at the outset. Naming them is auspicious and removes sin. Their example also shows why Ayurveda deserves study. His explanation assigns no numbered age to the meeting.
+
+[Source edition](https://sa.wikisource.org/wiki/चरकसंहिता/सूत्रस्थानम्) · [Chronology study](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sages)
