@@ -26,7 +26,17 @@ The [2021 antidote study protocol](https://journaljpri.com/index.php/JPRI/articl
 
 [Attribution](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga) · [Family and teacher](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/family) · [Kings of Kāśī](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/kasi) · [Bharadvāja](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sages) · [Numbered cycles](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/cycles) · [Search the passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sources) · [CSV](audit/yuga.csv)
 
-The Hārīta Saṃhitā appendix, verse 8, associates the physician with Dvāpara without identifying a cycle. The study compares the second, twelfth, nineteenth and twenty-eighth proposals. Its 75 numbered units are a separate chronology register. The head-fitting register remains unchanged.
+**Family.** Cikitsāsthāna 2.3 identifies Viśvāmitra as Suśruta’s father and Dhanvantari as his teacher. Uttaratantra 66.3–5 names the father again and presents Suśruta questioning Divodāsa. Nidānasthāna 7.3 describes Suśruta as the son of a Brahmarṣi. Kalpasthāna 1.3 names Dhanvantari as the king of Kāśī who instructed him.
+
+**Medical teaching.** Brahmā → Prajāpati → the Aśvins → Indra → Dhanvantari (Divodāsa) → Suśruta
+
+Sūtrasthāna 1.3 addresses Divodāsa, king of Kāśī, as Dhanvantari. In 1.20 the speaker traces his training back to Indra. In 1.21 he identifies himself as Dhanvantari. Cikitsāsthāna 2.3 supplies the last link to Suśruta.
+
+**Traditional age.** The Hārīta Saṃhitā appendix, verse 8, assigns Suśruta to Dvāpara. It gives no cycle number. The evidence examined here leaves the physician’s lifetime and the date of composition of the Saṃhitā unresolved. The study compares the second, twelfth, nineteenth and twenty-eighth proposals.
+
+**Five-year calendar.** Hārīta uses Yuga to place a physician in a traditional age. Suśruta defines a calendar unit of five years, or ten ayanas. That definition cannot date the physician. See [Sūtrasthāna 6.9](https://jayakumarpommala.github.io/ResearchPapers/vedanga-jyotisha/#susruta) and the [separate commentary by Ḍalhaṇa](https://jayakumarpommala.github.io/ResearchPapers/vedanga-jyotisha/commentaries/dalhana.html).
+
+The [Suśruta evidence register](SUSRUTA.md) reproduces the 78 chronology units and nine surgical units in Devanāgarī with English renderings. The [root-text check](audit/README.md#root-text-check) covers 186 chapters. The atlas retains its original 25 head-fitting records.
 
 The commentaries on [Suśruta’s father](commentaries/bhanumati.md), [the sage assembly](commentaries/cakrapani.md) and [the king’s identity](commentaries/dalhana.md) are separate from the [dictionary entries](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/references/sabdakalpadruma.html) and [modern introduction](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/references/sen.html).
 

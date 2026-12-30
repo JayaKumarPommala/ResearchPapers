@@ -123,10 +123,28 @@ For comparison see the [history of nasal reconstruction](https://pubmed.ncbi.nlm
 
 [Findings](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga) · [Chronology register](yuga.csv) · [Readings and notes](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-yuga/sources)
 
-The supplementary register has 75 numbered units. Each row contains the topic, reference, Devanāgarī, an English rendering and the source. Its coverage includes a second use of Bhāgavata 9.16.20 for context. No new head-fitting event is counted. Punctuation, spacing and verse numerals have been regularized. The reference column preserves the source chapter. Verse 18 in Caraka Sūtra 1 is joined across an intervening commentary block. The Kūrma 52.9 entry follows the grouping of lines in the linked transcription.
+The supplementary register has 78 numbered units. The original 75 entries are retained. Sūtrasthāna 6.9, Nidānasthāna 7.3 and Kalpasthāna 1.3 complete the comparison of calendar usage and teaching lineage. Each row contains the topic, reference, Devanāgarī, an English rendering and the source. Its coverage includes a second use of Bhāgavata 9.16.20 for context. No new head-fitting event is counted. Punctuation, spacing and verse numerals have been regularized. The reference column preserves the source chapter. Verse 18 in Caraka Sūtra 1 is joined across an intervening commentary block. The Kūrma 52.9 entry follows the grouping of lines in the linked transcription.
 
 The key reading is in the Hārīta appendix, after the conclusion of Śārīrasthāna, at [printed p. 346](https://vedicreserve.miu.edu/harita/shashtham_sharira_sthanam.pdf#page=8). The [mirror](https://www.planetayurveda.com/ayurveda-ebooks/shashtham-sharira-sthanam.pdf#page=8) was byte-identical when checked. The printed reading takes precedence over differences in search extracts. The appendix's age attribution supplies no ordinal and cannot independently date composition.
 
 The medical narrative, royal genealogies and compiler lists are assessed separately. Mahābhārata 13.8.25 in the Wikisource text specifies the priest’s parentage. The Ambuda parallel in 13.31 does not give that wording. The two passages are not counted as independent historical events. The Viṣṇu, Kūrma and Devībhāgavata lists are kept distinct. A genealogical inference is not treated as a dated statement.
 
 The [Bhānumatī](../commentaries/bhanumati.md) starts on printed p. 1, PDF p. 71. The separate [introduction](../references/sen.html) is on printed p. 5, PDF p. 13. The [two dictionary entries](../references/sabdakalpadruma.html) are later identifications. None of these excerpts enters the CSV of primary chronology passages.
+
+## Root-text check
+
+A literal search of the root text across all 186 chapters of e-Suśruta found the phrase युगम् इति in Sūtrasthāna 6 and the compound विश्वामित्रसुत in Cikitsāsthāna 2 and Uttaratantra 66. The seven age terms listed in the audit returned no matches. The result is limited to this edition and these spellings.
+
+[Source description](https://sushrutaproject.github.io/eTexts/eSushruta/about/) · [TEI file](https://sushrutaproject.github.io/eTexts/eSushruta/assets/tei/susrutasamhita-full.xml) · [Search script](susruta_yuga.py) · [All passages](../SUSRUTA.md)
+
+The check uses the 1938-based e-Suśruta edition. It selects only the root-text blocks and excludes variant notes, labels and page markers. The six sections contain 46, 16, 10, 40, 8 and 66 chapters. The script verifies the edition checksum, normalizes Unicode and spacing, and searches the edition’s romanized text. The table gives the corresponding Sanskrit forms in Devanāgarī.
+
+| Literal strings or stems | Matching chapters |
+| --- | --- |
+| द्वापर, त्रेता, कलियुग, कृतयुग, महायुग, चतुर्युग, मन्वन्तर | None in the selected text |
+| युगम् इति | Sūtrasthāna 6, at 6.9 |
+| विश्वामित्रसुत | Cikitsāsthāna 2 and Uttaratantra 66 |
+
+Other forms, indirect allusions and other recensions may differ. The explicit attribution to Dvāpara in this register comes from Hārīta’s appendix. That work is outside the Suśruta root-text scan.
+
+Run the check from this directory with <code>python3 susruta_yuga.py</code>, or give the saved TEI file as the first argument for an offline check.
