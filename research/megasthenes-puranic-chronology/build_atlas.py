@@ -41,6 +41,8 @@ datasets={
  'Historical Association · Source passages':read_csv('external_passages.csv'),
  'Historical Association · Name search':read_csv('war_name_screen.csv'),
  'Historical Association · External search':read_csv('external_screen.csv'),
+ 'Historical Association · Additional number matches':read_csv('variant_candidates.csv'),
+ 'Historical Association · Kadesh poem':read_csv('kadesh_copies.csv'),
  'Corpus coverage':read_csv('source_coverage.csv')
 }
 logs={k:read_log(n) for k,n in [('R01','diagnostics.jsonl'),('R03','diagnostics_v03.jsonl'),('R04','diagnostics_v04.jsonl'),('R05','diagnostics_v05.jsonl'),('R06','diagnostics_v06.jsonl'),('R07','diagnostics_v07.jsonl')]}

@@ -6,7 +6,7 @@
 
 This section uses original Greek, Old Persian, Avestan and Egyptian documents only. The seven target names and the proposed duration and force sizes define the question. Of the [seven groups](external_groups.csv), three have plausible name comparisons and one has a regional comparison. No passage identifies any as a participant in the proposed war. No date, reign, dynasty or position has been changed.
 
-The [64 passages](external_passages.csv) include ten Egyptian records. The Egyptian labels at Susa follow Livius photograph captions and retain the uncertain reading. The remaining Egyptian extracts follow the written forms in [Simon D. Schweitzer’s AES](https://github.com/simondschweitzer/aes/tree/35276d2527cca1a055e31ed5f6683e777717170f) with links to [AED-TEI](https://github.com/simondschweitzer/aed-tei). The source editions are by Silke Grallert, Marc Brose, Stefan Grunert, Gunnar Sperveslage and Lutz Popko. Excerpts have been shortened and annotated. AES data and adaptations are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The register distinguishes multiple labels on a single object from independent documents.
+The [82 passages](external_passages.csv) include thirteen Egyptian records. The Egyptian labels at Susa follow Livius photograph captions and retain the uncertain reading. The remaining Egyptian extracts follow the written forms in [Simon D. Schweitzer’s AES](https://github.com/simondschweitzer/aes/tree/35276d2527cca1a055e31ed5f6683e777717170f) with links to [AED-TEI](https://github.com/simondschweitzer/aed-tei). The source editions are by Silke Grallert, Marc Brose, Stefan Grunert, Gunnar Sperveslage and Lutz Popko. Excerpts have been shortened and annotated. AES data and adaptations are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The register distinguishes multiple labels on a single object from independent documents.
 
 ### Reproduction
 
@@ -15,6 +15,7 @@ Run these commands in this directory with Python 3, lxml and Node.
 ```sh
 python audit_external.py /tmp/external-editions --output /tmp/external-check.csv
 python audit_war_names.py /tmp/external-editions --offline --output /tmp/name-check.csv
+python audit_variants.py /tmp/external-editions --out /tmp/variant-check
 python build_atlas.py
 node test_atlas.mjs
 ```
@@ -22,6 +23,12 @@ node test_atlas.mjs
 The [external search](external_screen.csv) uses [a fixed AES archive](audit_external.py), 14 Greek works and the TITUS Old Persian and Avestan collections. Inspect checksums before comparing results across editions. Use `--offline` with locally cached files. Neither search sends research data to the source sites. The earlier [name search](war_name_screen.csv) only tests eight alternative names across the Greek and Iranian files. The former comparison files historical_association.csv and historical_passages.csv are archival and are excluded from this section.
 
 The group columns in external_screen.csv count loose spelling matches, including homonyms, personal names, compounds and damaged readings. They do not count people or battles. The keys are exploratory. Only readings supported in context appear in external_groups.csv. The Greek and Iranian numerical search records selected forms of 18 and pairs of 11 and 7 within 120 tokens of one another, using the last opposite number in either direction. Locations can repeat. Egyptian checks cover 101,796 edited sentence records across 16 subcorpora. Counts use separate digit strings in the written forms, including restored numerals. They omit numbers written entirely as words. The two 11 and 7 records are a dedication and an inventory. The search covers the specified editions and cannot rule out other spellings, broken or unedited records, or lost texts.
+
+### Indirect numbers and Egyptian parallels
+
+The [second search](audit_variants.py) supplements the base counts. It adds the Greek texts of Seven against Thebes and Antigone for a total of sixteen Greek works. Its selected additive, subtractive and ordinal spellings and Egyptian adjacent sentence pairs produced [ten candidate passages](variant_candidates.csv). Five Greek expressions of eighteen as twenty minus two count four fleets or ship totals and one period of years. Two more Greek passages concern years and one gives a total of seven defenders. The two additional Egyptian pairs are equipment for an image and a fragmentary inventory. Both pairs were checked in the XML sentence order. The CSV preserves the search forms separately from the original readings. Nothing in these comparisons dates the proposed war.
+
+The [Kadesh collation](kadesh_copies.csv) compares §58 across ten AES text records of one poem. It uses editorial section tags only as locators. The original Egyptian written forms govern the reading. Four records preserve Pre, one partly restores the name, two lack it and three have no located §58 sentence. After downloading the two extra Greek editions, use `--offline` to repeat the check. The scope and source licence above also apply to these registers.
 
 **Earlier work · [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
 

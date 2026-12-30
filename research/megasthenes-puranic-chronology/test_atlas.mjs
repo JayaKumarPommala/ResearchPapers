@@ -51,8 +51,8 @@ check('R07 ethnonym filtering',()=>{ids.get('r07PeopleSearch').value='Pahlava';r
 check('R07 river and commentary filters',()=>{ids.get('r07RiverSearch').value='Volga';run('r07RiverRender()');assert.match(ids.get('r07RiverTable').innerHTML,/Rha/);assert.match(ids.get('commentList').innerHTML,/Sāyaṇa/);assert.match(ids.get('r07RiverPassages').innerHTML,/phalarasaḥ/);});
 check('Historical Association navigation and sources',()=>{
   assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),7);
-  assert.equal(run('haTexts.length'),64);
-  assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),64);
+  assert.equal(run('haTexts.length'),82);
+  assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),82);
   assert.equal(run("haTexts.every(t=>t.url.startsWith('https://')&&t.original&&t.reading)"),true);
   assert.equal(run("haGroupsData.filter(x=>x.comparison).length"),4);
   assert.equal(run("haGroupsData.every(x=>x.external_war_identification==='Unverified')"),true);
@@ -69,7 +69,7 @@ check('Historical Association group search and reader',()=>{
   ids.get('haLanguage').value='Avestan';ids.get('haTopic').value='Conflict';run('haRead()');
   assert.equal(run('haPassageRows().length'),6);
   ids.get('haReset').onclick();
-  assert.equal(run('haPassageRows().length'),64);
+  assert.equal(run('haPassageRows().length'),82);
 });
 check('Independent event evidence and spelling screen',()=>{
   assert.equal(run('haScreenRows.length'),16);
@@ -78,16 +78,27 @@ check('Independent event evidence and spelling screen',()=>{
   assert.match(ids.get('haDeployment').innerHTML,/Σακέων/);
   assert.match(ids.get('haHorse').innerHTML,/kauruuahe/);
   assert.match(ids.get('haArachosia').innerHTML,/Gadutava/);
-  assert.equal(run("haTexts.filter(r=>r.language==='Greek').length"),23);
+  assert.equal(run("haTexts.filter(r=>r.language==='Greek').length"),35);
 });
 check('External sources only and reproducible number counts',()=>{
   assert.equal(run("haTexts.every(x=>['Egyptian','Avestan','Old Persian','Greek'].includes(x.language))"),true);
   assert.equal(run("haExt.filter(x=>x.language==='Egyptian').reduce((n,x)=>n+Number(x.screened),0)"),101796);
   assert.equal(run("haExt.filter(x=>x.language==='Egyptian').reduce((n,x)=>n+Number(x.eleven_seven),0)"),2);
-  assert.equal(run("haTexts.filter(x=>x.language==='Egyptian').length"),10);
+  assert.equal(run("haTexts.filter(x=>x.language==='Egyptian').length"),13);
   assert.match(ids.get('haSusa').innerHTML,/sg\?shkš/);
   ids.get('haStatus').value='';ids.get('haSearch').value='Bāxtriš';run('haRender()');
   assert.equal(run('haPeopleRows().length'),1);
   ids.get('haSearch').value='';run('haRender()');
+});
+check('Alternative numbers and parallel copies',()=>{
+  assert.equal(run('hVariants.length'),10);
+  assert.equal(run('hCopies.length'),10);
+  assert.equal(run("hCopies.filter(x=>x.division_at_58==='Pre preserved').length"),4);
+  assert.equal(run("hVariants.filter(x=>x.test==='Adjacent sentences').length"),2);
+  assert.equal(run("hVariants.filter(x=>x.test.startsWith('18 by')).length"),5);
+  assert.match(ids.get('hThebes').innerHTML,/ἑβδόμῳ/);
+  assert.match(ids.get('hAbydos').innerHTML,/δεούσαις/);
+  assert.match(ids.get('hEgyptAdjacent').innerHTML,/⸮⸢7⸣/);
+  assert.ok(run("haGroupsData.every(x=>x.passages.split('|').every(k=>haTexts.some(t=>t.locus===k)))"));
 });
 console.log('All static-atlas contract tests passed.');
