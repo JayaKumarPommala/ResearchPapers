@@ -37,9 +37,10 @@ datasets={
  'R07 epic ethnonyms':read_csv('r07_ethnonyms.csv'),
  'R07 river comparisons':read_csv('r07_rivers.csv'),
  'R07 regional coverage':r7['coverage'],
- 'Historical Association · Seven contingents':read_csv('historical_association.csv'),
- 'Historical Association · Source passages':read_csv('historical_passages.csv'),
+ 'Historical Association · Seven contingents':read_csv('external_groups.csv'),
+ 'Historical Association · Source passages':read_csv('external_passages.csv'),
  'Historical Association · Name search':read_csv('war_name_screen.csv'),
+ 'Historical Association · External search':read_csv('external_screen.csv'),
  'Corpus coverage':read_csv('source_coverage.csv')
 }
 logs={k:read_log(n) for k,n in [('R01','diagnostics.jsonl'),('R03','diagnostics_v03.jsonl'),('R04','diagnostics_v04.jsonl'),('R05','diagnostics_v05.jsonl'),('R06','diagnostics_v06.jsonl'),('R07','diagnostics_v07.jsonl')]}

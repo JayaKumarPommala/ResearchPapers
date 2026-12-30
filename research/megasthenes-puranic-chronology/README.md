@@ -2,19 +2,26 @@
 
 ## Historical Association
 
-[Open the seven-contingent comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#historical-association) · [Greek campaigns](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#greek-campaigns) · [Iranian texts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#iranian-passages) · [The war comparison](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-comparison) · [Original passages](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-passages)
+[Seven groups](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#historical-association) · [Independent accounts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-identification) · [Egyptian evidence](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#egyptian-passages) · [Number checks](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-comparison) · [Passage reader](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-passages)
 
-The [seven entries](historical_association.csv) describe Kaurava-side participation in the cited epic episodes. Four have possible name or regional parallels. The [67 source records](historical_passages.csv) distinguish military encounters, names of lands, counts and calendar expressions. None independently identifies an eighteen-day Kurukṣetra war with eleven divisions opposing seven. The Pāradas occur in Mahābhārata 7.97.13–14 independently of the Sagara episode cited in R07. No chronology registers or constants changed.
+This section uses original Greek, Old Persian, Avestan and Egyptian documents only. The seven target names and the proposed duration and force sizes define the question. Of the [seven groups](external_groups.csv), three have plausible name comparisons and one has a regional comparison. No passage identifies any as a participant in the proposed war. No date, reign, dynasty or position has been changed.
 
-Build with `python build_atlas.py` and test with `node test_atlas.mjs` in this directory. The self-contained HTML embeds all three CSV files.
+The [64 passages](external_passages.csv) include ten Egyptian records. The Egyptian labels at Susa follow Livius photograph captions and retain the uncertain reading. The remaining Egyptian extracts follow the written forms in [Simon D. Schweitzer’s AES](https://github.com/simondschweitzer/aes/tree/35276d2527cca1a055e31ed5f6683e777717170f) with links to [AED-TEI](https://github.com/simondschweitzer/aed-tei). The source editions are by Silke Grallert, Marc Brose, Stefan Grunert, Gunnar Sperveslage and Lutz Popko. Excerpts have been shortened and annotated. AES data and adaptations are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The register distinguishes multiple labels on a single object from independent documents.
 
-### [Independent accounts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-identification)
+### Reproduction
 
-The same military role is attested in Mahābhārata 8.64.16 and Herodotus 9.71.1. The Greek narrative places Saka cavalry at Plataea. The Indus expedition in Herodotus 4.44 lacks the details needed to identify the battle. The independent account test compares place, force composition, duration and the sequence in Mahābhārata 1.2.26–28. It treats mentions within a single campaign as related evidence.
+Run these commands in this directory with Python 3, lxml and Node.
 
-[Search results](war_name_screen.csv) and [search script](audit_war_names.py) cover eight proposed names across fourteen Greek texts and two TITUS collections. The scan recorded 17 possible word matches. Reading them in context yielded no named participant in this war. The search patterns are provisional. Other spellings, translations, lost accounts and texts outside these editions remain outside the test.
+```sh
+python audit_external.py /tmp/external-editions --output /tmp/external-check.csv
+python audit_war_names.py /tmp/external-editions --offline --output /tmp/name-check.csv
+python build_atlas.py
+node test_atlas.mjs
+```
 
-To repeat the spelling search with Python 3 and lxml, run `python audit_war_names.py /tmp/war-editions --output /tmp/war-name-check.csv`. Add `--offline` for an existing cache. Compare the source file checksums before comparing counts. The script only screens text. The unit and narrative comparisons in the reader require interpretation. The source links point to modern editions of early texts.
+The [external search](external_screen.csv) uses [a fixed AES archive](audit_external.py), 14 Greek works and the TITUS Old Persian and Avestan collections. Inspect checksums before comparing results across editions. Use `--offline` with locally cached files. Neither search sends research data to the source sites. The earlier [name search](war_name_screen.csv) only tests eight alternative names across the Greek and Iranian files. The former comparison files historical_association.csv and historical_passages.csv are archival and are excluded from this section.
+
+The group columns in external_screen.csv count loose spelling matches, including homonyms, personal names, compounds and damaged readings. They do not count people or battles. The keys are exploratory. Only readings supported in context appear in external_groups.csv. The Greek and Iranian numerical search records selected forms of 18 and pairs of 11 and 7 within 120 tokens of one another, using the last opposite number in either direction. Locations can repeat. Egyptian checks cover 101,796 edited sentence records across 16 subcorpora. Counts use separate digit strings in the written forms, including restored numerals. They omit numbers written entirely as words. The two 11 and 7 records are a dedication and an inventory. The search covers the specified editions and cannot rule out other spellings, broken or unedited records, or lost texts.
 
 **Earlier work · [R05 synchronized chronology](investigation_v05.md) · [published research atlas](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/). Checked Greek and Latin editions agree on 153; 154 survives in McCrindle’s English translation. Independent 153 reigning monarchs and a unique elapsed chronology remain unproved.**
 
