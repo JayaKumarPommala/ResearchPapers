@@ -13,6 +13,8 @@ def compile_review(page):
     layers,types=old['layers'],old['types']
     catalog=payload(page,'corpus-data')
     units=payload(page,'data')
+    by_id=dict(zip(catalog['ids'],catalog['items'],strict=True))
+    valid_numbers={0}|{int(u['id'][6:]) for u in units}
     items=read('review.csv')+read('presentation.csv')
     for key in layers:
         if len(key)>1:items+=read('review-'+key.lower()+'.csv')
@@ -22,12 +24,12 @@ def compile_review(page):
         rid=x['review_id']
         f=int(x['source_id'])
         line=int(x['head_line'])
-        label,host,path,_=catalog['items'][f-1]
+        label,host,path,_=by_id[f]
         expected=catalog['hosts'][host]+path+('?plain=1' if path.endswith('.md') else '')+'#L'+str(line)
         if expected!=x['source'] or label!=x['edition']:raise ValueError('Check source for '+rid)
         c=x['code']
         note=[c,x['editorial_note'],int(x['reader_entry'] or 0),x['commentary_page']]
-        if not note[1] or not 0<=note[2]<=len(units) or types[c]!=x['finding']:raise ValueError(rid)
+        if not note[1] or note[2] not in valid_numbers or types[c]!=x['finding']:raise ValueError(rid)
         if note[3] and not (PAGE.parent/'commentaries'/(note[3]+'.html')).is_file():raise ValueError(rid)
         if note not in notes:notes.append(note)
         mode=x['layer'] if rid[0]=='A' else rid[0]

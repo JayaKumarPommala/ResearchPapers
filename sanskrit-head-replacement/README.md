@@ -2,7 +2,7 @@
 
 [Research atlas](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#overview) · [Text survey](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#survey) · [Sanskrit reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader) · [Source index and CSV](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#sources)
 
-This register contains 148 entries covering 382 selected Sanskrit verses and prose units from 41 works. It includes passages from each of the eighteen Purāṇas listed in [Bhāgavata 12.13.4–9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94). The list defines the group for this survey. The traditional verse totals are separate from the counts below.
+This register contains 143 entries covering 371 selected Sanskrit verses and prose units from 40 works. It includes passages from each of the eighteen Purāṇas listed in [Bhāgavata 12.13.4–9](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-94). The list defines the group for this survey. The traditional verse totals are separate from the counts below.
 
 The English summaries and contextual notes are editorial. Sanskrit from the linked digital editions appears in Devanāgarī. For some sources the script has been converted. Vedic accents are generally omitted. Spaces, line breaks, punctuation and numbering have been normalised for reading. Repeated quotations count as units where they occur. The review covers the listed passages and leaves other chapters, variants and manuscript readings open.
 
@@ -10,13 +10,13 @@ The English summaries and contextual notes are editorial. Sanskrit from the link
 
 [What was joined?](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#review) · [Four accounts of Bhṛgu](audit/README.md#four-accounts-of-bhṛgu) · [Review CSV](audit/review.csv)
 
-All 479 original matches and 151 additional matches have contextual notes. A line can repeat an episode. Eleven of the original lines concern an animal head being fitted, with four recipients across those lines. Results are limited to the selected files and search rules.
+All 463 original matches and 143 additional matches have contextual notes. A line can repeat an episode. Eleven of the original lines concern an animal head being fitted, with four recipients across those lines. Results are limited to the selected files and search rules.
 
 ## Search coverage
 
 [Explore the search results](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#concordance) · [Reproduce the search](audit/README.md)
 
-The search inspected 1,136 files. Ten are empty chapter placeholders. The other 1,126 contain searchable lines. The file list includes parallel versions, shorter selections and commentaries. The register above counts reviewed passages only.
+The search inspected 1,133 files. Ten are empty chapter placeholders. The other 1,123 contain searchable lines. The file list includes parallel versions, shorter selections and commentaries. The register above counts reviewed passages only.
 
 ## Key comparisons
 
@@ -32,10 +32,6 @@ Matsya reports revival after the sprinkling. Brahmāṇḍa reports it before th
 
 Vāyu describes bringing the head to the body. Devī Bhāgavata adds an explicit verb of joining. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/131/128)
 
-### Does another head require a donor?
-
-Rāvaṇa’s other head rises. The attendants bring an elephant head to Gaṇeśa. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/134/17)
-
 ### Do the gods perform the same task?
 
 One rite assigns the twins the role of officiants. The other describes the gods approaching them as physicians. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/136/138)
@@ -47,10 +43,6 @@ A fire altar and a sequence of verses provide different ritual settings. [Compar
 ### What does a hymn about several forms prove?
 
 The hymn lists a horse head alongside the man-lion form. Viṣṇu’s speech separately recounts an attachment. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/140/96)
-
-### Whose head and whose body?
-
-Sītā wishes to lie beside Rāma. In the Vetāla tale the two men’s heads are exchanged. [Compare both passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/133/115)
 
 ### What did Prajāpati teach the twins?
 
@@ -146,6 +138,8 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 
 ## Text survey
 
+Passage numbers are permanent identifiers. Gaps keep existing links to retained passages valid.
+
 ### Vedic texts and Upaniṣads
 
 | Work | Units | Register entries |
@@ -168,7 +162,6 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 | Work | Units | Register entries |
 | --- | ---: | --- |
 | Mahābhārata | 29 | [50](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-50) · [51](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-51) · [52](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-52) · [110](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-110) · [111](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-111) · [112](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-112) · [114](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-114) · [126](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-126) · [127](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-127) · [142](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-142) |
-| Rāmāyaṇa | 11 | [53](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-53) · [54](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-54) · [133](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-133) · [134](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-134) · [148](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-148) |
 | Harivaṃśa | 3 | [98](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-98) · [146](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-146) |
 
 ### Eighteen Purāṇas in Bhāgavata 12.13
@@ -1854,51 +1847,6 @@ The Lord takes a second body through divine power. He fashions a white horse’s
 **Context**
 
 The account describes creation of a form. No donor horse is taken and no previous head is removed in these verses.
-
-### 53. Mārīca becomes a deer — Rāmāyaṇa 3.42.14–15
-
-Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-53)
-
-**Rāmāyaṇa 3.42.14**
-
-> क्रियतां तत् सखे शीघ्रं यदर्थं वयमागताः।  
-> स रावणवचः श्रुत्वा मारीचो राक्षसस्तदा॥ १४॥
-
-[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४२>)
-
-**Rāmāyaṇa 3.42.15**
-
-> मृगो भूत्वाऽऽश्रमद्वारि रामस्य विचचार ह।  
-> स तु रूपं समास्थाय महदद्भुतदर्शनम्॥ १५॥
-
-[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४२>)
-
-**English summary**
-
-At Rāvaṇa’s request Mārīca becomes a deer and roams about the entrance to Rāma’s hermitage.
-
-**Context**
-
-The assumption of a form is reversible in the later scene.
-
-### 54. Mārīca relinquishes the form — Rāmāyaṇa 3.44.20
-
-Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-54)
-
-**Rāmāyaṇa 3.44.20**
-
-> तेन मर्मणि निर्विद्धं शरेणानुपमेन हि।  
-> मृगरूपं तु तत् त्यक्त्वा राक्षसं रूपमास्थितः॥ २०॥
-
-[Source edition](<https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४४>)
-
-**English summary**
-
-Wounded by the arrow, he abandons the deer form and assumes his rākṣasa form.
-
-**Context**
-
-The two verbs mark the relinquishing and resuming of forms.
 
 ### 55. Mixed forms — Bhāgavata 6.9.40
 
@@ -4465,76 +4413,6 @@ The survivors carry Bali to the mountain. Uśanas revives those whose limbs were
 
 The expression विद्यमानशिरोधरान् describes those who still have their necks. Verse 47 specifies the state of the recipients in this scene. It does not lay down a universal rule for revival.
 
-### 133. Sītā’s request in grief — Rāmāyaṇa 6.23.28–29
-
-Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-133)
-
-This edition numbers the six pādas together as 6.23.29. Other recensions divide the passage differently.
-
-**Rāmāyaṇa 6.23.28**
-
-> साधु पातय मां क्षिप्रं रामस्योपरि रावणः ।  
-> समानय पतिं पत्न्या कुरु कल्याणम् उत्तमम् ॥ २८ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L50066>)
-
-**Rāmāyaṇa 6.23.29**
-
-> शिरसा मे शिरश् चास्य कायं कायेन योजय ।  
-> रावणानुगमिष्यामि गतिं भर्तुर् महात्मनः ।  
-> मुहूर्तम् अपि नेच्छामि जीवितुं पापजीविना ॥ २९ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L50070>)
-
-**English summary**
-
-Believing Rāma dead, Sītā implores Rāvaṇa to let her die with her husband. She asks that her head be put beside his head and her body beside his body.
-
-**Context**
-
-Two heads are paired with each other, and two bodies with each other. Sītā is reacting to a deception. No exchange or revival takes place in this request.
-
-### 134. Another head rises on Rāvaṇa — Rāmāyaṇa 6.96.20–23
-
-Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-134)
-
-**Rāmāyaṇa 6.96.20**
-
-> ततः क्रुद्धो महाबाहू रघूणां कीर्तिवर्धनः ।  
-> संधाय धनुषा रामः क्षुरम् आशीविषोपमम् ।  
-> रावणस्य शिरोऽच्छिन्दच् छ्रीमज् ज्वलितकुण्डलम् ॥ २० ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L62266>)
-
-**Rāmāyaṇa 6.96.21**
-
-> तच् छिरः पतितं भूमौ दृष्टं लोकैस् त्रिभिस् तदा ।  
-> तस्यैव सदृशं चान्यद् रावणस्योत्थितं शिरः ॥ २१ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L62271>)
-
-**Rāmāyaṇa 6.96.22**
-
-> तत् क्षिप्रं क्षिप्रहस्तेन रामेण क्षिप्रकारिणा ।  
-> द्वितीयं रावणशिरश् छिन्नं संयति सायकैः ॥ २२ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L62275>)
-
-**Rāmāyaṇa 6.96.23**
-
-> छिन्नमात्रं च तच् छीर्षं पुनर् अन्यत् स्म दृश्यते ।  
-> तद् अप्य् अशनिसंकाशैश् छिन्नं रामेण सायकैः ॥ २३ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L62279>)
-
-**English summary**
-
-Rāma readies a razor-edged missile and cuts off Rāvaṇa’s head. After it falls another like it arises. When Rāma cuts off the second, another appears again.
-
-**Context**
-
-The object of संधाय is the missile. The words अन्यत् and उत्थितम् describe the other head appearing. No one brings a donor head, and the fallen one is not described as reattached.
-
 ### 135. Who assembles the first body? — Atharvaveda · Śaunaka 11.8.13–16
 
 Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-135)
@@ -4855,30 +4733,3 @@ The verses in Uṣṇih metre correspond to the neck. The central day, Viṣuvan
 **Context**
 
 The rite orders days and verses as parts of a body. The question that follows concerns which set of days includes the middle one.
-
-### 148. Who is restored to life? — Rāmāyaṇa 7.67.4–5
-
-Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-148)
-
-The numbering of the linked text assigns a single half-verse to 7.67.5. Both numbered units are reproduced as transmitted there.
-
-**Rāmāyaṇa 7.67.4**
-
-> भाषतस् तस्य शूद्रस्य खड्गं सुरुचिरप्रभम् ।  
-> निष्कृष्य कोशाद् विमलं शिरश् चिच्छेद राघवः ॥ ४ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L73181>)
-
-**Rāmāyaṇa 7.67.5**
-
-> तस्मिन् मुहूर्ते बालोऽसौ जीवेन समयुज्यत ॥ ५ ॥
-
-[Source edition](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_rAmAyaNa.xml#L73185>)
-
-**English summary**
-
-Rāma severs Śambūka’s head with his sword. At that moment the boy regains life.
-
-**Context**
-
-Śambūka is the person struck. The boy is the subject of the next line. Conflating the two would manufacture a head restoration.

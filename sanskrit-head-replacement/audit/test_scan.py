@@ -19,12 +19,12 @@ class CorpusTest(unittest.TestCase):
 
     def test_review(self):
         from test_review import check
-        self.assertEqual(check(),789)
+        self.assertEqual(check(),765)
 
     def test_inventory(self):
         sources=readcsv('sources.csv')
         hits=readcsv('hits.csv')
-        self.assertEqual(len(sources),1136)
+        self.assertEqual(len(sources),1133)
         self.assertEqual({r['id'] for r in sources},{r['source_id'] for r in hits})
         self.assertEqual(sum(x['layer']=='empty' for x in hits),10)
         for k,n in [('mbh_',18),('sushruta-saMhitA',186),('charaka-saMhitA',120),('shiva-purANam',305),('devI-bhAgavatam',333),('vAyu-purANam',111)]:
@@ -53,17 +53,24 @@ class CorpusTest(unittest.TestCase):
                 previously+=1
         self.assertEqual(previously,len(rows))
         data=payload('data')
-        self.assertEqual(len(data),148)
-        self.assertEqual(len({d['work'] for d in data}),41)
-        self.assertEqual(sum(len(d['full']) for d in data),382)
-        for n,d in enumerate(data,1):
-            self.assertEqual(d['id'],f'entry-{n}')
+        self.assertEqual(len(data),143)
+        self.assertEqual(len({d['work'] for d in data}),40)
+        self.assertEqual(sum(len(d['full']) for d in data),371)
+        ids={int(d['id'][6:]) for d in data}
+        self.assertEqual(ids,set(range(1,149))-{53,54,133,134,148})
+        self.assertEqual(cat['ids'],[int(f['id']) for f in readcsv('sources.csv')])
+        self.assertEqual(set(cat['ids']),set(range(1,1137))-{21,25,26})
+        for a,b in re.findall(r'href="#compare/(\d+)/(\d+)"',html):
+            self.assertTrue({int(a),int(b)} <= ids)
+        for a in re.findall(r'href="#reader/entry-(\d+)"',html):
+            self.assertIn(int(a),ids)
+        for d in data:
             for u in d['full']:
                 self.assertRegex(u['text'],'[अ-ह]')
                 self.assertNotRegex(u['text'],'[a-zA-Zāīūṛśṣ]')
                 self.assertRegex(u['url'],'^https?://')
             for r in d.get('related',[]):
-                self.assertIn(r,range(1,len(data)+1))
+                self.assertIn(r,ids)
             if 'comment' in d:
                 self.assertTrue((HOME.parent/'commentaries'/(d['comment']+'.html')).exists())
         self.assertIn('d.full.map(v=>v.text)',html)
