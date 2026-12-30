@@ -1,14 +1,16 @@
 # Śaṅkara
 
-Selected Sanskrit commentary excerpts. English explanations are editorial. Digital readings may differ from print.
+Bṛhadāraṇyaka 2.5.16–17 · Introduction and mantra gloss
 
-## 2.5.16 · Introduction to the two mantras
+Selected Sanskrit excerpts with English explanations. Each extract links to the commentary and the relevant primary passage.
+
+## 2.5.16 · Introduction before the quoted mantras
 
 > तस्मिन्निन्द्रेणच्छिन्ने पुनः स्वशिर एव प्रतिसन्धाय
 
-The introduction explicitly mentions rejoining the sage’s own head after Indra cuts off the other one. Śaṅkara uses the difficulty of gaining the teaching to praise knowledge of Brahman. The digital text contains transcription problems nearby. This excerpt stops before the uncertain wording.
+The introductory narrative recalls the rejoining of the sage’s own head after Indra cuts off the other one. The link below opens the second quoted mantra, 2.5.17. The words of this introduction belong to the commentator.
 
-[Commentary source](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml#L6032>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-8)
+[Commentary source](https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml#L6032) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)
 
 ## 2.5.17 · The Aśvins’ action
 
@@ -16,12 +18,5 @@ The introduction explicitly mentions rejoining the sage’s own head after Indra
 
 The detailed gloss belongs to the second of the two quotations, at 2.5.17. It describes bringing a horse’s head to the sage after severance.
 
-[Commentary source](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)
+[Commentary source](https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)
 
-## 2.5.17 · The ritual and the hidden teaching
-
-> यज्ञस्य शिरश्छिन्नं त्वष्टाभवत् । तत्प्रतिसन्धानार्थ प्रवर्ग्य कर्म ।
-
-Śaṅkara relates the cut head of the sacrifice to Tvaṣṭṛ and its restoration to the Pravargya. He also distinguishes the secret knowledge concerning the supreme Self from the ritual teaching.
-
-[Commentary source](<https://dhih.org/upanishad-bhashya/brihadaranyaka/2-5-6/>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-42)

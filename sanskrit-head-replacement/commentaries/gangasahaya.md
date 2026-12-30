@@ -1,6 +1,8 @@
 # Gaṅgāsahāya Śarman
 
-Selected Sanskrit commentary excerpts. English explanations are editorial. Digital readings may differ from print.
+Bhāgavata 4.7.8–9 and 9.16.20 · Dakṣa and Jamadagni
+
+Selected Sanskrit excerpts with English explanations. Each extract links to the commentary and the relevant primary passage.
 
 ## 4.7.8 · Joining the head
 
@@ -8,56 +10,15 @@ Selected Sanskrit commentary excerpts. English explanations are editorial. Digit
 
 The pronoun refers to Dakṣa. Under Bhava’s orders they joined the sacrificial animal’s head to Dakṣa’s body. The gloss preserves a plural subject.
 
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19)
+[Commentary source](https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19)
 
 ## 4.7.9 · Dakṣa rises
 
-> रुद्रेणामृताभिवर्षिण्या कृपादृष्ट्याऽभिवीक्षितो दृष्टो दक्षः
+> एवं देवैर्दक्षकायेन पशु शिरसि सन्धीयमाने सति
 
-As the gods join the head, Rudra looks upon Dakṣa with a compassionate gaze that showers nectar. His rising is compared to the awakening of a sleeper. The online transcription is uncertain around the word for gaze.
+The gloss names the gods as the actors and Dakṣa’s body as the recipient. The joining is in progress when Rudra looks upon him. The digital edition separates the two words for the animal’s head.
 
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-20)
-
-## 4.7.3 · Identifying the animal
-
-> अजस्य छागस्य मुखं यस्मिंस्तथाभूतमस्तु ।
-
-In the compound describing the face, the gloss resolves अज as a goat. This is a specification of the intended head, before the text describes the fitting.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79>) · [Bhāgavata 4.7.3](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-18)
-
-## 6.9.5 · What becomes of the severed heads?
-
-> यत्तस्य शिरः सोमपीथं तत्कपिञ्जलः पक्षी आसीत् एवमन्यदपि ।
-
-The soma-drinking head became a bird. The gloss extends the interpretation to the other two heads. No recipient body is named.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.140>) · [Bhāgavata 6.9.1–5](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-162)
-
-## 6.9.52 · A story quoted in the gloss
-
-> आवां तव शिरश्छित्त्वा पूर्वमश्वस्य मस्तकम् । सन्धास्यावस्ततो ब्रूहि तेन विद्यां च नौ द्विज ॥  
-> तस्मिन्निन्द्रेण सञ्छिन्ने पुनः सन्धाय मस्तकम् । निजं ते दक्षिणां दत्त्वा गमिष्यावो यथागतम् ॥
-
-The twins offer to remove the sage’s head, attach a horse’s head for the lesson and restore his own after Indra cuts the substitute. The commentator introduces a familiar story. These lines are part of his quotation, outside the base verse. The teaching and the act of fitting have different agents.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.140>) · [Bhāgavata 6.9.51–54](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-56)
-
-## 7.8.19 · The mixed form
-
-> स्तम्भस्य मध्यादनुनिर्जिहानं निर्गच्छत् नृमृगेन्द्रयोर्मिश्रं रूपं दृष्ट्वा
-
-The description concerns something emerging from the middle of the pillar. The form combines human and lion features. The gloss supplies no donor.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.158>) · [Bhāgavata 7.8.19](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-23)
-
-## 8.9.25 · What happens to Rāhu’s trunk?
-
-> तस्य कबन्धः शिरोरहितदेहस्तु सुधया आप्लावितोऽसंस्पृष्टो यतः अपतत् मृत इत्यर्थः ।
-
-The gloss understands the headless body as untouched by the nectar and explains “fell” as “died.” The digital word break at the nectar clause is awkward. The reading depends on असंस्पृष्टः and मृत. The primary passage by itself says that the body fell.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.175>) · [Bhāgavata 8.9.25–26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62)
+[Commentary source](https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.79) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-19)
 
 ## 9.16.20 · What is joined?
 
@@ -65,12 +26,5 @@ The gloss understands the headless body as untouched by the nectar and explains 
 
 The commentator explains the action as bringing the father’s head and joining it with his body at the sacrifice. The same father supplies both referents.
 
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.208>) · [Bhāgavata 9.16.20 and 24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113)
+[Commentary source](https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.208) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113)
 
-## 9.16.24 · What marks the recovered body?
-
-> संज्ञानं स्मृतिं चैतन्यं तदेव लक्ष्णं चिह्नं यस्य तथाभूतं स्वदेहं लब्ध्वा
-
-The gloss uses memory and consciousness to explain the distinguishing sign of the recovered body. The transcription reads लक्ष्णं here. The passage supplies no account of a transfer of memory between two people.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.208>) · [Bhāgavata 9.16.20 and 24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113)
