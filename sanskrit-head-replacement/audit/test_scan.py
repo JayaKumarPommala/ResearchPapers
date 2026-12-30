@@ -17,6 +17,10 @@ class CorpusTest(unittest.TestCase):
             ('śiraḥ kāyena saṃdhāya',['head','join'])]:
             self.assertEqual({k for k,r in RX.items() if r.search(norm(raw))},set(keys))
 
+    def test_review(self):
+        from test_review import check
+        self.assertEqual(check(),789)
+
     def test_inventory(self):
         sources=readcsv('sources.csv')
         hits=readcsv('hits.csv')
@@ -49,9 +53,9 @@ class CorpusTest(unittest.TestCase):
                 previously+=1
         self.assertEqual(previously,len(rows))
         data=payload('data')
-        self.assertEqual(len(data),127)
-        self.assertEqual(len({d['work'] for d in data}),37)
-        self.assertEqual(sum(len(d['full']) for d in data),325)
+        self.assertEqual(len(data),148)
+        self.assertEqual(len({d['work'] for d in data}),41)
+        self.assertEqual(sum(len(d['full']) for d in data),382)
         for n,d in enumerate(data,1):
             self.assertEqual(d['id'],f'entry-{n}')
             for u in d['full']:
