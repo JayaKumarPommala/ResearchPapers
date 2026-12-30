@@ -2,7 +2,7 @@
 from pathlib import Path
 import csv,re,hashlib,argparse
 from scan import HOME,norm
-# Independent follow-up on 7,412 base or edition lines.
+# Independent follow-up on 7,068 base or edition lines.
 EXTRA = {
 'join':r'samāyoj|yojy|yojay|yojayām|yujya|yojayet|samādadh|samādhā|sa[ṃn]yukt|समायोज|योज्य|युज्य|समादध|समाधा|संयुक्त',
 'return':r'samānīya|sa[ṃñ]jīv|pratyujjīv|jīvasva|समानीय|स[ंञ्]+जीव|प्रत्युज्जीव|जीवस्व',

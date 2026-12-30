@@ -73,7 +73,8 @@ def main():
     args=p.parse_args()
     sources=list(csv.DictReader((HOME/'sources.csv').open(encoding='utf8')))
     results=[]
-    for n,row in enumerate(sources,1):
+    for row in sources:
+        n=int(row['id'])
         repo,rev,path=row['repository'],row['revision'],row['path']
         f=args.data/repo/path
         if args.fetch and not f.exists():

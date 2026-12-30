@@ -2,13 +2,13 @@
 
 [Explore the matches](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#concordance) · [Read the selected passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#survey)
 
-The register contains 127 entries with 325 primary units from 37 works. This independent search also covers material that has no entry in the register. A search result is a reading lead. Every primary entry has a separate source and summary.
+The register contains 143 entries with 371 primary units from 40 works. This independent search also covers material that has no entry in the register. A search result is a reading lead. Every primary entry has a separate source and summary.
 
 ## Extent
 
 | Collection | Files inspected | With text | Scope |
 |---|---:|---:|---|
-| GRETIL TEI selection | 41 | 41 | Includes the two Harivaṃśa files, parallel Viṣṇu and Rāmāyaṇa files, and shorter selections |
+| GRETIL TEI selection | 38 | 38 | Includes the two Harivaṃśa files, parallel Viṣṇu files, and shorter selections |
 | GRETIL Mahābhārata | 18 | 18 | All numbered books, including material with apparatus markers |
 | Other GRETIL HTML texts | 22 | 22 | Includes Śatapatha books 1–11, 13 and 14. Book 12 is absent from this set |
 | Suśruta | 186 | 186 | All numbered chapter files in six divisions of this digital edition |
@@ -16,11 +16,13 @@ The register contains 127 entries with 325 primary units from 37 works. This ind
 | Śiva | 305 | 305 | Includes introductory material and files awaiting proofreading |
 | Devī Bhāgavata | 333 | 323 | Includes introductory material. Files 7.41–50 have headings only |
 | Vāyu | 111 | 111 | Two-part collection, including Gayā material |
-| **Total** | **1,136** | **1,126** | The manifest records every path and immutable revision |
+| **Total** | **1,133** | **1,123** | The manifest records every path and immutable revision |
 
 A work can have multiple files, editions, appendices, commentaries and display layers. Some witnesses are partial. For example the Skanda files cover the opening of one edition and the Revākhaṇḍa. The presence of all eighteen Mahāpurāṇas in the reading register indicates at least one passage per work. The corpus does not contain all chapters of those eighteen. The Padma, Bhaviṣya, Brahmavaivarta and Varāha passages in the reader are outside this bulk search. Manuscript sigla in the notes come from the linked apparatus. No manuscript images have been collated.
 
 ## Reading the files
+
+Entry, source and review IDs remain stable when the scope changes. Gaps are intentional.
 
 1. [sources.csv](sources.csv) gives a stable file ID, the owner and repository, the exact commit, the path and the Git blob ID.
 2. [hits.csv](hits.csv) uses that source ID. Each nonempty pattern column contains a space-separated list of one-based physical lines. Numbers refer to the original source, including its markup. Open the source in GitHub using the revision in the manifest, then select the line or use the raw text for a large file.
@@ -30,22 +32,22 @@ The source files were checked against the recorded Git blob IDs. The script remo
 
 | Base and edition lines only | Matched lines |
 |---|---:|
-| Searchable lines | 1,104,168 |
-| Head | 7,412 |
-| Joining | 9,735 |
-| Cutting | 5,890 |
-| Desired form or bodily entry | 362 |
+| Searchable lines | 1,048,987 |
+| Head | 7,068 |
+| Joining | 9,295 |
+| Cutting | 5,627 |
+| Desired form or bodily entry | 275 |
 | Dadhyañc and related names | 298 |
-| Animal compounds | 883 |
+| Animal compounds | 830 |
 | Head of the sacrifice | 59 |
-| Head near joining | 479 |
-| Head near cutting | 820 |
+| Head near joining | 463 |
+| Head near cutting | 773 |
 
 The categories overlap. A joint, a bow being strung, a collection, a place name and a measure of distance can produce unrelated matches. A file may repeat verses. The scan has no morphological parser. Sandhi, editorial errors, word breaks, synonyms and references in other scripts can escape these rules. No hit count is a count of verified events.
 
 ## Reproduce the results
 
-Run from this directory using Python 3.10 or later. For an existing local source collection use the directory layout DATA/owner/repository/path from the manifest. Alternatively the second command fetches missing files from their recorded public revisions. It makes up to 1,136 requests, so use a local checkout when available. The script checks each file identity before replacing the generated CSV.
+Run from this directory using Python 3.10 or later. For an existing local source collection use the directory layout DATA/owner/repository/path from the manifest. Alternatively the second command fetches missing files from their recorded public revisions. It makes up to 1,133 requests, so use a local checkout when available. The script checks each file identity before replacing the generated CSV.
 
 ```sh
 python3 scan.py DATA
@@ -68,8 +70,8 @@ Each heading below counts physical source lines. Repeated lines, different editi
 
 [Browse the review](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#review) · [Original and additional matches](review.csv) · [Parallel displays](presentation.csv)
 
-- **E1–E479** cover every original head and joining match in the edition and base layers. The notes identify what was joined, what the head refers to or why a hit is incidental. The continuous Bṛhadāraṇyaka file includes commentary. E33–E42 are flagged as Śaṅkara material and include an embedded quotation.
-- **X1–X151** cover a follow-up on the same 7,412 head lines. New stems include समायोज, योज्य, समानीय and variants of सञ्जीव. The follow-up was designed after reading the Bhṛgu story. It excludes all E lines. It uses the same distance of five lines in either direction and stops at Markdown layer boundaries. Its results are supplementary, not a statistical sample. Run `python3 expand.py DATA` to print source, head line, nearby lines and layer in X order.
+- **463 original matches (E)** cover the lines with a head term near a joining term in the edition and base layers. The notes identify what was joined, what the head refers to or why a hit is incidental. The continuous Bṛhadāraṇyaka file includes commentary. E33–E42 are flagged as Śaṅkara material and include an embedded quotation.
+- **143 additional matches (X)** cover a follow-up on the same 7,068 head lines. New stems include समायोज, योज्य, समानीय and variants of सञ्जीव. The follow-up was designed after reading the Bhṛgu story. It excludes all E lines. It uses the same distance of five lines in either direction and stops at Markdown layer boundaries. Its results are supplementary, not a statistical sample. Run `python3 expand.py DATA` to print source, head line, nearby lines and layer in X order.
 - **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The seven commentary reading pages remain a separate collection of selected attributed extracts.
 - **P1–P70** are alternate displays linked to their corresponding E rows. They carry no additional evidentiary weight.
 
@@ -81,20 +83,20 @@ Each heading below counts physical source lines. Repeated lines, different editi
 | Two human heads exchanged | 6 | 0 |
 | Rejoining without a named donor | 2 | 0 |
 | Instruction, plan or prediction | 12 | 0 |
-| Context of a related event | 22 | 0 |
+| Context of a related event | 20 | 0 |
 | Ritual or sacrificial body | 84 | 7 |
-| Revival without head fitting | 0 | 4 |
-| New head or altered form | 3 | 0 |
+| Revival without head fitting | 0 | 3 |
+| New head or altered form | 2 | 0 |
 | Initial body formation | 2 | 0 |
-| Placement or identification | 5 | 1 |
-| Form, image or epithet | 31 | 16 |
+| Placement or identification | 4 | 1 |
+| Form, image or epithet | 28 | 16 |
 | Title for one who restores heads | 1 | 0 |
 | Medical or anatomical context | 80 | 18 |
-| Weapons, injury or severance | 52 | 12 |
-| Another action or object | 88 | 59 |
-| Name or incidental word match | 72 | 30 |
+| Weapons, injury or severance | 51 | 10 |
+| Another action or object | 81 | 54 |
+| Name or incidental word match | 71 | 30 |
 | Interpretation unresolved | 1 | 0 |
-| Total | 479 | 151 |
+| Total | 463 | 143 |
 
 These are editorial judgments about the listed lines and the surrounding text. The search does not attempt a complete morphological analysis. It misses unsearched synonyms, lines outside its window and sentences without a matching head word. Some files are continuous prose with many sentences per line. In the CSV, the reader entry can point to the same passage, an embedded quotation or its closest comparison. Follow the source column to identify the precise witness.
 
