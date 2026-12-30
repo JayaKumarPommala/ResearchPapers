@@ -8,6 +8,12 @@ Each passage describes putting a head onto a body. Some passages specify a diffe
 
 The review covers the linked digital Sanskrit editions. It does not establish a complete census of manuscripts or recensions. A narrative can identify an actor or describe a result without documenting a medical technique.
 
+## Findings
+
+[Recorded surgeries and experiments](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings) · [Comparisons with Sanskrit accounts](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-texts)
+
+The six records cover four animal experiments, a rehearsal on human cadavers and treatment of a severe neck injury. Each record links to its sources and states the limits of the observations. The comparison page also gives the Caraka and Suśruta references to Yajña. These supplementary findings leave the primary counts, source export and separate commentary pages unchanged.
+
 ## Purāṇic comparisons
 
 17 passages across 8 works, with 41 complete verses.
