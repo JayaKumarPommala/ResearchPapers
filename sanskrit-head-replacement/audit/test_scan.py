@@ -175,7 +175,7 @@ assert re.findall('data-part="([^"]+)"',chron) == parts
 assert json.loads(re.search(r'const yugaParts=(.*?);',page)[1]) == parts
 with (root/'audit/yuga.csv').open(encoding='utf-8-sig',newline='') as stream:
     units=list(csv.DictReader(stream))
-assert len(units)==len(set(r['Reference'] for r in units))==75
+assert len(units)==len(set(r['Reference'] for r in units))==78
 assert [r['Sanskrit'] for r in units]==re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',chron,re.S)
 assert [r['English'] for r in units]==re.findall(r'<p class="translation">(.*?)</p>',chron,re.S)
 for r in units:
@@ -195,4 +195,23 @@ for p in [root/'index.html',*glosses,*(root/'references').glob('*.html')]:
         assert 'id="'+anchor+'"' in (root/file).read_text(encoding='utf-8')
 assert (root/'references/sen.html').exists() and (root/'references/sabdakalpadruma.html').exists()
 assert 'परमकारुणिको' in (root/'commentaries/bhanumati.html').read_text(encoding='utf-8')
-print('75 chronology units, six topic routes, separate commentary and reference pages checked.')
+print('78 chronology units, six topic routes, separate commentary and reference pages checked.')
+
+# Verify that the Markdown companion and HTML present the same evidence.
+from collections import Counter
+md = (root / 'README.md').read_text(encoding='utf-8')
+companion = (root / 'SUSRUTA.md').read_text(encoding='utf-8')
+assert 'SUSRUTA.md' in md and 'SUSRUTA.md' in chron
+assert Counter(row['Topic'] for row in units) == {
+    'Conclusion': 2, 'Family & teacher': 17, 'Kings of Kāśī': 29,
+    'Bharadvāja': 12, 'Numbered cycles': 18
+}
+assert [int(n) for n in re.findall('data-label="Units">([0-9]+)<',chron)] == [2,17,29,12,18]
+for row in units:
+    assert all(row[key] in companion for key in ['Reference','English','Source'])
+    assert row['Sanskrit'].replace(chr(10),'  '+chr(10)+'> ') in companion
+for v in verses:
+    assert v.replace(chr(10),'  '+chr(10)+'> ') in companion
+for phrase in ('Dhanvantari (Divodāsa) → Suśruta', 'Sūtrasthāna 6.9', 'Nidānasthāna 7.3', 'Kalpasthāna 1.3'):
+    assert all(phrase in text for text in (companion,md,chron))
+print('Markdown matches all 78 chronology and 9 surgical units.')
