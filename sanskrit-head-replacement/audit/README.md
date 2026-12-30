@@ -70,7 +70,7 @@ Each heading below counts physical source lines. Repeated lines, different editi
 
 - **E1–E479** cover every original head and joining match in the edition and base layers. The notes identify what was joined, what the head refers to or why a hit is incidental. The continuous Bṛhadāraṇyaka file includes commentary. E33–E42 are flagged as Śaṅkara material and include an embedded quotation.
 - **X1–X151** cover a follow-up on the same 7,412 head lines. New stems include समायोज, योज्य, समानीय and variants of सञ्जीव. The follow-up was designed after reading the Bhṛgu story. It excludes all E lines. It uses the same distance of five lines in either direction and stops at Markdown layer boundaries. Its results are supplementary, not a statistical sample. Run `python3 expand.py DATA` to print source, head line, nearby lines and layer in X order.
-- **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The six commentary reading pages remain a separate collection of selected attributed extracts.
+- **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The seven commentary reading pages remain a separate collection of selected attributed extracts.
 - **P1–P70** are alternate displays linked to their corresponding E rows. They carry no additional evidentiary weight.
 
 | Principal reading | Original lines | Additional lines |
@@ -87,13 +87,13 @@ Each heading below counts physical source lines. Repeated lines, different editi
 | New head or altered form | 3 | 0 |
 | Initial body formation | 2 | 0 |
 | Placement or identification | 5 | 1 |
-| Form, image or epithet | 29 | 16 |
+| Form, image or epithet | 31 | 16 |
 | Title for one who restores heads | 1 | 0 |
 | Medical or anatomical context | 80 | 18 |
 | Weapons, injury or severance | 52 | 12 |
 | Another action or object | 88 | 59 |
 | Name or incidental word match | 72 | 30 |
-| Interpretation unresolved | 3 | 0 |
+| Interpretation unresolved | 1 | 0 |
 | Total | 479 | 151 |
 
 These are editorial judgments about the listed lines and the surrounding text. The search does not attempt a complete morphological analysis. It misses unsearched synonyms, lines outside its window and sentences without a matching head word. Some files are continuous prose with many sentences per line. In the CSV, the reader entry can point to the same passage, an embedded quotation or its closest comparison. Follow the source column to identify the precise witness.

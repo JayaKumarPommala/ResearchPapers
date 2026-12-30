@@ -219,6 +219,7 @@ The hymn places the bones and the horse’s head in successive stanzas. The epic
 
 ## Separate commentary pages
 
+- [Raṅganātha](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/ranganatha.html)
 - [Ḍalhaṇa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/dalhana.html)
 - [Śivadāsa Sena](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sivadasa.html)
 - [Sāyaṇa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/commentaries/sayana.html)
@@ -4719,13 +4720,13 @@ Other bodily changes · [Open in reader](https://jayakumarpommala.github.io/Rese
 
 **English summary**
 
-A riddle speaks of grasping or swallowing, a head against a head as protection, and movements above and below.
+A riddle speaks of grasping or swallowing, of a head in relation to a head, and of movements above and below. The object of the verb is disputed.
 
 **Context**
 
-The protective sense of वरूथम् matters. The verse is difficult and does not specify a severance, a donor or a return to life. Its continuous and word-separated versions are two representations of one verse.
+The wording leaves the subject implicit. The verse supplies no account of a cut, an animal donor or a return to life. Its continuous and word-separated versions are two representations of one verse. See each commentary for its reading of the imagery.
 
-[Word-separated reading](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_RgvedasaMhitApadapATha.xml#L24574>)
+[Raṅganātha](commentaries/ranganatha.md) · [Word-separated reading](<https://github.com/mmehner/gretil-corpus-tei/blob/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_RgvedasaMhitApadapATha.xml#L24574>) · [Separate commentary](commentaries/sayana.md)
 
 ### 142. A head resting in a lap — Mahābhārata 12.149.65
 

@@ -2,6 +2,14 @@
 
 Selected Sanskrit commentary excerpts. English explanations are editorial. Digital readings may differ from print.
 
+## 10.27.13 · Whose head?
+
+> वरूथं वरणीयं वृष्टिलक्षणमुदकं शीर्ष्णा शिरःस्थानीयेन रश्मिजालेन शिरः सर्वस्य लोकस्य मस्तकं प्रति दधौ दधाति ।
+
+Sāyaṇa understands Indra here as the sun. For him the network of rays stands in the position of a head and rainwater is cast towards the head of the world. This explains why a search for joining a head finds this verse.
+
+[Commentary source](<https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/10/027/#:~:text=अत्रादित्यात्मनेन्द्रः>) · [Primary passage](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-141)
+
 ## 1.116.12 · Who teaches the sage?
 
 > इन्द्रो दधीचे प्रवर्ग्यविद्यां मधुविद्यां चोपदिश्य यदि इमाम् अन्यस्मै वक्ष्यसि शिरस्ते छेत्स्यामीत्युवाच ।
