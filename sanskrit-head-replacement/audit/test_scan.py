@@ -36,8 +36,8 @@ for num, d in by_num.items():
 for pair in re.findall(r'href="#compare/(\d+)/(\d+)"', page):
     assert all(int(x) in by_num for x in pair)
 glosses = list((root / 'commentaries').glob('*.html'))
-assert len(glosses) == 4
-assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 7
+assert len(glosses) == 6
+assert sum(p.read_text(encoding='utf-8').count('<blockquote') for p in glosses) == 15
 for p in glosses + [root / 'index.html']:
     text = p.read_text(encoding='utf-8')
     ids = re.findall(r' id="([^"]+)"', text)
@@ -47,7 +47,7 @@ for p in glosses + [root / 'index.html']:
     for local in re.findall(r'href="([^"#]+)', text):
         if not local.startswith('https:') and not (p.parent == root and local == '../index.html'):
             assert (p.parent / local).is_file(), local
-print('25 selections, 54 primary units, 4 separate commentary pages and all internal references checked.')
+print('25 selections, 54 primary units, 6 separate commentary pages and all internal references checked.')
 
 # The medical reports have separate navigation and no primary passage IDs.
 findings = re.search(r'<section id="findings" hidden>(.*?)</section>', page, re.S)[1]
@@ -57,7 +57,7 @@ assert len(cases) == 6
 assert {year for year, kind, _ in cases if kind == 'human'} == {'2017', '2023'}
 assert {year for year, kind, _ in cases if kind == 'animals'} == {'1908', '1954', '1970', '2025'}
 assert all('href="https://' in body for _, _, body in cases)
-assert '["Findings", ["findings", "findings-texts", "findings-revival"]]' in page
+assert '["Findings", ["findings", "findings-texts", "findings-revival", "findings-samhitas"]]' in page
 routes = {'animals', 'human'} | {year for year, _, _ in cases}
 assert set(re.findall(r'href="#findings/([^"]+)"',page)) == routes
 assert comparisons.count('class="f-parallel"') == 4
@@ -87,3 +87,46 @@ assert [(r['Work'],r['Chapter'],r['Compound']) for r in coverage if r['Compound'
 assert [(r['Work'],r['Chapter'],r['Union stems']) for r in coverage if r['Union stems']] == [
     ('Agni','291','30'),('Garuda I','171','11')]
 print('Revival findings checked across 77 chapters, four compound matches and 18 Sanskrit units.')
+
+# The four medical witnesses remain outside the primary register.
+medical = re.search(r'<section id="findings-samhitas" hidden>(.*?)</section>', page, re.S)[1]
+parts = re.findall(r'<div id="sam-([^"]+)" hidden>', medical)
+assert parts == ['overview','caraka','bhela','children','poison','head','audit']
+assert re.findall('data-part="([^"]+)"',medical) == parts
+assert json.loads(re.search(r'const samhitaParts=(.*?);',page)[1]) == parts
+cards = re.findall(r'<article class="passage">(.*?)</article>', medical, re.S)
+assert len(cards) == 28
+for card in cards:
+    text = re.search(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',card,re.S)[1]
+    assert re.search('[अ-ह]',text) and not re.search('[a-zA-Z0-9āīūṛṣś]',text)
+    assert 'class="translation"' in card and 'href="https://' in card
+assert sum('मृतसञ्जीवनं परम्' in c or 'मृतसंजीवनं परम्' in c for c in cards)==4
+assert any('हिलिमिलि' in c and 'महागन्धहस्ती' in c for c in cards)
+assert any('शिरश्छिन्नं पुनस्ताभ्यां समाहितम्' in c for c in cards)
+assert 'मृत इति मृत इव' not in medical and 'दक्षस्य हीत्यादि' not in medical
+for name,n in [('cakrapani',5),('sivadasa',3)]:
+    html = (root/'commentaries'/f'{name}.html').read_text(encoding='utf-8')
+    md = (root/'commentaries'/f'{name}.md').read_text(encoding='utf-8')
+    quotes = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',html,re.S)
+    assert len(quotes)==n
+    assert all(s in md and not re.search('[a-zA-Z0-9]',s) for s in quotes)
+    assert ('मृत इति मृत इव' in html) == (name=='cakrapani')
+    for anchor in re.findall(f'commentaries/{name}.html#([^"]+)',medical):
+        assert f'id="{anchor}"' in html
+for p in [root/'index.html',*glosses]:
+    for ref in re.findall('href="[^"]*#findings-samhitas/([^"]+)"',p.read_text(encoding='utf-8')):
+        assert ref in parts
+with (root/'audit/samhitas.csv').open(encoding='utf-8') as f:
+    medical_rows = list(csv.DictReader(f))
+assert len(medical_rows)==137
+assert all(r['Source'].endswith('/'+r['Path']) for r in medical_rows)
+for book, count, total in [('Caraka',120,10896), ('Bhela',8,2973),
+                           ('Kasyapa (Vrddhajivakiya)',8,5002), ('Kasyapa (snakebite)',1,1902)]:
+    rows = [r for r in medical_rows if r['Witness']==book]
+    assert len(rows)==count and sum(int(r['Blocks or lines']) for r in rows)==total
+assert [r['Revival compound'] for r in medical_rows if r['Revival compound']] == [
+    '6.23.37 6.23.58 6.23.60', 'ch8.L2219 ch8.L2225 ch8.L2230 ch10.L2735']
+assert all(not r['Agni syllables'] and not r['Agni ingredient strings'] for r in medical_rows)
+assert [r['Syllable pair'] for r in medical_rows if r['Syllable pair']] == ['6.23.94','8.6.79.p32']
+assert any('6.1.4.41' in r['Head near action'].split() for r in medical_rows)
+print('Medical findings checked across 137 source files, 28 Sanskrit selections and two separate commentators.')

@@ -12,7 +12,7 @@ The review covers the linked digital Sanskrit editions. It does not establish a 
 
 [Recorded surgeries and experiments](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings) · [Comparisons with Sanskrit accounts](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-texts)
 
-The six records cover four animal experiments, a rehearsal on human cadavers and treatment of a severe neck injury. Each record links to its sources and states the limits of the observations. The comparison page also gives the Caraka and Suśruta references to Yajña. These supplementary findings leave the primary counts, source export and separate commentary pages unchanged.
+The six records cover four animal experiments, a rehearsal on human cadavers and treatment of a severe neck injury. Each record links to its sources and states the limits of the observations. The comparison page also gives the Caraka and Suśruta references to Yajña. These supplementary findings leave the primary counts and source export unchanged.
 
 ### Dhanvantari and Suśruta
 
@@ -21,6 +21,14 @@ The six records cover four animal experiments, a rehearsal on human cadavers and
 Agni 278.1–2, 284.1 and 285.24 in GRETIL describe a teaching, formulas, mantras and a preparation credited with revival. Sanskrit Wikisource numbers the corresponding passages 279.1–2, 285.1 and 286.24. Agni 291.30 discusses fracture union in cattle. Garuḍa 1.171.11 names damaged bones as the parts that unite. Neither medical exchange supplies an instance of fitting a whole head.
 
 The [coverage notes](audit/README.md) distinguish the dialogue from surrounding chapters. The findings contain 18 selected Sanskrit units with English editorial readings. No direct Sanskrit commentary on these lines was verified.
+
+### Revival formulas and mantras in the medical Saṃhitās
+
+[Comparison](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas) · [Caraka](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/caraka) · [Bhela](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/bhela) · [Pediatric Kāśyapa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/children) · [Snakebite Kāśyapa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/poison) · [Head passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-samhitas/head) · [Search register](audit/samhitas.csv)
+
+Caraka Cikitsā 23.54–60 names an antidote and 23.90–94 gives the spoken formula for a different antidote. Bhela discusses restorative milk and protective recitation. The pediatric Kāśyapa describes a child who appears dead and a separate preparation for swelling. The thirteen-chapter work on snakebite makes four explicit claims for revival preparations. None of these passages connects the preparations or recitations with fitting a head.
+
+Caraka Cikitsā 1.4.41 independently credits the Aśvins with restoring Yajña’s severed head. The wound in 23.65–67 is on an attached head. The text records no human operation in these passages. These historical claims provide no evidence of clinical effectiveness.
 
 ## Purāṇic comparisons
 
@@ -68,6 +76,8 @@ In Matsya the report follows the sprinkling. Brahmāṇḍa reports life returni
 - [Śaṅkara](commentaries/shankara.md) · Bṛhadāraṇyaka 2.5.16–17 · Introduction and mantra gloss
 - [Gaṅgāsahāya Śarman](commentaries/gangasahaya.md) · Bhāgavata 4.7.8–9 and 9.16.20 · Dakṣa and Jamadagni
 - [Śrīdhara edition](commentaries/sridhara.md) · Bhāgavata 9.16.20 · Attribution provisional
+- [Cakrapāṇidatta](commentaries/cakrapani.md) · Caraka · Cikitsā 1.4 and 23 · Direct glosses
+- [Śivadāsa Sena](commentaries/sivadasa.md) · Caraka · Sūtra 4 and 11 · Medical vocabulary
 
 ## Purāṇic passages
 
