@@ -10,4 +10,4 @@ The digital text numbers this the sixth gloss in the collected edition. Its gram
 
 Rājārāma explains छिनत्ति with the future छेत्स्यति. He invokes the grammatical rule allowing a present form with यावत् in reference to a future act. The sword-bearing man appears as the cut is about to happen.
 
-[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_rajarama/01.md?plain=1#L349>) · [Mārkaṇḍeya Purāṇa 83.29–33](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)
+[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_rajarama/01.md?plain=1#L349>) · [Mārkaṇḍeya Purāṇa 83.30](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)

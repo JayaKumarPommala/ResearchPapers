@@ -2,7 +2,7 @@
 
 [Explore the matches](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#concordance) · [Read the selected passages](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#survey)
 
-The register contains 201 entries with 625 primary units from 41 works. This independent search also covers material that has no entry in the register. A search result is a reading lead. Every primary entry has a separate source and summary.
+The register contains 159 entries with 502 primary units from 41 works. This independent search also covers material that has no entry in the register. A search result is a reading lead. Every primary entry has a separate source and summary.
 
 ## Extent
 
@@ -36,7 +36,6 @@ The source files were checked against the recorded Git blob IDs. The script remo
 | Head | 7,068 |
 | Joining | 9,295 |
 | Cutting | 5,627 |
-| Desired form or bodily entry | 275 |
 | Dadhyañc and related names | 298 |
 | Animal compounds | 830 |
 | Head of the sacrifice | 59 |
@@ -56,17 +55,13 @@ python3 scan.py DATA --fetch
 
 Run `python3 test_scan.py` in this directory to check the scanner and the published inventory. The static page embeds its own snapshot to support offline use. Rebuilding hits.csv alone does not change the embedded snapshot.
 
-## Purāṇic variants and changes of form
+## Purāṇic variants
 
-[Read by question](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#variants) · [Inspect the 149 retained source lines](form-context.csv)
+[Read by question](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#variants)
 
-The additional register comprises entries 149–206. It includes 254 complete numbered units from 23 Purāṇic works. Reference numbering follows each linked edition. The two readings of Viṣṇu 5.36.9 count as two units because the comparison depends on their different endings. A half-verse numbered independently in its edition, such as Brahma 106.36, is a complete numbered unit.
+The survey includes passages from the eighteen Purāṇas listed in Bhāgavata 12.13 and five further Purāṇic works. The reader and the Markdown register preserve the numbering of the linked source, including a half-verse when the edition numbers it separately. Each selection presents complete numbered units. Links to earlier selections retain their original IDs.
 
-The form review starts with the existing form column of hits.csv and takes only base and edition rows from sources 4, 9–12, 15–20, 22–24, 27–31, 79–81 and 388–1136 present in the manifest. Of 151 matching lines, two embedded epic retelling lines in source 20 are outside this comparison. The retained 149 are individual readings, including parallel files. Read the original line and its surroundings at the supplied revision. The CSV classifies the use of a word in context. The optional entry links to a selected passage and its English explanation. The classifications keep regional names, descriptive epithets, promises, changes that occur in the story and entry into another body separate. The file IDs have not changed.
-
-This lexical search cannot exhaust the material. Additional close readings were found by checking the surrounding narrative and different wording, including स्वेच्छया, रूपमास्थाय, विहाय, त्यक्त्वा, धारयति and references to the head, body and donor. The negative instruction in Brahma 106.36 is also important for interpreting apparent connections. These selections do not alter the earlier search denominators.
-
-Kālikā 59–60 was checked separately in the digital base text, outside the 1,133 files. Kālikā 60 repeats number 97 and has no number 98 between the two occurrences and 99. Both stanzas remain as transmitted. The first half of 59.18 matches a quotation in the Caturdharī. The parallel does not establish direct dependence.
+Kālikā 59–60 was checked separately in the digital base text, outside the 1,133 files. The first half of 59.18 matches a quotation in the Caturdharī. The parallel does not establish direct dependence.
 
 The commentary witnesses have individual pages and source links. Devīmāhātmya 3 corresponds to Mārkaṇḍeya 83 in the linked edition. The commentary source files for that chapter are separately labelled transcriptions of a collected edition. They are outside the original bulk scan. Source headings and colophons have been distinguished where they disagree. The Śrīdhara and Viśvanātha files require further printed-page checks. The reference by Bhāskararāya to other Purāṇas does not identify a title. Bhaviṣya 3.4.12.99–100 remains open as to the destination of a second head.
 
@@ -74,7 +69,6 @@ The commentary witnesses have individual pages and source links. Devīmāhātmya
 
 - [Devī Bhāgavata 7.36 compared with 1.4](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/95/96) distinguishes the return of the sage’s own head from the fitting of a horse head to Viṣṇu.
 - [Mahābhārata 11.16 compared with Bhāgavata 9.16](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/114/113) shows why physical matching and return to life need separate evidence.
-- [The two powers in Bhāgavata 11.15](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/118/119) distinguish the form chosen by a practitioner from entry into another body.
 
 The Sanskrit editions remain at their sources. The manifest points to [GRETIL TEI](https://github.com/mmehner/gretil-corpus-tei), [the GRETIL mirror](https://github.com/INDOLOGY/GRETIL-mirror), [the Ayurveda collection](https://github.com/vishvAsa/kalpAntaram) and [the Purāṇa collection](https://github.com/vishvAsa/purANam).
 
@@ -86,7 +80,7 @@ Each heading below counts physical source lines. Repeated lines, different editi
 
 - **463 original matches (E)** cover the lines with a head term near a joining term in the edition and base layers. The notes identify what was joined, what the head refers to or why a hit is incidental. The continuous Bṛhadāraṇyaka file includes commentary. E33–E42 are flagged as Śaṅkara material and include an embedded quotation.
 - **143 additional matches (X)** cover a follow-up on the same 7,068 head lines. New stems include समायोज, योज्य, समानीय and variants of सञ्जीव. The follow-up was designed after reading the Bhṛgu story. It excludes all E lines. It uses the same distance of five lines in either direction and stops at Markdown layer boundaries. Its results are supplementary, not a statistical sample. Run `python3 expand.py DATA` to print source, head line, nearby lines and layer in X order.
-- **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The fifteen commentary reading pages remain a separate collection of selected attributed extracts.
+- **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The fourteen commentary reading pages remain a separate collection of selected attributed extracts.
 - **P1–P70** are alternate displays linked to their corresponding E rows. They carry no additional evidentiary weight.
 
 | Principal reading | Original lines | Additional lines |

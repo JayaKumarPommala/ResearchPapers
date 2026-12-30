@@ -10,7 +10,7 @@ The chapter colophon names Nāgojībhaṭṭa. The fourth gloss in the collected
 
 The pronoun identifies the being that became a lion. The gloss supplies the goddess as the observer of the appearing form.
 
-[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_nagoji/01.md?plain=1#L387>) · [Mārkaṇḍeya Purāṇa 83.29–33](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)
+[Commentary source](<https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/markandeya_devimahatmya_nagoji/01.md?plain=1#L387>) · [Mārkaṇḍeya Purāṇa 83.30](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-166)
 
 ## 3.40 · A variant with a spear
 

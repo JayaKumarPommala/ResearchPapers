@@ -15,7 +15,6 @@ TERMS = {
  'head': r'śira|śiro|śirāṃs|cchira|cchiro|cchīrṣ|śīrṣ|mastak|muṇḍ|शिर|च्छिर|च्छीर्ष|शीर्ष|मस्तक|मुण्ड',
  'join': r'sa[ṃn]dh(?:ā|a|i|ī|e|u)|sa[ṃn]dadh|sa[ṃn]dad|pratisa[ṃn]d|pratyadha|pratidadh|pratidh|pratidat|saṃyoj|saṃyuj|samayoj|ayojay|yojan|saṃśleṣ|vinimay|yojita|saṃhit|samāhita|स(?:ं|न्)ध[ािीेु]|स(?:ं|न्)दध|स(?:ं|न्)दद|प्रतिस(?:ं|न्)ध|प्रत्यध|प्रतिदध|प्रतिध|प्रतिदत|संयोज|संयुज|समयोज|योजय|योजन|संश्लेष|विनिमय|योजित|संहित|समाहित',
  'cut': r'chinn|ścittv|chittv|chind|cchin|ched|chett|nikṛt|kṛtta|छिन्न|श्चित्त्व|छित्त्व|छिन्द|च्छिन|छेद|छेत्त|निकृत|कृत्त',
- 'form': r'kāmarūp|icchārūp|svecchārūp|yathākāmarūp|parakāya|rūpaṃbubhūṣ|कामरूप|इच्छारूप|स्वेच्छारूप|परकाय|रूपंबुभूष',
  'sage': r'dadhya[ñṅgc]|dadhī[cj]|dādhīc|दध्य[ञङगच]|दधी[चज]|दाधीच',
  'animal': r'(?:aśva|haya|vāji|gaja|hasti|kari|aja|chāga|meṣa|basta|kapi|siṃha)(?:śir|śīrṣ|mastak|mukh|vaktr|grīv|ānana)|gajānana|hayānana|ajānan|(?:अश्व|हय|वाजि|गज|हस्ति|करि|अज|छाग|मेष|बस्त|कपि|सिंह)(?:शिर|च्छिर|च्छीर्ष|शीर्ष|मस्तक|मुख|वक्त्र|ग्रीव)|गजानन|हयानन|अजानन',
  'rite': r'yajñasya(?:hi)?śir|yajñaśir|makhasyaśir|śiroyajñ|यज्ञस्य(?:हि)?शिर|यज्ञशिर|मखस्यशिर|शिरोयज्ञ',

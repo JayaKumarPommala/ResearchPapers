@@ -57,15 +57,7 @@ The description concerns something emerging from the middle of the pillar. The f
 
 The gloss understands the headless body as untouched by the nectar and explains “fell” as “died.” The digital word break at the nectar clause is awkward. The reading depends on असंस्पृष्टः and मृत. The primary passage by itself says that the body fell.
 
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.175>) · [Bhāgavata 8.9.24–26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62)
-
-## 8.15.33 · Who can take forms?
-
-> कामरूपिणः यथेष्टरूपधारणे सामर्थ्याद्यत्र कुत्र जग्मुः विचेरुः ।
-
-The gods in this scene are free to adopt a desired form and go elsewhere. The gloss says nothing about each god’s ability to join a head to a body.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.181>) · [Bhāgavata 8.15.31–34](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-180)
+[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.175>) · [Bhāgavata 8.9.25–26](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-62)
 
 ## 9.16.20 · What is joined?
 
@@ -82,27 +74,3 @@ The commentator explains the action as bringing the father’s head and joining 
 The gloss uses memory and consciousness to explain the distinguishing sign of the recovered body. The transcription reads लक्ष्णं here. The passage supplies no account of a transfer of memory between two people.
 
 [Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.208>) · [Bhāgavata 9.16.20 and 24](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-113)
-
-## 11.15.6 · Two different capacities
-
-> कामरूपं यथेष्टरूपधारणसामर्थ्यं स्वदेहं त्यक्त्वा परकाये प्रवेशः ।
-
-One expression means the ability to assume a form at pleasure. The other means leaving one’s own body and entering another.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.327>) · [Bhāgavata 11.15.6](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-117)
-
-## 11.15.22 · What the mind desires
-
-> यद्यद्देवादिरूपं बुभूषति भवितुमिच्छति तत्तन्मनोरूपं मनसोऽभीष्टं रूपं योगी भवेत् प्राप्नोति ।
-
-The gloss interprets wishing to become a form as attaining the form desired by the mind. Its example is a divine form. In the file this text is grouped under 327.24. The opening words identify the verse being explained.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.327>) · [Bhāgavata 11.15.22](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-118)
-
-## 11.15.23 · The bee comparison
-
-> भृङ्गो यथा पुष्पात्पुष्पान्तरमनायासेन प्रविशति तद्वदिति ।
-
-The bee passes readily from one flower to another. The commentator uses that movement to illustrate entry into a different body.
-
-[Commentary source](<https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika.327>) · [Bhāgavata 11.15.23](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#reader/entry-119)
