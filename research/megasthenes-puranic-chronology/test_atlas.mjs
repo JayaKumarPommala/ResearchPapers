@@ -31,7 +31,7 @@ const script=html.split('<script>')[1].split('</script>')[0];
 vm.runInContext(script,ctx);
 const run=x=>vm.runInContext(x,ctx);
 const check=(name,fn)=>{fn();console.log('PASS',name)};
-check('page registry and links',()=>{assert.equal(run('pages.length'),32);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
+check('page registry and links',()=>{assert.equal(run('pages.length'),33);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
 check('overview',()=>assert.equal((ids.get('overviewCards').innerHTML.match(/class="card"/g)||[]).length,4));
 check('event network',()=>{assert.equal(run("reach('R','K')"),true);assert.equal(run("reach('K','L')||reach('L','K')"),false);ids.get('eventA').value='K';ids.get('eventB').value='L';run('compare()');assert.match(ids.get('eventRelation').innerHTML,/Order not established/);});
 check('dynasty lanes',()=>{assert.match(ids.get('laneCount').textContent,/19 of 19/);ids.get('laneSearch').value='Kuru';run('renderLanes()');assert.match(ids.get('lanes').innerHTML,/Kuru/);});
@@ -50,7 +50,7 @@ check('R07 pair constraints',()=>{assert.equal(run("sum7('known_pairs')"),254);a
 check('R07 ethnonym filtering',()=>{ids.get('r07PeopleSearch').value='Pahlava';run('r07PeopleRender()');assert.match(ids.get('r07PeopleTable').innerHTML,/Parthava/);assert.equal(run('r07PeopleRows().length'),1);});
 check('R07 river and commentary filters',()=>{ids.get('r07RiverSearch').value='Volga';run('r07RiverRender()');assert.match(ids.get('r07RiverTable').innerHTML,/Rha/);assert.match(ids.get('commentList').innerHTML,/Sāyaṇa/);assert.match(ids.get('r07RiverPassages').innerHTML,/phalarasaḥ/);});
 check('Historical Association navigation and sources',()=>{
-  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),7);
+  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),8);
   assert.equal(run('haTexts.length'),82);
   assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),82);
   assert.equal(run("haTexts.every(t=>t.url.startsWith('https://')&&t.original&&t.reading)"),true);
@@ -58,6 +58,25 @@ check('Historical Association navigation and sources',()=>{
   assert.equal(run("haGroupsData.every(x=>x.external_war_identification==='Unverified')"),true);
   assert.match(ids.get('haPlataea').innerHTML,/Βακτρίους/);
   assert.match(ids.get('haCounts').innerHTML,/ἕνδεκα/);
+});
+check('People, inscriptions and distinct translations',()=>{
+  assert.equal(run('profileRows().length'),19);
+  assert.ok(run('haGroupsData.every(g=>detailData.some(d=>d.group===g.group))'));
+  assert.ok(run("detailData.every(d=>[d.reading_url,d.original_url].every(u=>u.startsWith('https://')))"));
+  assert.equal(run("detailData.filter(d=>d.group==='Kāmbojas').every(d=>d.scope==='Unresolved')"),true);
+  ids.get('pdGroup').value='Tukhāras';run('renderDetails()');
+  assert.equal(run('profileRows().length'),2);
+  assert.equal(run('new Set(profileRows().map(x=>x.source_id)).size'),1);
+  assert.equal(run('new Set(profileRows().map(x=>x.reading_by)).size'),2);
+  ids.get('pdReset').onclick();
+  ids.get('pdSearch').value='Paradan';run('renderDetails()');
+  assert.equal(run('profileRows().length'),1);
+  assert.match(ids.get('pdList').innerHTML,/Παραδηνήν/);
+  ids.get('pdReset').onclick();
+  ids.get('pdType').value='Relief label';run('renderDetails()');
+  assert.equal(run('profileRows().length'),3);
+  assert.match(ids.get('pdList').innerHTML,/sg\?shkš/);
+  ids.get('pdReset').onclick();
 });
 check('Historical Association group search and reader',()=>{
   assert.equal(run('haPeopleRows().length'),7);

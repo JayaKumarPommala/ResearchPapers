@@ -7,6 +7,13 @@
 @media(max-width:760px){.shell,.shell.compact{display:block}.rail{position:sticky;height:auto;max-height:85dvh;padding:8px 16px;border-bottom:1px solid var(--line);border-right:0}.shell.compact .rail{visibility:visible;padding:8px 16px}.rail .logo{margin:0}.rail .logo small{display:none}.monogram{width:38px;height:38px;font-size:24px}.brandrow{display:flex;justify-content:space-between;align-items:center}.mobile-toggle{display:inline-block;padding:5px 10px;font-size:.8rem}.shell:not(.mobile-open) .rail nav,.shell:not(.mobile-open) .railfooter{display:none}.top{top:55px;padding:8px 14px}.top .actions #collapse{display:none}.container{padding:18px 13px}.hero{padding:25px 20px}.grid2{grid-template-columns:1fr}.cards{gap:8px}.card{padding:13px}.metric{font-size:1.7rem}.barrow{grid-template-columns:90px minmax(80px,1fr) 33px;font-size:.8rem}.heading{display:block}.phasegrid{grid-template-columns:1fr}.verselist .verse{padding:14px}.top .crumb{font-size:.75rem}}
 @media print{.shell{display:block}.rail,.top,.controls,.pager,.footer,button{display:none!important}.container{padding:0}.hero{color:var(--ink);background:white}.hero p,.hero .meta{color:var(--ink)}.page[hidden]{display:block!important;break-before:page}.tablewrap,.sheet{overflow:visible;max-height:none}table{min-width:0;font-size:9pt}a{color:inherit}.log{max-height:none;background:white;color:black}.panel,.verse{break-inside:avoid}}
 /* Historical Association */
+#pdCount{font-size:.9rem;color:var(--accent);font-weight:650;margin-top:12px}
+#pdList small{font-size:.83rem;line-height:1.43;display:block}
+#pdList .ha-refs{margin-top:12px}
+#pdList .pd-title{color:var(--accent);font-size:.83rem;font-weight:650;margin-bottom:6px}
+#pdList .pd-note{color:var(--muted);font-size:.88rem}
+#pdList .tag{white-space:normal}
+#pdList h3{font-size:1.32rem}
 .ha{overflow-wrap:anywhere;scroll-margin-top:200px}
 .ha a,.ha-lead a{text-decoration-thickness:1px}
 .ha .panel+.panel{margin-top:18px}
@@ -82,19 +89,36 @@
  <p>Greek accounts describe Sakas and Bactrians in the same battle at Plataea. Old Persian and Egyptian inscriptions also preserve names. No source checked independently places any of the seven groups at Kurukṣetra.</p></div>
  <dl><div><dt>7</dt><dd>Groups checked</dd></div><div><dt>4</dt><dd>Name or regional comparisons</dd></div><div><dt>0</dt><dd>Confirmed links to this war</dd></div></dl>
 </div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-lead"><div><div class="eyebrow">The battle test</div><p>What did the writers count when they used 11 and 7, or wrote eighteen as “two short of twenty”?</p></div><a href="#war-comparison">Check the numbers →</a></div>
-<h3>How the names compare</h3>
-<p>Three groups have plausible name matches. Bāhlīkas have a geographical parallel in Bactria. The other three remain unresolved. Each entry gives the local forms found in the four traditions. A dash means no secure equivalent was established here.</p>
+<div class="ha-lead"><div><div class="eyebrow">People &amp; inscriptions</div><p>What do sources say about speech, work and places? Compare the names Tochari and Pāradān in the separate translation register.</p></div><a href="#people-details">Read the profiles →</a></div>
+<h3>How the names compare in the original survey</h3>
+<p>Three groups have plausible name matches. Bāhlīkas have a geographical parallel in Bactria. The other three remain unresolved in that set of passages. The new profiles include additional geographic and linguistic comparisons. A dash means no secure equivalent was established here.</p>
 <div class="controls"><label class="control grow">Find a group or a local form<input type="search" id="haSearch" placeholder="Pārada, Σάκαι, Yauna, Bactria…"></label><label class="control">Evidence<select id="haStatus"><option value="">All comparisons</option><option>Name comparison</option><option>Regional comparison</option><option>Unresolved</option></select></label><button id="haExport">Export CSV</button></div>
 <div id="haCount" role="status"></div><div id="haGroups" class="ha-index"></div>
 <p class="note">The group names identify the research targets. Only original Greek texts, Old Persian inscriptions, Avestan texts and Egyptian documents supply evidence here. A name used by an author need not be a group's own name. The link to Kurukṣetra remains an open question.</p>
 </section>
 
+<section class="page ha" id="people-details" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Seven groups</div><h2>People &amp; inscriptions</h2>
+<p>Read what Greek, Persian, other Iranian and Egyptian sources say about names, languages, places and daily work. Each entry separates the recorded form from the later reading.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details" aria-current="page">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<div class="ha-lead"><div><div class="eyebrow">Three names worth distinguishing</div>
+<p>Strabo names the <b>Tochari</b> as people. A trilingual inscription lists <b>Pāradān</b> as a territory. Greek <b>Cambysene</b> is a district and leaves the Kāmboja identification open.</p></div></div>
+<div class="controls">
+<label class="control grow">Find a name, activity or translator<input id="pdSearch" type="search" placeholder="Yaunā, wine, Jones…"></label>
+<label class="control">Group<select id="pdGroup"></select></label>
+<label class="control">Source type<select id="pdType"></select></label>
+<button id="pdReset">Clear filters</button><button id="pdExport">Export CSV</button></div>
+<div id="pdCount" role="status"></div>
+<p class="caption">The group heading is the name being checked. Original forms follow linked editions or catalogue transcriptions. English summaries paraphrase the readings. Two translations of the same passage count as one ancient source.</p>
+<div id="pdList" class="ha-index"></div>
+</section>
+
 <section class="page ha" id="war-identification" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Independent evidence</div><h2>Do the accounts describe the same war?</h2>
 <p>A battle can be known by more than one name. We checked which groups fought together, where they fought and what the text counts. The clearest shared military detail is the presence of Saka cavalry at Plataea.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="panel"><h3>Three tests for an alternative name</h3>
 <ol class="ha-sequence"><li><strong>Place and opponents</strong><p>A named place or an identifiable coalition can distinguish two campaigns even when groups recur.</p></li><li><strong>Duration</strong><p>Count days of fighting separately from calendar dates, journeys and sieges.</p></li><li><strong>Order of battle</strong><p>Check whether eleven and seven count comparable formations facing each other. Look for a distinctive sequence or shared location even where numbers are missing.</p></li></ol></div>
 <h3>What each account identifies</h3>
@@ -130,7 +154,7 @@
 
 <section class="page ha" id="greek-campaigns" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Greek</div><h2>Who stood together at Plataea?</h2><p>Herodotus gives the clearest external account of several relevant groups fighting together. His description also identifies the battlefield and the troops facing them.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <article class="panel"><h3>One part of the Persian line</h3>
 <div class="ha-strip" aria-label="Adjacent troops in the order described by Herodotus">
 <div><b lang="grc">Βάκτριοι</b>Bactrians</div><div><b lang="grc">Ἰνδοί</b>Indians</div><div><b lang="grc">Σάκαι</b>Sakas</div></div>
@@ -150,7 +174,7 @@
 
 <section class="page ha" id="iranian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Iranian languages</div><h2>Territories, peoples and victory prayers</h2><p>The Old Persian inscriptions place several relevant names in the same lists. The Avestan passages describe lands or invoke success against an adversary. Each has a different bearing on the war question.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Four Old Persian lists</h3>
 <p>The extracts give selected forms in inscription order. <i>Hiduš</i> helps locate the comparison. Listing an Indian territory alongside <i>Bāxtriš</i> and <i>Sakā</i> leaves open whether their troops fought together.</p>
 <div class="ha-index" id="haPersian"></div>
@@ -165,7 +189,7 @@
 
 <section class="page ha" id="egyptian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Egyptian</div><h2>What Egyptian records say about the fighting</h2><p>The Susa relief names subject peoples. The Kadesh poem gives the position of actual troops. The two documents concern different settings and cannot be combined into a single battle account.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Qadesh · four divisions on one side</h3>
 <div id="haKadesh" class="ha-index"></div>
 <p class="caption">The Karnak text uses <i>mšꜥ</i> for a military force. The names and marching positions distinguish four divisions. Hatti and its allies are the opponents. The inscription supplies no 11-against-7 order of battle.</p>
@@ -188,7 +212,7 @@
 
 <section class="page ha" id="war-comparison" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Comparing events</div><h2>18 days and 11 against 7</h2><p>No account checked describes two opposing forces of these sizes fighting for eighteen days. Several passages contain exactly the numbers we sought. Their units explain why they fail the test.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-strip"><div><b>11</b>Formations</div><div><b>18</b>Days of fighting</div><div><b>7</b>Opposing formations</div></div>
 <h3>What came closest?</h3><div id="haCounts" class="ha-index"></div>
 <h3>When a number is written another way</h3>
@@ -219,7 +243,7 @@
 
 <section class="page ha" id="war-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Primary evidence</div><h2>Original passages</h2><p>Search 82 selected passages and labels. Each entry links to an edition or photograph. English notes explain what the words refer to. The CSV contains the current selection.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
 <div class="controls"><label class="control grow">Search the passages<input id="haQuery" type="search" placeholder="Kadesh, 9.31, Sakā, armies…"></label><label class="control">Language<select id="haLanguage"></select></label><label class="control">Subject<select id="haTopic"></select></label><button id="haReset">Clear filters</button><button id="haDownload">Export CSV</button></div>
 <div id="haTotal" role="status"></div><div id="haReader" class="ha-index"></div>
 <h3>What was checked</h3>
@@ -277,7 +301,7 @@
 const D=JSON.parse(document.getElementById('research-data').textContent), R=D.r5, R4=D.r4, R6=D.r6, R7=D.r7, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])), norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(), matches=(x,q)=>norm(typeof x==='string'?x:JSON.stringify(x)).includes(norm(q)), integer=n=>Number(n).toLocaleString('en-US'), repo='https://github.com/JayaKumarPommala/ResearchPapers/blob/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology/';
 const navModel=[
  ["Start here",[['overview','Overview','153 dynasty 836'],['method','Research methodology','freeze evidence']]],
- ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
+ ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["people-details", "People & inscriptions", "peoples occupations crafts language inscriptions later translations Tochari Pāradān Parthian wine"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
  ["Synchronized chronology",[['events','Event network','war rajasuya coronation Vajra Parikshit'],['dynasties','Dynasty lanes','all kingdoms Kuru Magadha'],['parallel','Early parallel houses','Matsya Vayu Brahmanda 257 251 261'],['late','Late parallel houses','Gupta Andhra Naga'],['genealogy','Genealogical paths','names alias Puru'],['interval836','836-year calculation','Maurya Ashoka 826 duration'],['clocks','Relative calendar intervals','Saptarsi Kali Yudhisthira Shaka']]],
  ["Megasthenes & patterns",[['classical','Greek & Latin evidence','153 154 Dionysus Pliny Arrian'],['counts','King count audit','Sethna Chandragupta hypothesis'],['dionysus','Dionysus identity','Pṛthu Balarāma Manu Sātvata'],['generation15','Fifteen-generation test','Śrīdhara Anu path 15 12'],['succession52','52 & 20-year succession','Soma Budha Pururavas Bimbisara Median Pali'],['slots153','153 king positions','Greek names unknown'],['patterns','Patterns & open questions','findings']]],
  ["Cross-language witnesses",[['external','China, Nepal, Tibet, Singapore','Chinese Tibetan Malay Sanskrit script genealogy'],['warpeoples','War peoples & Iran','Pahlava Persia Kamboja Saka Yavana DNa'],['riverpaths','Rivers & northern Eurasia','Russia Volga Rasa Ranha Rha Uttarakuru Oxus Slavic']]],
@@ -320,7 +344,13 @@ options($('dataset'),Object.keys(D.datasets));let offset=0;function filteredData
 ['dataset','dataSearch','pageSize'].forEach(id=>$(id).addEventListener('input',()=>{offset=0;renderData()}));$('prevRows').onclick=()=>{offset=Math.max(0,offset-(+$('pageSize').value));renderData()};$('nextRows').onclick=()=>{offset+=+$('pageSize').value;renderData()};$('downloadData').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.csv',csv(filteredData()),'text/csv');$('downloadJson').onclick=()=>download($('dataset').value.replaceAll(' ','_')+'.json',JSON.stringify(filteredData(),null,2),'application/json');renderData();
 options($('logRun'),Object.keys(D.logs));$('logRun').value='R07';function lf(){return D.logs[$('logRun').value].filter(x=>matches(x,$('logSearch').value))}function renderLogs(){const rows=lf();$('logCount').textContent=rows.length+' diagnostic records';$('logOutput').textContent=rows.map(x=>JSON.stringify(x)).join('\n')} $('logRun').onchange=$('logSearch').oninput=renderLogs;$('logDownload').onclick=()=>download('diagnostics_'+$('logRun').value+'.jsonl',lf().map(x=>JSON.stringify(x)).join('\n')+'\n','application/x-ndjson');renderLogs();
 const haSources=Object.fromEntries(D.datasets['Historical Association · Source passages'].map(r=>[r.work+' '+r.locus,r.url]));
-const allSources={...haSources,...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','audit_war_names.py','war_name_screen.csv','external_groups.csv','external_passages.csv','external_screen.csv','audit_external.py','audit_variants.py','variant_candidates.csv','kadesh_copies.csv','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
+const detailData=D.datasets['Historical Association · People details'];
+const detailSources=Object.fromEntries(detailData.flatMap(x=>[
+  ['People · '+x.group+' · '+x.source+' '+x.locus+' · '+x.reading_by,
+   [...new Set([x.original_url,x.reading_url])].join(' ; ')],
+  ...(x.note_url?[[x.note_by,x.note_url]]:[])
+]));
+const allSources={...detailSources,...haSources,...D.sources,...R4.sources,...R.sources,...R6.sources,...R7.sources};function renderSources(){$('sourceLinks').innerHTML=Object.entries(allSources).filter(x=>matches(x,$('sourceSearch').value)).map(([k,url])=>'<div class="sourceitem"><b>'+esc(k)+'</b><br>'+esc(url).split(' ; ').map(u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>').join('<br>')+'</div>').join('')||'<p>No matching source.</p>'}$('sourceSearch').oninput=renderSources;renderSources();$('artifactLinks').innerHTML=['README.md','people_details.csv','audit_war_names.py','war_name_screen.csv','external_groups.csv','external_passages.csv','external_screen.csv','audit_external.py','audit_variants.py','variant_candidates.csv','kadesh_copies.csv','investigation_v07.md','make_r07.py','validate_v07.py','v07_evidence.json','diagnostics_v07.jsonl','r07_scan_summary.csv','r07_pair_findings.csv','r07_ethnonyms.csv','r07_rivers.csv','investigation_v03.md','investigation_v04.md','investigation_v05.md','investigation_v06.md','v06_evidence.json','make_r06.py','validate_v06.py','diagnostics_v06.jsonl','r06_king_slots.csv','r06_path_edges.csv','r06_nepal_reigns.csv','r06_chinese_names.csv','source_ledger.json','v03_evidence.json','v04_evidence.json','v05_evidence.json','validate.py','validate_v03.py','validate_v04.py','validate_v05.py','diagnostics_v05.jsonl','synchronized_dynasties.csv','event_constraints.csv','build_atlas.py','atlas.template.html','index.html'].map(f=>'<div class="sourceitem"><a href="'+repo+f+'" target="_blank" rel="noopener">'+esc(f)+'</a></div>').join('');
 $('greekR06').innerHTML=table(['Greek label','Role','Reign years','Source'],R6.greek.map(g=>[esc(g.name),esc(g.role),esc(g.years??'Unknown'),g.source.split('/').map(k=>link(k,k)).join(' · ')]),{html:true});
 function candidates(){const rows=R6.candidates.filter(x=>matches(x,$('candidateSearch').value));$('candidateTable').innerHTML=table(['Candidate','Cultural comparison','Generation test','Succession / reigns','Conclusion / sources'],rows.map(x=>[esc(x.name),esc(x.theme),esc(x.generation),esc(x.succession)+'<br>'+esc(x.reigns),esc(x.verdict)+'<br>'+x.sources.map(k=>link(k,k)).join(' · ')]),{html:true})}
 $('candidateSearch').oninput=candidates;candidates();
@@ -462,5 +492,31 @@ $('haSummary').innerHTML=table(['Language','Coverage','18','11 and 7'],['Greek',
  const rows=haExt.filter(x=>x.language===lang),sum=k=>integer(rows.reduce((n,x)=>n+Number(x[k]),0));
  return [lang,sum('screened')+' '+(lang==='Egyptian'?'sentences':'tokens'),sum('eighteen'),sum('eleven_seven')];
 }),{numeric:[2,3]});
+function profileRows(){
+  const group=$('pdGroup').value, type=$('pdType').value, q=$('pdSearch').value;
+  return detailData.filter(x=>(!group||x.group===group)&&(!type||x.format===type)&&
+    haMatch([x.group,x.language,x.source,x.locus,x.original,x.reading_by,x.translated_as,x.detail,x.scope,x.qualification,x.note_by].join(' '),q));
+}
+function detailCard(x){
+  const links=x.original_url===x.reading_url?haLink(x.original_url,'Source & reading'):
+    haLink(x.original_url,'Source text')+haLink(x.reading_url,'English reading');
+  return '<article class="ha-extract"><div><h3>'+esc(x.group)+'</h3>'+
+    '<p class="pd-title">'+esc(x.scope)+'</p><p>'+esc(x.source)+'<small>'+esc(x.locus)+'</small></p>'+
+    '<small>'+esc(x.format)+' · '+esc(x.language)+'</small>'+
+    '<div class="ha-refs">'+links+(x.note_url?haLink(x.note_url,x.note_by):'')+'</div></div>'+
+    '<div><blockquote lang="'+(haLanguages[x.language]||'und')+'">'+esc(x.original)+'</blockquote>'+
+    '<p><strong>'+esc(x.translated_as)+'</strong><small>'+esc(x.reading_by)+'</small></p>'+
+    '<p>'+esc(x.detail)+'</p><p class="pd-note">'+esc(x.qualification)+'</p></div></article>';
+}
+function renderDetails(){
+  haDraw('pdList','pdCount','pdExport',profileRows(),detailData.length,'entries',detailCard);
+}
+options($('pdGroup'),[...new Set(detailData.map(x=>x.group))],'All groups');
+options($('pdType'),[...new Set(detailData.map(x=>x.format))].sort(),'All types');
+$('pdSearch').oninput=$('pdGroup').onchange=$('pdType').onchange=renderDetails;
+$('pdReset').onclick=()=>{$('pdGroup').value=$('pdSearch').value=$('pdType').value='';renderDetails()};
+$('pdExport').onclick=()=>download('people_details.csv',csv(profileRows()),'text/csv');
+renderDetails();
+
 navigate();
 </script></body></html>
