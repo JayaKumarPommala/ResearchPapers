@@ -61,3 +61,54 @@ Run `python3 test_scan.py` in this directory to check the scanner and the publis
 - [The two powers in Bhāgavata 11.15](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#compare/118/119) distinguish the form chosen by a practitioner from entry into another body.
 
 The Sanskrit editions remain at their sources. The manifest points to [GRETIL TEI](https://github.com/mmehner/gretil-corpus-tei), [the GRETIL mirror](https://github.com/INDOLOGY/GRETIL-mirror), [the Ayurveda collection](https://github.com/vishvAsa/kalpAntaram) and [the Purāṇa collection](https://github.com/vishvAsa/purANam).
+
+## Context review
+
+Each heading below counts physical source lines. Repeated lines, different editions, excerpts, variant apparatus and neighbouring lines can all describe one episode. A report of joining can be spread across two lines. A statement of intent, the actual fitting and the return of life are classified separately where the narrative distinguishes them. The first code in each row records the principal reading of the line in context.
+
+[Browse the review](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#review) · [Original and additional matches](review.csv) · [Parallel displays](presentation.csv)
+
+- **E1–E479** cover every original head and joining match in the edition and base layers. The notes identify what was joined, what the head refers to or why a hit is incidental. The continuous Bṛhadāraṇyaka file includes commentary. E33–E42 are flagged as Śaṅkara material and include an embedded quotation.
+- **X1–X151** cover a follow-up on the same 7,412 head lines. New stems include समायोज, योज्य, समानीय and variants of सञ्जीव. The follow-up was designed after reading the Bhṛgu story. It excludes all E lines. It uses the same distance of five lines in either direction and stops at Markdown layer boundaries. Its results are supplementary, not a statistical sample. Run `python3 expand.py DATA` to print source, head line, nearby lines and layer in X order.
+- **A1–A89** record original matches within explicitly labelled medical glosses. Each commentator has a separate file. See [Ḍalhaṇa](review-dalhana.csv), [Cakrapāṇi](review-cakrapani.csv), [Śivadāsa](review-sivadasa.csv) and [Gaṅgādhara](review-gangadhara.csv). These notes classify matches. The six commentary reading pages remain a separate collection of selected attributed extracts.
+- **P1–P70** are alternate displays linked to their corresponding E rows. They carry no additional evidentiary weight.
+
+| Principal reading | Original lines | Additional lines |
+|---|---:|---:|
+| Animal head fitted | 11 | 0 |
+| Own head restored | 6 | 4 |
+| Both steps in one gloss | 1 | 0 |
+| Two human heads exchanged | 6 | 0 |
+| Rejoining without a named donor | 2 | 0 |
+| Instruction, plan or prediction | 12 | 0 |
+| Context of a related event | 22 | 0 |
+| Ritual or sacrificial body | 84 | 7 |
+| Revival without head fitting | 0 | 4 |
+| New head or altered form | 3 | 0 |
+| Initial body formation | 2 | 0 |
+| Placement or identification | 5 | 1 |
+| Form, image or epithet | 29 | 16 |
+| Title for one who restores heads | 1 | 0 |
+| Medical or anatomical context | 80 | 18 |
+| Weapons, injury or severance | 52 | 12 |
+| Another action or object | 88 | 59 |
+| Name or incidental word match | 72 | 30 |
+| Interpretation unresolved | 3 | 0 |
+| Total | 479 | 151 |
+
+These are editorial judgments about the listed lines and the surrounding text. The search does not attempt a complete morphological analysis. It misses unsearched synonyms, lines outside its window and sentences without a matching head word. Some files are continuous prose with many sentences per line. In the CSV, the reader entry can point to the same passage, an embedded quotation or its closest comparison. Follow the source column to identify the precise witness.
+
+### Four accounts of Bhṛgu
+
+| Register | Source | What to compare |
+|---|---|---|
+| 128 · E472 | Devī Bhāgavata 4.12.10–17 | Joining, declaration, sprinkling, rising and the astonishment of the gods |
+| 129 · X55–56 | Matsya 47.107–110 | The text explicitly joins her to the head and reports revival after sprinkling |
+| 130 · X27 | Brahmāṇḍa 2.72.144–148 | Revival is reported in 146 and sprinkling in 147 |
+| 131 · X150 | Vāyu, Uttarārdha 35.143–147 | The wording brings the head to the body and mentions taking water |
+
+These four tellings are closely related. The table does not establish four independent historical events or the direction of borrowing. The digital readings are preserved even where a word appears corrupt. The formula in entry 143 and the narrative in 138 are explicitly bounded parts of longer prose contexts.
+
+### Checks
+
+`python3 test_scan.py` checks the identifiers, classifications, source-line references and the page data. Run `python3 test_review.py DATA` with the original files to reproduce the supplementary search and check each mapping. The review CSVs are the maintained editorial records. Run `python3 sync_review.py` after editing them to refresh the review payload in the static page. This command does not change the manually edited atlas readings.
