@@ -48,3 +48,19 @@ for p in glosses + [root / 'index.html']:
         if not local.startswith('https:') and not (p.parent == root and local == '../index.html'):
             assert (p.parent / local).is_file(), local
 print('25 selections, 54 primary units, 4 separate commentary pages and all internal references checked.')
+
+# The medical reports have separate navigation and no primary passage IDs.
+findings = re.search(r'<section id="findings" hidden>(.*?)</section>', page, re.S)[1]
+comparisons = re.search(r'<section id="findings-texts" hidden>(.*?)</section>', page, re.S)[1]
+cases = re.findall(r'<article class="finding" data-year="(\d+)" data-kind="(\w+)">(.*?)</article>', findings, re.S)
+assert len(cases) == 6
+assert {year for year, kind, _ in cases if kind == 'human'} == {'2017', '2023'}
+assert {year for year, kind, _ in cases if kind == 'animals'} == {'1908', '1954', '1970', '2025'}
+assert all('href="https://' in body for _, _, body in cases)
+assert '["Findings", ["findings", "findings-texts"]]' in page
+routes = {'animals', 'human'} | {year for year, _, _ in cases}
+assert set(re.findall(r'href="#findings/([^"]+)"',page)) == routes
+assert comparisons.count('class="f-parallel"') == 4
+texts = re.findall(r'<blockquote lang="sa-Deva">(.*?)</blockquote>',comparisons,re.S)
+assert len(texts) == 2 and all('यज्ञस्य' in t and not re.search('[a-zA-Z0-9]', t) for t in texts)
+print('Six sourced medical reports and four Sanskrit comparisons checked separately.')
