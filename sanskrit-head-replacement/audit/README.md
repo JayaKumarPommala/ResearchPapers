@@ -49,3 +49,27 @@ The review covers the linked digital Sanskrit editions. It does not establish a 
 Sāyaṇa, Śaṅkara and Gaṅgāsahāya each have their own page. A fourth page documents a fragment from the edition labelled Śrīdhara. Attribution of that fragment remains uncertain pending a check of the printed page. The commentary excerpts are excluded from every primary count.
 
 Run `python3 audit/test_scan.py` from the atlas directory to check references, passage counts, Devanāgarī, cross-links and the CSV against the published reader. This consistency check does not re-fetch the editions.
+
+## Supplemental study of मृतसञ्जीवनी
+
+[Findings](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival) · [Chapter register](revival.csv) · [Search script](revival.py)
+
+The complete GRETIL ranges Agni 278–291 and Garuḍa 1.142–204 include 77 chapters. Agni 278–285 introduces the question and contains the four numbered matches. The following chapters include veterinary teaching by several speakers. Garuḍa 1.146–174 contains Dhanvantari’s diagnostic and therapeutic teaching. The adjacent chapters establish the frame and later changes of speaker. No new head fitting qualified for the primary register.
+
+The chapter rows give local verse numbers for lexical matches. They include false positives. An empty field means no match for the recorded patterns. The narrower union search returns Agni 291.30 and Garuḍa 1.171.11, both concerning fractures. The broader action search also finds ordinary joints, mixtures, wounds and unrelated word fragments. The proximity column marks head or neck candidates with an action or revival match within two numbered units on either side. It includes adjacent chapters within each work. A second pass reads the relevant context to determine the object of each action.
+
+The 2,639 base numbers combine 552 in Agni and 2,087 in Garuḍa. These are reference counts. The script retains both copies of Garuḍa 1.160.1 under the same label and searches the extra line pair 1.168.25*1 separately. It counts the base number 25 once. The compound field covers numbered verses. The Agni 284 heading and closing formula are repetitions outside that count.
+
+### Reproduction
+
+Use Python 3 and the [pinned XML mirror](https://github.com/mmehner/gretil-corpus-tei/tree/bf1ec8ec247fe59ae4fa48388e4f7cab59353016). Save the raw [Agni XML](https://raw.githubusercontent.com/mmehner/gretil-corpus-tei/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_agnipurANa.xml) and [Garuḍa XML](https://raw.githubusercontent.com/mmehner/gretil-corpus-tei/bf1ec8ec247fe59ae4fa48388e4f7cab59353016/sa_garuDapurANa.xml) without line-ending changes in a directory named `sources` in the atlas directory.
+
+```sh
+python3 audit/revival.py sources --context > rebuilt.csv 2> candidates.txt
+diff -u audit/revival.csv rebuilt.csv
+python3 audit/test_scan.py
+```
+
+The script checks the two source blob identifiers, chapter boundaries and continuity of base verse labels. Its search uses the XML transcription with markup, spaces and punctuation removed. The optional context output is for local inspection. Candidate detection cannot decide whether an episode occurred. The website supplies selected complete Devanāgarī units, English editorial readings and separate links to the sources. No Sanskrit commentary specific to these selections was verified.
+
+GRETIL credits Jun Takashima for [Agni](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm) based on Rajendralal Mitra, and SANSKNET for [Garuḍa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm) based on the Veṅkaṭeśvara Steam Press edition or a reprint. The source transcriptions carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The displayed readings follow the linked Sanskrit Wikisource chapters with light punctuation and spacing normalization.

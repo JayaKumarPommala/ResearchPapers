@@ -14,6 +14,14 @@ The review covers the linked digital Sanskrit editions. It does not establish a 
 
 The six records cover four animal experiments, a rehearsal on human cadavers and treatment of a severe neck injury. Each record links to its sources and states the limits of the observations. The comparison page also gives the Caraka and Suśruta references to Yajña. These supplementary findings leave the primary counts, source export and separate commentary pages unchanged.
 
+### Dhanvantari and Suśruta
+
+[मृतसञ्जीवनी and the severed head](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival) · [Agni](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/agni) · [Garuḍa](https://jayakumarpommala.github.io/ResearchPapers/sanskrit-head-replacement/index.html#findings-revival/garuda) · [Chapter register](audit/revival.csv)
+
+Agni 278.1–2, 284.1 and 285.24 in GRETIL describe a teaching, formulas, mantras and a preparation credited with revival. Sanskrit Wikisource numbers the corresponding passages 279.1–2, 285.1 and 286.24. Agni 291.30 discusses fracture union in cattle. Garuḍa 1.171.11 names damaged bones as the parts that unite. Neither medical exchange supplies an instance of fitting a whole head.
+
+The [coverage notes](audit/README.md) distinguish the dialogue from surrounding chapters. The findings contain 18 selected Sanskrit units with English editorial readings. No direct Sanskrit commentary on these lines was verified.
+
 ## Purāṇic comparisons
 
 17 passages across 8 works, with 41 complete verses.
