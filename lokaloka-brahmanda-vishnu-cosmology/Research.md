@@ -515,6 +515,211 @@ A bookkeeping equation, not an ancient formula: T = T_wait + Σ(Lᵢ / vᵢ) + T
 
 **Finding:** the most defensible interpretation of the narrative is a system of conveyance, operational driver, obstacles, path-enabling power and unusually short journey. The strongest new evidence is the route-shortening question across manuscript families and the specific, isolated yoga-power answer. This targeted audit does not claim a full manuscript recollation or exhaustive search of every Purāṇa and commentary; those remain open. In particular, no verified complete Sanskrit commentary on BhP 11.15.21 was available in the checked digital commentary catalogues, so the root text and verified Yogabhāṣya and Nīlakaṇṭha readings are kept distinct.
 
+# Spacetime shortcuts and unequal clocks: independent Arjuna–Kakudmī tests
+
+## 1. Research question and evidence discipline
+
+Three physically distinct propositions are tested: (A) a change of access or path length, (B) unequal elapsed proper times, and (C) travel through a black-hole horizon. Do not identify them just because a story mentions rapid motion, darkness, light or a different loka. The Arjuna rescue, Arjuna's Indraloka residence, and Kakudmī's visit to Brahmā are three independent observations. The following is a targeted Sanskrit and commentary audit, not an exhaustive collation of all Purāṇas or all manuscripts.
+
+## 2. Arjuna: spatial route, vehicle and elapsed time
+
+Harivaṃśa CE 104.6cd–7 (Devanāgarī from the critical e-text):
+
+> यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
+> कथं चाल्पेन कालेन कृतं नस्तद्गतागतम् ।
+> एतत्सर्वं यथावृत्तमाचक्ष्व मम केशव ॥
+
+The long route is shortened, and the going and coming are completed in little time. Southern substitution *1132 explicitly says योऽयं दीर्घो महामार्गः संक्षिप्तः केन हेतुना । Ś1 alone inserts *1135 after 104.13:
+
+> योगशक्त्या गतश्चाहं क्षिप्रमागतवांस्ततः ॥
+
+The verbal subjects are Kṛṣṇa (I went and returned), not the horses. This clause is apparatus-only, not a universally received reading; its manuscript date does not establish the clause's composition date. The Lokāloka crossing in *1128 is attested by D1, D2, D5, not explicitly Ś1; BhP 10.89.47 independently records crossing Lokāloka. No synthetic witness, and no implicit physical definition of yogaśakti.
+
+| Stage | Vehicle / agency | What the text warrants |
+|---|---|---|
+| HV CE 103.11–12, water | Same chariot; Kṛṣṇa stills the water | Travel as on land; no material phase transition specified |
+| HV CE 103.17–19, mountains | Same chariot; विवरं गच्छतो मेऽद्य रथमार्गः प्रदीयताम् | A passage requested and opened; no two spacetime mouths |
+| HV CE 103.20–22, darkness | Horses cannot proceed; cakra makes a route | Access restored after obstruction, not a measured gravitational field |
+| HV CE 103.25–26, light | Arjuna and the brāhmaṇa remain on the chariot; Kṛṣṇa enters alone | One muhūrta for Kṛṣṇa's re-emergence, not for total transit |
+| HV CE 103.29–30, return | They return by the way they came | Brief return before half-day marker; departure time unknown |
+| BhP 10.89.46–61 | Four named horses, divine chariot, cakra, luminous region, water, Mahāpuruṣa | Both travelers enter the abode and return by same route; independent viṣṇu narrative, no clock calibration |
+
+The Bhāgavata's मनोजवं (10.89.50) applies to the discus, not to the chariot. Śrīdhara on 10.89.50 describes the darkness as a product of prakṛti rather than mere absence of light (कृतमिति प्रकृतिपरिणामरूपं नालोकाभावमात्रम्). Nīlakaṇṭha on HV 192.16 glosses विवरम् as गूढस्थानम्. Neither identifies a relativistic horizon or metric. The rescue route's earliest secure mechanism is an enabled passage for an otherwise obstructed vehicle. A geometric shortcut is an additional hypothesis. The distinct western and northern route traditions already registered above remain separate.
+
+[Harivaṃśa CE 103–104 and apparatus](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [BhP 10.89](https://vedabase.io/en/library/sb/10/89/) · [Nīlakaṇṭha 192](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.192)
+
+## 3. Kakudmī: primary Sanskrit clocks
+
+### Bhāgavata Purāṇa 9.3.29–32, 35 (standard enumeration)
+
+> ककुद्मी रेवतीं कन्यां स्वामादाय विभुं गतः ।
+> पुत्र्या वरं परिप्रष्टुं ब्रह्मलोकमपावृतम् ॥ २९ ॥
+> आवर्तमाने गान्धर्वे स्थितोऽलब्धक्षणः क्षणम् ।
+> तदन्त आद्यमानम्य स्वाभिप्रायं न्यवेदयत् ॥ ३० ॥
+> तच्छ्रुत्वा भगवान् ब्रह्मा प्रहस्य तमुवाच ह ।
+> अहो राजन् निरुद्धास्ते कालेन हृदि ये कृताः ॥ ३१ ॥
+> तत्पुत्रपौत्रनप्तॄणां गोत्राणि च न शृण्महे ।
+> कालोऽभियातस्त्रिणवचतुर्युगविकल्पितः ॥ ३२ ॥
+
+Kakudmī takes his daughter to Brahmaloka to ask Brahmā about her marriage. He waits while the Gandharva performance is in progress; the prospective husbands and their descendants are gone, and time measured by 27 caturyugas has elapsed. 9.3.35 says इत्यादिष्टोऽभिवन्द्याजं नृपः स्वपुरमागतः — he returns to his own city. No named conveyance, propulsion, mountain passage, direction, or travel time is supplied. क्षण here is not a measured SI stopwatch interval; अलब्धक्षणः concerns not obtaining an opportunity to speak.
+
+[BhP 9.3 Sanskrit](https://vedabase.io/en/library/sb/9/3/) · [9.3.32](https://vedabase.io/en/library/sb/9/3/32/)
+
+### Harivaṃśa CE 9.25–26 (separate from Arjuna's CE 103–104)
+
+> स कन्यासहितः श्रुत्वा गान्धर्वं ब्रह्मणोऽन्तिके ।
+> मुहूर्तभूतं देवस्य मर्त्यं बहुयुगं प्रभो ॥
+
+The divine muhūrta is contrasted with many mortal yugas. 9.26 states आजगाम युवैवाथ स्वां पुरीं यादवैर्वृताम्: he returns still youthful, to a city now occupied by Yādavas. This is explicit differential chronology and apparent preservation of youth; 9.29–31 discuss absence of ordinary aging, hunger, thirst, death and seasonal change in Brahmaloka. Compare vulgate 1.10.35 and 1.11.3; the latter explicitly says ऋतुचक्रं न भवति. Meru is visited for tapas after Revatī is married (CE 9.27–28), not specified as the prior transit path.
+
+[CE 9.25](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.9.25) · [CE full text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm)
+
+### Viṣṇu Purāṇa 4.1.69, 75–77 (edition-dependent numbering)
+
+> तच्च त्रिमार्गपरिवृत्तैरनेकयुगपरिवृत्तिं तिष्ठन्नपि रैवतः शृण्वन्मुहूर्तमिव मेने ॥
+> बहूनि तवात्रैव गान्धर्वं शृण्वतश्चतुर्युगान्यतीतानि ॥
+
+He regarded the interval as if a muhūrta while listening; many caturyugas have passed while he was here listening. मुहूर्तमिव मेने explicitly expresses perception, not exact timing. अत्रैव and शृण्वतः place the temporal contrast specifically in the stay, independent of how travel occurred. The following passage says the 28th caturyuga is nearly past and Kali approaches; this is an ordinal epoch, not the numeric transit duration. Edition wording and verse numbering vary (4.1.47 for the first excerpt in another edition).
+
+[VP 4.1 original Sanskrit](https://www.sanskritsahitya.org/vishnupuranam/4.1) · [4.1.69](https://www.sanskritsahitya.org/vishnupuranam/4.1.69)
+
+## 4. Sanskrit commentaries — independent of primary verses
+
+| Commentator and locus | Original Sanskrit gloss (spacing normalized) | Interpretation and limit |
+|---|---|---|
+| Śrīdhara, BhP 9.3.29 | विभुं ब्रह्माणम् | Destination is Brahmā; not the galactic centre by definition. |
+| Śrīdhara, BhP 9.3.30 | न लब्धः क्षणोऽवसरे येन । आद्यं ब्रह्माणम् | First kṣaṇa means opportunity; do not calibrate the wait. |
+| Śrīdhara, BhP 9.3.32 | त्रिणव सप्तविंशति चतुर्युगानि तैर्विकल्पितो विभक्तः | Unambiguously confirms 27 caturyugas; not 39, 3+9, 54, or merely 27 individual yugas. |
+| Viśvanātha, BhP 9.3.29 | अपावृतं रजस्तमोगुणावरणशून्यम् | Apāvṛta is free from covering by rajas and tamas. Not a physical aperture in the cosmic egg. |
+| Viśvanātha, BhP 9.3.30, 32 | तदन्ते गान्धर्वसमाप्तौ; त्रिनवसप्तविंशतिचतुर्युगानि तैर्विशेषतः कल्पितो गणितः | Performance ends before discussion; 27 caturyugas counted. |
+| Jīva, Krama-sandarbha, BhP 9.3.30 | आवर्तेत्यत्र क्षणमिति तस्य पश्चादेव तस्य तत्र गमनात् | Arrival after the performance already began; no basis for assuming the entire song's duration. |
+| Śrīdhara, VP 4.1.69 | त्रयो मार्गाः षड्ज-मध्यम-गान्धाराख्याश्चित्रदक्षिणवर्तिकाख्या वा; तेषां परिवर्तैरावर्त्तनैरनेकेषां युगानां परिवृत्तिर्यथा भवति | The three mārgas are musical classifications; their repetitions accompany passing yugas. Not three orbital paths or wormhole throats. |
+
+Digital commentary witness: [BhP 9.3, Śrīdhara, Jīva, Viśvanātha](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/09/03/) · [VP 4.1, Śrīdhara and Viṣṇucitta collection](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/shrIdhara-viShNu-chittau/4/01_vaMsha-vistAra-kathanaM_brahmaNo_daxA/). Checked using the indexed original Sanskrit; some direct retrievals fail. Śrīdhara's VP gloss is attributed as such, not to Viṣṇucitta; a separate Viṣṇucitta gloss of the time passage remains unverified. No primary or classical commentary above calls the destination a black hole or describes spacetime topology.
+
+## 5. Cross-Purāṇic witness register: preserve variants
+
+| Witness | Sanskrit anchor | Independent chronological statement |
+|---|---|---|
+| [Brahma Purāṇa 7.30–34](https://sanskritdocuments.org/doc_purana/brahpur.html?lang=sa) | मुहूर्तभूतं देवस्य तस्थौ बहुयुगं द्विजाः | Divine muhūrta vs stay of many yugas; Meru after return and marriage. |
+| [Brahmāṇḍa Purāṇa 2.61.21–27](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_६१) | मुहर्त्तं देवदेवस्य मार्त्यं बहुयुगं विभो | Divine interval vs mortal many yugas; youthful return; digital spelling retained. |
+| [Vāyu Purāṇa 86.25–34](https://www.explorehinduheritage.in/public/pdf/Vayu%20Purana/Vayu%20Purana%202%20-%20Narinder%20Sharma.pdf#page=182) | मुहूर्तं देवदेवस्य … बहुयुगं विभोः | Many yugas vs divine muhūrta. Printed/OCR witness renders मान्यं, whereas a second indexed transcription has मर्त्यं; verify scan before choosing. |
+| [Agni Purāṇa 272.13–14](https://www.sanskritsahitya.org/agnipuranam/272) / [273.14](https://www.wisdomlib.org/hinduism/book/agni-purana-sanskrit/d/doc1234672.html) | मुहूर्तभूतं देवस्य मर्त्ये बहुयुगं गतम् । आजगाम जवेनाथ स्वां पुरीं यादवैर्वृताम् | Many mortal yugas; जवेनाथ expresses a swift return (जवेन + अथ). No measured speed or shortened route. |
+| [Śiva Purāṇa Umāsaṃhitā 36.28–35](https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_५_%28उमासंहिता%29/अध्यायः_३६) | मुहूर्तभूतं तत्काले गतं बहुयुगं तदा; अष्टाविंशद्द्वापरेऽद्य कृष्णेन निर्मिता पुनः | Many yugas elapsed unnoticed; 28th Dvāpara is the return-era reference. |
+| [Devī Bhāgavata 7.8.20–29](https://www.vaidhikadharma.org/puranas/devi-bhagavata/skandha-7/adhyaya-8/) | आवर्तमाने गान्धर्वे स्थितो लब्धक्षणः क्षणम्; सप्तविंशतिमोऽद्यैव द्वापरस्तु प्रवर्तते | लब्धक्षणः positive reading differs from BhP's अलब्धक्षणः. Explicit 27th Dvāpara currently begins, not 27 elapsed caturyugas. |
+| BhP 9.3.32 | त्रिणवचतुर्युगविकल्पितः | Explicit elapsed count of 27 caturyugas. |
+| VP 4.1.69, 75–77 | मुहूर्तमिव; अत्रैव; अष्टाविंशतितम | Subjectively brief time while listening; many caturyugas; 28th cycle nearly past. |
+| HV CE 9.25–31 | मुहूर्तभूतं देवस्य मर्त्यं बहुयुगं; युवैव | Relative clocks and youthful return; no exact elapsed number. |
+
+These nine textual witness groups share a narrative motif; that does not make them nine independent physical measurements or establish their textual independence. The Devī Bhāgavata's 27th Dvāpara conflicts with the Śiva Purāṇa's 28th Dvāpara and VP's late 28th cycle as ordinal descriptions. Do not silently correct one or force these into a single epoch. Arrival versus elapsed count are different quantities. No interval of 54 caturyugas is found in these passages. Further manuscript and commentary collation remains outstanding for the variant ordinal and Vāyu reading.
+
+## 6. The explicit Arjuna–Kakudmī connection and spatial constraint
+
+Devī Bhāgavata 7.8.1–5 asks how a king physically traveled from Bhūrloka to Satyaloka (Brahmaloka) and returned; the response gives a particular cosmography and then a direct analogy:
+
+> मेरोस्तु शिखरे राजन् सर्वे लोकाः प्रतिष्ठिताः ।
+> इन्द्रलोको वह्निलोको या च संयमिनी पुरी ॥ ६ ॥
+> तथैव सत्यलोकश्च कैलासश्च तथा पुनः ।
+> वैकुण्ठश्च पुनस्तत्र वैष्णवं पदमुच्यते ॥ ७ ॥
+> यथार्जुनः शक्रलोके गतः पार्थो धनुर्धरः ।
+> पञ्चवर्षाणि कौन्तेयः स्थितस्तत्र सुरालये ॥ ८ ॥
+> मानुषेणैव देहेन वासवस्य च सन्निधौ ।
+
+Satyaloka and Indraloka are placed in relation to Meru's summit in this witness. Arjuna's bodily residence for five years is offered as an example of human access. The passage does not identify that five-year clock with terrestrial elapsed time, nor does it mention the rescue chariot of the other narrative. In 7.8.15–16 पुण्यसद्भाव एवात्र गमने कारणं नृप gives merit as the enabling reason for access; no conveyance for Kakudmī is specified. Do not reinterpret merit as a fuel or propulsion technology. Do not transfer Indra's chariot to Kakudmī on this basis.
+
+[Devī Bhāgavata 7.8 full Sanskrit](https://www.vaidhikadharma.org/puranas/devi-bhagavata/skandha-7/adhyaya-8/) · [Sanskrit Documents book 7](https://sanskritdocuments.org/doc_purana/devIbhAgavatam07.pdf)
+
+| Journey | Meru | Dhruva | Lokāloka / Brahmāṇḍa |
+|---|---|---|---|
+| Arjuna, Indraloka | Devī Bhāgavata associates Indraloka with Meru's summit | No measured passage via Dhruva | No explicit Lokāloka crossing for this trip |
+| Arjuna, Kṛṣṇa rescue | Not identified as departure coordinate | No Dhruva passage stated | BhP 10.89.47 crossing explicit; HV apparatus *1128 separate; exit through Brahmāṇḍa shell not explicitly measured |
+| Kakudmī and Revatī | Satyaloka related to summit by Devī Bhāgavata; HV Meru tapas after return | No measured Dhruva passage | No Lokāloka crossing, shell aperture or outside-egg destination stated |
+
+This comparison adds topological/relational constraints only. It does not alter existing three-Puruṣa positions, 3D coordinate solutions, Purāṇic ring dimensions, or the working 14.6 km/yojana. It cannot identify a unique galactic centre or an astronomical distance.
+
+## 7. Independent control: Brahmā's own measure of time
+
+BhP 10.13.40 (Brahmā returns to Kṛṣṇa and the calves):
+
+> तावदेत्यात्मभूरात्ममानेन त्रुट्यनेहसा ।
+> पुरोवदाब्दं क्रीडन्तं ददृशे सकलं हरिम् ॥
+
+आत्ममानेन is “by his own measure”; a truṭi interval in Brahmā's measure contrasts with a year of Kṛṣṇa's activity. This is independent textual support for different temporal scales, not a calibration of Kakudmī's क्षण or of Arjuna's transit. The narrative does not specify simultaneous atomic clocks, a gravitational potential, or a shared conversion between these two episodes. A metrological truṭi taken from another text cannot be imposed without establishing the same scale and narrator's convention.
+
+[BhP 10.13.40](https://vedabase.io/en/library/sb/10/13/40/)
+
+## 8. Physical model A — a path shortcut or traversable wormhole
+
+Arjuna's two questions motivate a route-access model before any specific physics. Write the travel time as T = T_wait + Σ(Lᵢ/vᵢ) + T_clear in a simple stationary common-clock model. A previously blocked edge can become usable; a detour can be avoided; a faster vehicle or a shorter path can reduce travel time. Sanskrit directly supports the first mechanism and the question of shortening; it does not determine the relative contributions.
+
+A modern hypothetical traversable wormhole provides a more specific geometric analogy. The Morris–Thorne metric has ds² = −e^(2Φ(r))c²dt² + dr²/(1−b(r)/r) + r²dΩ². A throat at r₀ has b(r₀)=r₀, with no event horizon and appropriate flare-out. The usual classical model requires unusual stress-energy that violates the null energy condition near the throat. Such a traversable astronomical connection is unobserved; the Sanskrit does not specify its topology, throat radius, redshift, stress-energy or two mouths.
+
+Illustrative stationary shortcut (equal mouth-clock rates, no time shift): if an external route has length 1 light-year and a hypothetical shortcut's proper length is 1 light-hour, travel at local speed 0.5c takes 2 years or 2 hours one way, respectively. For the equal-clock toy model this is a factor 8,766 reduction; no locally superluminal speed is needed. These lengths and speed are illustrative only, not inferred from a yojana figure or Arjuna's text. A full curved-spacetime model would also require time metric and synchronization.
+
+A nontraversable Einstein–Rosen bridge or an ordinary Schwarzschild black hole cannot replace the hypothetical traversable throat. Special-relativistic length contraction is observer-frame dependent and does not alone shorten elapsed travel in the departure frame. Gravitational time dilation can make the traveler's own clock slow while distant time grows; that does not by itself supply an externally rapid return. Arjuna's narrative supplies no separate distant-clock measurement.
+
+[Morris & Thorne, 1988, American Journal of Physics 56, 395–412](https://doi.org/10.1119/1.15620) · [Paper PDF](https://pages.jh.edu/rrynasi1/spacetime/eprints/Morris%2BThorne1988WormholesInSpacetime%2BTheirUseForInterstellarTravel.pdf) · [NASA, black holes](https://science.nasa.gov/universe/black-holes/)
+
+## 9. Physical model B — Kakudmī and conditional time-dilation magnitude
+
+BhP 9.3.32 and Śrīdhara establish the 27 count. Use the conventional 4,320,000 terrestrial years per caturyuga (BhP 3.11.18–19; traditional divine-year conversion). Then:
+
+**27 × 4,320,000 = 116,640,000 terrestrial years.**
+
+A proper-time ratio R = Δt_ext/Δτ_local requires a separate local duration. Neither the BhP's क्षण nor the HV/VP's muhūrta comparison yields a synchronized local stopwatch calibrated to SI seconds. The following is a cross-witness sensitivity test, not a joint textual measurement. Julian year = 365.25 civil days.
+
+| Assumed local interval (illustrative) | External elapsed time | Required ratio R |
+|---|---:|---:|
+| 1 second | 116.64 million years | 3.680878464 × 10^15 |
+| 48 minutes (ordinary muhūrta duration, not verified as divine clock) | 116.64 million years | 1.2780828 × 10^12 |
+| 1 hour | 116.64 million years | 1.02246624 × 10^12 |
+| 19.44 minutes (existing 100,000 terrestrial years per Brahmā second model) | 116.64 million years | 3.15576 × 10^12 |
+
+The existing research convention of 1 Brahmā second = 100,000 terrestrial years yields 1166.4 Brahmā seconds = 19.44 minutes. That follows from the stipulated model, not a measured time in the narrative. Under this convention an ordinary 48 such minutes would imply 288 million terrestrial years, not 116.64 million. Thus do not equate muhūrta language mechanically to that convention. The distinct 54-mahāyuga, 233.28-million-year galactic-revolution hypothesis is not used to fit either journey, nor demonstrated here.
+
+### Special relativity sensitivity
+
+For inertial constant-speed clock segments, R = γ = 1/√(1−v²/c²). At the illustrative 48-minute ratio, 1−v/c ≈ 1/(2R²) ≈ 3.06 × 10^−25. Acceleration and return require a separate worldline; no speed or acceleration data are given in the story.
+
+### Schwarzschild exterior sensitivity (not a location claim)
+
+For a static clock held at radius r outside a spherical, nonrotating, uncharged black hole, compared with a clock at asymptotic infinity:
+
+**dτ/dt = √(1−rₛ/r); rₛ = 2GM/c²; R = (1−rₛ/r)^−1/2.**
+
+Solving exactly gives (r−rₛ)/rₛ = 1/(R²−1). Use the illustrative 48-minute ratio; the required fractional radial offset is approximately 6.12 × 10^−25. For an illustrative 4 million solar-mass Schwarzschild hole, rₛ ≈ 1.1813 × 10^10 m. The near-horizon proper radial separation in a Schwarzschild static slice is approximately 2rₛ√((r−rₛ)/rₛ) ≈ 0.0185 m, and the required static proper acceleration is roughly 4.86 × 10^18 m/s². This is an idealized exterior hover calculation, not a stable orbit or a realizable human visit. It demonstrates the extreme physical constraints of attributing the account to ordinary gravity at a galactic centre; it is not an inference that Brahmaloka is there. A rotating spacetime, trajectory, tide, radiation and propulsion have not been modeled, and the story gives no mass or radius. The destination must be outside the horizon for ordinary future-directed return to the exterior.
+
+[BhP 3.11.18](https://vedabase.io/en/library/sb/3/11/18/) · [Princeton Physics, Schwarzschild metric and clock rate](https://phy.princeton.edu/research/high-energy-theory/gubser-group/outreach/the-little-book-of-string/chapter-3) · [NASA, anatomy of a black hole](https://science.nasa.gov/universe/black-holes/anatomy/)
+
+## 10. Physical model C — an event horizon, darkness and return
+
+| Prediction / test | Ordinary black hole | Sanskrit witness |
+|---|---|---|
+| Future-directed causal travel from interior back to same exterior | Forbidden after crossing event horizon | Arjuna returns with the rescued children; Kakudmī returns to his city |
+| External hovering clock can slow relative to distant clock | Yes, outside horizon; extreme acceleration near horizon | Kakudmī's age/time contrast is analogous but no gravitational mechanism stated |
+| Dense darkness interrupted by passage of light | Not a diagnostic of a horizon; a horizon is a causal boundary | HV/BhP darkness is passable by cakra and travelers return; illumination alone is insufficient |
+| Named outer boundary of solar illumination | Not equivalent to event horizon | Lokāloka separates illuminated and unilluminated regions; crossing in BhP independent |
+| Collapse, mass, accretion, shadow, gravitational waves, spacetime curvature | Distinct physical diagnostics | Not established in these passages |
+| Galaxy centre = Kṣīrodakaśāyī or Brahmāṇḍa | Not implied by relativity | No unique coordinates, mass or observational association established |
+
+An ordinary event horizon is a strong negative test for the rescue passage as literal black-hole crossing. An exterior time-dilation analogy for Kakudmī stays mathematically possible as a toy model but is physically unsubstantiated. The strength of the narrative comparison is in distinct reported phenomena, not the identity of a deity with a compact object.
+
+## 11. Findings and falsification ledger
+
+| Hypothesis | Arjuna rescue | Kakudmī | Evidence required for a physical identification |
+|---|---|---|---|
+| Open route / bypass obstruction | Explicit vehicle access | Not specified | Measured prior and new route |
+| Reduced length or fast transit | Explicit question; cause yogic in Ś1 | Agni swift return only | Geometry, synchronized clocks, speed |
+| Traversable spacetime shortcut | Qualitative analogy compatible with return | Not required to explain the stay | Two endpoints, throat, causal metric, independent observation |
+| Unequal proper times | No independent clocks | Strong narrative analogy; exact ratio conditional | Calibrated local/external intervals and worldlines |
+| Black-hole exterior time dilation | Does not by itself give rapid external return | Conditional analogy; no mass or orbit | Gravitational source and local clock measurement |
+| Black-hole interior as reversible transport | Ordinary horizon contradicts same-exterior return | Same | A nonstandard spacetime with independently demonstrated traversability |
+| Same physical mechanism for all lokas | Not demonstrated | Not demonstrated | Shared equations and observations, not shared vocabulary |
+
+**Conclusion:** investigate Arjuna first as a route-access and geometric-shortcut problem, Kakudmī first as a differential-clock problem. A traversable wormhole is a closer qualitative analogy for the rescue than an ordinary black hole, and gravitational or kinematic time dilation is a closer analogy for Kakudmī. Neither spacetime technology nor historical astrophysical identification is proved. No new unique coordinate, no changed metrology, and no merging of 27 and 54 mahāyugas.
+
+---
+
 # Dimensions and metrological tests
 
 ## Freeze the unit; do not scale to fit
