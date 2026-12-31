@@ -2059,6 +2059,253 @@ Further decisive evidence would be an original commentary expressly assigning 5.
 
 ---
 
+# NASA probes, Lokāloka and Vāyu: observation and falsification audit
+
+31 December 2026 — follow-up to the three solar-motion rates and Arjuna vehicle investigation. **All frozen cosmographic coordinates and the 14.6 km/yojana baseline remain unchanged.** A 12 km alternative is sensitivity only; all new quantities are separately labelled and no fitted result is promoted into the model. This chapter combines instrument-team publications with a new descriptive analysis of 360 hourly Parker Solar Probe records retrieved from NASA COHOWeb. The hourly product is not raw high-cadence telemetry.
+
+## 1. Earlier investigations: what was actually proposed
+
+| Witness | Locus or publication | Assessment |
+| --- | --- | --- |
+| Śaṅkara | Bṛhadāraṇyaka 3.3.2 bhāṣya | Lokāloka encloses the loka; two further regions precede the shell opening. |
+| Lalla / Bhāskara II | Śiṣyadhīvṛddhida XIX.30 / Siddhāntaśiromaṇi, golādhyāya III.67 (as indexed by Misra) | Historical astronomical interpretations of Lokāloka as the celestial perimeter are documented; the original Lalla and Bhāskara loci and full commentarial contexts were not independently secured in this run. |
+| Nityānanda | Sarvasiddhāntarāja (1639), golādhyāya vv.36–37 | Records competing interpretations of Lokāloka as geographic horizon or perimeter of the sky, and challenges the latter with planetary rising/setting. |
+| Willibald Kirfel | Die Kosmographie der Inder (1920) | Source-based comparative Hindu, Buddhist and Jain cosmography; not a NASA-era empirical test. |
+| Richard L. Thompson | Vedic Cosmography and Astronomy (1989); Mysteries of the Sacred Universe (2000); 1998 Map of the Solar System study | Geocentric ring/perigee-apogee associations; proposes outer traditional planetary region near Saturn, not the heliopause. |
+| Subhash Kak | The Speed of Light and Puranic Cosmology (1998); Yajnavalkya and the Origins of Puranic Cosmology (2001) | Compares Purāṇic and Siddhāntic dimensions; proposes about 36 Purāṇic yojanas per standard yojana in a particular equating of Sun distances; studies the 32-fold expansion with alternative geometries. These are proposed readings, not measured unit standards. |
+
+Nityānanda 37 (Devanāgarī conversion of the critically edited transliteration in Anuj Misra's source):
+
+> दृश्यादृश्यगिरिं केचिन्नभःकक्षं जगुर्बुधाः ।
+> तेन किं खचरा नित्यमुदयास्तौ प्रकुर्वते ॥ ३७ ॥
+
+The question challenges identifying a boundary of visibility with the outer celestial sphere; planets would still have to rise and set. There is historical disagreement, not one unanimously inherited physical model.
+
+Research references: [Misra thesis, §3.3.3–4, pp.165–167](https://ir.canterbury.ac.nz/server/api/core/bitstreams/2b8d224b-53df-4ef3-8f43-7bffbbe1f185/content#page=197); [2023 critical edition](https://researchprofiles.ku.dk/en/publications/learning-with-spheres-the-gol%C4%81dhy%C4%81ya-in-nity%C4%81nandas-sarvasiddh%C4%81nt/); [Kirfel 1920 catalogue](https://catalogue.bnf.fr/ark:/12148/cb409347116); [Thompson 1989](https://richardlthompson.com/book/vedic-cosmography-and-astronomy); [Thompson 1998 ring study, Table 1 and alignment criteria](https://richardlthompson.com/sites/default/files/1998_Map_Solar_System.pdf); [Thompson 2000](https://richardlthompson.com/book/mysteries-sacred-universe); [Kak 1998](https://arxiv.org/abs/physics/9804020); [Kak 2001](https://arxiv.org/abs/physics/0101012).
+
+## 2. Original Sanskrit: what the 32-fold expression measures
+
+Bṛhadāraṇyaka 3.3.2 (Kāṇva), Śatapatha Mādhyandina 14.6.3.2 parallel:
+
+> द्वात्रिंशतं वै देवरथाह्न्यान्ययं लोकः ।
+
+The surrounding text places a twofold earth and a further twofold ocean around loka, then the small aperture and the Indra–Suparṇa/Vāyu handoff. [Kāṇva original](https://heritage.iitk.ac.in/BRU/3.3.2); [Mādhyandina original and commentaries](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/).
+
+**Śaṅkara, original bhāṣya (3.3.2):**
+
+> तावत्परिमाणोऽयं लोकः लोकालोकगिरिणा परिक्षिप्तः
+
+The solar-chariot day's distance defines the unit; the loka of that magnitude is enclosed by Lokāloka. His explanation distinguishes the later earth and Ghanoda ocean from the opening between the two cosmic-shell halves. The words देशपरिमाण and लोकविस्तार give extent, not an explicit modern diameter. [Śṛṅgeri original](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/).
+
+**Vāsudeva, Vāsudevaprakāśikā 14.6.3, verse 196–197 explanation:**
+
+> मानसोत्तर-मण्डल-परिमाणं तु- योजनानां लक्षोत्तरसार्द्धनवकोट्य
+
+> स च देशो द्वात्रिंशद्गुणितो यावान् भवेत् ।
+
+His independent numerical interpretation ties the devarathāhnya to 95,100,000 yojanas of Mānasottara motion in an ahorātra. The 32-fold extent is the region pervaded by solar rays (रवि-किरण-व्याप्तो), not the shell's final aperture and not a trajectory of the Pārikṣitas. No explicit diameter, radius or 2π operation appears in these clauses. [Original commentary, explanations 196–197](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/).
+
+Vāsudeva cites the Nigamapariśiṣṭa: 24 aṅgulas per hasta, 4 hastas per dhanu, 800 dhanus per krośa and 8 krośas per yojana (printed अष्टकोशं in the final compound; the independent quoted work is not secured). This implies 614,400 aṅgulas/yojana. A 12 km conversion requires 19.53125 mm/aṅgula; 14.6 km requires 23.76302 mm/aṅgula. It does not independently calibrate either in SI. Raghūttama's distinct 24×4×1000×4 gives 384,000 aṅgulas/yojana; the ratio of the two unit chains is 1.6 only if the base aṅgula is identical. Neither chain licenses a 60-fold conversion.
+
+**Raghūttama, Ṭippaṇī on Bṛhadāraṇyaka 3.3.2:** he explicitly rejects taking ahar as an ordinary day in his interpretation, instead adopting muhūrta and illumination senses: अहःशब्दस्य दिनार्थत्वे प्रकृतेऽसम्भवात् मुहूर्तप्रकाशरूपार्थद्वयं विवक्षितम्. His 28/30/32 clock alternatives and chariot/wheel circumferences are separately recorded in the [preceding chapter](index.html#three-solar-rates-gateway), with a different 500-million-yojana egg reconstruction. Do not multiply his 32 by Vāsudeva's day-distance or import Vāsudeva's much larger extent into this geometry. [Original Ṭippaṇī](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani).
+
+## 3. Quantitative comparison to the heliopause, without changing the frozen model
+
+Use 1 AU = 149,597,870.7 km (IAU exact definition), A = 95,100,000 yojanas/day. Extent E = 32 A = 3,043,200,000 yojanas, from Vāsudeva alone. Test three *unresolved* geometrical meanings of that numerical extent: radial extent R = E; diameter D = E with R = E/2; or circular perimeter C = E with R = E/(2π). All are hypotheses, not direct commentary identifications.
+
+| km/yojana | R=E (AU) | R=E/2 (AU) | R=E/(2π) (AU) |
+| --- | ---: | ---: | ---: |
+| 12 | 244.110 | 122.055 | 38.851 |
+| 14.6 | 297.001 | 148.501 | 47.269 |
+
+Data from Voyager 1 and 2 fields and particles measurements give heliopause crossings at 121.6 AU (25 Aug 2012) and approximately 119.0 AU (5 Nov 2018), respectively; compare the exact reported values, not the rounded 122. [Burlaga et al., Nature Astronomy 3 (2019)](https://www.nature.com/articles/s41550-019-0920-y).
+
+The residual for the diameter scenario is 100×(R/observed−1). The last column in this table is an *inverse fit*, not a recovered traditional unit.
+
+| Probe | Observed AU | Residual at 12 km | Residual at 14.6 km | Fitted km/yojana |
+| --- | ---: | ---: | ---: | ---: |
+| Voyager 1 | 121.6 | 0.374% | 22.122% | 11.955245 |
+| Voyager 2 | 119.0 | 2.567% | 24.790% | 11.699623 |
+
+The near match at 12 km is real arithmetic (0.455 AU from Voyager 1), but it requires two independent choices: diameter, not circumference/radius, and 12 km, not the frozen 14.6 km. The two Voyager observations themselves differ by 2.6 AU because the boundary is dynamic and direction-dependent. A spherical single-radius fit must not be treated as a prediction; the observed boundary values were already known when the hypothesis was formed. No probability of coincidence or independent statistical significance is claimed.
+
+If the subsequent twofold regions are interpreted as successive *total linear* diameters, their outer radii in the 12 km diameter scenario are 244.110 and 488.221 AU; if interpreted as successive total *areas* of concentric circles, they are 172.612 and 244.110 AU. If the words instead measure added region widths, the resulting outer radii differ. These are conditional examples only: the original passage does not authorize picking one modern geometry to match Voyager. Thus a possible inner sunlit boundary cannot simply become the final Brahmāṇḍa shell aperture.
+
+For sensitivity only, treating rates B and C as uniform 30-muhūrta days (which their commentarial scopes do not establish) changes the diameter hypothesis:
+
+| Rate | R at 12 km/yojana (AU) | R at frozen 14.6 km/yojana (AU) |
+| --- | ---: | ---: |
+| A | 122.055 | 148.501 |
+| B | 130.942 | 159.312 |
+| C | 173.308 | 210.858 |
+
+Only A has Vāsudeva's explicit textual support. B/C extrapolations are stress tests, not alternate Vāsudeva readings. The 4-krośa/yojana variant of C is slightly different; table C uses the half-yojana gavyūti case as in the previous chapter.
+
+**Frozen model cross-check:** convert the existing radii, not the proposed 32-fold scale. These are radial cross-sectional coordinates measured from Meru in their source models, not Sun-centred distances; AU conversion alone does not make them heliocentric.
+
+| Frozen witness / boundary | Radius (million yojanas) | Length expressed in AU at 14.6 km |
+| --- | ---: | ---: |
+| VDP conditional wall outer face | 25.400 | 2.479 |
+| Gaṅgāsahāya boundary convention | 125.000 | 12.199 |
+| Viṣṇucitta wall exterior | 126.750 | 12.370 |
+| Viśvanātha wall outer face | 166.100 | 16.211 |
+| Bhāgavata/Viṣṇu working shell interior | 250.000 | 24.399 |
+
+Every frozen boundary differs greatly from the approximately 119–122 AU heliopause when compared literally. No recalibration or movement of any coordinate is made.
+
+## 4. What NASA's spacecraft actually established
+
+| Measurement | Observed result | Source and role |
+| --- | --- | --- |
+| Voyager 1 heliopause | 121.6 AU, 2012 | Fields/particles transition |
+| Voyager 2 heliopause | ~119.0 AU, 2018 | Plasma and fields/particles transition |
+| Voyager 2 boundary structure | Pre-boundary region 1.5 AU wide; thinner transition begins ~0.06 AU before heliopause | Richardson et al. 2019, plasma experiment |
+| Outer heliosphere electron density | Typically ~0.002 cm⁻³ | Gurnett & Kurth 2019, plasma waves |
+| Voyager 2 interstellar electron density | 0.039 cm⁻³ ±15%, at 119.7 AU, 30 Jan 2019 | Ratio to typical outer heliosphere value ≈19.5 |
+| Voyager 1 interstellar electron density | 0.055 cm⁻³, at 122.6 AU, 23 Oct 2013 | Ratio ≈27.5; not the density measurement exactly at the 2012 crossing |
+| Parker Solar Probe near-Sun rotational wind | Transverse velocity peaks 35–50 km/s, at ~35 solar radii, 2018 encounter | Kasper et al., Nature 2019, proton plasma flows (not spacecraft velocity) |
+| Parker closest encounter | ~430,000 mph ≈192 km/s on 24 Dec 2024, ~6.2 million km above photosphere | Spacecraft speed from gravitational trajectory, not solar wind propulsion |
+| Typical solar wind | ~300–700 km/s outward prior to termination shock | NASA mission description; not a universal instantaneous value |
+| Solar-system galactic motion | Approx. 230 km/s; orbit ~230 million years | NASA large-scale estimate, distinct reference frame |
+
+Primary sources: [Voyager fields/particles](https://www.nature.com/articles/s41550-019-0920-y); [Richardson et al., Voyager 2 plasma](https://www.nature.com/articles/s41550-019-0929-2); [Gurnett & Kurth, plasma densities](https://www.nature.com/articles/s41550-019-0918-5); [Kasper et al., near-Sun solar wind (2019)](https://pubmed.ncbi.nlm.nih.gov/31802006/); [NASA Parker 2024 encounter](https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/); [NASA Voyager heliosphere](https://science.nasa.gov/missions/voyager-program/whats-it-like-where-voyager-is/); [NASA galactic motion](https://science.nasa.gov/solar-system/solar-system-facts/).
+
+The heliopause is a plasma interface where heliospheric and interstellar media interact, not a wall stopping light or a hole in spacetime. Radio communication from beyond the heliopause demonstrates electromagnetic propagation across it. The density rise is consistent with pressure balance; it is not a vacuum suction chamber. The spacecraft finished crossing the region through ordinary dynamics and did not return through an exotic shortcut. The Alfvén surface (Parker first crossed 28 Apr 2021), termination shock, heliosheath, heliopause and any larger gravitational boundary are different physical surfaces. [NASA Alfvén crossing](https://science.nasa.gov/svs/animation-nasas-parker-solar-probe-enters-solar-atmosphere/); [NASA Voyager interstellar mission](https://science.nasa.gov/mission/voyager/interstellar-mission/).
+
+## 5. The 60-fold ratio is independently located — but cannot rescale velocities arbitrarily
+
+Sūryasiddhānta 12.80:
+
+> भवेद् भकक्षा तीक्ष्णांशोर् भ्रमणं षष्टिताडितम् ।
+> सर्वोपरिष्टाद् भ्रमति योजनैस् तैर् भमण्डलम् ॥
+
+Rāṅganātha's Gūḍhārthaprakāśaka on this verse expressly calls the Sun's measure कक्षापरिधिमानं योजनात्मकम् (orbital circumference expressed in yojanas). He explains the ratio using an assumed one-kalā motion for the otherwise unmoving stars, versus sixty kalās for the Sun, within the proportional construction. This is a model-specific circumference relationship, not a measured flow-speed conversion.
+
+SS 12.81 distinguishes ākāśakakṣā (lunar kalpa revolutions × lunar circumference) from bhakakṣā; Rāṅganātha explains the former as the extent of solar-ray propagation within the cosmic egg. These two different constructs are not interchangeable. [Original verses 12.80–81 with Rāṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/#1280).
+
+Āryabhaṭīya Kālakriyā 12:
+
+> षष्ट्या सूर्याब्दानां प्रपूरयन्ति ग्रहाः भपरिणाहम् ।
+> दिव्येन नभःपरिधिं समं भ्रमन्तः स्वकक्ष्यासु ॥ १२ ॥
+
+Bhāskara I's bhāṣya explains that in 60 solar **years**, the planets in their respective orbits traverse a distance equal to the stellar circumference; not that their speed in a 48-minute Purāṇic muhūrta must be divided by 60. [Bhāskara I original, Kālakriyā 12](https://sa.wikisource.org/wiki/आर्यभटीयम्_भास्कर-विरचित-भाष्योपेतम्).
+
+Mathematically C_bha/C_sun = 60 is dimensionless. With equal angular velocity, tangent velocities would scale in the same direction as radii; with the equal linear-speed convention described by Bhāskara I, traverse-times scale instead. A velocity division by 60 requires a separately established numerator, clock, reference frame and physical transformation. The text gives no such correction to the Purāṇic A/B/C values.
+
+| Purāṇic rate | yoj/muhūrta | Uniform extrapolation yoj/day | Raw km/s at 12 | Raw km/s at 14.6 | Diagnostic ÷60 at 12 (km/s) | Diagnostic ÷60 at 14.6 (km/s) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | 3,170,000 | 95,100,000 | 13208.33 | 16070.14 | 220.14 | 267.84 |
+| B | 3,400,800 | 102,024,000 | 14170.00 | 17240.17 | 236.17 | 287.34 |
+| C | 4,501,125 | 135,033,750 | 18754.69 | 22818.20 | 312.58 | 380.30 |
+
+A's 220.14 km/s and B's 236.17 km/s at the alternate 12 km conversion happen to bracket the modern ~230 km/s galactic estimate; C's 312.58 km/s happens to lie within typical outward solar wind. These are different physical frames and components, with no textual mapping; at frozen 14.6 km the proposed A/60 is 267.84 km/s. A 60-fold divisor is therefore *not adopted*. Even the raw rates are apparent/path speeds within ancient source geometries, not measured motion in a heliocentric or Galactocentric inertial frame. No resolution of C's kṣaṇa discrepancy follows.
+
+## 6. Vāyu and spacecraft propulsion — distinguish the actual carrier from the medium
+
+Mahābhārata CE 12.315.43 names the *fourth* Vāyu as the one carrying celestial vehicles:
+
+> योऽसौ वहति देवानां विमानानि विहायसा ।
+> चतुर्थः संवहो नाम वायुः स गिरिमर्दनः ॥
+
+[Original CE](https://ambuda.org/texts/mahabharatam/12.315). As the [wind-domain chapter](index.html#pravaha-samvaha) separates, Saṃvaha is the epic's vehicle-carrier, while Pravaha in SS 2.3/12.73 concerns celestial rotation. Brahmāṇḍa Madhya 2.5.85 situates Saṃvaha above Soma below the ṛkṣas; variants and alternate wind assignments remain separate.
+
+Kasper's observed 35–50 km/s near-Sun transverse flows are magnetic-plasma dynamics. The coexistence of radial and transverse components is a useful analogy for multiple motions, but the solar wind largely moves outward and does not carry massive planets around the Sun. A planetary orbit cannot be inferred from its solar wind speed. NASA's [solar wind teaching document](https://solarsystem.nasa.gov/genesismission/educate/scimodule/data/briefing/STSolarWind.pdf) states the orbital effect is negligible.
+
+**HERTS** (Heliopause Electrostatic Rapid Transit System) is a serious NASA NIAC feasibility study of electric-sail propulsion. Positively biased tethers interact with solar-wind protons; momentum exchange supplies thrust, without a large conventional propellant load. The 2017 design study projected speeds of roughly 100–150 km/s and the 2019 NIAC study estimated about 10 years for 100 AU and less than 15 years to a ~120 AU heliopause. It is not a flown HERTS voyage, nor a high-speed vacuum tunnel. An electric sail couples to plasma, unlike a solar light sail, which couples to photons; their useful propulsion regimes differ. [NASA Phase II technical study](https://ntrs.nasa.gov/api/citations/20170001820/downloads/20170001820.pdf); [2019 feasibility slides](https://ntrs.nasa.gov/api/citations/20190031869/downloads/20190031869.pdf); [NASA final report](https://ntrs.nasa.gov/citations/20190000922); [NASA in-space propulsion overview](https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/).
+
+At an illustrative 121.6 AU distance from the Sun, a straight, sustained 100–150 km/s would take roughly 5.76–3.84 years one way (without acceleration/deceleration, Earth offset or boundary motion). A light signal takes about 16.86 hours one way; an ordinary causal round trip at light speed would take ~33.71 hours. These are bounds for that hypothetical distance, not Arjuna timings. HERTS acceleration and steering make its realistic model much slower than the constant-speed arithmetic; solar wind is not a bidirectional return conveyor.
+
+## 7. Arjuna's completed return: test the sequence, not isolated words
+
+| Witness | Actual evidence | Spacecraft analogy and limit |
+| --- | --- | --- |
+| Mahābhārata Indraloka journey | Mātali, horses, chariot; prior Nīlakaṇṭha velocity-related account | Vehicle motion with named support, not proof of electric sail or heliocentric destination |
+| Bṛhadāraṇyaka 3.3.2 | Indra/Suparṇa hands Pārikṣitas to Vāyu, which places them in itself; theological interpretations differ | A change of carrier at a boundary; not an observed plasma transport of travellers |
+| Bhāgavata 10.89.47–52, 60–61 | Lokāloka → darkness → Sudarśana opens path → light → agitated ocean → abode → return | The path-making object is distinct from the chariot. मनोजवं qualifies the disc; wind disturbs water, not stated to propel the returned vehicle. |
+| Harivaṃśa CE 104.4–7 | Arjuna asks how the long route was shortened and quick return achieved | Narrative explicitly poses a route/time anomaly; no measured distance, duration, gravitational condition or technical mechanism |
+| Harivaṃśa *1135 (Ś1 only) | योगशक्त्या is a variant answer, not in CE main text | No engineering specification or evidence of a wormhole |
+
+Original sources: [Bhāgavata 10.89.50](https://vedabase.io/en/library/sb/10/89/50/); [10.89.51, gateway along disc's path](https://vedabase.io/en/library/sb/10/89/51/); [10.89.52, ocean stirred by nabhasvat](https://vedabase.io/en/library/sb/10/89/52/); [Harivaṃśa critical text with star passages](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm). See the [solar-rate and gateway reconciliation](index.html#three-solar-rates-gateway) and [Arjuna travel operations](index.html#arjuna-travel-operations).
+
+A solar wind sail can accelerate a vehicle by momentum transfer, but cannot account for the reported direct dark-region opening, luminous transition, ocean crossing or rapid return without additional evidence. Heliopause crossing is neither instantaneous nor faster than light; no link is established between the actual heliopause and the Harivaṃśa gateway. A normal black-hole event horizon, which disallows outward causal escape, is incompatible with an ordinary return from inside; speculative traversable spacetime shortcuts are not observations of NASA probes. Brahmaloka attainment and yogic release remain distinct from bodily vehicle travel.
+
+## 8. Independent descriptive analysis of NASA's hourly Parker data
+
+NASA SPDF's hourly merged Parker product is **PSP_COHO1HR_MERGED_MAG_PLASMA**, DOI [10.48322/19ed-kz70](https://doi.org/10.48322/19ed-kz70). It includes good-quality SWEAP Solar Probe Cup L3I proton velocities/density/thermal speed and FIELDS RTN magnetic data plus trajectory ephemerides. RTN components are radial (R), tangential (T) and normal (N), not spacecraft or Galactic speeds. [NASA dataset documentation](https://data.nasa.gov/dataset/parker-solar-probe-psp-merged-magnetic-field-plasma-and-ephemeris-hourly-data); [CDAWeb product selector](https://cdaweb.gsfc.nasa.gov/cgi-bin/eval2.cgi?dataset=PSP_COHO1HR_MERGED_MAG_PLASMA&index=sp_phys); [NASA COHOWeb PSP selector](https://omniweb.gsfc.nasa.gov/coho/form/psp.html); [SPDF archival data guide](https://omniweb.gsfc.nasa.gov/coho/html/cw_data.html).
+
+**Actual retrieval, 31 December 2026:** the NASA COHOWeb listing form returned 360 hourly records, 2018-11-01 through 2018-11-15 inclusive (2018 day-of-year 305–319; UTC hour 00–23), during Parker's first solar encounter. Selected fields in listing order: year, day-of-year, hour, heliocentric distance (AU), IMF B_R, B_T, B_N and B magnitude (nT), proton V_R, V_T, V_N and speed (km/s), proton number density (cm⁻³). All 360 time keys were unique, and every day had 24 listings. A simple fill/range screen retained all 360 rows: 13 numeric columns, finite physical values, 0 < r < 1 AU, absolute velocity components and speed below 2,000 km/s, and density >0 and <100,000 cm⁻³. These are screening bounds, not a new instrument-error model. No gaps were filled and no data were removed. SPDF's preprocessed hourly product is the source, not an independent raw-instrument reduction.
+
+Quantiles below use linear interpolation at p(n−1) on sorted values (p = 0, 0.05, 0.50, 0.95, 1). Radius values are rounded to 0.01 AU in the public listing. No confidence intervals assuming independent hours are offered because consecutive samples are correlated and the orbit samples different streams and times.
+
+| Quantity | Minimum | P05 | Median | P95 | Maximum |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Radial V_R (km/s) | 237.1 | 263.32 | 331.0 | 522.22 | 553.5 |
+| Signed tangential V_T (km/s) | −78.0 | −27.11 | 15.05 | 52.655 | 77.2 |
+| Absolute tangential magnitude (km/s) | — | — | 18.3 | 54.81 | 78.0 |
+| Normal V_N (km/s) | −95.9 | −32.34 | −2.25 | 26.9 | 50.0 |
+| Proton speed (km/s) | 237.1 | 264.1 | 333.15 | 522.58 | 555.2 |
+| Proton number density (cm⁻³) | 25.2 | — | 216.75 | — | 494.8 |
+
+Only the median, P95 and maximum of the absolute tangential magnitude are reported. Heliocentric distance spans 0.17–0.34 AU.
+
+| Radius bin (AU) | Hours | Median V_R | Median signed V_T | Median absolute V_T | P95 absolute V_T | Maximum absolute V_T | Positive V_T |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0.17–0.18 | 113 | 317.7 | 40.3 | 40.3 | 68.12 | 77.2 | 110 |
+| 0.19–0.24 | 141 | 329.3 | 4.2 | 14.2 | 33.0 | 52.2 | 86 |
+| 0.25–0.34 | 106 | 351.7 | 7.6 | 13.05 | 39.8 | 78.0 | 70 |
+| All | 360 | 331.0 | 15.05 | 18.3 | 54.81 | 78.0 | 266 |
+
+Velocity columns are km/s. 43 of 113 near-Sun hours have absolute V_T between 35 and 50 km/s inclusive; 52 of 360 overall. The independent hourly calculation agrees qualitatively with enhanced near-Sun rotation; it does not reproduce the exact sampling or estimator used by Kasper et al. The signed near-Sun median is 40.3 km/s while the radial median is 317.7 km/s (ratio ≈7.88). Strong negative V_T (−78.0 km/s at 0.32 AU) also occurs, so neither an invariant 40-km/s tangential stream nor a rigidly rotating universal medium follows. The 77.2 km/s maximum positive V_T occurs at 0.17 AU, DOY 310 00 UTC, not the speed of Parker itself.
+
+| DOY (2018) | Hours | Median r (AU) | Median V_R | Median V_T | Median V_N | Median speed | Median density | Max absolute V_T |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 305 | 24 | 0.23 | 308.95 | −7.8 | 0.8 | 309.3 | 230.55 | 37.4 |
+| 306 | 24 | 0.21 | 293.55 | −4.3 | 3.2 | 293.75 | 286.4 | 36 |
+| 307 | 24 | 0.19 | 263.45 | 15.9 | 3.7 | 264.3 | 342.35 | 25.6 |
+| 308 | 24 | 0.18 | 293.05 | 33.4 | 3.1 | 293.65 | 373.95 | 49.8 |
+| 309 | 24 | 0.17 | 305.3 | 42.8 | 8.9 | 308.95 | 390.1 | 73.4 |
+| 310 | 24 | 0.17 | 322.8 | 48.25 | 8.6 | 328.95 | 361.7 | 77.2 |
+| 311 | 24 | 0.17 | 354.5 | 41.6 | −0.65 | 359 | 299.55 | 59 |
+| 312 | 24 | 0.185 | 406.3 | 19.25 | −10.6 | 409.7 | 175.45 | 60.1 |
+| 313 | 24 | 0.2 | 482.3 | 0.3 | −16.7 | 483.35 | 118.05 | 52.2 |
+| 314 | 24 | 0.22 | 377.8 | 18.75 | −0.85 | 379.55 | 96 | 37.3 |
+| 315 | 24 | 0.24 | 333.1 | 4 | −12.25 | 333.65 | 223.85 | 24 |
+| 316 | 24 | 0.265 | 352.95 | 11.45 | −15.1 | 353.5 | 156.4 | 34.9 |
+| 317 | 24 | 0.29 | 321.95 | 8.3 | −6.15 | 322.3 | 185.7 | 30.6 |
+| 318 | 24 | 0.31 | 358.1 | 14.45 | −1.2 | 359.55 | 150.85 | 64.6 |
+| 319 | 24 | 0.33 | 517.3 | −14.35 | −3.65 | 519.6 | 34 | 78 |
+
+Reproduction check: at [NASA COHOWeb PSP](https://omniweb.gsfc.nasa.gov/coho/form/psp.html), select **listing** (hourly), start 20181101, end 20181115, and the ten physical variables above in the stated order. Four example rows from the actual listing:
+
+| Year/DOY/hour UTC | r (AU) | B_R | B_T | B_N | B | V_R | V_T | V_N | Speed | Density |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2018/305/00 | 0.24 | −34.23 | 16.86 | 19.97 | 43.07 | 352.4 | −28.8 | 30.4 | 354.9 | 133.3 |
+| 2018/310/00 | 0.17 | −40.17 | 78.53 | 5.45 | 88.38 | 324 | 77.2 | 14 | 333.4 | 371.4 |
+| 2018/319/00 | 0.32 | 29.73 | −9.36 | 21.98 | 38.14 | 513.3 | −78 | −10.5 | 519.3 | 61.3 |
+| 2018/319/23 | 0.34 | 30.81 | −4.53 | 2.47 | 31.24 | 493.3 | −5.1 | −40 | 494.9 | 34.6 |
+
+**Reproduction algorithm:** extract the lines beginning with 2018, parse the 13 whitespace-delimited numbers, apply the above validity bounds, group on day-of-year and on r < 0.19, 0.19 ≤ r < 0.25, and r ≥ 0.25. Sort each selected variable (or its absolute value) and interpolate quantiles between adjacent ranks. Count signed V_T > 0 and 35 ≤ absolute V_T ≤ 50. This is a descriptive, single-encounter result; radius and time are not independently controlled. B components were retrieved but no magnetic correlation or switchback inference is asserted from these hourly means.
+
+**Still open:** retrieve high-cadence original SWEAP/FIELDS CDFs for switchback and measurement-uncertainty analysis; obtain Voyager dated PLS and PWS records before/after both heliopause crossings, distinguishing Voyager 1's unavailable PLS after its instrument failure from zero flow; test additional Parker encounters and their distinct radial regimes. The original CDF file endpoints did not supply downloadable rows through web retrieval, but the interactive COHOWeb listing did. The Voyager comparisons in §4 are instrument-team published measurements, not an independent reduction of Voyager raw telemetry. [MIT Voyager plasma archive](https://web.mit.edu/space/www/voyager.html); [NASA PWS data notes](https://cdaweb.gsfc.nasa.gov/misc/NotesV.html); [NASA IMAP mission](https://science.nasa.gov/mission/imap/).
+
+## 9. Decision register
+
+| Research question | Outcome |
+| --- | --- |
+| Any earlier discussion? | Yes: scholarly, traditional and modern proposed models documented individually; no verified exact synthesis of these specific tests identified. |
+| 32-fold solar extent | Explicitly supported in Vāsudeva, separate from Raghūttama's clock interpretation. |
+| 122 AU match | Conditional 12-km diameter numerical coincidence, not an independent prediction. Exact residuals reported for both probes. |
+| Frozen 14.6-km model | Unchanged; the literal geometry and alternate Vāsudeva diameter at 14.6 km do not match the heliopause. |
+| 60 ratio | Root and commentary recovered; velocity rescaling rejected absent independent derivation. |
+| Solar wind and celestial motion | Radial/transverse flow measured; not identified as Pravaha or Saṃvaha. |
+| Wind-supported vehicle | HERTS provides an independently studied physical analogy, not proof of Arjuna's propulsion. |
+| Gateway, shortened route, speed of mind | No calibrated journey time, distance, physical shortcut or unique velocity. Not solved. |
+| Spacecraft data analysis | 360/360 hourly Parker records analyzed; Voyager published results verified; raw high-cadence CDF and independent Voyager reduction remain open. |
+
+All source-specific positions, earlier Sanskrit witnesses and named exclusions remain intact. No new normalization, physical identity, manuscript-complete collation, or FTL claim is made.
+
+---
+
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
 31 December 2026 — Supplement to the existing Aśvin, Arjuna, cosmic-boundary and metrological investigations. The crucial distinction is that the epic expressly assigns celestial-vehicle carriage to **Saṃvaha**, whereas siddhāntic **Pravaha** is a common driver of celestial rotation. Neither is automatically an identified physical propulsion technology. All baseline cosmological positions, source-specific metrology and exclusions remain unchanged.
