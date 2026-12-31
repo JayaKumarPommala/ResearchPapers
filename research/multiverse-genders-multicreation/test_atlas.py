@@ -21,7 +21,20 @@ with sync_playwright() as p:
     anchors=page.locator('a[href^="#"]').evaluate_all('es=>es.map(e=>e.hash.slice(1))')
     assert not set(anchors)-set(ids)
     pages=page.locator('.page').evaluate_all('es=>es.map(e=>e.id)')
-    assert len(pages)==11
+    assert len(pages)==17
+    assert "Yoga Vāsiṣṭha" not in page.locator('body').inner_text()
+    assert "Multiverse, Gender and Multiple Creations" in page.title()
+    assert page.locator('.paths a').evaluate_all("as=>as.map(a=>a.hash)") == ['#worlds','#gender','#creations']
+    assert page.locator('#sanskrit blockquote[lang=sa]').count()==12
+    for destination in ['#worlds','#gender','#creations']:
+        page.click('.paths a[href="'+destination+'"]')
+        page.wait_for_selector(destination+':visible')
+        page.go_back()
+        page.wait_for_selector('#overview:visible')
+    for term,name in [('Bhangashwana','gender'),('kalpa','creations'),('Kakudmi','journeys'),('Koovagam','aravan'),('multiverse','worlds')]:
+        page.fill('#search',term)
+        page.press('#search','Enter')
+        page.wait_for_selector('#'+name+':visible')
     for key, n in [('chapter-2-3',36),('chapter-6-1-22',53)]:
         rows=page.locator(f'#{key} tbody tr td:first-child').all_text_contents()
         coverage=set()
@@ -38,7 +51,7 @@ with sync_playwright() as p:
             assert page.locator('.links [aria-current=page]').get_attribute('href')=='#'+name
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'), (width,name)
             assert page.evaluate('document.querySelector(".page:not([hidden])").getBoundingClientRect().top >= document.querySelector(".top").getBoundingClientRect().bottom-1'),(width,name)
-    page.locator('#search').fill('vyasa')
+    page.locator('#search').fill('counts')
     page.locator('#search').press('Enter')
     page.wait_for_selector('#counts:visible')
     page.select_option('#counts select','Texts')
@@ -72,7 +85,7 @@ with sync_playwright() as p:
     assert not errors,errors
     plain=browser.new_page(java_script_enabled=False)
     plain.goto(url)
-    assert plain.locator('.page:visible').count()==11
+    assert plain.locator('.page:visible').count()==17
     assert plain.locator('tbody tr').count()==63
     browser.close()
-    print(f'Passed 11 sections at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')
+    print(f'Passed 17 sections at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')

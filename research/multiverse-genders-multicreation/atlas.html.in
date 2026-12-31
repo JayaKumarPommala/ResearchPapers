@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#213c34">
-<meta name="description" content="Explore worlds within worlds, gender transformation and the return of epic stories in the Yoga Vāsiṣṭha. Compare 89 verses with the Mokṣopāya and shorter recension.">
-<title>Worlds and lives in the Yoga Vāsiṣṭha | Research Papers</title>
+<meta name="description" content="Explore the multiverse, gender and multiple creations in Hindu texts, from Yaśodā’s vision and Śikhaṇḍin’s exchange to the return of the cosmos across kalpas.">
+<title>Multiverse, Gender and Multiple Creations | Research Papers</title>
 <style>
 @@STYLE@@
 </style>
@@ -15,12 +15,12 @@
 <div class="shell" id="shell">
 <aside class="rail" aria-label="Study navigation">
   <div class="brandrow">
-    <a class="logo" href="#overview"><span class="monogram" lang="sa">यो</span><span><b>Yoga Vāsiṣṭha</b><small>Research atlas</small></span></a>
+    <a class="logo" href="#overview"><span class="monogram" lang="sa">अ</span><span><b>Multiverse</b><small>Gender · Multiple creations</small></span></a>
     <button id="mobile" aria-expanded="false" aria-controls="nav">☰ Menu</button>
   </div>
   <nav id="nav">
     <label for="search" class="caption">Find a topic</label>
-    <input id="search" type="search" placeholder="e.g. Vyāsa, gender, 2.3" autocomplete="off">
+    <input id="search" type="search" placeholder="e.g. Kṛṣṇa, Ilā, kalpa" autocomplete="off">
     @@NAV@@
     <p id="empty" role="status" hidden>No matching topic. <button class="text" id="reset">Clear search</button></p>
     <footer>30 Dec 2026 · Textual study<br>

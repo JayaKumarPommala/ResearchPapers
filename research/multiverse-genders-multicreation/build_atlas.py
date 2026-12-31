@@ -10,11 +10,14 @@ LIVE = f"https://jayakumarpommala.github.io/ResearchPapers/{SLUG}/"
 SOURCE = f"https://github.com/JayaKumarPommala/ResearchPapers/tree/{SLUG}/research/{SLUG}"
 read = lambda name: (ROOT / name).read_text(encoding="utf-8")
 render = MarkdownIt("commonmark").enable("table").render
-study = read("study.md")
+main_study = read("study.md")
+study = read("verse-guide.md")
 _, intro, first, second, war, other, bibliography = re.split(r"(?m)^## [^\n]+\n", study)
 _, devi, epic, puranas = re.split(r"(?m)^### [^\n]+\n", other)
 notes = second.split("### ")[1].strip().split("\n\n")[1:]
 urls = dict(re.findall(r"\[([^\]]+)\]\(<([^>]+)>\)", study))
+urls = {**dict(re.findall(r"\[([^\]]+)\]\(<([^>]+)>\)", main_study)),
+        **{k:v for k,v in urls.items() if 'sriramwallpapers' not in v}}
 def link(label, key):
     href = next(url for name, url in urls.items() if name.startswith(key))
     return f'<a href="{escape(href)}">{label} ↗︎</a>'
@@ -114,39 +117,76 @@ def page(group, slug, label, keywords, eyebrow, title, summary, body):
     heading = f'<div class="eyebrow">{eyebrow}</div><h1>{title}</h1><p class="lead">{summary}</p>' if title else ''
     sections.append((group,slug,label,keywords,heading+body))
 
-start = "Start here"
-themes = "Worlds and identities"
-textual = "Text comparison"
-overview = f"""
+overview = """
 <div class="hero">
- {ornament()}
  <div class="intro">
- <div class="eyebrow">Yoga Vāsiṣṭha · Sanskrit texts</div>
- <h1>Worlds within worlds</h1>
- <p>What changes when a world returns? Rāma asks how many worlds exist now. Bhuśuṇḍa remembers familiar people in different bodies and epic stories told again.</p>
- <p class="meta">89 verses &nbsp; · &nbsp; Two chapters &nbsp; · &nbsp; Three Sanskrit texts</p>
+  <div class="eyebrow">Hindu texts and traditions</div>
+  <h1>Multiverse, gender<br>&amp; multiple creations</h1>
+  <p>What changes from one world to the next? Explore the lives, bodies and stories that reappear across the epics, Purāṇas and Vedic texts.</p>
  </div>
+ """ + ornament() + """
 </div>
-<div class="callout"><div><div class="eyebrow">Gender and creation</div>
-<p>Three gods encounter their counterparts. Then the Goddess gives all three female forms and shows them a world containing themselves.</p></div><a href="#devi">Read the Devī Bhāgavata →</a></div>
-<div class="cards">
-<a class="card" href="#chapter-2-3"><span class="metric">36</span><small>Verses on worlds and Vyāsa</small></a>
-<a class="card" href="#chapter-6-1-22"><span class="metric">53</span><small>Verses in Bhuśuṇḍa’s account</small></a>
-<a class="card" href="#war"><span class="metric">7th</span><small>Composition of the Bhārata</small></a>
-<a class="card" href="#editions"><span class="metric">12th</span><small>Rāmāyaṇa of knowledge</small></a>
+<div class="paths">
+ <a href="#worlds">
+  <span class="symbol"><svg viewBox="0 0 84 54" aria-hidden="true"><circle cx="26" cy="29" r="19"/><circle cx="26" cy="29" r="14"/><circle cx="55" cy="20" r="16"/><circle cx="59" cy="38" r="11"/><ellipse cx="40" cy="28" rx="39" ry="11" transform="rotate(-21 40 28)"/><circle cx="26" cy="29" r="3" fill="currentColor"/><circle cx="55" cy="20" r="3" fill="currentColor"/></svg></span>
+  <h2>Multiverse</h2>
+  <p>Yaśodā sees herself inside her child’s mouth. Brahmā encounters another creator.</p>
+  <span class="go">Explore many worlds →</span>
+ </a>
+ <a href="#gender">
+  <span class="symbol"><svg viewBox="0 0 84 54" aria-hidden="true"><path id="face" d="M13 48 Q26 40 17 28 C5 4 37 -5 38 16 L37 19 L41 26 L36 27 L36 32 Q35 36 28 35 Q27 44 35 48 M28 19 Q32 16 35 19 M35 8 Q29 17 15 19 M12 50 H36"/><use href="#face" transform="translate(84 0) scale(-1 1)"/><path d="M42 37 L45 42 L42 47 L39 42 Z"/></svg></span>
+  <h2>Gender</h2>
+  <p>Bhaṅgāśvana makes a choice. Ilā lives in alternating forms. Arjuna takes a new role.</p>
+  <span class="go">Read their stories →</span>
+ </a>
+ <a href="#creations">
+  <span class="symbol"><svg viewBox="0 0 84 54" aria-hidden="true"><path d="M14 26 A28 23 0 0 1 69 20 L61 16 M69 20 L71 11 M70 28 A28 23 0 0 1 15 34 L23 38 M15 34 L13 43 M27 32 H57 M31 36 H53 M37 40 H47 M32 29 A10 10 0 0 1 52 29 Z M42 16 V10 M33 19 L29 14 M51 19 L55 14 M29 25 L23 24 M55 25 L61 24"/></svg></span>
+  <h2>Multiple creations</h2>
+  <p>When the cosmos returns after dissolution, do the Sun, Moon and living beings return as before?</p>
+  <span class="go">Follow the cycles →</span>
+ </a>
 </div>
+<div class="callout"><div><div class="eyebrow">Where the three themes meet</div>
+<p>The Goddess gives Brahmā, Viṣṇu and Śiva female forms. In the mirror of her toenail they recognize an entire world, including themselves.</p></div><a href="#devi">The mirror of Devī →</a></div>
 <div class="grid">
-<article class="panel"><h2>How many worlds exist now?</h2><p>Rāma distinguishes worlds that exist together from creations that follow one another. Vasiṣṭha answers with the image of layers in a plantain stem.</p><a href="#worlds">Explore the worlds →</a></article>
-<article class="panel"><h2>Who changes form?</h2><p>Compare Bhuśuṇḍa’s memory of men attaining womanhood with Śikhaṇḍin’s exchange and Arjuna’s life in Virāṭa’s court.</p><a href="#gender">Compare the accounts →</a></article>
+<article class="panel"><h2>How long is a visit to Brahmā?</h2><p>While Kakudmī waits for a musical performance to end, twenty-seven cycles of four ages pass back home.</p><a href="#journeys">Compare time across realms →</a></article>
+<article class="panel"><h2>From Irāvān to Aravān</h2><p>Arjuna’s son appears as a warrior in the Sanskrit epic. At Koovagam, transgender women remember him in a wedding and a day of mourning.</p><a href="#aravan">Explore the Tamil tradition →</a></article>
 </div>
-<div class="panel"><h2>Did the war recur seven times?</h2>
-<p>The Sanskrit counts the composition of the Bhārata. A separate passage about Arjuna counts the armies. Read the two side by side.</p><a href="#war">Examine the war passages →</a></div>
 """
-page(start,'overview','Overview','introduction multiverse','', '', '', overview)
-page(start,'counts','What recurs?','counts numbers episodes kalpas incarnation creation Vyāsa Bāṇa Rāma Kṛṣṇa',
-     'Evidence register','What does each number count?',
-     'The same number can refer to a person, a creation, a text or a battle. Select a category or follow a verse reference to its chapter guide.',
-     register()+'<p class="note">Each count follows the Yoga Vāsiṣṭha reading. The groups can overlap, and the two speakers describe different spans of time.</p>')
+page('Start here','overview','Overview','home study', '', '', '', overview)
+
+# The main study contains the topic pages. Keep the older verse guide addressable
+# separately, including its exact verse-range anchors.
+topics={}
+for chapter_md in re.split(r'(?m)^## ',main_study)[1:]:
+    name, summary, detail=chapter_md.strip().split('\n\n',2)
+    topics[name]=(summary,detail)
+
+def topic(group,slug,label,name,keywords,extra=''):
+    summary,detail=topics.pop(name)
+    body=render(detail).replace('<h3>','<h2>').replace('</h3>','</h2>')
+    body=body.replace('href="verse-guide.md"','href="#chapter-2-3"')
+    page(group,slug,label,keywords,group,name,summary,body+extra)
+
+topic('Multiverse','worlds','Many universes','Many universes',
+      'multiverse multiple universes brahmanda brahmaṇḍa brahma visnu vishnu narada dwaraka lokas eggs Mahāviṣṇu')
+topic('Multiverse','nested','Worlds within worlds','Worlds within worlds',
+      'multiverse Yashoda Yaśodā Krishna Kṛṣṇa Markandeya Kākabhuśuṇḍi Garuda Rāma Ramcharitmanas Ayodhya Vraja')
+topic('Multiverse','journeys','Time across realms','Time and journeys between realms',
+      'Kakudmi Revatī time relativity Lokāloka Krishna Arjuna Brahmā Mahavishnu Sudarshana')
+topic('Gender','gender','Embodiment and choice','Gender, embodiment and choice',
+      'gender transgender Shikhandi Shikhandin Śikhaṇḍin Sthūṇa Bhangasvana Bhangashwana Ila Sudyumna Nārada Arjuna Yuvanashva Brihannala pregnancy')
+topic('Gender','divine','Divine forms','Divine forms and the self',
+      'gender Mohini Ardhanarishvara Śiva Shiva Vishnu Visnu Upanishad')
+topic('Gender','aravan','Aravān at Koovagam','Aravān and the Koovagam festival',
+      'gender transgender tamil wedding Iravan Aravan Koovagam community festival Arjuna')
+topic('Multiple creations','creations','Creation and renewal','Multiple creations',
+      'multi creation multicreation sarga visarga dissolution pralaya kalpa Bhagavad Gita Rigveda Ṛgveda Brahmā yuga solar',
+      '<div class="note">For the distinction between realms within one creation and many separate cosmic eggs, see <a href="#worlds">Many universes</a>.</div>')
+topic('Multiple creations','recurrence','What returns?','What returns with a new creation?',
+      'recurring stories Ramayana Mahabharata Vyāsa Kākabhuśuṇḍi Vālmīki epic cycle',
+      '<div class="refs"><a href="#counts">Compare all 23 counts in the verse guide →</a></div>')
+
 plurality = verse('YV 2.3.5 · MU 2.3.5','वर्तमानाश्च याः सन्ति त्रैलोक्यगणकोटयः ।',
     'Vasiṣṭha speaks of countless groups of three-world systems that exist in the present.',yv2,mu2)
 change = verse('YV 6.1.22.49a · MU 6.23.48b','स्त्रीत्वं च शतशो यातान्पुंसश्चैव स्मराम्यहम् ।',
@@ -155,54 +195,100 @@ telling = verse('YV 6.1.22.27 · MU 6.23.27','एतत्तु सप्तम
     '“This, having been forgotten, is being composed for the seventh time.” The preceding verse identifies the work as the Bhārata.',yv6,mu6)
 army = verse('YV 6.1.52.31 · MU 6.56.33','अष्टादशात्राक्षौहिण्यो घटिष्यन्त्यत्र भीषणाः ।',
     'Eighteen formidable army divisions will assemble here.',link('Yoga Vāsiṣṭha 6.1.52', 'YV 6.1.52'),link('Mokṣopāya 6.56','GRETIL'))
-page(start,'sanskrit','Sanskrit passages','Devanagari stritva स्त्रीत्वं वर्तमानाश्च पुंसः 2.3.5 6.1.22.49 Arjuna',
-     'Passage reader','Four Sanskrit passages','Each excerpt is a half-verse from the Yoga Vāsiṣṭha. The links open the source text and the corresponding chapter in the Mokṣopāya. The English readings are interpretive.',
-     plurality+change+telling+army)
-page(themes,'worlds','Multiple worlds','multiverse kalpa brahmanda consciousness nested creation Yaśodā Krishna Markandeya Kākabhuśuṇḍi',
-     'Creation and consciousness','How many worlds exist now?',
-     'Rāma accepts that creations have come and gone. His question in verse 7 is more specific. How can there be many worlds at this very moment?',
-     plurality+"""<h2>Worlds inside people</h2>
-<p>Vasiṣṭha describes a being who dies and experiences a new world inwardly, in the very place where death occurred. Within that world are other people who experience further worlds of their own. The image is of a plantain stem, one layer enclosing another.</p>
-<p>The passage explains plurality through experience and consciousness. A modern reader might call this a multiverse, though the text offers no physical model for one.</p>"""+
-     render(notes[2])+'<h2>Seeing oneself inside a world</h2>'+render(epic.split("\n- [Virāṭa")[0])+render(puranas))
-page(themes,'gender','Gender and embodiment','transgender gender fluidity transition Śikhaṇḍin Shikhandi Arjuna Brihannala Bṛhannaḍā Sthūṇa स्त्रीत्वं',
-     'Body and identity','What does it mean to change form?',
-     'Bhuśuṇḍa remembers a son becoming a father, a friend becoming an enemy and men attaining womanhood. The verse leaves the circumstances of these changes open.',
-     change+'<p class="note">The Sanskrit describes repeated instances. It leaves open how many people were involved, whether a change occurred in one life or across lives, and how each person understood it.</p><h2>Two accounts from the Mahābhārata</h2>'+
-     render('- [Virāṭa'+epic.split('\n- [Virāṭa')[1])+
-     '<p>The distinction matters when relating these accounts to transgender experience today. The exchange changes two bodies. The court scene records how Arjuna describes a social role.</p>'+refs('<a href="#editions">Compare the shorter text →</a>','<a href="#devi">The three gods and the Goddess →</a>'))
-page(themes,'devi','The mirror of Devī','multiverse genders gender transformation Brahmā Viṣṇu Śiva Devī Bhāgavata Narada goddess',
-     'Devī Bhāgavata · Book 3','The three gods see themselves',
-     'In the story Brahmā tells Nārada, a question about other worlds becomes a question about who the observer is.',
-     '<div class="panel">'+render(devi)+'</div><h2>Three moments in the narrative</h2>'+
-     ''.join(f'<article class="verse"><div class="eyebrow">{loc}</div><h3>{title}</h3><p>{desc}</p>{link("Read the Sanskrit",loc)}</article>' for loc,title,desc in [
-        ('3.3.15–29','Another Brahmā','Brahmā, Śiva and Viṣṇu are still travelling together when they see a second four-faced creator. At Kailāsa and Vaikuṇṭha they see counterparts of Śiva and Viṣṇu too.'),
-        ('3.4.6–9','A world in a reflection','After the Goddess changes their forms, the gods see themselves inside a cosmos reflected in her toenail. Like Yaśodā seeing herself in Kṛṣṇa’s mouth, each observer is also part of the scene.'),
-        ('3.6.4–7','When creation dissolves','The Goddess places distinctions of gender within creation. The passage shifts from an account of changing forms to the conditions under which such distinctions arise.')]))
-page(themes,'war','The Kurukṣetra war','Mahabharata Arjuna Bhārata Vyāsa army days 18 divisions battles 11 7',
-     'Mahābhārata · Arjuna','Did the war recur seven times?',
-     'The passage counts seven compositions of the Bhārata. It leaves the number of Kurukṣetra wars open.',
+page('Multiple creations','war','The Kurukṣetra war','Mahabharata Arjuna Bhārata Vyāsa army days 18 divisions battles 11 7',
+     'Epic narratives','Did the war recur seven times?',
+     'The Mahābhārata counts armies and days. A later account describes the seventh composition of the Bhārata. These passages leave the number of Kurukṣetra wars open.',
+     '<div class="grid"><article class="panel"><h2>Seven and eleven</h2><p>Seven divisions join the Pāṇḍavas and eleven join Duryodhana.</p>'+link('Mahābhārata 5.19.13, 27','Mahābhārata 5.19')+'</article><article class="panel"><h2>Eighteen days</h2><p>A single verse gives the number of divisions and the duration of the battle.</p>'+link('Mahābhārata 15.16.3','Mahābhārata 15')+'</article></div>'+
+     '<h2>Comparing the retelling</h2><p>In the Yoga Vāsiṣṭha (YV) and the corresponding Mokṣopāya (MU) passage, Bhuśuṇḍa remembers a lost composition.</p>'+
      telling+render(war.split('| Question')[0])+army+wrap_table(render('| Question'+war.split('| Question')[1]),'war'))
-page(textual,'chapter-2-3','2.3 · Rāma and Vyāsa','Vasiṣṭha worlds 36 verses Śuka liberation brahma chapter Sanskrit',
+
+reading='Across traditions'
+topic(reading,'devi','The mirror of Devī','The mirror of Devī',
+      'gender multiverse creation Devi Bhagavata trimurti Brahmā Śiva śakti Vishnu transformation')
+reader=[
+    ('Devī Bhāgavata 9.3.17','प्रत्येकं प्रतिब्रह्माण्डं ब्रह्मविष्णुशिवादयः ॥',
+     'In each cosmic egg there are Brahmā, Viṣṇu, Śiva and the other deities.','Devī Bhāgavata 9.3'),
+    ('Bhāgavata Purāṇa 3.11.41','लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशय: ॥',
+     'Within it one can discern further clusters of cosmic eggs in their millions.','Bhāgavata Purāṇa 3.11'),
+    ('Mahābhārata 13.12.45','स्त्रीत्वमेव वृणे शक्र प्रसन्ने त्वयि वासव ॥',
+     'Bhaṅgāśvana answers Indra, “Since you are pleased with me, I choose womanhood.”','Mahābhārata 13.12'),
+    ('Śvetāśvatara Upaniṣad 4.3','त्वं स्त्री पुमानसि त्वं कुमार उत वा कुमारी ।',
+     'The divine is addressed as woman and man, boy and girl.','Śvetāśvatara Upaniṣad 4.3'),
+    ('Śiva Purāṇa · Śatarudra Saṃhitā 3.8','अर्द्धनारीनरो भूत्वा ततो ब्रह्मान्तिकं हरः ।',
+     'Śiva comes before Brahmā in a form that is half woman and half man.','Śiva Purāṇa,'),
+    ('Ṛgveda 10.190.3','सूर्याचन्द्रमसौ धाता यथापूर्वमकल्पयत् ।',
+     'The arranger set out the Sun and Moon as before.','Ṛgveda 10.190.3'),
+    ('Bhagavad Gītā 9.7','कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥',
+     'Read with the first half of the verse, beings return to Kṛṣṇa’s nature at a kalpa’s end and he brings them forth again at its beginning.','Bhagavad Gītā 9.7'),
+    ('Bhāgavata Purāṇa 12.4.2','चतुर्युगसहस्रं तु ब्रह्मणो दिनमुच्यते ।',
+     'A thousand cycles of four ages are called a day of Brahmā.','Bhāgavata Purāṇa 12.4.'),
+]
+def excerpts(items):
+    return ''.join(verse(label,sa,summary,link('Source text',key)) for label,sa,summary,key in items)
+
+page(reading,'sanskrit','Sanskrit passages','original Devanagari Sanskrit स्त्रीत्वं सर्ग कल्प Ṛgveda Upaniṣad Mahabharata BG',
+     'Passage reader','Sanskrit passages by theme',
+     'Read the excerpts in Devanāgarī alongside short English readings. Each link opens the verse or its surrounding chapter.',
+     '<h2>Many universes</h2>'+excerpts(reader[:2])+
+     '<h2>Gender and form</h2>'+excerpts(reader[2:5])+
+     '<h2>Creation and return</h2>'+excerpts(reader[5:])+
+     '<h2>Further readings from the Yoga Vāsiṣṭha</h2><p>YV identifies the Yoga Vāsiṣṭha and MU the parallel passage in the Mokṣopāya.</p>'+plurality+change+telling+army)
+
+def source_list():
+    grouped={}
+    for name,href in urls.items():
+        if 'योगवासिष्ठ' in href or 'moksop' in href or 'doc841763' in href or 'doc855728' in href:
+            continue
+        if 'mahabharatam' in href or 'महाभारतम्' in href or '/bg/' in href:
+            category='Mahābhārata and Bhagavad Gītā'
+        elif 'ऋग्वेद' in href or 'उपनिष' in href:
+            category='Vedic hymns and Upaniṣads'
+        elif '/sb/' in href:
+            category='Bhāgavata Purāṇa'
+        elif 'पुराणम्' in href:
+            category='Devī Bhāgavata and Śiva Purāṇa'
+        else:
+            category='Devotional works and living traditions'
+        grouped.setdefault(category,{})
+        if href in grouped[category]:continue
+        if name == '6.19.1': name = 'Mahābhārata 6.19.1'
+        grouped[category][href]=name
+    groups=[]
+    for category,items in grouped.items():
+        anchors=''.join(f'<li><a href="{escape(href)}">{escape(label)}</a></li>' for href,label in items.items())
+        groups.append(f'<section class="panel"><h3>{category}</h3><ul>{anchors}</ul></section>')
+    return '<div class="grid">' + ''.join(groups)+'</div>'
+
+def document_link(name, label):
+    base=SOURCE.replace("/tree/","/blob/")
+    return f'<a href="{base}/{name}">{label} ↗︎</a>'
+
+topic(reading,'sources','Sources and method','Sources and method',
+      'bibliography evidence text links methods download markdown',
+      '<div class="refs">'+document_link('study.md','Main study')+document_link('verse-guide.md','Supplementary verse guide')+
+      f'<a href="{SOURCE}">Source branch ↗︎</a></div><h2>Browse the sources</h2>'+source_list()+
+      '<h2>Verse guide editions</h2>'+render(bibliography))
+assert not topics
+
+textual = 'Appendix · Verse guides'
+page(textual,'counts','What recurs?','Yoga Vasistha counts numbers episodes kalpas incarnation creation Vyāsa Bāṇa Rāma Kṛṣṇa',
+     'Yoga Vāsiṣṭha · Numerical register','What does each number count?',
+     'The same number can refer to a person, a creation, a text or a battle. Select a category or follow a verse reference to the corresponding passage.',
+     register()+'<p class="note">The rows follow the Yoga Vāsiṣṭha reading. The groups can overlap, and the two speakers describe different spans of time.</p>')
+
+page(textual,'chapter-2-3','2.3 · Rāma and Vyāsa','Yoga Vasiṣṭha worlds 36 verses Śuka liberation brahma chapter Sanskrit',
      'Verse guide · 36 verses','Vasiṣṭha answers Rāma',
      'Compare Yoga Vāsiṣṭha (YV) 2.3 with Mokṣopāya (MU) 2.3. The numbers diverge after verse 10.',
      chapter(first,[yv2,mu2]))
-page(textual,'chapter-6-1-22','6.1.22 · Bhuśuṇḍa','creations meru astronomy 53 verses Bhusunda 6.23 manvantara Sanskrit',
+page(textual,'chapter-6-1-22','6.1.22 · Bhuśuṇḍa','Yoga Vasistha creations meru astronomy 53 verses Bhusunda 6.23 manvantara Sanskrit',
      'Verse guide · 53 verses','Bhuśuṇḍa remembers other creations',
      'Yoga Vāsiṣṭha (YV) 6.1.22 corresponds to Mokṣopāya (MU) 6.23. LY identifies the shorter Laghu-Yogavāsiṣṭha.',
      chapter(second.split('### ')[0],[yv6,mu6,ly]))
-page(textual,'editions','Readings and commentary','Ramayana Valmiki Laghu Mokṣopāya editions variants 12th 6.1.164',
+page(textual,'editions','Readings and commentary','Yoga Vasistha Ramayana Valmiki Laghu Mokṣopāya editions variants 12th 6.1.164',
      'Text and commentary','The shorter account',
      'The Laghu-Yogavāsiṣṭha preserves some of the numerical claims and leaves others out. Its commentary also explains which Rāmāyaṇa the speaker has in mind.',
      refs(ly,yv6,mu6)+''.join('<article class="verse">'+render(n)+'</article>' for n in notes)+
      '<h2>Why the numbering shifts</h2><p>Both long versions discuss the same episodes. Where one version condenses a description or adds an image, later verses can differ in number. For instance, the line on womanhood begins verse 49 in one text and ends verse 48 in the other.</p>')
-page(textual,'sources','Sources and method','bibliography GRETIL Sanskrit evidence original texts editions methodology download markdown',
-     'Research notes','Sources and method',
-     'The guide compares 89 verses in two chapters by grouping related lines together. It uses digital editions and transcriptions. This comparison cannot establish a date for any event.',
-     '<div class="panel">'+render(bibliography)+'</div><h2>Other passages cited</h2><ul>'+
-     ''.join(f'<li><a href="{escape(href)}">{escape(name)}</a></li>' for name,href in urls.items() if href not in bibliography)+
-     f'</ul><div class="refs"><a href="{SOURCE.replace("/tree/","/blob/")}/study.md">Read the full Markdown study ↗︎</a><a href="{SOURCE}">Browse the source files ↗︎</a></div>')
-
 nav=[]
 pages=[]
 active=None

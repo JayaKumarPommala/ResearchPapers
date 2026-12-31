@@ -1,20 +1,19 @@
-# Worlds within worlds
+# Multiverse, gender and multiple creations
 
-[Open the study](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#overview) · [Read the manuscript](study.md) · [Check the texts and numbering](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#sources)
+[Open the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#overview) · [Read the main study](study.md) · [Read the verse guide](verse-guide.md)
 
-This atlas follows the two discussions in the *Yoga Vāsiṣṭha* about worlds, changes of form and the return of epic narratives. The verse guides compare 2.3 and 6.1.22 with *Mokṣopāya* 2.3 and 6.23. They also identify the relevant passages and commentary in the *Laghu-Yogavāsiṣṭha*.
+This study compares three questions in Hindu texts and living traditions. How many worlds can exist at once? How do stories of changing bodies and social roles describe a person’s choices? What returns when a new creation begins?
 
-## Explore
+## Explore the themes
 
-- [Numerical register](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#counts)
-- [Four Sanskrit passages](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#sanskrit)
-- [Multiple worlds](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#worlds)
-- [Gender and embodiment](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#gender)
-- [The mirror of Devī](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#devi)
-- [The Kurukṣetra war](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#war)
-- [Vasiṣṭha and Rāma](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#chapter-2-3)
-- [Bhuśuṇḍa’s account](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#chapter-6-1-22)
-- [Shorter readings and commentary](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#editions)
+| Theme | Readings |
+| --- | --- |
+| Multiverse | [Many universes](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#worlds) · [Worlds within worlds](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#nested) · [Time across realms](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#journeys) |
+| Gender | [Embodiment and choice](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#gender) · [Divine forms](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#divine) · [Aravān at Koovagam](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#aravan) |
+| Multiple creations | [Creation and renewal](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#creations) · [What returns?](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#recurrence) · [The Kurukṣetra war](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#war) |
+| Across traditions | [The mirror of Devī](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#devi) · [Sanskrit passages](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#sanskrit) · [Sources and method](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#sources) |
+
+The appendix preserves the earlier Yoga Vāsiṣṭha research. It includes [23 numerical references](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#counts), grouped guides to [2.3](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#chapter-2-3) and [6.1.22](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#chapter-6-1-22), and [notes on the shorter recension](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#editions).
 
 ## Build and verify
 
@@ -29,4 +28,4 @@ python build_atlas.py
 python test_atlas.py
 ```
 
-The builder reads `study.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.
+The builder reads `study.md`, `verse-guide.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.

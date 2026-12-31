@@ -13,19 +13,31 @@
     el(btn.getAttribute('aria-controls')).hidden = !open
   }
   all('.group button').forEach(btn=>btn.onclick=()=>setPanel(btn,btn.getAttribute('aria-expanded')!=='true'))
+  const appendix = all('.group button').at(-1)
+  setPanel(appendix,false)
   const topics = links.map((a,i) => normalize([a.textContent,a.dataset.keywords,pages[i].querySelector('h1').textContent].join(' ')))
   function findTopics(){
     const words = normalize(search.value).split(' ')
     links.forEach((a,i)=>a.hidden = !words.every(w=>topics[i].includes(w)))
     all('.group').forEach(g=>{
       g.hidden=!g.querySelector('a:not([hidden])')
-      if(!g.hidden) setPanel(g.querySelector('button'),true)
+      if(!g.hidden){
+        const button=g.querySelector('button')
+        setPanel(button,button!==appendix || !!search.value || !!g.querySelector('[aria-current]'))
+      }
     })
     el('empty').hidden = links.some(a=>!a.hidden)
   }
   search.oninput = findTopics
   search.onkeydown = e=>{
-    if(e.key==='Enter') links.find(a=>!a.hidden)?.click()
+    if(e.key==='Enter'){
+      const visible=links.filter(a=>!a.hidden)
+      const q=normalize(search.value)
+      const match=visible.find(a=>normalize(a.textContent)===q)
+        || visible.find(a=>normalize(a.closest('.group').querySelector('button').textContent)===q)
+        || visible.find(a=>a.hash!=='#overview') || visible[0]
+      match?.click()
+    }
     if(e.key==='Escape'){ search.value='';findTopics() }
   }
   el('reset').onclick=()=>{search.value='';findTopics();search.focus()}
@@ -83,7 +95,7 @@
     const btn=a.closest('.group').querySelector('button')
     setPanel(btn,true)
     el('crumb').textContent=btn.textContent+' / '+a.textContent
-    document.title=a.textContent+' · Yoga Vāsiṣṭha | Research Papers'
+    document.title=(i===0 ? '' : a.textContent+' · ')+'Multiverse, Gender and Multiple Creations | Research Papers'
     if(target && target!==page && target.closest('.page')){
       reset[page.id]?.()
       target.scrollIntoView({block:'center'})

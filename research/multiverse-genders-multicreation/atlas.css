@@ -97,3 +97,29 @@ h1,h2,h3{break-after:avoid}.table{overflow:visible}.cards{grid-template-columns:
 tr[id]{scroll-margin-top:85px}
 @media(max-width:900px){tr[id]{scroll-margin-top:130px}}
 @media(max-width:670px){.ornament{top:36px}.hero .eyebrow{min-height:34px}tr:target{background:#fff1d7}}
+/* The three subjects share the opening view. */
+.hero .intro{width:71%}
+.hero h1{font-size:clamp(2rem,3.86vw,4rem);text-wrap:initial}
+.hero p{margin-bottom:0}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.paths a{display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding:clamp(17px,1.8vw,28px);text-decoration:none;color:inherit;background:var(--light);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.paths a:hover,.paths a:focus-visible{border-color:#6e9078;background:#fcfdf6}
+.paths h2{font-size:clamp(1.26rem,1.78vw,1.85rem);margin:0}
+.paths .symbol{height:42px}
+.paths svg{height:100%;width:auto;stroke:#97682e;fill:none;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.paths p{font-size:.925rem;line-height:1.58;margin:0 0 .25rem;color:#364d43}
+.paths .go{margin-top:auto;color:#26634e;font-size:.9rem;font-weight:620}
+.paths a:hover .go{text-decoration:underline;text-underline-offset:3px}
+.page:not(#overview)>h2{font-size:clamp(1.4rem,2vw,1.9rem);max-width:48ch}
+.page:not(#overview)>p:not(.lead){max-width:81ch}
+.page:not(#overview)>p>a{font-size:.94em}
+.page>ol{max-width:78ch;padding-left:1.55em}
+.page>ol li::marker{font-weight:650;color:var(--copper)}
+#sources .panel ul{margin-bottom:.15rem}
+#sources .panel li{font-size:.9rem;margin-bottom:.36rem}
+#sources h3{font-size:1.22rem}
+@media(max-width:1100px){.hero h1{font-size:clamp(1.95rem,3.5vw,3.7rem)}.hero .intro{width:77%}.hero .ornament{width:23%}.paths{gap:11px}.paths a{padding:16px}.paths p{font-size:.91rem}}
+@media(max-width:740px){.paths{grid-template-columns:1fr}.paths a{display:grid;grid-template-columns:50px minmax(0,1fr);gap:5px 14px}.paths .symbol{width:50px;align-self:start;grid-row:1/4}.paths svg{width:100%;height:auto}.paths h2,.paths p,.paths .go{grid-column:2}.paths h2{font-size:1.34rem}.paths p{font-size:.9rem}.paths .go{font-size:.86rem}}
+@media(max-width:670px){.hero .ornament{width:54px;top:36px}.hero .intro{width:100%}.hero h1{font-size:clamp(1.55rem,7.05vw,2.45rem);margin:.45em 0}.hero .eyebrow{min-height:34px;max-width:72%}.hero p{font-size:.9rem}.logo small{font-size:.71rem}}
+@media(max-width:358px){.paths a{display:flex}.paths .symbol{display:none}.hero{padding:20px 16px}.hero h1{font-size:1.38rem}.logo{gap:7px}.logo small{font-size:.66rem}}
+@media print{.paths a{box-shadow:none;break-inside:avoid}.paths{gap:8px}.hero .intro{width:auto}}
