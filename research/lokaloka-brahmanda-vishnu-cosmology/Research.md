@@ -30,6 +30,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Three-motion-rate reconciliation and Vāyu gateway](index.html#three-solar-rates-gateway)
 - [NASA probes, Lokāloka and Vāyu: observation and falsification audit](index.html#nasa-probe-audit)
 - [Garuḍa, Vāyu and the gateway: carrier transfer versus plasma connectivity](index.html#garuda-vayu-plasma-gateway)
+- [Gross carriers, the Brahmāṇḍa boundary and Vāyu: material-state and plasma test](index.html#gross-carrier-boundary)
 
 ## Evidence policy
 
@@ -2534,6 +2535,229 @@ The operational difference is decisive: if a new carrier can traverse an otherwi
 | Hypothesis as proven ancient technology | None | No modern instrument observation of the narrative events, measured timings, or construction record; no falsification threshold for the Sanskrit–physics identity |
 
 **Conclusions:** A carrier handoff due to restricted access and an independently documented Vāyu-opened passage are explicit classical interpretations. There is an additional directly attested Moon gate, with Raṅgarāmānuja explicitly connecting the return to Chāndogya's Vāyu path. In science, actual plasma matter can move through field-connected regions, including from Earth to Moon, and a modern multi-stage crewed mission uses a carrier handoff and docking passage. These are different classes of evidence. They strengthen the plausibility of investigating a carrier/medium/interface model, not a historical claim of spacecraft, plasma portals, or faster-than-light transportation. All frozen cosmographic coordinates and previously rejected numerical rescalings remain untouched. No exhaustive manuscript collation, raw reduction of MMS/ARTEMIS/Kaguya records, mechanical reconstruction of Garuḍa or calibrated speed of mind is claimed.
+
+---
+
+# Gross carriers, the Brahmāṇḍa boundary and Vāyu: material-state and plasma test
+
+31 December 2026 — focused investigation of the restriction in the [Garuḍa–Vāyu handoff](index.html#garuda-vayu-plasma-gateway), with independent comparison to [Arjuna's returned journey](index.html#arjuna-travel-operations). This is an additive investigation: every previously frozen coordinate, manuscript distinction, yojana convention and rejected rescaling remains unchanged.
+
+**Principal new finding:** Bṛhadāraṇyaka 2.3.2–3 supplies the material-category distinction needed to understand 3.3.2. Śaṅkara calls a formed thing compact and bounded, capable of being obstructed by another thing; he describes Vāyu and ākāśa as unformed and pervasive. Bṛhadāraṇyaka 3.7.2 and Śaṅkara's gloss independently identify Vāyu as the Sūtra connecting the two worlds, associated with the seventeenfold liṅga (subtle embodiment). Sureśvara's Vārttika on 3.7 reinforces this connection and treats the named winds as differentiated manifestations. This is a substantially stronger textual explanation of the transfer than a literal vacuum-suction model. It is not proof of an electromagnetic field, ionization, a plasma chamber or a mechanical spacecraft.
+
+## 1. The governing distinction: formed versus unformed, not merely heavy versus light
+
+Bṛhadāraṇyaka Upaniṣad 2.3.1 introduces two forms:
+
+> द्वे वाव ब्रह्मणो रूपे मूर्तं चैवामूर्तं च मर्त्यं चामृतं च स्थितं च यच्च सच्च त्यच्च ॥ १ ॥
+
+2.3.2 identifies the formed category by excluding two elements:
+
+> तदेतन्मूर्तं यदन्यद्वायोश्चान्तरिक्षाच्चैतन्मर्त्यमेतत्स्थितमेतत्सत्तस्यैतस्य मूर्तस्यैतस्य मर्त्यस्यैतस्य स्थितस्यैतस्य सत एष रसो य एष तपति सतो ह्येष रसः ॥ २ ॥
+
+2.3.3 identifies the complementary category:
+
+> अथामूर्तं वायुश्चान्तरिक्षं चैतदमृतमेतद्यदेतत्त्यत्तस्यैतस्यामूर्तस्यैतस्यामृतस्यैतस्य यत एतस्य त्यस्यैष रसो य एष एतस्मिन्मण्डले पुरुषस्त्यस्य ह्येष रस इत्यधिदैवतम् ॥ ३ ॥
+
+**Śaṅkara on 2.3.2:** the formed entity has mutually aggregated parts; it is compact (घनं संहतम्), delimited (परिच्छिन्नम्), and can encounter obstruction from something else. His own concrete example is a pot encountering a pillar or wall (यथा घटः स्तम्भकुड्यादिना). The three elements remaining after excluding Vāyu and antarīkṣa are earth, water and fire. This directly clarifies why he uses mūrtatva to explain the failure of the first bearer in 3.3.2. The issue is form, delimitation and obstruction, not just weight, thrust or speed.
+
+**Śaṅkara on 2.3.3:** the other two elements are not delimited in the same way; he uses व्यापि, अपरिच्छिन्नम् and explains their pervasiveness. The passage proceeds to the subtle Hiraṇyagarbha/prāṇa associated with the solar sphere, not to a quantitative solar-wind theory. The preceding 2.3.1 gloss explicitly distinguishes the two conditioned forms from ultimate, unconditioned Brahman. Thus amūrta is not a license to equate Vāyu with absolute, indestructible energy. It also cannot mean that the molecules of a physical gas have no mass or that they experience no obstruction.
+
+**Sureśvara, Bṛhadāraṇyakabhāṣyavārttika 2.3.27–28:**
+
+> क्षितिर्जलं तथा वह्निरित्येतन्मूर्तमुच्यते ।
+> भूतद्वयममूर्तं च वायुश्चाऽऽकाशमेव च ॥ २७ ॥
+> मूर्तं मर्त्यं स्थितं सच्च क्षित्यबग्नित्रयं विदुः ।
+> अमूर्तामृतयत्त्यत्तु वाय्वाकाशद्वयं स्मृतम् ॥ २८ ॥
+
+In 2.3.29–36 he elaborates the linked properties: the formed category is bounded, perceptible and destructible; the unformed category is described as pervasive and without a manifest determinate form. These are his exegetical categories, not a modern periodic table or a demonstrated particle ontology.
+
+| Textual category | Śaṅkara/Sureśvara's stated properties | Consequence for the 3.3.2 reading |
+| --- | --- | --- |
+| मूर्त (mūrta) | Compact aggregation, bounded form, capable of obstruction | The bird-formed first bearer cannot continue through the stated seam |
+| अमूर्त (amūrta) | Vāyu and ākāśa; pervasive, not individually delimited in the same manner | The Vāyu carrier need not be constrained as the bounded bird is |
+| सूत्रात्मन् | Collective subtle connection of beings and worlds | The traveller's relation to Vāyu matters, not only the size of an aircraft |
+| Unconditioned Brahman | Beyond both conditioned categories in Śaṅkara 2.3.1 | Do not equate it with physical vacuum, field or plasma |
+
+Sources: [Bṛhadāraṇyaka 2.3.1–3 with Śaṅkara, original Sanskrit](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/2/) (around lines 305–315); [Sureśvara, Vārttika 2.3.27–36](https://advaitasharada.sringeri.net/read/brihadaranyakabhashya-vartika/2-3/). The inference relating these separate passages to 3.3.2 is ours; Śaṅkara does not explicitly cross-reference 2.3.2 in that particular sentence.
+
+## 2. The actual boundary: restriction, change of bearer, and incorporation
+
+Bṛhadāraṇyaka 3.3.2, central connected passage (Kāṇva text; Madhyandina parallel Śatapatha 14.6.3.2 is already collated):
+
+> तद्यावती क्षुरस्य धारा यावद्वा पक्षिकायाः पत्रं तावानन्तरेणाकाशस्तानिन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत्तान्वायुरात्मनि धित्वा तत्रागमयद्यत्राश्वमेधयाजिनोऽभवन्नित्येवमिव वै स वायुमेव प्रशशंस तस्माद्वायुरेव व्यष्टिर्वायुः समष्टिरप पुनर्मृत्युं जयति य एवं वेद ।
+
+The presentation has five ordered operations: approach; extremely narrow intervening space; handoff by the bird-form bearer; Vāyu receives the travellers into itself; arrival at the Aśvamedha sacrificers' destination. The concluding doctrine of individual and collective Vāyu is part of this same narrative; it must not be dropped when deriving the mechanism.
+
+Śaṅkara, 3.3.2, explains the gap as between the egg's two shell-parts, and the bird's inability to pass with the short phrase मूर्तत्वान्नास्त्यात्मनो गतिस्तत्रेति. He then explains incorporation with स्वात्मभूतान्कृत्वा: the travellers are made Vāyu's own. His identification of Indra here is the Aśvamedha fire in bird form. Vāsudevaprakāśikā gives the matching explanation of the inability of the gross bearer to go out through the specified opening, explicitly using स्थूलत्व; Vāyu is identified as the Sūtra whose principal aspect is activity.
+
+**Madhva/Raghūttama must remain an independent theological variant.** The quoted Tattva-saṃhitā gives openings previously made by Hari, not an invention made by the travelling bird. Raghūttama identifies the bird as Garuḍa and says अत्र वायुशब्देन चतुर्मुखो विवक्षितः (in this context four-faced Brahmā is intended by Vāyu). The received traveller is within the receiving divine bearer. This has the same functional handoff topology but is not the same ontology as the Advaita Sūtrātman account. The quoted Tattva- and Parama-saṃhitā witnesses remain quotations preserved by Madhva, not independently recovered editions.
+
+| Possible restriction | Textual judgment |
+| --- | --- |
+| Existence of a very narrow seam | Explicit simile in the Upaniṣad; Śaṅkara explains it as a shell interstice |
+| Gross/form-bound bearer unable to pass | Explicit in Śaṅkara and Vāsudeva; not independently measured |
+| Transfer of travellers rather than simply a changed trajectory | Explicit in mūla; incorporation clarified in commentaries |
+| The bird is literally a manufactured vehicle | Not established; commentator identities differ |
+| The travellers' gross atoms are ionized or converted into a field | Not stated |
+| A pressure difference or vacuum pulls them across | Not stated |
+| An exact aperture width, permeability coefficient, field strength or passage speed | Not supplied |
+
+A razor edge or a fly's wing is a comparative expression, not a calibrated metre value. If one assumes a literal material aperture with width W, a rigid bounded object's effective transverse dimension D would have to fit, D ≤ W, absent deformation or an opening change. That is only a geometric toy model; the text gives neither W nor D. The distinction in 2.3 means merely choosing a smaller width for plasma is insufficient: the categories are fundamentally different within the commentary.
+
+Sources: [Śaṅkara, Bṛhadāraṇyaka 3.3.2](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/) (around lines 285–289); [Vāsudevaprakāśikā on Śatapatha 14.6.3.2](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/) (around lines 386–388); [Raghūttama Ṭippaṇī](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani) (line 613); earlier [Vāyu crossing source ledger](index.html#vayu-brahmanda-crossing).
+
+## 3. The Sūtra is the explicit connection between the two worlds
+
+The same third adhyāya supplies the missing positive account. Bṛhadāraṇyaka 3.7.2, beginning:
+
+> स होवाच वायुर्वै गौतम तत्सूत्रं वायुना वै गौतम सूत्रेणायं च लोकः परश्च लोकः सर्वाणि च भूतानि सन्दृब्धानि भवन्ति ।
+
+Yājñavalkya identifies Vāyu as the thread by which this world, the other world and all beings are held together. The continuation gives the disaggregation of a dead person's limbs as an illustration. Śaṅkara explains this as a thread-like sustaining principle rather than merely the movement of atmospheric wind. His gloss connects Vāyu to the subtle, space-like support of the elements and says the seventeenfold liṅga is constituted by it, bearing karmic dispositions; the seven groups of differentiated Maruts are compared with waves of an ocean. The key phrase is सप्तदशविधं लिङ्गं. The individual and aggregate forms are expressly connected.
+
+**Sureśvara, Vārttika 3.7.14–17 (original Sanskrit):**
+
+> अनेन विधृतं जन्म वायुनेदं शरीरकम् ।
+> यच्चोत्पित्सु परं जन्म धृतं तदपि वायुना ॥ १४ ॥
+> विष्टम्भकं पृथिव्यादेः सूक्ष्ममाकाशवत्स्थितम् ।
+> यदात्मकमिदं लिङ्गं यत्सप्तदशमुच्यते ॥ १५ ॥
+> यस्याऽऽवहादयो भेदाः सागरस्योर्मयो यथा ।
+> वासनानां च सर्वासामाश्रयो यस्तु कथ्यते ॥ १६ ॥
+> यत एवमयं लोकः परश्चायं च सर्वतः ।
+> भूतानि चैव सर्वाणि वायुना ग्रथितान्यतः ॥ १७ ॥
+
+This is an important bridge to the separate [Āvaha–Pravaha Vāyu taxonomy](index.html#pravaha-samvaha): the Vārttika explicitly calls Āvaha and the other named winds differentiated manifestations of this Vāyu (आवहादयो भेदाः). It gives a single underlying principle with distinct manifestations, whose relation resembles waves of an ocean. It does not establish that each of those forms is a solar wind stream, that the seventh is located at the heliopause, or that any one named Vāyu is a traversable physical conduit.
+
+The seventeenfold liṅga in this Vedāntic framework comprises the five faculties of perception, five faculties of action, five vital functions, mind and intellect. These describe a subtle functional constitution, not seventeen types of atoms or electromagnetic wave modes. The specific list is the standard interpretive enumeration; the quoted 3.7.2 gloss itself gives the number, not a numbered list. The next question in 3.7 concerns the inner ruler of the Sūtra; neither Śaṅkara nor Sureśvara makes this underlying principle identical to the ultimate regulator.
+
+**Result:** 3.3.2 gives the handoff; 2.3.2–3 gives the distinction explaining why a bounded bearer is obstructed; 3.7.2 gives the account of how the receiving principle is understood as connecting the realms. Sureśvara's 3.7.14–17 corroborates the subtle-body/connection interpretation and the link to differentiated winds. The texts do not describe a physical tunnel cross-section or a material-body transfer machine.
+
+Sources: [Bṛhadāraṇyaka 3.7.1–2 and Śaṅkara](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/) (around lines 350–356); [Sureśvara, Vārttika 3.7.14–17](https://advaitasharada.sringeri.net/read/brihadaranyakabhashya-vartika/3-7/) (lines 121–131).
+
+## 4. Two gateway mechanisms must not be collapsed
+
+Bṛhadāraṇyaka 5.10.1 is independently relevant because the opening here is actively provided by Vāyu. Śaṅkara identifies it as a passage for a departing knower, explicitly शरीरं परित्यजति, and describes Vāyu as steady and impenetrable until it opens itself (छिद्रीकरोत्यात्मानम्). The onward order is Vāyu, Āditya, Candra and Prajāpati's sorrow-free realm. The text uses the holes of a chariot wheel, a musical instrument and a drum as aperture comparisons. The traveller is not the chariot; these are comparisons for openings.
+
+This yields two different cases: the seam in 3.3.2 already exists and requires a change of bearer, whereas 5.10.1 describes Vāyu itself granting a passage to the qualified departing person. Raghūttama's 5.10.1 gloss uses Pravaha Vāyu in its own doctrinal context. Neither passage says the Vāyu-to-Āditya-to-Candra route is a literal Moon–Earth interplanetary track, nor that Vāyu necessarily opens the same spot near Lokāloka. Eligibility, material category, topology and geometry are separate variables.
+
+Source: [Śaṅkara, Bṛhadāraṇyaka 5.10.1, original Sanskrit](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/5/) (around lines 189–193); [Raghūttama, 5.10.1](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani). See also the preceding detailed [gateway comparison](index.html#garuda-vayu-plasma-gateway).
+
+## 5. Purāṇic cross-check: the Vāyu principle and the elemental layers
+
+Viṣṇu Purāṇa 1.2.59–60 (GRETIL, Venkatesvara 1910 Sanskrit witness; Devanāgarī transcription of the romanized text):
+
+> वारिवह्न्यनिलाकाशैस्ततो भूतादिना बहिः ।
+> वृतं दशगुणैर् अण्डं भूतादिर्महता तथा ॥ ५९ ॥
+> अव्यक्तेनावृतो ब्रह्मंस्तैः सर्वैः सहितो महान् ।
+> एभिरावरणैर् अण्डं सप्तभिः प्रकृतैर्वृतम् ।
+> नालिकेरफलस्यान्तर्बाजं बाह्यदलैरिव ॥ ६० ॥
+
+The electronic witness has antarbājaṃ (likely अन्तर्बीजं in the coconut comparison); it is retained here. Devanāgarī spacing and the inferred instrumental visarga in तैः are normalized; the linked romanized source is authoritative for its exact transcription. Outer coverings are water, fire, wind, space, bhūtādi, mahat and avyakta in a seven-covering description. The passage provides the layering and tenfold relation, not a seam width or the wind's flow velocity. Compare Bhāgavata 3.11.40–41 (tenfold successive coverings) without merging their edition-specific numerical conventions.
+
+The distinction is crucial: the Purāṇa's elemental wind covering is in a sequence of envelopes. The Upaniṣad's Sūtra is a collective connecting principle. A shell component is not automatically the same as a carrier pervading the shells; calling both Vāyu does not establish their identity.
+
+Bhāgavata 2.2.23 and 2.2.28–29 offer a separate traveller-state sequence:
+
+> योगेश्वराणां गतिमाहुरन्तर्बहिस्त्रिलोक्याः पवनान्तरात्मनाम् ।
+> न कर्मभिस्तां गतिमाप्नुवन्ति विद्यातपोयोगसमाधिभाजाम् ॥ २३ ॥
+> ततो विशेषं प्रतिपद्य निर्भयस्तेनात्मनापोऽनलमूर्तिरत्वरन् ।
+> ज्योतिर्मयो वायुमुपेत्य काले वाय्वात्मना खं बृहदात्मलिङ्गम् ॥ २८ ॥
+> घ्राणेन गन्धं रसनेन वै रसं रूपं च दृष्ट्या श्वसनं त्वचैव ।
+> श्रोत्रेण चोपेत्य नभोगुणत्वं प्राणेन चाकूतिमुपैति योगी ॥ २९ ॥
+
+Śrīdhara on 2.2.23 explicitly explains the subtle body within Pavana (पवनस्यान्तः आत्मा लिङ्गशरीरं येषामिति), and distinguishes the scope of yogic motion from bounded karmic destinations. This commentary was independently found again in the indexed Sanskrit excerpt; the site does not expose the full verse-aligned page as readable lines. The earlier verified Viśvanātha and Madhva variants remain recorded separately. Madhva's alternative parsing concerns Vāyu's inner Self and must not be turned into Śrīdhara's exact reading. The root 2.2.28 uses वाय्वात्मना खम्, then 2.2.29–31 proceeds through sense qualities and subtler principles. It is not a description of a solid vehicle penetrating those elements unchanged. The broader context gives a non-returning yogic trajectory; it is not Arjuna's mission.
+
+| Distinction to retain | Upaniṣadic mechanism | Purāṇic mechanism |
+| --- | --- | --- |
+| Boundary topology | Seam between shell portions in 3.3.2 | Successive elemental/principial coverings |
+| Vāyu role | Receiver/Sūtra in Śaṅkara; divine bearer in Madhva's tradition | A covering in Viṣṇu Purāṇa; yogic association or state in Bhāgavata 2.2 |
+| Traveller status | Pārikṣitas; outcome linked to repeated death | Yogins; practitioner state, element transitions |
+| Passage physics | No SI quantities | No calibrated physical shell permeability |
+
+Sources: [Viṣṇu Purāṇa 1.2.50–60, Sanskrit GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm); [Bhāgavata 3.11.40](https://vedabase.io/en/library/sb/3/11/40/) and [3.11.41](https://vedabase.io/en/library/sb/3/11/41/); [Bhāgavata 2.2.23 original and Śrīdhara indexed Sanskrit](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/23); [2.2.28](https://vedabase.io/en/library/sb/2/2/28/), [2.2.29 Sanskrit witness](https://indike.org/pramana/in.purana.bhagavata%2Afreund.2.2.29). No unverified commentary on 2.2.28–29 is attributed to Śrīdhara, Vīrarāghava or another author merely because their works are listed in a catalogue.
+
+## 6. Arjuna and Garuḍa: two different solutions to a restricted route
+
+Bhāgavata 10.89.47:
+
+> सप्त द्वीपान् ससिन्धूंश्च सप्तसप्तगिरीनथ ।
+> लोकालोकं तथातीत्य विवेश सुमहत्तमः ॥ ४७ ॥
+
+Bhāgavata 10.89.50–51:
+
+> तमः सुघोरं गहनं कृतं महद् विदारयद्भूरितरेण रोचिषा ।
+> मनोजवं निर्विविशे सुदर्शनं गुणच्युतो रामशरो यथा चमूः ॥ ५० ॥
+> द्वारेण चक्रानुपथेन तत्तमः परं परं ज्योतिरनन्तपारम् ।
+> समश्नुवानं प्रसमीक्ष्य फाल्गुनः प्रताडिताक्षो पिदधेऽक्षिणी उभे ॥ ५१ ॥
+
+The preceding verses specify the chariot, the four named horses and their loss of course in darkness. The disc's action, not the horses' increased speed, is the turning point. It cuts through the darkness; the subsequent passage follows the disc. The vehicle continues into the water beyond the luminous region; the next verse describes powerful wind causing large waves. The wind is not assigned the agency of carrying Arjuna across the boundary. The previously collated Vaṃśīdhara gloss on 10.89.51 reads सप्तावरणभेदेन (penetrating seven coverings) and on the following verse identifies entry into the water by chariot. This is the decisive commentarial distinction: the route is altered for the vehicle instead of the traveller being handed to Vāyu. Both Kṛṣṇa and Arjuna return with the children; no death or abandonment of gross embodiment is narrated.
+
+The independent Garuḍa Amṛta expedition (Mahābhārata CE 1.28–29) supplies another concrete comparison: Garuḍa adopts a smaller form and contracts it to pass the spoke intervals of a rotating protective device; Nīlakaṇṭha glosses contraction as making the body smaller. That supports a geometric fit model for that particular episode, but no Vāyu handoff occurs there. Do not identify its rotating wheel with the disk of Kṛṣṇa or the inter-shell opening of the Upaniṣad.
+
+| Narrative | Failure/restriction | Resolution | Carrier continuity |
+| --- | --- | --- | --- |
+| Bṛhadāraṇyaka 3.3.2 | Bounded bird-form bearer does not fit | Transfer; Vāyu incorporates travellers | First bearer does not continue |
+| Bṛhadāraṇyaka 5.10.1 | Vāyu initially obstructs route | Vāyu provides aperture to departing knower | Passage granted; gross body left per Śaṅkara |
+| Mahābhārata Garuḍa Amṛta | Narrow intervals in protective mechanism | Body contracted, gate traversed | Garuḍa remains bearer |
+| Bhāgavata 2.2 | Distinct elemental/principial stages | Yogic assimilation and progressive state change | Subtle traveller, not chariot |
+| Bhāgavata 10.89 Arjuna | Horses lose course in darkness beyond Lokāloka | Kṛṣṇa sends disc; vehicle follows passage | Chariot continues; return described |
+
+Lokāloka is traversed before the thick darkness in 10.89.47; the disc opens the passage through that darkness. There is no textual basis for setting Lokāloka, the Vedic egg seam, the later seven coverings and a single astrophysical surface equal in radius. The earlier Harivaṃśa variant involving the shortened chariot journey and yoga power remains relevant to the narrative duration question, but it does not identify the Sūtra or measure a velocity. The thought-speed expression in 10.89.50 describes Sudarśana. Neither travel distance nor clock time is quantitatively fixed here, so v = distance/time cannot determine “speed of mind.”
+
+Sources: [Bhāgavata 10.89.47](https://vedabase.io/en/library/sb/10/89/47/), [10.89.50](https://vedabase.io/en/library/sb/10/89/50/), [10.89.51](https://vedabase.io/en/library/sb/10/89/51/); full earlier commentary evidence in the [Arjuna travel audit](index.html#arjuna-travel-operations) and [Śyena–Garuḍa expedition audit](index.html#syena-garuda-amrita). The Vaṃśīdhara and Nīlakaṇṭha excerpts here are from the existing collation; this pass independently rechecked the base Bhāgavata verses rather than claiming new direct collation of every ṭīkā.
+
+## 7. Plasma physics: how a selective interface actually works
+
+A vacuum does not suck things into itself: acceleration requires a force. Solar wind is sparse charged matter with associated electric and magnetic fields, not empty space and not a massless universal substance. Magnetic connectivity can influence particle transport; bulk flow can advect magnetized plasma. Reconnection can exchange field connectivity and permit mass and energy transport across an interface. It does not open a literal hole in spacetime.
+
+In SI, the Lorentz force is F = q(E + v × B). For motion in a uniform steady magnetic field without electric field, the magnetic contribution is perpendicular to velocity, so it does no work. The particle's perpendicular motion has gyro radius r_L = m v_perp/(|q| B). For a nonrelativistic particle with perpendicular kinetic energy K, v_perp = sqrt(2K/m) and r_L = sqrt(2mK)/(|q| B). A charged particle is approximately magnetized on a field-gradient scale L when r_L/L is much less than 1; when it is comparable to or greater than 1, guiding-centre reasoning breaks down. This is a coupling criterion, not a hard material-aperture width or an automatic reflection law.
+
+**Reproducible numerical comparison — hypothetical local plasma, not fitted to a Sanskrit coordinate.** K = 1 keV perpendicular, singly charged species, magnetic field B = 5 or 50 nT. Exact elementary charge e = 1.602176634 × 10⁻¹⁹ C; proton mass 1.67262192369 × 10⁻²⁷ kg; electron mass 9.1093837139 × 10⁻³¹ kg; O⁺ mass approximated as 16 proton masses. Nonrelativistic approximation is sufficient for this rounded illustration.
+
+| Species | Perpendicular speed (km/s) | Gyro radius at 5 nT (km) | Gyro radius at 50 nT (km) |
+| --- | ---: | ---: | ---: |
+| Electron | 18,755.4 | 21.3 | 2.13 |
+| Proton H⁺ | 437.7 | 913.9 | 91.4 |
+| Oxygen ion O⁺ | 109.4 | 3,655.5 | 365.6 |
+| Neutral particle (q = 0) | Not determined by B | No Lorentz gyro radius | No Lorentz gyro radius |
+
+At hypothetical L = 100 km and B = 5 nT, the ratios are 0.213, 9.14 and 36.56. The electron is much better coupled to the field on this scale than the ions, though 0.213 is not an asymptotically tiny ratio. At 50 nT they become 0.0213, 0.914 and 3.66. Different species may therefore respond differently at the same interface without any rigid geometrical obstruction. The exact transport requires a field geometry, distributions, electric fields and boundary conditions; the table predicts no absolute passage or exclusion.
+
+For an illustrative density n_e = 5 cm⁻³ and T_e = 10 eV, the electron Debye length λ_De = sqrt(ε₀ k_B T_e/(n_e e²)) is about 10.51 m. This is a characteristic electrostatic screening length, not the width of a tunnel. For a hypothetical proton wind of density 5 cm⁻³ at 400 km/s the ram pressure ρv² ≈ 1.34 nPa; incident kinetic-energy flux ρv³/2 ≈ 0.268 mW/m². A solar wind can exert a real momentum flux, but the numerical magnitude cannot by itself account for a macroscopic body being carried over a cosmic boundary. A magnetic sail or other engineered coupling would have different area, field and propulsion constraints; none is specified by the Sanskrit.
+
+A helpful contrast is the energy cost of a change of physical material state: just the first ionization energy of ground-state atomic hydrogen is about 13.6 eV per atom, roughly 1.30 × 10⁹ J/kg for pure hydrogen. A human body is not pure hydrogen; converting an intact complex object into plasma and recovering its structure would require an entirely different, currently unestablished transport and reassembly mechanism. This computation is a lower-scale physical illustration, not a proposal to do this to a living organism. Subtle embodiment is not demonstrably ionization, nor is its continuity explained by plasma physics.
+
+**Falsification:** for a charged particle, q/m and local E,B matter; for a neutral spacecraft, the simple whole-object Lorentz term need not dominate. A magnetic field is not universally impermeable to solid bodies or neutral particles. Thus physical plasma selectivity is a functional analogy, but it does not reproduce the particular categorical restriction attributed to mūrtatva by the commentaries.
+
+Sources: [NRL Plasma Formulary, 2019, electromagnetic and fundamental plasma parameters](https://www.nrl.navy.mil/Portals/38/PDF%20Files/NRL_Plasma_Formulary_2019.pdf); the above values are direct SI computations, not retrieved mission measurements.
+
+## 8. Independent modern observational tests
+
+| Observation | Empirical conclusion | Constraint on the hypothesis |
+| --- | --- | --- |
+| Voyager 1 (2012), Voyager 2 (2018) crossed the heliopause | Solid manufactured spacecraft passed intact from the solar-wind region into interstellar space; plasma properties changed across it | Rejects an identification of the actual heliopause as an intrinsically gross-body-impermeable shell |
+| MMS magnetopause observations of reconnection with Kelvin–Helmholtz waves, 2015 | Reconnection exhausts permit local mass and energy transport; the instruments themselves transit the plasma current sheets | Supports conditional particle transport/connectivity, not a universal macroscopic barrier |
+| MMS outer electron diffusion region | Ions and electrons can respond differently and decouple from the magnetic field in the current sheet | The frozen-in picture has limits; field lines are not physical pipes |
+| IBEX energetic-neutral-atom maps | Charge exchange creates neutral atoms that travel nearly ballistically and can convey information from the heliosphere boundary; measurements involve finite travel times | Neutral atoms do not require the magnetic carrier; this is not vacuum suction or instantaneous access |
+
+Sources: [NASA Voyager 2 crossing report](https://science.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-2-probe-enters-interstellar-space/); [NASA MMS Kelvin–Helmholtz reconnection study](https://ntrs.nasa.gov/citations/20170003207); [MMS outer electron diffusion region](https://ntrs.nasa.gov/citations/20180003167); [NASA IBEX 11-year boundary maps](https://www.nasa.gov/missions/ibex/nasas-ibex-charts-11-years-of-change-at-boundary-to-interstellar-space/). These are published mission observations; no new raw spacecraft telemetry was reduced in this chapter.
+
+## 9. Mechanism constraints and what would make the hypothesis scientific
+
+A faithful abstract model distinguishes three operations: a restriction on a carrier, transfer to a connected medium, and a change of the route. In graph terms, a bounded bearer may have access to the interior but no admissible edge across the seam; the receiving bearer is described as possessing that edge. The explicit handoff in 3.3.2 changes the admissible carrier. Kṛṣṇa's disc in 10.89 changes the route for the continuing carrier. These logical models require no assertion about electromagnetic fields or general relativity.
+
+| Model | Fits the exact narrative structure? | Physical status |
+| --- | --- | --- |
+| Literal narrow opening | Fits the simile and Garuḍa's separate spoke passage; insufficient for subtle incorporation | A mundane geometric constraint, no width given |
+| Field-selective particle coupling | Can give different transport modes without a solid wall | Observed in plasma; does not exclude all gross matter or transport a whole person |
+| Reconnection / temporary connectivity | Useful analogy for changing an admissible route | Observed in plasma; not a spacetime portal |
+| Vāyu as a massless magnetic field alone | Poor fit to distinct embodied receiver and Sūtra doctrine | Fields transmit effects and energy, not necessarily intact cargo |
+| Vacuum-suction chamber | Not specified by the source | Vacuum alone is not a force; pressure-driven flow needs matter and differential pressure |
+| Traversable wormhole | Abstract resemblance to a shortcut between regions, and to an accessible route | No empirical confirmation; no metric, throat size or stress-energy specified here |
+| Ordinary black-hole event horizon | The return from an inner region conflicts with a future-directed outward journey across an ordinary event horizon | Reject as literal identification unless entirely different spacetime mechanism independently established |
+
+To turn a physical analogy into a testable claim one needs (i) an independently located boundary; (ii) geometry or electromagnetic fields with units and errors; (iii) a carrier or particle state and its measured coupling; (iv) an energy/momentum budget and continuity of information/cargo; (v) observed access and return with clocks, and (vi) consistent predictions that differ from ordinary space plasma transport. Without those one cannot derive a density, field strength, passage speed, shell width or wormhole throat from the Sanskrit.
+
+**Disposition:** the original Sanskrit and the commentaries support a categorical formed/unformed distinction, a Vāyu-mediated connection of realms, and two independent gateway solutions. Sureśvara's named-wind relation gives a new, explicit bridge to the Vāyu taxonomy, not a physical identification. The plasma analogy is useful only as a test of a selective transport interface. The real heliopause is falsified as an absolutely gross-carrier-blocking candidate by Voyager. Arjuna's chariot passage remains a different, divinely enabled returned journey; neither Brahmaloka attainment, Kakudmī's time difference, nor Garuḍa's Amṛta expedition has been substituted for it. No frozen spatial coordinate, 14.6 km/yojana convention or prior source variant was altered. No exhaustive manuscript collation, speed-of-mind determination, physical plasma portal, nor proof of an ancient spacecraft is claimed.
 
 ---
 
