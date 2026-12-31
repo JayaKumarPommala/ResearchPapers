@@ -27,6 +27,8 @@ These five focused chapters bring the source passages and the two research chain
 - [Vāyu and Brahmāṇḍa crossing — comparative transport mechanism](index.html#vayu-brahmanda-crossing)
 - [Śyena and Garuḍa Amṛta expeditions — narrative transport and gateway mechanisms](index.html#syena-garuda-amrita)
 
+- [Three-motion-rate reconciliation and Vāyu gateway](index.html#three-solar-rates-gateway)
+
 ## Evidence policy
 
 - **Direct:** located passage in an accessible Sanskrit textual witness.
@@ -1718,6 +1720,8 @@ Synthesis: a newly sourced numeric solar reference and a new explicit body–min
 
 31 December 2026 — follow-up to the Aśvin and Arjuna evidence register. A traditional numerical reconciliation is now independently recovered for the mean Mānasottara rate; a distinct Bhāgavata rate remains unresolved. Original Sanskrit, commentary readings and calculations are kept separate.
 
+**Follow-up:** [Three-motion-rate reconciliation and Vāyu gateway](index.html#three-solar-rates-gateway) records Śukadeva’s faster Dakṣiṇāyana interpretation, the Madhva/Raghūttama chariot–wheel and clock variants, and the remaining kṣaṇa discrepancy. The historical findings below are preserved.
+
 ## 1. The quarter-circuit: direct Sanskrit commentary confirmation
 
 [Bhāgavata 5.21.10](https://vedabase.io/en/library/sb/5/21/10/) — root:
@@ -1855,6 +1859,205 @@ The chariot follows a route cleared by a mind-swift luminous instrument: route-e
 
 ---
 
+
+# Three solar-motion rates and the Lokāloka–Vāyu gateway: source reconciliation
+
+31 December 2026 — follow-up to the solar-rate, Pravaha and Arjuna chapters. New results: Śukadeva's explicit seasonal-rate explanation, Vaṃśīdhara's kṣaṇa gloss, and a quantitatively testable chariot–wheel distinction in Madhva's quoted Tattva-saṃhitā and Raghūttama's Ṭippaṇī. All frozen Meru, Mānasottara, Dhruva, Lokāloka, Brahmāṇḍa and Puruṣa positions, and the working yojana conversion of 14.6 km, remain unchanged. The calculations below are evidence-specific diagnostics, not replacement geometry. Mārkaṇḍeya and Indradyumna remain excluded.
+
+## 1. Three independently recorded expressions in the Bhāgavata
+
+**A — 5.21.7, 10–11, 19:** [full circumference](https://vedabase.io/en/library/sb/5/21/7/), [quadrant](https://vedabase.io/en/library/sb/5/21/10/), [completion of four cities](https://vedabase.io/en/library/sb/5/21/11/).
+
+> एवं नव कोटय एकपञ्चाशल्लक्षाणि योजनानां मानसोत्तरगिरिपरिवर्तनस्योपदिशन्ति ।
+> यदा चैन्द्र्याः पुर्याः प्रचलते पञ्चदशघटिकाभिर्याम्यां सपादकोटिद्वयं योजनानां सार्धद्वादशलक्षाणि साधिकानि चोपयाति ॥
+
+The first 5.21.7 quotation is its opening clause rather than its full prose. The quadrant is 22,500,000 + 1,250,000 + unspecified sādhikāni. Śrīdhara and Viśvanātha expressly gloss the excess as:
+
+> साधिकानि पञ्चविंशतिसहस्राधिकानि ॥
+
+Vīrarāghava independently uses त्रैराशिकगणितेन and gives the same amount. The printed original commentaries [p. 495, PDF p. 511](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=511) were rechecked visually. 23,775,000 in 15 ghaṭikās = 3,170,000 per two-ghaṭikā muhūrta. Four quarters = 95,100,000 in 60 ghaṭikās. Vijayadhvaja, on 5.21.12, independently repeats this quarter-to-full calculation ([p. 499, PDF p. 515](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=515)). The earlier Śrīdhara Ātmaprakāśa quotation of Vāyu Purāṇa 50.120–121 and Brahmāṇḍa parallel gives 31 lakhs + 50,000 + 20,000 as documented in the preceding chapter; do not confuse the 20,000 excess in those witnesses with the quarter's 25,000.
+
+**B — 5.21.12:** [Sanskrit root](https://vedabase.io/en/library/sb/5/21/12/).
+
+> एवं मुहूर्तेन चतुस्त्रिंशल्लक्षयोजनान्यष्टशताधिकानि सौरो रथस्त्रयीमयोऽसौ चतसृषु परिवर्तते पुरीषु ॥ १२ ॥
+
+Literal numerator: 34 lakhs + 800 = 3,400,800 yojanas/muhūrta. This is 7.280757% above A. Uniform extension for 30 muhūrtas yields 102,024,000, not 95,100,000.
+
+**C — 5.21.19:** [Sanskrit root](https://vedabase.io/en/library/sb/5/21/19/).
+
+> लक्षोत्तरं सार्धनवकोटियोजनपरिमण्डलं भूवलयस्य क्षणेन सगव्यूत्युत्तरं द्विसहस्रयोजनानि स भुङ्क्ते ॥ १९ ॥
+
+The circumference repeats A, 95,100,000; the local displacement is 2,000 yojanas plus one gavyūti per kṣaṇa. Śrīdhara states गव्यूतिः क्रोशद्वयम्; Viśvanātha likewise states गव्यूतिः क्रोशयुगम् (normalized sandhi). Jīva identifies सः as the Sun. See [pp. 514–515, PDF pp. 530–531](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=530) and [Sanskrit commentary register](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/21_jyotish-chakre_sUrya-ratha-varNanaM/). The half-yojana conversion is conditional on four krośas per yojana (explicit in Raghūttama, below); a separate eight-krośa relation occurs in Vāsudeva's quoted Nigama-pariśiṣṭa and must not be silently substituted.
+
+[Bhāgavata 3.11.7–8](https://vedabase.io/en/library/sb/3/11/7/), [continuation](https://vedabase.io/en/library/sb/3/11/8/), supplies the same text's independent metrological clock:
+
+> निमेषस्त्रिलवो ज्ञेय आम्नातस्ते त्रयः क्षणः ।
+> क्षणान् पञ्च विदुः काष्ठां लघु ता दश पञ्च च ॥ ७ ॥
+> लघूनि वै समाम्नाता दश पञ्च च नाडिका ।
+> ते द्वे मुहूर्तः प्रहरः षड्यामः सप्त नृणाम् ॥ ८ ॥
+
+Thus one muhūrta = 2 × 15 × 15 × 5 = 2,250 kṣaṇas; one kṣaṇa = 1.28 s if the muhūrta is 2,880 s. This ratio is independent of the SI calibration. Under the four-krośa convention, C = 2,000.5 × 2,250 = 4,501,125 yojanas/muhūrta. Under eight krośas per yojana C = 4,500,562.5. Even ignoring gavyūti altogether gives 4,500,000, so changing the small distance increment cannot reconcile C with A or B.
+
+| Expression | Yojanas per conventional muhūrta | Uniform 30-muhūrta extension | Relation to A |
+| --- | ---: | ---: | ---: |
+| A: 5.21.7,10,11 | 3,170,000 | 95,100,000 | Baseline |
+| B: 5.21.12 | 3,400,800 | 102,024,000 | +7.280757% |
+| C: 5.21.19 with 3.11.7–8, gavyūti = 0.5 yojana | 4,501,125 | 135,033,750 | +41.991325% |
+| C sensitivity: gavyūti = 0.25 yojana | 4,500,562.5 | 135,016,875 | Does not close |
+
+The 30-muhūrta extensions are diagnostic extrapolations, not independently quoted daily circuits. A is the only directly corroborated 95.1-million circuit mean. Repeated figures within one text or related Purāṇic witnesses are not independent physical measurements.
+
+## 2. Śukadeva's seasonal explanation: A and B distinguished in original commentary
+
+[Bhāgavata 5.21.3](https://vedabase.io/en/library/sb/5/21/3/) already separates motions as उदगयनदक्षिणायनवैषुवतसंज्ञाभिः and मान्द्यशैघ्र्यसमानाभिर्गतिभिः — northern, southern and equinoctial trajectories, respectively slow, fast and equal. 5.21.4–6 discusses the changing length of day and night. Viṣṇu Purāṇa 2.8.41–42 likewise distinguishes मन्दा शीघ्रा च वै गतिः, as earlier documented.
+
+**Newly rechecked original Sanskrit:** the commentator identified in the Sanskrit/English compilation as Śukadeva, extended gloss under 5.21.14, [printed p. 504, PDF p. 520](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=520). The legible wording includes दक्षिणायनसंज्ञया शीघ्रगत्या and अवरोहणमार्गस्य, that is, the swifter descending route identified as Dakṣiṇāyana. He explicitly calculates 951 lakhs divided by 30 = 3,170,000, and explains 3,400,800 as the faster motion rather than the mean. This is a traditional reconciliation of the *scope* of A and B, not a modern invention. It is not Śuka's root statement and not a consensus of all commentators. The source scan was read visually; only short legible Sanskrit segments are transcribed, not a guessed complete diplomatic text.
+
+| Commentator and location | Attested interpretation | Limit |
+| --- | --- | --- |
+| Śrīdhara, 5.21.10,12,19 | 25,000 excess; trayīmaya concerns worship; gavyūti is two krośas | Does not supply a common clock for all three figures |
+| Vīrarāghava, 5.21.10,19 | Rule-of-three quadrant; both B and C are solar fractions | The compilation's English p. 514 prints 94.9 million, discordant with the root's 95.1 million; do not promote translation discrepancy to a Sanskrit manuscript variant without a clear reading |
+| Vijayadhvaja, 5.21.12 | Four times 23,775,000 | Confirms A, not an exact explanation of B |
+| Jīva, 5.21.12 | मानसोत्तरमार्गे न त्वन्यत्र; solar route there, distinguished from shorter astronomical path | Rejects moving B arbitrarily to another region |
+| Viśvanātha, 5.21.10,12,19 | 25,000 excess; worship gloss; two krośas | No numerical collapse of all three |
+| Śukadeva, extended 5.21.14 gloss | Dakṣiṇāyana faster movement, A as mean | No exact duration/seasonal path equation for B supplied |
+| Bhagavatprasādācārya, 5.21.12 | Explicitly questions solar-chariot rotation versus jyotiścakra rotation because B and C do not tally | Records the problem; no definitive assignment |
+| Vaṃśīdhara, 5.21.19 | Three nimeṣas = kṣaṇa; cites a Bhaviṣya/Bhaviṣyottara solar-motion reading | Original quotation is a separate witness, not an exact B–C conversion |
+
+[Printed commentary on 5.21.12, pp. 499–500](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=515); [p. 504](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=520); [pp. 514–515](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=530). The bracketed 1.6 s in the English translation on p. 500 is not a number in the original Sanskrit. Assigning it to a 48-minute muhūrta would yield 1,800 kṣaṇas/muhūrta and C = 3,600,900, still not B. A consistent unit change scales the durations together; the root ratio 2,250 remains 2,250.
+
+If one assumes two equally weighted slow/fast intervals, A = (B + slow)/2 would require slow = 2,939,200; if a single fixed daily circle is assumed, B over the whole day is impossible. The equal-weight construction is only a sensitivity example; there is no textual proof of that schedule. No angle, radius or clock was fitted.
+
+## 3. Madhva and Raghūttama: a chariot–wheel ratio and an independent alternate clock
+
+The same Bhujyu-brāhmaṇa that describes the handoff to Vāyu contains a separate mathematical tradition. In his Bhāṣya on Bṛhadāraṇyaka 3.3, Madhva quotes a Kālanirṇaya for muhūrta variants and the Tattva-saṃhitā for the route and cosmic shell. [Original Sanskrit, lines 1743–1749](https://anandamakaranda.in/Bruhadaranyaka) and [parallel transcription](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/kANvam/shatapatha-brAhmaNam/17_bRhadAraNyakopaniShat/madhvaH/sarva-prastutiH/01_mUlam/03_panchamo-dhyAyaH/03_bhujyubrAhmaNam/).
+
+> द्वात्रिंशत्तु मुहूर्तानां दिनमेकं विदुर्बुधाः ।
+> त्रिंशन्मुहूर्तमथवा मुहूर्तोन्मानभेदतः ॥
+> सप्तकोटिं च लक्षाणां चतुर्दश च नित्यशः ।
+> अष्टाविंशत्सहस्रं च सप्तांशशतपञ्चकम् ॥
+> सौरो रथस्त्वहोरात्रात् परियाति दिवि स्थितः ।
+> तत्त्रिभागाधिकं चक्रं मानसोत्तरगं चरेत् ॥
+
+Raghūttama unambiguously differentiates the solar chariot and its wheel in his Ṭippaṇī on the same passage:
+
+> रथपरिभ्रमणदेशपरिमाणमुक्त्वा चक्रपरिभ्रमणदेशपरिमाणमाह ।
+> रथस्तु मानसोत्तरपर्वतापेक्षयाऽन्तर्देश एव वर्तत इत्यर्थः ।
+> क्रोशचतुष्कं योजनमिति ।
+
+[Ṭippaṇī, lines 614–616](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani). He cites Bhāgavata 5.21.7 in the explanation and distinguishes 28, 30 and 32 muhūrta interpretations while retaining the same 60-ghaṭikā day (पक्षत्रयेऽपि दिवसस्य षष्टिघटिकात्मकत्वं न विहन्यत). His gloss on सप्तांशशतपञ्चकम् is शतपञ्चकस्य सप्तमभागसहितं सप्तांशशतपञ्चकम् — 500 plus its seventh part.
+
+Calculation, holding full text numerals fixed:
+
+* Chariot circuit = 70,000,000 + 1,400,000 + 28,000 + 500 + 500/7 = 71,428,571.428571 yojanas (= 500,000,000/7).
+* Mānasottara wheel circuit = (4/3) × chariot = 95,238,095.238095 yojanas.
+* Difference from Bhāgavata A = 138,095.238095 yojanas, +0.145211%. Raghūttama cites 95.1 million, but the quoted Tattva numerals do not equal it exactly; preserve both results.
+* Raghūttama independently distinguishes the 70-million ground/sea extent of luminous loka from the longer solar route including elevated regions. His shell explanation adds the wall's 10 million (two sides) to 490 million (= 7 × 70 million) to reach 500 million. Do not replace that explicit rationale with the coincidental exact relation 7 × chariot circuit = 500 million, or infer diameter/radius conversions from it.
+
+| Source-specific wheel numerator | Counting muhūrtas in one 60-ghaṭikā day | Yojanas per that subdivision |
+| --- | ---: | ---: |
+| Bhāgavata 95,100,000 | 30 | 3,170,000 |
+| Bhāgavata 95,100,000 | 28 (sensitivity only) | 3,396,428.571429 |
+| Tattva 95,238,095.238095 | 32 | 2,976,190.476190 |
+| Tattva 95,238,095.238095 | 30 | 3,174,603.174603 |
+| Tattva 95,238,095.238095 | 28 (sensitivity only) | 3,401,360.544218 |
+| Bhāgavata B, received rate | 28 units would imply 95,222,400 | 3,400,800 |
+
+A 28-part day is 51.428571 minutes per part, not the standard 48 minutes. The Tattva/28 result is only 560.544218 yojanas per subdivision above B, equivalent to a daily residual of 15,695.238095 yojanas (0.01648% of the Tattva wheel). An ordinary 30-part day comparison remains distinct. This is a close, numerically derived cross-witness opportunity, not proof that Bhāgavata 5.21.12 uses a 28-part day; the commentaries have not expressly made that identification and both the original Bhāgavata circumference and Tattva variants must remain frozen. Likewise neither the 4:3 ratio nor a change of muhūrta clock independently reconciles C.
+
+**Physical geometry check:** 95,100,000/(2π) = 15,135,635.088039, not 15,750,000. The frozen 15,750,000 yojana radius is a separate Meru–Mānasottara coordinate; 2π times it is 98,960,168.588078. Neither this discrepancy nor the conditional 4:3 relation warrants changing the coordinate. The two circumferences do not establish a particular three-dimensional path or galactic identity.
+
+## 4. C remains a genuine numerical constraint, not the speed of mind
+
+Vaṃśīdhara on 5.21.19 [printed p. 515](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=531) explicitly relates kṣaṇa to three nimeṣas and quotes a Bhaviṣya/Bhaviṣyottara-attributed verse (the former designation appears in the Sanskrit print and the latter in the accompanying translation). The legible quotation includes योजनानां सहस्रे द्वे द्वे शते द्वे च योजने, or 2,202 yojanas. He discusses reinterpretation of nimeṣārdha toward the three-nimeṣa interval; the English rendering presents this as reconciliation. The full compound analysis and independent Bhaviṣya witness require further diplomatic collation. The distance 2,202 still differs from 2,000.5 by 201.5, so even identical time intervals do not make the two numerators equal. Do not conflate this quoted solar measure with a verified physical speed of light, or with a mental transit speed.
+
+Bhagavatprasādācārya's [original Sanskrit p. 500](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=516) asks whether the figures refer to सौररथभ्रमणम् or jyotiścakra motion, explicitly noticing B–C nonagreement. This is classical support for keeping reference frames distinct, not a solution selecting either one.
+
+| Inverse test with 2,000.5 yojanas/kṣaṇa | Required value | Evidence status |
+| --- | ---: | --- |
+| Match A at 2,880 s/muhūrta | 1.817488959 s/kṣaṇa; 1,584.603849 kṣaṇas/muhūrta | Inferred only |
+| Match B at 2,880 s/muhūrta | 1.694142555 s/kṣaṇa; 1,699.975006 kṣaṇas/muhūrta | Inferred only |
+| Test 1,700 kṣaṇas per muhūrta | 3,400,850 yojanas/muhūrta; 50 above B | Near integer, no attested 1,700 clock |
+| Use actual 3.11.7–8 ratio | 2,250 kṣaṇas/muhūrta; 4,501,125 yojanas/muhūrta | Internally derived C; +32.354887% above B |
+
+Therefore C can be reported explicitly as a different rate under the usual clock, perhaps local motion or distinct frame, but not assigned an exact mechanism without further text. The Bhāgavata 5.22.2 potter's wheel and ants directly distinguishes relative graha motion from the rotating kālacakra (गतिरन्यैव); this supplies a conceptual framework, not the missing numerical decomposition. [Root 5.22.2](https://vedabase.io/en/library/sb/5/22/2/). No calibrated mind-speed results from A, B, or C.
+
+## 5. Solar metrology actually occurs inside the Vāyu gateway commentary
+
+Bṛhadāraṇyaka Upaniṣad 3.3.2, Kāṇva:
+
+> द्वात्रिंशतं वै देवरथाह्न्यान्ययं लोकः ।
+> तद्यावती क्षुरस्य धारा यावद्वा मक्षिकायाः पत्रं तावानन्तरेणाकाशः ।
+> तानिन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत् ।
+> तान्वायुरात्मनि धित्वा तत्रागमयद्यत्राश्वमेधयाजिनोऽभवन्निति ।
+
+[Original root, IIT Kanpur](https://heritage.iitk.ac.in/BRU/3.3.2), [Mādhyandina Śatapatha 14.6.3.2 with Vāsudeva-prakāśikā](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/). The Mādhyandina transmission has यत्र पारिक्षिता अभवन्. Neither passage measures travel time.
+
+**Śaṅkara, Bhāṣya:** the loka is लोकालोकगिरिणा परिक्षिप्तः; beyond it lies aloka; he identifies the surrounding ocean as Ghanoda and the small aperture as अण्डकपालयोर्विवरपरिमाणम् and आकाशः छिद्रम्. The large-scale loka boundary and the final shell aperture are distinct places in this topology. The first carrier's formed nature limits onward passage (मूर्तत्वान्नास्त्यात्मनो गतिस्तत्रेति); Vāyu receives and assimilates the travellers (स्वात्मभूतान्कृत्वा); the concluding explanation is the Sūtrātman/aggregate Vāyu, not necessarily gaseous air. [Śṛṅgeri's original Sanskrit bhāṣya, chapter 3](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/).
+
+**Vāsudeva, Śatapatha commentary:** the devarathāhnya explicitly denotes a full-day Mānasottara route — मानसोत्तर-मण्डल-परिमाणं तु योजनानां लक्षोत्तरसार्द्धनवकोट्य — hence 95,100,000. In this commentary the 32-fold illuminated extent is 3,043,200,000 yojanas. Do not reinterpret it as the distance Vāyu traveled, or transplant it into the frozen 500-million egg model. [Vāsudeva original, verses 196–197](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/).
+
+**Madhva/Raghūttama:** the alternative clock, 4:3 chariot-to-wheel distinction and 500-million shell model above form the *same commentarial chain* as the Suparṇa–Vāyu handoff. Madhva quotes Tattva-saṃhitā:
+
+> ततस्त्वण्डं च सौवर्णं तद्भिन्नं हरिणा पुरा ।
+> सुषिरं सर्वतो दिक्षु क्षुरधारासमं ततः ।
+> सुपर्णो वायवे तेन मुक्तान् कामान् प्रयच्छति ॥
+
+The quoted Parama-saṃhitā identifies Garuḍa as a divine bearer named Indra and Vāyu as receiving travellers स्वशरीरस्थान्. Raghūttama explicitly adds सर्वतो दिक्षु सुषिरमस्ति and in the handoff gloss अत्र वायुशब्देन चतुर्मुखो विवक्षितः. This is the Dvaita theological and metrological interpretation, not the same reading as Śaṅkara, and not authorization to identify all cosmic winds with Brahmā. The two quoted Saṃhitās have not been secured as independent witnesses beyond the commentary.
+
+The new relationship is textual and chronological: solar extent defines the realm discussed before describing the passage beyond the shell. It does **not** make the solar vehicle, Garuḍa and Arjuna's chariot identical. Neither the measured speed of the receiving Vāyu nor a physical differential pressure occurs.
+
+## 6. Arjuna's two returned journeys: compare complete mechanisms, not only vocabulary
+
+The Indraloka ascent with Mātali (Mahābhārata Vanaparvan) remains separate from the Kṛṣṇa–Arjuna rescue in Bhāgavata 10.89 and Harivaṃśa. The former has divine horses, an experienced charioteer and the earlier Nīlakaṇṭha velocity-generated wind gloss. The latter provides the following explicit sequence:
+
+| Stage | Original witness and expression | Mechanism and limit |
+| --- | --- | --- |
+| 1. Outward crossing | 10.89.47 लोकालोकं तथातीत्य | Lokāloka crossed; entry into great darkness |
+| 2. Direction lost | 10.89.48 तमसि भ्रष्टगतयः | Horses lose their course; named propulsion remains distinct from navigation |
+| 3. Path opened | 10.89.49–50 स्वचक्रं प्राहिणोत् पुरः; मनोजवं ... सुदर्शनम् | Kṛṣṇa sends Sudarśana ahead; mind-speed qualifies the disc |
+| 4. Passage and light | 10.89.51 द्वारेण चक्रानुपथेन | Arjuna follows the disc's opening beyond darkness; the mūla gives no shell count |
+| 5. Water and wind | 10.89.52 सलिलं नभस्वता बलीयसा | Mighty wind stirs water after the darkness and light; no named wind propelling the vehicle |
+| 6. Return | 10.89.60–61 न्यवर्तेतां स्वकं धाम ... यथागतम् | Kṛṣṇa and Arjuna return, restoring the sons |
+
+[Sanskrit 10.89.47](https://vedabase.io/en/library/sb/10/89/47/) · [48–49](https://vedabase.io/en/library/sb/10/89/48-49/) · [50](https://vedabase.io/en/library/sb/10/89/50/) · [51](https://vedabase.io/en/library/sb/10/89/51/) · [52](https://vedabase.io/en/library/sb/10/89/52/) · [60–61](https://vedabase.io/en/library/sb/10/89/60-61/). Existing classical gloss evidence: Śrīdhara's prakṛti-transformation reading of darkness; Vaṃśīdhara's सप्तावरणभेदेन for the passage and रथेन सलिलं प्रविष्टम् for entry by chariot; and Virajā/Mahākālapura interpretations registered in the previous gateway chapter. The digital multi-commentary witness was not fully re-retrievable on this pass; its earlier verified excerpts are retained with standard-versus-alternate verse numbering and their links, not claimed as a new independent collation.
+
+Harivaṃśa CE 104.4–7 poses distinctly separate questions about stilled water, openings in mountains, cutting dense darkness, shortening the long journey and quick going/returning. The crucial two lines:
+
+> यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
+> कथं चाल्पेन कालेन कृतं नस्तद्गतागतम् ।
+
+The Southern substitute *1132 explicitly asks the reason for shortening the great path. The Ś1-only insertion *1135 after 104.13 reads योगशक्त्या गतश्चाहं क्षिप्रमागतवांस्ततः । This supplies Yogaśakti in one manuscript; it is not a constituted CE verse or a universal reading. [GRETIL critical edition with apparatus, adhyāya 104](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm). The prior Nīlakaṇṭha Harivaṃśa gloss विवरं गूढस्थानम् (digitized 192.16) remains verifiable in the [original commentary](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.192), without identifying an engineered tunnel or the Vedic shell seam.
+
+| Comparative question | Bṛhadāraṇyaka with commentaries | Bhāgavata / Harivaṃśa rescue |
+| --- | --- | --- |
+| Position of Lokāloka | Loka boundary, distinct from outer aperture | Crossed before dense darkness |
+| Aperture | Razor/fly-wing-scale cosmic opening (Śaṅkara: shell seam; Madhva: directional apertures) | Opening made/followed through darkness; Vaṃśīdhara's seven-covering gloss |
+| Carrier state | Formed Suparṇa transfers passengers to Vāyu; liberative context | Chariot and travellers continue through route; no stated Suparṇa handoff |
+| Wind action | Direct recipient and carrier; theological glosses differ | Wind causes waves in exterior water; no named Pravaha/Saṃvaha propulsion |
+| Time | 32 devarathāhnya defines extent; not elapsed passenger time | Shortened journey question; Yogaśakti in single Ś1 witness; no numeric interval |
+| Destination | Aśvamedha/Pārikṣita realm, Dvaita liberation interpretation | Luminous realm and Puruṣa in water; return with children |
+| Conclusion | Explicit gateway and carrier transition | Explicit route opening and returned journey; equivalence unproved |
+
+This comparison supports two patterns of exceptional boundary access. Viṣṇu Purāṇa 2.12.24–28 and Bhāgavata 5.23.3 specify Dhruva-supported recurring celestial motion by Vāyu, while the two gateway narratives concern different operations. No original passage identifies the Vedic transfer with the Sudarśana-cleared route, the three Puruṣa oceans with a black hole, or wind with a vacuum suction tube. A traversable spacetime shortcut is only a modern analogy: no metric, exterior elapsed time, traveller elapsed time, independently calibrated path or causal return test is given. Brahmaloka attainment remains a separate subject.
+
+## 7. Resolution ledger and next evidentiary tests
+
+| Question | Result |
+| --- | --- |
+| A — 3,170,000 and mean Mānasottara circuit | Exact arithmetic confirmed from root and original commentary |
+| B — 3,400,800 | Śukadeva explicitly reconciles its scope as faster Dakṣiṇāyana motion; exact faster-path geometry remains unknown |
+| A/B cross-commentarial 4:3 and clock test | Madhva/Raghūttama distinguished chariot–wheel and alternate subdivisions; 28-part Tattva/B near-match, not exact identification |
+| C — 2,000 + gavyūti per kṣaṇa | Root, gavyūti glosses, 2,250 ratio verified; full numerical reconciliation with A/B unresolved |
+| Vaṃśīdhara 2,202 quotation | Separate source-attributed reading; interval reinterpretation, not exact numerical identity; independent manuscript outstanding |
+| Gateway and cosmic extent | Confirmed within Śaṅkara, Vāsudeva and Madhva/Raghūttama traditions independently; no unified coordinate calibration |
+| Arjuna: propulsion or wind handoff | Horses, disc path and exterior wind distinguished; no Vāyu handoff stated |
+| Frozen coordinate and metric | Unchanged; diagnostic circle/rate comparisons kept apart |
+| Mind speed | No independent distance/time pair; no numerical speed established |
+
+Further decisive evidence would be an original commentary expressly assigning 5.21.19 to a separately measured path/frame or defining its kṣaṇa locally with a compatible ratio, a primary witness tying 5.21.12 to a 28-part day, and a source explicitly equating the two apertures. Full manuscript stemmata and uncertain Sanskrit compounds from the scanned compilation remain open. Neither numerical coincidence nor a physical analogy supersedes the original readings.
+
+---
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
