@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-63 numbered units in the main readings and 0 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+69 numbered units in the main readings and 0 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-ma-1"></a>
 
@@ -153,3 +153,27 @@
 यथर्तावृतुलिङ्गानि नानारूपाणि पर्यये । दृश्यन्ते तानि तान्येव तथा भावा युगादिषु ॥ ४४ ॥
 
 एवंविधाः सृष्टयस्तु ब्रह्मणोऽव्यक्तजन्मनः । शर्वर्यन्ते प्रबुद्धस्य कल्पे कल्पे भवन्ति वै ॥ ४५ ॥
+
+<a id="read-ma-again"></a>
+
+## The work of creation resumes
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ma-again)
+
+### 100.10–15
+
+[Revision 129790](https://sa.wikisource.org/w/index.php?oldid=129790)
+
+*Chapter 100 concludes a page containing chapters 96–100.*
+
+यज्ञैर्यजन्ति परमात्मविदो भवन्तं विष्णुस्वरूपमखिलेष्टिमयं विवस्वन् । ध्यायन्ति चापि यतयो नियतात्मचित्ताः सर्वेश्वरं परममात्मविमुक्तिकामा ॥ १० ॥
+
+नमस्ते देवरूपाय यज्ञरूपाय ते नमः । परब्रह्मस्वरूपाय चिन्त्यमानाय योगिभिः ॥ ११ ॥
+
+उपसंहर तेजो यत्तेजसः संहतिस्तव । सृष्टेर्विधाताय विभो सृष्टौ चाहं समुद्यतः ॥ १२ ॥
+
+मार्कण्डेय उवाच इत्येवं संस्तुतो भास्वान्ब्रह्मणा सर्गकर्तृणा । उपसंहृतवांस्तेजः परं स्वल्पमधारयत् ॥ १३ ॥
+
+चकार च ततः सृष्टिं जगतः पद्मसम्भवः । तथा तेषु महाभागः पूर्वकल्पान्तरेषु वै ॥ १४ ॥
+
+देवासुरादीन्मर्त्त्यांश्च पश्वादीन्वृक्षवीरुधः । ससर्ज पूर्ववद्ब्रह्मा नरकांश्च महामुने ॥ १५ ॥

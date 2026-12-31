@@ -69,7 +69,7 @@ Bhuśuṇḍa addresses Vasiṣṭha. In MU the parallel is chapter 23. In the o
 
 ### Recension and commentary notes
 
-**A Rāmāyaṇa of knowledge.** LY 6.1.164–165 preserves the twelfth composition. Its accompanying Sanskrit commentary identifies this Rāmāyaṇa as an exposition of the means to liberation and distinguishes it from the familiar epic about the killing of Rāvaṇa. This is the commentator’s interpretation. The base verse itself calls the work a ज्ञानशास्त्र. A count of twelve military campaigns or twelve surviving manuscripts would go beyond either passage.
+**A Rāmāyaṇa of knowledge.** LY 6.1.164–165 preserves the twelfth composition. The verse calls the work a ज्ञानशास्त्र. This counts compositions. It supplies no count of military campaigns or surviving manuscripts. See the [separate commentary on LY 6.1.164–165](commentaries.md).
 
 **A remembered change of form.** The first half of YV 6.1.22.49 matches the second half of MU 6.23.48. The line containing स्त्रीत्वं च शतशो conveys repeated attainment of womanhood. The plural “men” leaves room for many instances across different individuals. The line gives no personal names, cause, choice, lifetime or account of self-identification. LY 6.1.172–175 moves from the directions to the reversal of conduct in the ages, then back to Vasiṣṭha. The corresponding line on womanhood is absent from that short passage.
 

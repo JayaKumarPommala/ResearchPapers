@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-63 numbered units in the main readings and 56 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+72 numbered units in the main readings and 56 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-fv-2"></a>
 
@@ -165,6 +165,34 @@
 तथा दशवनं रम्यं तेषां नामानि मे शृणु । वृन्दावनं गोपवनं बहुलावनमेव च ॥ १६३ ॥
 
 मधुशृङ्गं कुञ्जवनं वनं दधिवनं तथा । रहः क्रीडावनं रम्यं वेणुपद्मवनं क्रमात् ॥ १६४ ॥
+
+<a id="read-fv-dvapara"></a>
+
+## Kṛṣṇa and the sequence of Dvāparas
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-fv-dvapara)
+
+### Pratisarga IV 14.78–86
+
+[Revision 75085](https://sa.wikisource.org/w/index.php?oldid=75085)
+
+प्रद्युम्नः स्थलरूपं च त्यक्त्वा भस्ममयं तदा । सूक्ष्मदेहमुपागम्य विश्रुतोऽभूदनङ्गकः । । यथा पूर्वं तथैवासीत्कायं कृत्वा स्मरो विभुः ॥ ७८ ॥
+
+स्थूलरूपा रतिर्देवी शताब्दं शङ्करं परम् । ध्यानेनाराधयामास गिरिजावल्लभं व्रतैः । । तदा ददौ वरं देवस्तस्य रत्यै सनातनः ॥ ७९ ॥
+
+रतिदेवि शृणु त्वं वै लोकानां हृत्सु जायसे । यौवने वयसि प्राप्ते नृणां देहैः पतिं स्वकम् । । भजिष्यसि मदर्धेन प्रद्युम्नं कृष्णसम्भवम् ॥ ८० ॥
+
+स्वारोचिषान्तरः कालो वर्तते चाऽद्यसुप्रियः । वैवस्वतेऽन्तरे प्राप्ते ह्यष्टाविंशतमे युगे । । द्वापरान्ते च भगवान् कृष्णः साक्षाज्जनिष्यति ॥ ८१ ॥
+
+तदा तस्य सुतं देवं प्रद्युम्नं मेरुमूर्द्धनि । भजिष्यसि सुखं रम्ये विपिने नन्दने चिरम् ॥ ८२ ॥
+
+अन्येषु द्वापरान्तेषु स्वर्णगर्भो हि तत्पतिः । जन्मवान्वर्तते भूमौ यथा कृष्णस्तथैव सः ॥ ८३ ॥
+
+मध्याह्ने चैव सन्ध्यायां ब्रह्मणोऽव्यक्तजन्मनः । कल्पेकल्पे हरिस्साक्षात्करोति जनमङ्गलम् ॥ ८४ ॥
+
+इत्युक्त्वा भगवाञ्छम्भुस्तत्रैवान्तर्द्धिमागमत् । राजा बभूव रुद्राणी गिरिजावल्लभो भवः ॥ ८५ ॥
+
+सूत उवाच इति श्रुत्वा भवः साक्षात्स्वमुखात्स्वांशमुत्तमम् । समुत्पाद्य तदा भूमौ गोदावर्यां बभूव ह ॥ ८६ ॥
 
 ## Additional concordance
 

@@ -21,7 +21,7 @@ with sync_playwright() as p:
     anchors=page.locator('a[href^="#"]').evaluate_all('es=>es.map(e=>e.hash.slice(1))')
     assert not set(anchors)-set(ids)
     pages=page.locator('.page').evaluate_all('es=>es.map(e=>e.id)')
-    assert len(pages)==20
+    assert len(pages)==21
     assert "Yoga Vāsiṣṭha" not in page.locator('body').inner_text()
     assert "Multiverse, Gender and Multiple Creations" in page.title()
     assert page.locator('.paths a').evaluate_all("as=>as.map(a=>a.hash)") == ['#worlds','#gender','#creations']
@@ -76,9 +76,9 @@ with sync_playwright() as p:
     page.click('#text-mb-7 .full-link')
     page.wait_for_selector('#read-mb-7[open]:target:visible')
     assert page.locator('#read-mb-7 p[lang=sa]').count()==19
-    assert page.locator('#fulltext p[lang=sa]').count()==6115
-    assert page.locator('[data-part=study] p[lang=sa]').count()==3851
-    assert page.locator('[data-part=match] p[lang=sa]').count()==2264
+    assert page.locator('#fulltext p[lang=sa]').count()==6570
+    assert page.locator('[data-part=study] p[lang=sa]').count()==4338
+    assert page.locator('[data-part=match] p[lang=sa]').count()==2232
     assert page.locator('.record .full-link').count()==60
     assert page.locator('#read-mb-bhanga p[lang=sa]').count()==49
     assert page.locator('#read-mb-war p[lang=sa]').count()==43
@@ -91,18 +91,51 @@ with sync_playwright() as p:
     assert 'सप्तमं जन्म' in page.locator('.verse-match').inner_text()
     page.fill('#verse-search','')
     page.select_option('#book-select','rm')
-    assert page.locator('.reading-set:visible').count()==6
+    assert page.locator('.reading-set:visible').count()==9
     page.click('#expand-verse')
-    assert page.locator('#fulltext p[lang=sa]:visible').count()==145
+    assert page.locator('#fulltext p[lang=sa]:visible').count()==170
     page.click('#fold-verse')
     page.click('#reset-verse')
     page.select_option('#set-select','match')
-    assert page.locator('.reading-set:visible').count()==350
+    assert page.locator('.reading-set:visible').count()==349
     page.evaluate('location.hash="read-pa-3"')
     page.wait_for_selector('#read-pa-3[open]:target:visible')
     page.fill('#verse-search','पुनरर्जुनतां')
     assert page.locator('#read-pa-3 .verse-match').count()==1
     page.click('#reset-verse')
+    page.click('#fold-verse')
+    for term, key, n in [
+            ('74.145','pa-3',1), ('5.74.145','pa-3',1), ('५.७४.१४५','pa-3',1),
+            ('3.3.9.54','sk-ws68615',1), ('Brahmottara 9.54','sk-ws68615',1),
+            ('2.33','ku-ws46779',2), ('2.33ख','ku-ws46779',1),
+            ('10.27','va-ws125816',1), ('10.28','va-ws125816',1),
+            ('6.33.13','mb-gita-form',1), ('7.94.7','rm-lotus',1)]:
+        page.fill('#verse-search',term)
+        assert page.locator(f'#read-{key} .verse-match').count()==n, (term,key)
+    page.fill('#verse-search','शिखण्डी')
+    page.click('#fold-verse')
+    selected = page.locator('.reading-set:visible').count()
+    assert selected > 0
+    page.evaluate("""() => {
+        window.print = () => {
+            window.dispatchEvent(new Event('beforeprint'))
+            window.printed = document.querySelectorAll('.reading-set[open]:not([hidden])').length
+            window.dispatchEvent(new Event('afterprint'))
+        }
+    }""")
+    for button in ('#print-verse','#print'):
+        page.click(button)
+        assert page.evaluate('window.printed')==selected
+        assert page.locator('.reading-set[open]').count()==0
+    page.fill('#verse-search','nonsense-no-result')
+    assert page.locator('#print-verse').is_disabled()
+    page.click('#reset-verse')
+    page.evaluate("location.hash='audit'")
+    page.wait_for_selector('#audit:visible')
+    assert page.locator('#audit li a[href^="#read-"]').count()>=32
+    page.click('#audit a[href="#read-sk-ws68615"]')
+    page.wait_for_selector('#read-sk-ws68615[open]:visible')
+    assert page.locator('#read-sk-ws68615 p[lang=sa]').count()==93
     page.click('#fold-verse')
     for width in [320,390,768,1024,1440]:
         page.set_viewport_size({'width':width,'height':820})
@@ -147,7 +180,7 @@ with sync_playwright() as p:
     assert not errors,errors
     plain=browser.new_page(java_script_enabled=False)
     plain.goto(url)
-    assert plain.locator('.page:visible').count()==20
+    assert plain.locator('.page:visible').count()==21
     assert plain.locator('tbody tr').count()==63
     browser.close()
-    print(f'Passed 20 sections, 6,115 full units, 60 passages across 22 texts at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')
+    print(f'Passed 21 sections, 6,570 full units, 60 passages across 22 texts at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')

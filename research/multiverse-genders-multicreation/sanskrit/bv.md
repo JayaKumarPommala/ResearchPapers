@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-46 numbered units in the main readings and 385 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+51 numbered units in the main readings and 385 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-bv-1"></a>
 
@@ -135,6 +135,26 @@
 श्रीमहादेव उवाच ॥ ज्ञानाधिष्ठातृदेवोऽहं स्तौमि ज्ञानपरं च किम् ॥ सर्वानिर्वचनीयं तं त्वां च स्वेच्छामयं विभुम् ॥ ९८ ॥
 
 धर्म उवाच ॥ अदृश्यमवतारेषु यद्दृश्यं सर्वजन्तुभिः ॥ किं स्तौमि तेजोरूपं तद्भक्तानुग्रहविग्रहम् ॥ ९९ ॥
+
+<a id="read-bv-birth"></a>
+
+## The origin of Nārada in a new creation
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bv-birth)
+
+### Brahma 22.1–5
+
+[Revision 114875](https://sa.wikisource.org/w/index.php?oldid=114875)
+
+सौतिरुवाच । कति कल्पान्तरेऽतीते स्रष्टुः सृष्टि विधौ पुनः । मरीचिमिश्रैमुनिभिः सार्द्धं कण्ठाद्बभूव सः ॥ १ ॥
+
+विधेर्नारदनाम्नश्च कण्ठदेशाद्बभूव सः । नारदश्चेति विख्यातो मुनीन्दस्तेन हेतुना ॥ २ ॥
+
+यः पुत्रश्चेतसो धातुर्बभूव मुनिपुंगवः । तेन प्रचेता इति च नाम चक्रे पितामहः ॥ ३ ॥
+
+बभूव धातुर्यः पुत्रः सहसा दक्षपार्श्वतः । सर्वकर्माणि दक्षश्च तेन दक्षः प्रकीर्तितः ॥ ४ ॥
+
+वेदेषु कर्दमः शब्दश्छायायां वर्त्तते स्फुटः । बभूव कर्दमाद्वालः कर्दमस्तेन कीर्त्तितः ॥ ५ ॥
 
 ## Additional concordance
 
@@ -330,6 +350,8 @@ The following search matches include surrounding verses. The presence of a term 
 
 [Revision 41807](https://sa.wikisource.org/w/index.php?oldid=41807)
 
+*Prakṛti 10.54–58 and 176–178 agree in revisions 41807 and 400066. These duplicate extracts count as one parallel.*
+
 गद्गदाः साश्रुनेत्राश्च नरास्ते वैष्णवोत्तमाः ॥ पुत्रादपि परः स्नेहो मयि येषां निरन्तरम् ॥ गृहाद्याश्च मयि न्यस्तास्ते नराः वैष्णवोत्तमाः ॥ ५४ ॥
 
 आब्रह्मस्तम्बपर्यन्तं मत्तः सर्वं चराचरम् ॥ सर्वेषामहमेवेश इतिज्ञा वैष्णवोत्तमाः ॥ ५५ ॥
@@ -343,6 +365,8 @@ The following search matches include surrounding verses. The presence of a term 
 ### 176–178
 
 [Revision 41807](https://sa.wikisource.org/w/index.php?oldid=41807)
+
+*Prakṛti 10.54–58 and 176–178 agree in revisions 41807 and 400066. These duplicate extracts count as one parallel.*
 
 कालेन शम्भुर्भगवाञ्छास्त्रदीपं चकार सः ॥ इत्येवं कथितं सर्वं सुगोप्यं च सुदुर्लभम् ॥ १७६ ॥
 
@@ -394,6 +418,8 @@ The following search matches include surrounding verses. The presence of a term 
 
 [Revision 400066](https://sa.wikisource.org/w/index.php?oldid=400066)
 
+*Prakṛti 10.54–58 and 176–178 agree in revisions 41807 and 400066. These duplicate extracts count as one parallel.*
+
 गद्गदाः साश्रुनेत्राश्च नरास्ते वैष्णवोत्तमाः ॥ पुत्रादपि परः स्नेहो मयि येषां निरन्तरम् ॥ गृहाद्याश्च मयि न्यस्तास्ते नराः वैष्णवोत्तमाः ॥ ५४ ॥
 
 आब्रह्मस्तम्बपर्यन्तं मत्तः सर्वं चराचरम् ॥ सर्वेषामहमेवेश इतिज्ञा वैष्णवोत्तमाः ॥ ५५ ॥
@@ -407,6 +433,8 @@ The following search matches include surrounding verses. The presence of a term 
 ### 176–178
 
 [Revision 400066](https://sa.wikisource.org/w/index.php?oldid=400066)
+
+*Prakṛti 10.54–58 and 176–178 agree in revisions 41807 and 400066. These duplicate extracts count as one parallel.*
 
 कालेन शम्भुर्भगवाञ्छास्त्रदीपं चकार सः ॥ इत्येवं कथितं सर्वं सुगोप्यं च सुदुर्लभम् ॥ १७६ ॥
 
@@ -834,7 +862,7 @@ The following search matches include surrounding verses. The presence of a term 
 
 [Revision 117454](https://sa.wikisource.org/w/index.php?oldid=117454)
 
-. ॥ तत्तेजो बिभ्रतां देव देवानां तेजसा पुरा ॥ आविर्भूता सुराणां च वधाय ब्रह्मणा स्तुता ॥ ११९ ॥
+तत्तेजो बिभ्रतां देव देवानां तेजसा पुरा ॥ आविर्भूता सुराणां च वधाय ब्रह्मणा स्तुता ॥ ११९ ॥
 
 नित्या तेजस्त्वरूपाऽहं धृत्वा वै विग्रहं विभो ॥ स्त्रीरूपं कमनीयं च विधाय समुपस्थिता ॥ १२० ॥
 
@@ -1338,6 +1366,8 @@ The following search matches include surrounding verses. The presence of a term 
 
 [Revision 123430](https://sa.wikisource.org/w/index.php?oldid=123430)
 
+*Abbreviated numbers in this run are expanded to show the hundreds in sequence.*
+
 सूर्यग्रस्तं च नीरं च काले तस्मात्समुद्भवः॥ सूर्यो मेघादयः सर्वे विधात्रा ते निरूपिताः ॥ १०७ ॥
 
 यत्राब्दे यो जलधरो गजश्च सागरो मतः ॥ सस्याधिपो नृपो मन्त्री विधात्रा ते निरूपिताः ॥ १०८ ॥
@@ -1351,6 +1381,8 @@ The following search matches include surrounding verses. The presence of a term 
 ### 204–208
 
 [Revision 123430](https://sa.wikisource.org/w/index.php?oldid=123430)
+
+*Abbreviated numbers in this run are expanded to show the hundreds in sequence.*
 
 नन्द उवाच ॥ नमो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च ॥ २०४ ॥
 
@@ -1541,6 +1573,8 @@ The following search matches include surrounding verses. The presence of a term 
 ### 101–105
 
 [Revision 401548](https://sa.wikisource.org/w/index.php?oldid=401548)
+
+*Abbreviated numbers in this run are expanded to show the hundreds in sequence.*
 
 नाभिपद्मोद्भवं विष्णोः स्तुत्वा तं विधिमीश्वरम् ॥ रक्षितारं च तं विष्णुं परं सत्त्वगुणान्वितम् ॥ १०१ ॥
 

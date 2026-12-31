@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-80 numbered units in the main readings and 30 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+86 numbered units in the main readings and 30 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-na-1"></a>
 
@@ -203,6 +203,28 @@
 कुंडलेशं पिप्पलादं विमलेशं च शूलभित् ॥ शचीहरणमाख्या नमभ्रकस्य वधस्ततः ॥ ११५ ॥
 
 शूलभेदोद्भवो यत्र दानधर्माः पृथग्विधाः ॥ आख्यानं दीर्घतपस ऋष्यश्रृंगकथा ततः ॥ ११६ ॥
+
+<a id="read-na-rama"></a>
+
+## A catalogue of a Rāma narrative in another kalpa
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-na-rama)
+
+### Pūrva 93.23–28
+
+[Revision 207449](https://sa.wikisource.org/w/index.php?oldid=207449)
+
+धरावराहसंवादो यमब्रह्मणयोः कथा । संवादो राजदूतानां कृष्णस्तोत्रनिरूपणम् ॥ २३ ॥
+
+शिवशंभुसमायोगी दधीचाख्यानकं ततः । भस्ममाहात्म्यमतुलं शिवमाहात्म्यमुत्तमम् ॥ २४ ॥
+
+देवरातसुताख्यानं पुराणज्ञप्रशंसनम् । गौतमाख्यानकं चैव शिवगीता ततः स्मृता ॥ २५ ॥
+
+कल्पांतरे रामकथा भारद्वाजाश्रमस्थिता । पातालखंडमेतद्धि श्रृण्वतां पठतां सदा ॥ २६ ॥
+
+सर्वपापप्रशमनं सर्वाभीष्टफलप्रदम् । पर्वताख्यानकं पूर्वं गौर्थै प्रोक्तं शिवेन वै ॥ २७ ॥
+
+जालंधरकथा पश्चाच्छ्रीशैलाद्यनुकीर्तनम् । सगरस्य कथा पुण्या ततः परमुदीरितम् ॥ २८ ॥
 
 ## Additional concordance
 

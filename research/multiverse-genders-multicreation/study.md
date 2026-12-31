@@ -2,7 +2,7 @@
 
 What can change from one world to the next? In the Devī Bhāgavata, Brahmā meets another Brahmā. Later, in a female form, he sees himself inside the world he is observing. Other stories explore these questions through a mother and child, a king’s choice and the return of the cosmos after a period of rest.
 
-[Full Sanskrit by text](sanskrit/README.md) · [60 interpretations and their sources](passages.md) · [Read the commentaries separately](commentaries.md)
+[Audit and 32 additions](audit.md) · [Full Sanskrit by text](sanskrit/README.md) · [60 interpretations and their sources](passages.md) · [Read the commentaries separately](commentaries.md)
 
 ## Many universes
 
@@ -25,6 +25,12 @@ A second distinction appears within Bhaviṣya Purāṇa, Pratisarga IV, chapter
 [Śiva 30.74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-2) · [Bhaviṣya 25.174–175](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2) · [The paired Kūrma and Liṅga passages](passages.md#work-ku)
 
 **Full Sanskrit** · [Śiva Vāyavīya Uttara 30.68–79](sanskrit/sh.md#read-sh-2) · [Bhaviṣya Pratisarga IV 25.44–55 ff.](sanskrit/fv.md#read-fv-1) · [Bhaviṣya Pratisarga IV 25.165–183](sanskrit/fv.md#read-fv-2) · [Bhaviṣya Pratisarga IV 25.204–220](sanskrit/fv.md#read-fv-3)
+
+### A multitude of cosmic eggs in a prose passage
+
+In [Varāha 88](sanskrit/va.md#read-va-recovery), Rudra finishes measuring one cosmic egg and then says that eggs like it are beyond counting. The very next sentence describes Nārāyaṇa raising them in successive kalpas. The first statement concerns how many there are. The second concerns what happens to them over time. Both appear in the prose before 88.2.
+
+[Bhāgavata 10.87.41](sanskrit/bh.md#read-bh-dust) uses the image of dust to convey the scale of clusters of enclosed eggs. A hymn in [Skanda Nāgara 261](sanskrit/sk.md#read-sk-hymn-eggs) offers a shorter comparison.
 
 ### Brahmā measures himself
 
@@ -51,6 +57,12 @@ Nārada visits one palace after another in Dvārakā and finds Kṛṣṇa engag
 ## Worlds within worlds
 
 Yaśodā sees her own village inside her child. Mārkaṇḍeya walks through a world inside a child. Kākabhuśuṇḍi sees many versions of the same city. What happens when an observer finds a place inside the vision?
+
+### A world gathered into one body
+
+[Mahābhārata 6.33.13](sanskrit/mb.md#read-mb-gita-form), also numbered Bhagavad Gītā 11.13, places the differentiated world in a single body. In [Rāmāyaṇa 6.105.23](sanskrit/rm.md#read-rm-body), Brahmā tells Rāma that the entire world is his body. Neither verse specifies how many cosmic eggs exist.
+
+The observer matters. Compare [Uttaṅka](sanskrit/mb.md#read-mb-uttanka), [Nārada’s vision](sanskrit/mb.md#read-mb-narada) and [his account of it](sanskrit/mb.md#read-mb-report) with [Akrūra looking back at the chariot](sanskrit/bh.md#read-bh-akrura). In [Kūrma Pūrva 9](sanskrit/ku.md#read-ku-reciprocal) the process is reciprocal. Both deities enter and see worlds within the other.
 
 ### Yaśodā sees herself
 
@@ -131,13 +143,19 @@ The first change comes as a surprise. The later answer is in Bhaṅgāśvana’s
 
 ### Śikhaṇḍin and the yakṣa Sthūṇa
 
-For the earlier promise to Ambā, see Mahābhārata 5.188. The chapter divisions then differ between editions. In the GRETIL text, 5.192 sets up the meeting and 5.193 gives the exchange. The linked vulgate groups the story differently.
+For the earlier promise to Ambā, see Mahābhārata 5.188. Chapters [5.189](sanskrit/mb.md#read-mb-household) and [5.190](sanskrit/mb.md#read-mb-marriage) follow the story through Drupada’s household and the marriage. The chapter divisions then differ between editions. In the GRETIL text, 5.192 sets up the meeting and 5.193 gives the exchange. The linked vulgate groups the story differently.
 
 Śikhaṇḍin and Sthūṇa agree to exchange their sex characteristics for a limited period. Kubera then extends the exchange until Śikhaṇḍin dies. The episode asks us to follow two lives and to notice who controls the duration of a change.
 
 [Mahābhārata, Udyoga Parvan 5.192.1–6, 45–50](<https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-192>)
 
 **Full Sanskrit** · [Mahābhārata 5.188.1–18](sanskrit/mb.md#read-mb-amba) · [Mahābhārata 5.191.1–20 ff.](sanskrit/mb.md#read-mb-shik) · [Mahābhārata 6.65.25–31 ff.](sanskrit/mb.md#read-mb-bhisma)
+
+Later, [Bhīṣma explains his refusal to fight](sanskrit/mb.md#read-mb-refusal) in terms of his ties to the Pāṇḍavas and his understanding of Śikhaṇḍin. This is Bhīṣma speaking about another person.
+
+### Sāmavatī speaks for herself
+
+In [Skanda, Brahmottara 9](sanskrit/sk.md#read-sk-ws68615), Sāmavatī gives her own name and describes herself as a young woman in verse 54. Much later the king asks for the return of male form in 84. The Goddess answers in 85–88, and 91 reports the marriage to Sumedhas. Reading the whole chapter helps distinguish Sāmavatī’s words from what the king later requests.
 
 ### Arjuna in Virāṭa’s court
 
@@ -181,6 +199,8 @@ Nārada bathes in a lake, takes a female form and loses the memory of being a sa
 
 **Full Sanskrit** · [Devī Bhāgavata 6.27.42–56 ff.](sanskrit/db.md#read-db-narada) · [Varāha 125.1–189](sanskrit/va.md#read-va-1)
 
+The next chapter changes the point of view. [Devī Bhāgavata 6.30](sanskrit/db.md#read-db-king) records the king asking where his wife has gone and why a sage is standing there.
+
 ### Yuvanāśva carries a child
 
 Thirsty during the night, the king drinks consecrated water meant for the ritual’s intended recipients. Māndhātā is born from his side. The account continues to call Yuvanāśva the child’s father. Pregnancy, parental role and gender identity are separate questions here.
@@ -221,11 +241,11 @@ A Sanskrit battle narrative and a Tamil festival tell different parts of the sto
 
 ### Irāvān in the Sanskrit epic
 
-The Bhīṣma Parvan introduces Irāvān as the son of Arjuna and the daughter of a nāga king. He identifies himself to his father and later appears as a warrior. This passage establishes the character and his parentage.
+The Bhīṣma Parvan introduces Irāvān as the son of Arjuna and the daughter of a nāga king. He identifies himself to his father and later appears as a warrior. Verses 69–70 describe his death at the hands of a rākṣasa on the battlefield. The ritual account below has a different setting and ending.
 
 [Mahābhārata 6.86.6–11, 27–37](<https://ambuda.org/texts/mahabharatam/6.86>)
 
-**Full Sanskrit** · [Mahābhārata 6.86.1–42](sanskrit/mb.md#read-mb-iravan)
+**Full Sanskrit** · [Mahābhārata 6.86.1–86](sanskrit/mb.md#read-mb-iravan)
 
 ### Aravān in a Tamil ritual tradition
 
@@ -256,6 +276,12 @@ In the Mahābhārata, Brahmā calls the lotus his seventh birth. The previous si
 [Rāmāyaṇa 1.59](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1) · [Mahābhārata 12.335](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7) · [Agni 20](passages.md#work-ag) · [Matsya 145](passages.md#work-mt)
 
 **Full Sanskrit** · [Vālmīki Rāmāyaṇa 1.59.1–33](sanskrit/rm.md#read-rm-1) · [Mahābhārata 12.335.30–48](sanskrit/mb.md#read-mb-7) · [Mahābhārata 12.336.8–51](sanskrit/mb.md#read-mb-seven)
+
+### Who creates in the next kalpa?
+
+[Liṅga Pūrva 41.16–18](sanskrit/li.md#read-li-origins) gives different orders of origin for the three gods. [Śiva Vāyavīya Pūrva 10.5–7](sanskrit/sh.md#read-sh-origins) describes mutual dependence and asks whether praise of one establishes his superiority. A fixed hierarchy would obscure the distinctive wording of both passages.
+
+In [Mahābhārata 12.326.67–70](sanskrit/mb.md#read-mb-kalpas) the speaker describes making the world again at the beginnings of kalpas. Compare [Mārkaṇḍeya 100](sanskrit/ma.md#read-ma-again) on creating as before, [Varāha 74](sanskrit/va.md#read-va-earth) on the recurring ordering of Earth, and [Rāmāyaṇa 7.94](sanskrit/rm.md#read-rm-lotus) on the withdrawal of worlds and the lotus.
 
 ### The list in the next chapter
 
@@ -333,6 +359,10 @@ When the three reach the Goddess, she smiles and gives them female forms. In the
 
 **Full Sanskrit** · [Devī Bhāgavata 3.4.1–29](sanskrit/db.md#read-db-forms) · [Skanda Ambikā 171.97–137](sanskrit/sk.md#read-sk-mothers)
 
+### What does Śiva ask for?
+
+In [Devī Bhāgavata 3.5.14–15](sanskrit/db.md#read-db-shiva), Śiva would rather stay near the Goddess in female form than recover a male body and rule the worlds away from her. The journey eventually resumes. [Brahmā’s account in 3.6.83](sanskrit/db.md#read-db-restored) says the three regain male forms. The prayer and the outcome answer different questions.
+
 ### What happens at dissolution?
 
 The Goddess says that at dissolution none of the three categories she names, female, male or *klība*, applies to her. She places these distinctions within creation. The Sanskrit term *klība* has context-dependent meanings, so this reading leaves it untranslated.
@@ -357,7 +387,7 @@ The text links identify the edition and passage behind each account. Sanskrit ex
 
 ### Coverage of the Sanskrit search
 
-The [full-text edition](sanskrit/README.md) presents 3,851 numbered Sanskrit units in 130 main readings. An additional concordance preserves 2,264 units for checking parallels in context. The [edition notes](edition-notes.md) explain how the readings were selected and how damaged numbering is displayed.
+The [full-text edition](sanskrit/README.md) presents 4,338 numbered Sanskrit units in 161 main readings. An additional concordance preserves 2,232 units for checking parallels in context. The [audit and additions](audit.md) link to the 32 added or extended passages and record the limits of the search. The [edition notes](edition-notes.md) explain how the readings were selected and how damaged numbering is displayed.
 
 The [passage register](passages.md) covers all eighteen titles in the Bhāgavata list, the Sanskrit Mahābhārata and Rāmāyaṇa, with Vāyu and Devī Bhāgavata as two further comparisons. The index covers available digital texts. Entries report selected passages checked in context. A missing theme in a title remains an open question. The [commentary notes](commentaries.md) distinguish later explanations from the words of the base text.
 

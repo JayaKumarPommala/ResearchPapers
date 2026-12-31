@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-673 numbered units in the main readings and 36 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+689 numbered units in the main readings and 36 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-bh-2"></a>
 
@@ -547,6 +547,8 @@
 ### 10.89.20–65
 
 [Revision 351732](https://sa.wikisource.org/w/index.php?oldid=351732)
+
+*This revision repeats the text of 55 at 56. The parallel Sanskrit text at Vedabase begins 56 with सुनन्दनन्दप्रमुखैः. See the audit for the separate witness.*
 
 श्रीसूत उवाच। इत्येतन्मुनितनयास्यपद्मगन्ध। पीयूषं भवभयभित्परस्य पुंसः। सुश्लोकं श्रवणपुटैः पिबत्यभीक्ष्णम्। पान्थोऽध्वभ्रमणपरिश्रमं जहाति ॥ २० ॥
 
@@ -1360,6 +1362,8 @@
 
 [Revision 401059](https://sa.wikisource.org/w/index.php?oldid=401059)
 
+*The source includes an illustration before 47. It is excluded from the verse.*
+
 मज्जायाः पङ्क्तिरुत्पन्ना बृहती प्राणतोऽभवत् । स्पर्शस्तस्याभवज्जीवः स्वरो देह उदाहृत ॥ ४६ ॥
 
 ऊष्माणमिन्द्रियाण्याहुः अन्तःस्था बलमात्मनः । स्वराः सप्त विहारेण भवन्ति स्म प्रजापतेः ॥ ४७ ॥
@@ -1522,6 +1526,8 @@
 
 [Revision 334435](https://sa.wikisource.org/w/index.php?oldid=334435)
 
+*The malformed label between 10 and 12 is displayed as 11.*
+
 श्रीबादरायणिरुवाच बिभ्रद्वपुः सकलसुन्दरसन्निवेशं कर्माचरन्भुवि सुमङ्गलमाप्तकामः । आस्थाय धाम रममाण उदारकीर्तिः संहर्तुमैच्छत कुलं स्थितकृत्यशेषः ॥ १० ॥
 
 कर्माणि पुण्यनिवहानि सुमङ्गलानि गायज्जगत्कलिमलापहराणि कृत्वा । कालात्मना निवसता यदुदेवगेहे पिण्डारकं समगमन्मुनयो निसृष्टाः ॥ ११ ॥
@@ -1617,6 +1623,60 @@
 आदिमध्यावसानेषु वैराग्याख्यानसंयुतम् । हरिलीलाकथाव्रात अमृतानन्दितसत्सुरम् ॥ ११ ॥
 
 सर्ववेदान्तसारं यद् ब्रह्मात्मैकत्वलक्षणम् । वस्तु अद्वितीयं तन्निष्ठं कैवल्यैकप्रयोजनम् ॥ १२ ॥
+
+<a id="read-bh-dust"></a>
+
+## Enclosed cosmic eggs compared with dust
+
+**Multiverse** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bh-dust)
+
+### 10.87.39–43
+
+[Revision 98425](https://sa.wikisource.org/w/index.php?oldid=98425)
+
+यदि न समुद्धरन्ति यतयो हृदि कामजटा दुरधिगमोऽसतां हृदि गतोऽस्मृतकण्ठमणिः । असुतृपयोगिनामुभयतोऽप्यसुखं भगवन्न् अनपगतान्तकादनधिरूढपदाद्भवतः ॥ ३९ ॥
+
+त्वदवगमी न वेत्ति भवदुत्थशुभाशुभयोः गुणविगुणान्वयांस्तर्हि देहभृतां च गिरः । अनुयुगमन्वहं सगुण गीतपरम्परया श्रवणभृतो यतस्त्वमपवर्गगतिर्मनुजैः ॥ ४० ॥
+
+ते ॥ ४१ ॥
+
+श्रीभगवानुवाच । इत्येतद्ब्रह्मणः पुत्रा आश्रुत्यात्मानुशासनम् । सनन्दनमथानर्चुः सिद्धा ज्ञात्वाऽऽत्मनो गतिम् ॥ ४२ ॥
+
+इत्यशेषसमाम्नाय पुराणोपनिषद्रसः । समुद्धृतः पूर्वजातैः व्योमयानैर्महात्मभिः ॥ ४३ ॥
+
+<a id="read-bh-akrura"></a>
+
+## Akrūra looks from the water to the chariot
+
+**Multiverse** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bh-akrura)
+
+### 10.39.37–47
+
+[Revision 97568](https://sa.wikisource.org/w/index.php?oldid=97568)
+
+*The revision leaves an empty pair of markers between 38 and 40. The intervening stanza is numbered 39 here.*
+
+ता निराशा निववृतुः गोविन्दविनिवर्तने । विशोका अहनी निन्युः गायन्त्यः प्रियचेष्टितम् ॥ ३७ ॥
+
+भगवानपि सम्प्राप्तो रामाक्रूरयुतो नृप । रथेन वायुवेगेन कालिन्दीं अघनाशिनीम् ॥ ३८ ॥
+
+तत्रोपस्पृश्य पानीयं पीत्वा मृष्टं मणिप्रभम् । वृक्षषण्डमुपव्रज्य सरामो रथमाविशत् ॥ ३९ ॥
+
+अक्रूरस्तावुपामन्त्र्य निवेश्य च रथोपरि । कालिन्द्या ह्रदमागत्य स्नानं विधिवदाचरत् ॥ ४० ॥
+
+निमज्ज्य तस्मिन् सलिले जपन् ब्रह्म सनातनम् । तावेव ददृशेऽक्रूरो रामकृष्णौ समन्वितौ ॥ ४१ ॥
+
+तौ रथस्थौ कथमिह सुतौ आनकदुन्दुभेः । तर्हि स्वित् स्यन्दने न स्त इत्युन्मज्ज्य व्यचष्ट सः ॥ ४२ ॥
+
+तत्रापि च यथापूर्वं आसीनौ पुनरेव सः । न्यमज्जद् दर्शनं यन्मे मृषा किं सलिले तयोः ॥ ४३ ॥
+
+भूयस्तत्रापि सोऽद्राक्षीत् स्तूयमानमहीश्वरम् । सिद्धचारणगन्धर्वैः असुरैर्नतकन्धरैः ॥ ४४ ॥
+
+सहस्रशिरसं देवं सहस्रफणमौलिनम् । नीलाम्बरं विसश्वेतं शृङ्गैः श्वेतमिव स्थितम् ॥ ४५ ॥
+
+तस्योत्सङ्गे घनश्यामं पीतकौशेयवाससम् । पुरुषं चतुर्भुजं शान्तं पद्मपत्रारुणेक्षणम् ॥ ४६ ॥
+
+चारुप्रसन्नवदनं चारुहासनिरीक्षणम् । सुभ्रून्नसं चरुकर्णं सुकपोलारुणाधरम् ॥ ४७ ॥
 
 ## Additional concordance
 
@@ -1768,7 +1828,9 @@ The following search matches include surrounding verses. The presence of a term 
 
 [Revision 98419](https://sa.wikisource.org/w/index.php?oldid=98419)
 
-कुरुक्षेत्रे सूर्योपरागपर्वणि यदुभिः सह कुरूणां नन्दादिगोपानां च समागमः - श्रीशुक उवाच - अथैकदा द्वारवत्यां वसतो रामकृष्णयोः । सूर्योपरागः सुमहानासीत्कल्पक्षये यथा ॥ १ ॥
+*The descriptive page heading before the speaker is excluded from 1.*
+
+श्रीशुक उवाच - अथैकदा द्वारवत्यां वसतो रामकृष्णयोः । सूर्योपरागः सुमहानासीत्कल्पक्षये यथा ॥ १ ॥
 
 तं ज्ञात्वा मनुजा राजन्पुरस्तादेव सर्वतः । समन्तपञ्चकं क्षेत्रं ययुः श्रेयोविधित्सया ॥ २ ॥
 

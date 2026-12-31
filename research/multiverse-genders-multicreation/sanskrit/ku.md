@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-40 numbered units in the main readings and 35 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+53 numbered units in the main readings and 36 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-ku-1"></a>
 
@@ -114,6 +114,42 @@
 
 गौतम उवाच । आराध्य पूर्वपुरुषं नारायणमनामयम् । अनादिनिधनं देवं धार्मिकं प्राप्नुयात् सुतम् ॥ १५ ॥
 
+<a id="read-ku-reciprocal"></a>
+
+## Brahmā and Viṣṇu enter one another
+
+**Multiverse** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ku-reciprocal)
+
+### Pūrva 9.18–30
+
+[Revision 46801](https://sa.wikisource.org/w/index.php?oldid=46801)
+
+एवमाभाष्य विश्चात्मा प्रोवाच पुरुषं हरिः । जानन्नपि महायोगी को भवानिति वेधसम् ॥ १८ ॥
+
+ततः प्रहस्य भगवान् ब्रह्मा वेदनिधिः प्रभुः । प्रत्युवाचाम्बुजाभाक्षं सस्मितं श्लक्ष्णया गिरा ॥ १९ ॥
+
+अहं धाता विधाता च स्वयंभूः प्रपितामहः । मय्येव संस्थितं विश्वं ब्रह्माऽहं विश्वतोमुखः ॥ २० ॥
+
+श्रुत्वा वाचं स भगवान् विष्णुः सत्यपराक्रमः । अनुज्ञाप्याथ योगेन प्रविष्टो ब्रह्मणस्तनुम् ॥ २१ ॥
+
+त्रलोक्यमेतत् सकलं सदेवासुरमानुषम् । उदरे तस्य देवस्य दृष्ट्वा विस्मयमागतः ॥ २२ ॥
+
+तदास्य वक्त्रान्निष्क्रम्य पन्नगेन्द्रनिकेतनः । अजातश्मश्रुर्भगवान् पितामहमथाब्रवीत् ॥ २३ ॥
+
+भवानप्येवमेवाद्य शाश्वतं हि ममोदरम् । प्रविश्य लोकान् पश्यैतान् विचित्रान् पुरुषर्षभ ॥ २४ ॥
+
+ततः प्रह्लादनीं वाणी श्रुत्वा तस्याभिनन्द्य च । श्रीपतेरुदरं भूयः प्रविवेश कुशध्वजः ॥ २५ ॥
+
+तानेव लोकान् गर्भस्थानपश्यत् सत्यविक्रमः । पर्यटित्वाथ देवस्य ददृशेऽन्तं न वै हरेः ॥ २६ ॥
+
+ततो द्वाराणि सर्वाणि पिहितानि महात्मना । जनार्दनेन ब्रह्माऽसौ नाभ्यां द्वारमविन्दत ॥ २७ ॥
+
+तत्र योगबलेनासौ प्रविश्य कनकाण्डजः । उज्जहारात्मनो रूपं पुष्कराच्चतुराननः ॥ २८ ॥
+
+विरराजारविन्दस्थः पद्मगर्भसमद्युतिः । ब्रह्मा स्वयंभूर्भगवान् जगद्योनिः पितामहः ॥ २९ ॥
+
+समन्यमानो विश्वेशमात्मानं परमं पदम् । प्रोवाच पुरुषं विष्णुं मेघगम्भीरया गिरा ॥ ३० ॥
+
 ## Additional concordance
 
 The following search matches include surrounding verses. The presence of a term alone does not establish a transformation, a separate universe or a complete new creation.
@@ -158,9 +194,11 @@ The following search matches include surrounding verses. The presence of a term 
 
 **Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ku-ws46779)
 
-### 30–34
+### Pūrva 2.30–34
 
 [Revision 46779](https://sa.wikisource.org/w/index.php?oldid=46779)
+
+*The source prints 2.33 twice. The suffixes क and ख distinguish the two blocks in source order. The following stanza remains 34.*
 
 न तेषु रमते धीरः पाषण्डी तेन जायते । वेदार्थवित्तमैः कार्यं यत्स्मृतं मुनिभिः पुरा ॥ ३० ॥
 
@@ -168,7 +206,9 @@ The following search matches include surrounding verses. The presence of a term 
 
 सर्वास्ता निष्फलाः प्रेत्यतमोनिष्ठाहिताः स्मृताः । पूर्वकल्पे प्रजा जाताः सर्वबादाविवर्जिताः ॥ ३२ ॥
 
-शुद्धान्तः करणाः सर्वाः स्वधर्मनिरताः सदा । ततः कालवशात् तासां रागद्वेषादिकोऽभवत् । अधर्मो मुनिशार्दूलाः स्वधर्मप्रतिबन्धकः । ततः सा सहजा सिद्धिस्तासां नातीव जायते । रजोमात्रात्मिकास्तासां सिद्धयोऽन्यास्तदाभवन् ॥ ३३ ॥
+शुद्धान्तः करणाः सर्वाः स्वधर्मनिरताः सदा । ततः कालवशात् तासां रागद्वेषादिकोऽभवत् ॥ ३३क ॥
+
+अधर्मो मुनिशार्दूलाः स्वधर्मप्रतिबन्धकः । ततः सा सहजा सिद्धिस्तासां नातीव जायते । रजोमात्रात्मिकास्तासां सिद्धयोऽन्यास्तदाभवन् ॥ ३३ख ॥
 
 तासु क्षीणास्वशेषासु कालयोगेन ताः पुनः । वार्त्तोपायं पुनश्चक्रुर्हस्तसिद्धिं च कर्मजाम् । ततस्तासां विभुर्ब्रह्मा कर्माजीवमकल्पयत् ॥ ३४ ॥
 

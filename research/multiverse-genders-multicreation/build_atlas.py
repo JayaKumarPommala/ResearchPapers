@@ -148,7 +148,7 @@ overview = """
   <span class="go">Follow the cycles →</span>
  </a>
 </div>
-<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>3,851 numbered units in the main readings · 2,264 in the concordance</small></div><a href="#fulltext">Read full Sanskrit →</a><a href="#corpus">Browse findings →</a></div>
+<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>4,338 numbered units in the main readings · 2,232 in the concordance</small></div><a href="#fulltext">Read full Sanskrit →</a><a href="#audit">32 additions and corrections →</a></div>
 <div class="callout"><div><div class="eyebrow">Where the three themes meet</div>
 <p>The Goddess gives Brahmā, Viṣṇu and Śiva female forms. In the mirror of her toenail they recognize an entire world, including themselves.</p></div><a href="#devi">The mirror of Devī →</a></div>
 <div class="grid">
@@ -166,9 +166,17 @@ full_lead, full_body = edition(document_link)
 page('Start here','fulltext','Full Sanskrit','Devanagari verse reader मूलपाठ full Sanskrit',
      'Source readings','Full Sanskrit with context',full_lead,full_body)
 survey_intro, survey_html = publish(render)
-survey_html = '<div class="refs"><a href="#fulltext">Browse all full Sanskrit readings →</a></div>'+survey_html
+survey_html = '<div class="refs"><a href="#fulltext">Browse all full Sanskrit readings →</a><a href="#audit">See the 32 additions →</a></div>'+survey_html
 page('Start here','corpus','Sanskrit register','18 Puranas corpus register Arjuni Triśaṅku Somaśarman evidence 60','Primary texts',
      'Sanskrit passages by text',survey_intro,survey_html)
+audit = render(read('audit.md').split('\n\n', 1)[1])
+audit = re.sub(r'href="sanskrit/\w+[.]md#read-', 'href="#read-', audit)
+audit = audit.replace('href="commentaries.md"', 'href="#commentaries"')
+audit = re.sub(r'href="([\w-]+\.(?:csv|tsv|md))"', r'href="'+SOURCE.replace('/tree/','/blob/')+r'/\1"', audit)
+page('Start here','audit','Audit and additions','audit source coverage corrections Sāmavatī Sumedhas','Edition review',
+     'What changed in the Sanskrit reader?',
+     'The audit identified 32 passages to add or extend. Follow each reference to the Sanskrit, including the surrounding lines.',
+     '<div class="refs">'+document_link('audit.md','Audit in Markdown')+'<a href="#fulltext">Search the reader →</a></div>'+audit)
 page('Start here','commentaries','Commentaries','gloss Sayana Sankara Shankara Bhasya', 'Interpretation',
      'Commentaries',read('commentaries.md').split('\n\n')[1],
      render(read('commentaries.md').split('\n\n',2)[2]).replace('<blockquote>', '<blockquote lang="sa">')+
@@ -184,7 +192,7 @@ for chapter_md in re.split(r'(?m)^## ',main_study)[1:]:
 def topic(group,slug,label,name,keywords,extra=''):
     summary,detail=topics.pop(name)
     body=render(detail).replace('<h3>','<h2>').replace('</h3>','</h2>')
-    body=body.replace('href="verse-guide.md"','href="#chapter-2-3"')
+    body=body.replace('href="verse-guide.md"','href="#chapter-2-3"').replace('href="audit.md"','href="#audit"')
     body=body.replace('href="sanskrit/README.md"','href="#fulltext"').replace('href="edition-notes.md"', 'href="'+SOURCE.replace("/tree/","/blob/")+'/edition-notes.md"')
     body=body.replace('href="'+LIVE+'#','href="#').replace('href="passages.md#','href="#')
     body=body.replace('href="passages.md"', 'href="#corpus"').replace('href="commentaries.md"', 'href="#commentaries"')
@@ -310,7 +318,7 @@ page(textual,'chapter-6-1-22','6.1.22 · Bhuśuṇḍa','Yoga Vasistha creations
 page(textual,'editions','Readings and commentary','Yoga Vasistha Ramayana Valmiki Laghu Mokṣopāya editions variants 12th 6.1.164',
      'Text and commentary','The shorter account',
      'The Laghu-Yogavāsiṣṭha preserves some of the numerical claims and leaves others out. Its commentary also explains which Rāmāyaṇa the speaker has in mind.',
-     refs(ly,yv6,mu6)+''.join('<article class="verse">'+render(n)+'</article>' for n in notes)+
+     refs(ly,yv6,mu6)+''.join('<article class="verse">'+render(n).replace('href="commentaries.md"', 'href="#commentaries"')+'</article>' for n in notes)+
      '<h2>Why the numbering shifts</h2><p>Both long versions discuss the same episodes. Where one version condenses a description or adds an image, later verses can differ in number. For instance, the line on womanhood begins verse 49 in one text and ends verse 48 in the other.</p>')
 nav=[]
 pages=[]

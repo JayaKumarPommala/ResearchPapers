@@ -120,14 +120,38 @@
       return {set, heading, terms:null}
     })
   }))
+  // Accept the edition label, its numeric part and known subdivision numbers.
+  // A bare chapter can match several works. The work filter narrows that choice.
+  const subdivisions = {
+    'pa':{'Pātāla':'5','Sṛṣṭi':'1'},
+    'sk':{'Brahmottara':'3.3','Nāgara':'6','Ambikā':'8'},
+    'sh':{'Vāyavīya Pūrva':'7.1','Vāyavīya Uttara':'7.2'},
+    'fv':{'Pratisarga IV':'3.4'},
+    'bv':{'Brahma':'1','Prakṛti':'2'}
+  }
   function indexLines(entry){
     if(!entry.terms){
       entry.terms=all('.verse-run',entry.set).flatMap(run=>{
         const ref=run.querySelector('strong').textContent
         const chapter=ref.includes('.') ? ref.slice(0,ref.lastIndexOf('.')+1) : ''
+        const code=entry.set.closest('.volume').dataset.code
+        const prefixes=new Set([normalize(chapter)])
+        const numeric=chapter.match(/(?:\d+\.)+$/)?.[0]
+        if(numeric){
+          prefixes.add(numeric)
+          const part=chapter.slice(0,-numeric.length).trim()
+          const section=subdivisions[code]?.[part]
+          if(section)prefixes.add(section+'.'+numeric)
+        }else if(!chapter){
+          const name=normalize(entry.set.querySelector('.run-name').textContent)
+          const n=name.match(/अध्यायः\s*(\d+)$/)?.[1]
+          if(n)prefixes.add(Number(n)+'.')
+        }
         return all('p[lang=sa]',run).map(p=>{
-          const n=p.textContent.match(/([०-९]+) ॥$/)[1]
-          return {p,q:verseNorm(p.textContent),ref:normalize(chapter+n)}
+          const n=normalize(p.querySelector('.endno').textContent.match(/([०-९]+[कख]?) ॥$/)[1])
+          const numbers=[...new Set([n,n.replace(/[कख]$/,'')])]
+          const refs=[...prefixes].flatMap(prefix=>numbers.map(num=>prefix+num))
+          return {p,q:verseNorm(p.textContent),refs}
         })
       })
     }
@@ -136,6 +160,7 @@
   function filterEdition(){
     const text=normalize(queryVerse.value)
     const term=verseNorm(text)
+    const reference=/\d+\.\d+[कख]?$/.test(text)
     let visible=0, units=0
     all('.verse-match').forEach(e=>e.classList.remove('verse-match'))
     volumesFull.forEach(({volume,groups})=>{
@@ -145,10 +170,10 @@
         const ok=(!book.value || volume.dataset.code===book.value) &&
           (!collection.value || collection.value===set.dataset.part) &&
           (!themeChoice.value || set.dataset.themes.includes(themeChoice.value))
-        let match=ok && (!text || heading.includes(text))
+        let match=ok && (!text || (!reference && heading.includes(text)))
         if(ok && term){
           for(const line of indexLines(entry)){
-            if(line.q.includes(term) || line.ref===text){
+            if(line.refs.includes(text) || (!reference && line.q.includes(term))){
               match=true
               line.p.classList.add('verse-match')
             }
@@ -159,6 +184,7 @@
       })
       volume.hidden=!found
     })
+    el('print-verse').disabled=!visible
     el('verse-count').textContent=visible ? visible+' reading'+(visible===1?'':'s')+' · '+units.toLocaleString('en-US')+' units with context' : 'No match. Try a shorter term or clear the filters.'
   }
   queryVerse.oninput=book.onchange=collection.onchange=themeChoice.onchange=filterEdition
@@ -226,7 +252,32 @@
       clear=setTimeout(()=>el('notice').textContent='',1900)
     }catch{window.prompt('Copy this section link',address)}
   }
-  el('print').onclick=()=>window.print()
+  let folded=[]
+  function preparePrint(allResults=false){
+    if(el('fulltext').hidden || folded.length)return
+    const selected=all('.reading-set:not([hidden])')
+    if(!allResults && selected.some(s=>s.open))return
+    // Avoid accidentally printing the entire library from a newly opened page.
+    if(!allResults && ![book,collection,themeChoice,queryVerse].some(field=>field.value))return
+    folded=selected.filter(s=>!s.open)
+    folded.forEach(s=>s.open=true)
+  }
+  function restoreFolds(){
+    folded.forEach(s=>s.open=false)
+    folded=[]
+  }
+  window.addEventListener('beforeprint',()=>preparePrint())
+  window.addEventListener('afterprint',restoreFolds)
+  el('print-verse').onclick=()=>{preparePrint(true);window.print()}
+  el('print').onclick=()=>{
+    if(!el('fulltext').hidden && !all('.reading-set[open]:not([hidden])').length &&
+       ![book,collection,themeChoice,queryVerse].some(field=>field.value)){
+      el('verse-count').textContent='Open a reading or filter results before printing. Use Print results for the entire edition.'
+      queryVerse.focus()
+      return
+    }
+    window.print()
+  }
   document.body.classList.add('ready')
   if(!location.hash)try{history.replaceState(null,'','#overview')}catch{}
   route(false)

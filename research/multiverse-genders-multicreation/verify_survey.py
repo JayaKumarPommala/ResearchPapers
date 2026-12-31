@@ -31,7 +31,7 @@ rx=[r'brahmāṇḍ|aṇḍakoṭ|lokān *any|anyāṃl *lok|anyān *lok|aparā�
 
 from full_text import readings, compact as letters
 from collections import defaultdict
-from corpus import WORKS
+from corpus import WORKS, ROOT
 
 def stored_units():
     lookup = defaultdict(list)
@@ -40,20 +40,47 @@ def stored_units():
             for run in runs:
                 source = work if work in EPICS else run['url'].split('oldid=')[1]
                 for line in run['verses']:
-                    n = int(line.split(' ॥ ')[-1][:-2])
-                    ref = run['ref'].rsplit('.', 1)[0]+'.'+str(n)
+                    number = line.rsplit(' ॥ ', 1)[1][:-2]
+                    n = ''.join(str(int(c)) if c.isdecimal() else c for c in number)
+                    ref = run['ref'].rpartition('.')[0]
+                    ref = (ref+'.' if ref else '')+n
                     lookup[source].append((key, ref, line.rsplit(' ॥ ', 1)[0]))
     return lookup
 
 full = stored_units()
 
-def check_purana(source, text):
+def source_letters(text):
+    # Exclude only the metrical labels found inside these passages. Preserve
+    # parenthetical readings, including the end of Varāha 10.27.
+    return letters(re.sub(r'\(\s*(?:अनुष्टुप्|मिश्र|शार्दूलविक्रीडित)\s*\)', '', text))
+
+
+def load_spans():
+    """Read a fixed, independently stored alignment. Never infer it from the text under test."""
+    rows = (ROOT / 'source-spans.tsv').read_text(encoding='utf-8').splitlines()
+    spans = {}
+    ends = {}
+    for row in rows[1:]:
+        rev, key, ref, start, end = row.split('\t')
+        start, end = int(start), int(end)
+        assert (rev,key,ref) not in spans and end > start >= ends.get((rev,key), 0), row
+        ends[rev,key] = end
+        spans[rev,key,ref] = (start, end)
+    keys = [(rev,key,ref) for rev, records in full.items() if rev not in EPICS
+            for key,ref,_ in records]
+    assert len(keys) == len(spans) and set(keys) == set(spans)
+    return spans
+
+
+def check_purana(source, text, spans):
     if source not in full:
         return 0
-    flat = letters(re.sub(r'\([^()\n]*\)', '', text))
+    flat = source_letters(text)
     for key, ref, q in full[source]:
-        assert letters(q) in flat, (source, key, ref, q)
+        start, end = spans[source, key, ref]
+        assert end <= len(flat) and flat[start:end] == letters(q), (source, key, ref, start, end)
     return len(full[source])
+
 
 def check_epics(lines):
     checked = 0
@@ -67,7 +94,7 @@ def check_epics(lines):
             trim = lambda s: re.sub(r"[\s;|।॥'\-–.,!?]",'',s)
             assert trim(orig)==trim(actual), (ref, orig, actual)
             checked += 1
-    assert checked == 1136
+    assert checked == 1349
     return checked
 
 
@@ -84,6 +111,7 @@ def compact(text):
 
 def puranas(path):
     snapshot(path, 'c73e87be59e49072ff81bc9280e5fae4c3ebebb0fd1a3e3ac94c677503fdb23b')
+    spans = load_spans()
     indexed = Counter()
     verified_units = 0
     checked = set()
@@ -105,7 +133,7 @@ def puranas(path):
                 flat = norm(text)
                 if len(re.findall('[ऀ-ॿ]', flat)) >= 350:
                     indexed[work] += 1
-                    verified_units += check_purana(rev.findtext('{*}id'), text)
+                    verified_units += check_purana(rev.findtext('{*}id'), text, spans)
                     for t, pattern in zip('MGC', (M,G,C)):
                         if re.search(pattern, flat):
                             indexed[work+t] += 1
@@ -116,7 +144,7 @@ def puranas(path):
             page.clear()
             while page.getprevious() is not None:
                 del page.getparent()[0]
-    assert verified_units == sum(len(v) for k,v in full.items() if k not in EPICS) == 4979
+    assert verified_units == sum(len(v) for k,v in full.items() if k not in EPICS) == 5221
     print(verified_units, 'full Purāṇic units checked against their revisions')
     for code, (name, count) in {**PURANAS, **EXTRA}.items():
         assert indexed[code] == count, name

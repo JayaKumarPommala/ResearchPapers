@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-145 numbered units in the main readings and 0 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+170 numbered units in the main readings and 0 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-rm-1"></a>
 
@@ -359,3 +359,83 @@
 स काले प्राप्तवांल् लोकम् इलो ब्राह्मम् अनुत्तमम् । ऐलः पुरूरवा राजा प्रतिष्ठानम् अवाप्तवान् ॥ २३ ॥
 
 ईदृशो ह्य् अश्वमेधस्य प्रभावः पुरुषर्षभौ । स्त्रीभूतः पौरुषं लेभे यच् चान्यद् अपि दुर्लभम् ॥ २४ ॥
+
+<a id="read-rm-body"></a>
+
+## Brahmā describes Rāma’s cosmic body
+
+**Multiverse** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-body)
+
+### 6.105.18–25
+
+[Sanskrit chapter](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_6.105.018)
+
+प्रभवं निधनं वा ते न विदुः को भवान् इति । दृश्यसे सर्वभूतेषु ब्राह्मणेषु च गोषु च ॥ १८ ॥
+
+दिक्षु सर्वासु गगने पर्वतेषु वनेषु च । सहस्रचरणः श्रीमाञ् शतशीर्षः सहस्रधृक् ॥ १९ ॥
+
+त्वं धारयसि भूतानि वसुधां च सपर्वताम् । अन्ते पृथिव्याः सलिले दृश्यसे त्वं महोरगः ॥ २० ॥
+
+त्रींल् लोकान् धारयन् राम देवगन्धर्वदानवान् । अहं ते हृदयं राम जिह्वा देवी सरस्वती ॥ २१ ॥
+
+देवा गात्रेषु लोमानि निर्मिता ब्रह्मणा प्रभो । निमेषस् तेऽभवद् रात्रिर् उन्मेषस् तेऽभवद् दिवा ॥ २२ ॥
+
+संस्कारास् तेऽभवन् वेदा न तद् अस्ति त्वया विना । जगत् सर्वं शरीरं ते स्थैर्यं ते वसुधातलम् ॥ २३ ॥
+
+अग्निः कोपः प्रसादस् ते सोमः श्रीवत्सलक्षण । त्वया लोकास् त्रयः क्रान्ताः पुराणे विक्रमैस् त्रिभिः ॥ २४ ॥
+
+महेन्द्रश् च कृतो राजा बलिं बद्ध्वा महासुरम् । सीता लक्ष्मीर् भवान् विष्णुर् देवः कृष्णः प्रजापतिः ॥ २५ ॥
+
+<a id="read-rm-lotus"></a>
+
+## Withdrawal of the worlds and creation from the lotus
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-lotus)
+
+### 7.94.1–10
+
+[Sanskrit chapter](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.094.001)
+
+शृणु राम महाबाहो यदर्थम् अहम् आहतः । पितामहेन देवेन प्रेषितोऽस्मि महाबल ॥ १ ॥
+
+तवाहं पूर्वके भावे पुत्रः परपुरंजय । मायासंभावितो वीर कालः सर्वसमाहरः ॥ २ ॥
+
+पितामहश् च भगवान् आह लोकपतिः प्रभुः । समयस् ते महाबाहो स्वर्लोकान् परिरक्षितुम् ॥ ३ ॥
+
+संक्षिप्य च पुरा लोकान् मायया स्वयम् एव हि । महार्णवे शयानोऽप्सु मां त्वं पूर्वम् अजीजनः ॥ ४ ॥
+
+भोगवन्तं ततो नागम् अनन्तम् उदके शयम् । मायया जनयित्वा त्वं द्वौ च सत्त्वौ महाबलौ ॥ ५ ॥
+
+मधुं च कैटभं चैव ययोर् अस्थिचयैर् वृता । इयं पर्वतसंबाधा मेदिनी चाभवन् मही ॥ ६ ॥
+
+पद्मे दिव्यार्कसंकाशे नाभ्याम् उत्पाद्य माम् अपि । प्राजापत्यं त्वया कर्म सर्वं मयि निवेशितम् ॥ ७ ॥
+
+सोऽहं संन्यस्तभारो हि त्वाम् उपासे जगत्पतिम् । रक्षां विधत्स्व भूतेषु मम तेजः करो भवान् ॥ ८ ॥
+
+ततस् त्वम् अपि दुर्धर्षस् तस्माद् भावात् सनातनात् । रक्षार्थं सर्वभूतानां विष्णुत्वम् उपजग्मिवान् ॥ ९ ॥
+
+अदित्यां वीर्यवान् पुत्रो भ्रातॄणां हर्षवर्धनः । समुत्पन्नेषु कृत्येषु लोकसाह्याय कल्पसे ॥ १० ॥
+
+<a id="read-rm-waters"></a>
+
+## The waters and their guardians
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-waters)
+
+### 7.4.8–14
+
+[Sanskrit chapter](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.004.008)
+
+राघवस्य तु तच् छ्रुत्वा संस्कारालंकृतं वचः । ईषद्विस्मयमानस् तम् अगस्त्यः प्राह राघवम् ॥ ८ ॥
+
+प्रजापतिः पुरा सृष्ट्वा अपः सलिलसंभवः । तासां गोपायने सत्त्वान् असृजत् पद्मसंभवः ॥ ९ ॥
+
+ते सत्त्वाः सत्त्वकर्तारं विनीतवद् उपस्थिताः । किं कुर्म इति भाषन्तः क्षुत्पिपासाभयार्दिताः ॥ १० ॥
+
+प्रजापतिस् तु तान्य् आह सत्त्वानि प्रहसन्न् इव । आभाष्य वाचा यत्नेन रक्षध्वम् इति मानदः ॥ ११ ॥
+
+रक्षाम इति तत्रान्यैर् यक्षामेति तथापरैः । भुङ्क्षिताभुङ्क्षितैर् उक्तस् ततस् तान् आह भूतकृत् ॥ १२ ॥
+
+रक्षाम इति यैर् उक्तं राक्षसास् ते भवन्तु वः । यक्षाम इति यैर् उक्तं ते वै यक्षा भवन्तु वः ॥ १३ ॥
+
+तत्र हेतिः प्रहेतिश् च भ्रातरौ राक्षसर्षभौ । मधुकैटभसंकाशौ बभूवतुर् अरिंदमौ ॥ १४ ॥

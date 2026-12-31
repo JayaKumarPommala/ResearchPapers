@@ -1,6 +1,6 @@
 # Multiverse, gender and multiple creations
 
-[Open the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#overview) · [Read the main study](study.md) · [Read the verse guide](verse-guide.md)
+[Open the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#overview) · [Read the main study](study.md) · [Audit and 32 additions](audit.md) · [Read the verse guide](verse-guide.md)
 
 This study compares three questions in Hindu texts and living traditions. How many worlds can exist at once? How do stories of changing bodies and social roles describe a person’s choices? What returns when a new creation begins?
 
@@ -8,7 +8,9 @@ This study compares three questions in Hindu texts and living traditions. How ma
 
 [Search the Devanāgarī edition](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Read the 22 Markdown volumes](sanskrit/README.md) · [Editorial method](edition-notes.md)
 
-The 130 main readings include 3,851 complete numbered units. The separate concordance contains another 2,264 units, including neighboring text. A unit may be a verse, a shorter line numbered independently by the source, or a prose passage. Open an entry in the interpretation register to reach its full reading directly.
+The 161 main readings include 4,338 numbered units. The separate concordance contains another 2,232 units, including neighboring text. A unit may be a verse, a shorter line numbered independently by the source, or a prose passage. Open an entry in the interpretation register to reach its full reading directly.
+
+The [audit](audit.md) links the 32 passages added or extended after comparison with the Sanskrit sources. See the [102 boundary decisions](boundary-review.csv) and [coverage of the original search terms](search-coverage.csv). The reader is a selection, and further relevant passages may exist.
 
 ## Sanskrit survey
 
@@ -40,7 +42,7 @@ python build_atlas.py
 python test_atlas.py
 ```
 
-The builder parses the Markdown volumes in `sanskrit/` with `full_text.py` and includes them in the offline HTML. It uses `corpus.py`, `evidence.tsv` and `survey-method.md` to regenerate `passages.md` and the register. It also reads `commentaries.md`, `study.md`, `verse-guide.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.
+The builder parses the Markdown volumes in `sanskrit/` with `full_text.py` and includes them in the offline HTML. It uses `corpus.py`, `evidence.tsv` and `survey-method.md` to regenerate `passages.md` and the register. It also reads `audit.md`, `commentaries.md`, `study.md`, `verse-guide.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.
 
 ## Recheck the full readings and excerpts
 
@@ -51,6 +53,6 @@ python -m pip install lxml indic-transliteration
 python verify_survey.py sawikisource-20261201-pages-articles.xml.bz2 mbh1-18u.zip sa_rAmAyaNa.xml
 ```
 
-The script reports the search coverage, verifies all 60 original excerpts and checks 6,115 numbered units against the Sanskrit sources. For the epics it converts Devanāgarī back to IAST before comparison. M, G and C in the search output count candidate pages or lines for the three themes. Even a reference to an ordinary egg can produce a match. The 60 entries reflect editorial selection and contextual reading.
+The script reports the search coverage, verifies all 60 original excerpts and checks 6,570 numbered units against the Sanskrit sources. For Purāṇic passages the [reviewed source positions](source-spans.tsv) are fixed separately from the reader. A transcription edit cannot silently move or shorten an approved span. Run `python -m unittest test_alignment` to check the boundary regressions without the archives. For the epics it converts Devanāgarī back to IAST before comparison. M, G and C in the search output count candidate pages or lines for the three themes. Even a reference to an ordinary egg can produce a match. The 60 entries reflect editorial selection and contextual reading.
 
 Each row in `evidence.tsv` contains a stable link ID, theme, evidence type, printed reference, Sanskrit and an English reading. For the Purāṇas, `key` and `source` give the Wikisource revision and article title. For the epics they give the line key and original transliteration.

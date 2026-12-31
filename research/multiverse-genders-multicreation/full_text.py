@@ -19,7 +19,7 @@ def readings(work):
         name, meta = parts[:2]
         topics = [k for k,v in THEMES.items() if v in meta.split('**')[1].split(' · ')]
         assert topics
-        extra = '-ws' in key
+        extra = '-ws' in key and key != 'sk-ws68615'  # complete Brahmottara 9, retaining its original link
         runs = []
         for part in parts[2:]:
             if part.startswith('### '):
@@ -29,13 +29,17 @@ def readings(work):
             elif part.startswith('*'):
                 runs[-1]['note'] = part.strip('*')
             else:
-                assert re.fullmatch(r'[^<>]+ ॥ [०-९]+ ॥',part), (key,part[:50])
+                assert re.fullmatch(r'[^<>]+ ॥ [०-९]+[कख]? ॥',part), (key,part[:50])
                 runs[-1]['verses'].append(part)
         assert runs
         for run in runs:
             start, _, end = run['ref'].split('.')[-1].partition('–')
-            actual = [int(q.split(' ॥ ')[-1][:-2]) for q in run['verses']]
-            assert actual == list(range(int(start),int(end or start)+1)), (key,run['ref'],actual)
+            actual = [q.rsplit(' ॥ ', 1)[1][:-2] for q in run['verses']]
+            expected = [str(n).translate(NUMBERS) for n in range(int(start), int(end or start)+1)]
+            if key == 'ku-ws46779':
+                i = expected.index('३३')
+                expected[i:i+1] = ['३३क', '३३ख']
+            assert actual == expected, (key,run['ref'],actual)
         if key in BY_ID:
             assert any(compact(BY_ID[key]['sanskrit']) in compact(q)
                        for run in runs for q in run['verses']), key
@@ -71,7 +75,7 @@ def edition(document_link):
                 sections_html.append(f'<div class="verse-run"><div class="source-bar">'
                                      f'<strong>{escape(ref)}</strong><a href="{escape(url)}">Sanskrit source ↗︎</a></div>{note}')
                 for q in run['verses']:
-                    n = int(q.split(' ॥ ')[-1][:-2])
+                    n = q.rsplit(' ॥ ', 1)[1][:-2]
                     src = (w,url.split('#')[0] if w!='rm' else ref.rsplit('.',1)[0],n)
                     assert src not in sources, src
                     sources.add(src)
@@ -106,15 +110,18 @@ def edition(document_link):
     <button type="button" id="reset-verse">Clear</button>
     <div class="edition-actions"><output aria-live="polite" id="verse-count"></output>
     <button id="expand-verse" type="button">Open results</button>
-    <button id="fold-verse" type="button">Close all</button></div></div>
+    <button id="fold-verse" type="button">Close all</button>
+    <button id="print-verse" type="button">Print results</button></div></div>
     <details class="method"><summary>How to read the numbers and source notes</summary>
     <p>Each unit follows its source. Some are short single lines or complete prose paragraphs.
     A source link opens the corresponding chapter or saved revision. Edition notes record numbering irregularities.
-    Use “Open results” to print the full text of the current selection.</p>
+    “Print results” opens all filtered readings for printing, then restores the folded sections.
+    The toolbar prints only open readings when some are open. A folded selection prints in full.
+    For a specific verse try 74.145, 5.74.145 or ५.७४.१४५ with the Padma filter.</p>
     <p>The eighteen Purāṇas follow the list in Bhāgavata 12.13. Vāyu and Devī Bhāgavata are further comparisons.
     This is a thematic selection from digital witnesses. Different recensions can preserve other readings.</p>
     <div class="refs">{document_link("edition-notes.md","Editorial method")}{document_link("sanskrit/README.md","All Markdown texts")}
-    <a href="#commentaries">Commentaries</a></div></details>
+    <a href="#audit">Audit and additions</a><a href="#commentaries">Commentaries</a></div></details>
     <div class="edition-jumps"><span>Start with</span><a href="#read-mb-7">Brahmā’s births</a>
     <a href="#read-pa-3">Arjunī</a><a href="#read-bh-yasoda">Yaśodā</a><a href="#read-rm-1">Triśaṅku</a></div>"""
     lead = (f'{stats["study"]:,} numbered units in {stats["study-groups"]} main readings, plus '

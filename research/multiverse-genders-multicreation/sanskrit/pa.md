@@ -2,7 +2,7 @@
 
 [All texts](README.md) · [Search the reader](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#fulltext) · [Edition notes](../edition-notes.md)
 
-371 numbered units in the main readings and 197 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
+378 numbered units in the main readings and 197 in the concordance. Each numbered unit appears once per source passage. References follow the linked digital editions.
 
 <a id="read-pa-1"></a>
 
@@ -91,6 +91,8 @@
 ### Pātāla 74.1–204
 
 [Revision 336098](https://sa.wikisource.org/w/index.php?oldid=336098)
+
+*The source repeats the same wording at 75 and 96. Both positions are retained.*
 
 ईश्वर उवाच-। एकदा रहसि श्रीमानुद्धवो भगवित्प्रियः । सनत्कुमारमेकांते ह्यपृच्छत्पार्षदः प्रभो ॥ १ ॥
 
@@ -805,6 +807,30 @@
 रोचमानस्य रेवोभूद्रेवाद्रैवत एव च। ककुद्मी चापरं नाम ज्येष्ठः पुत्रशतस्य च ॥ १२९ ॥
 
 रेवती तस्य सा कन्या भार्या रामस्य विश्रुता। करूषाच्चैव कारूषा बहवः प्रथिता भुवि ॥ १३० ॥
+
+<a id="read-pa-outline"></a>
+
+## A programme of creation and dissolution
+
+**Multiple creations** · [Read online](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-pa-outline)
+
+### Sṛṣṭi 2.30–36
+
+[Revision 333414](https://sa.wikisource.org/w/index.php?oldid=333414)
+
+अनावृष्टिर्भास्कराच्च घोरः संवर्त्तकानलः। मेघाश्चैकार्णवा ये तु तथा रात्रिर्महात्मनः ॥ ३० ॥
+
+संध्यालक्षणमुद्दिष्टं तथा ब्राह्मं विशेषतः। भूतानां चापि लोकानां सप्तानामनुवर्णनम् ॥ ३१ ॥
+
+संकीर्त्यं ते मया चात्र पापानां रौरवादयः। सर्वेषामेव सत्वानां परिणामविनिर्णयः ॥ ३२ ॥
+
+ब्रह्मणः प्रतिसर्गश्च सर्वसंहारवर्णनम्। कल्पेकल्पे च भूतानां महतामपि संक्षयः ॥ ३३ ॥
+
+सुसंख्याय च बुद्ध्वा वै ब्रह्मणश्चाप्यनित्यताम्। दौरात्म्यं चैव भोगानां संसारस्य च कष्टताम् ॥ ३४ ॥
+
+दुर्ल्लभत्वं च मोक्षस्य वैराग्याद्दोषदर्शनम्। व्यक्ताव्यक्तं परित्यज्य सत्वं ब्रह्मणि संस्थितम् ॥ ३५ ॥
+
+नानात्व दर्शनात्सुस्थस्ततस्तदभिवर्त्तते। ततस्तापत्रयातीतो विरूपाख्यो निरंजनः ॥ ३६ ॥
 
 ## Additional concordance
 
