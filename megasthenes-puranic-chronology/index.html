@@ -144,6 +144,68 @@
  .balkh-tree figcaption{gap:6px 12px;font-size:.75rem;padding:9px 5px}
  .bt-key::before{width:16px}
 }
+/* Regional lineages. Each chart is scoped to its own source tradition. */
+#regional-lineages{container-type:inline-size;--rust:#963f23;--evergreen:#285a50}
+.rl-intro,.rl-grid{display:grid;gap:clamp(16px,2.2cqw,28px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.rl-intro{grid-template-columns:minmax(0,1.65fr) minmax(263px,1fr);align-items:start}
+.rl-map{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);overflow:hidden}
+.rl-map img{display:block;width:100%;height:auto}
+.rl-map a:focus-visible img{outline:3px solid var(--sage);outline-offset:-4px}
+.rl-map figcaption{display:flex;justify-content:space-between;gap:6px 18px;flex-wrap:wrap;font-size:.85rem;padding:12px 17px;border-top:1px solid var(--line)}
+.rl-index{padding:4px 0}
+.rl-index h3{font-size:clamp(1.6rem,2.7cqw,2rem);margin:6px 0 12px}
+.rl-index p{margin:0 0 14px;line-height:1.54}
+.rl-index a{display:block;padding:12px 0;text-decoration:none;border-top:1px solid #c8cfbe;font-weight:650;line-height:1.4}
+.rl-index a:hover,.rl-index a:focus{text-decoration:underline}
+.rl-index a span{color:var(--accent);font-size:.78rem;letter-spacing:.06em;margin-right:10px}
+.rl-index small{color:var(--muted);display:block;line-height:1.45;margin-top:13px}
+.rl-head{margin:38px 0 16px;border-top:2px solid var(--ink);padding-top:17px;scroll-margin-top:82px}
+.rl-head h3{font-size:clamp(1.55rem,3.25cqw,2.1rem);margin:4px 0 7px}
+.rl-head p{margin:0;max-width:78ch}
+.rl-grid{margin:18px 0}
+.rl-chart{--family:var(--evergreen);--fill:#e9f1eb;--stem:#78968b;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--family);border-radius:10px;padding:clamp(12px,2cqw,22px);min-width:0;margin:0;break-inside:avoid}
+.rl-persia{--family:var(--rust);--fill:#f9eee3;--stem:#b9856b}
+.rl-chart .eyebrow{color:var(--family);font-size:.72rem;letter-spacing:.1em}
+.rl-chart h4,.rl-record h4{font:normal 1.35rem/1.25 Georgia,serif;margin:3px 0 10px}
+.rl-chart p,.rl-record p{font-size:.94rem;line-height:1.55;margin:9px 0}
+.rl-chart p:last-child,.rl-record p:last-child{margin-bottom:0}
+.rl-chart .rl-cite,.rl-cite{font-size:.84rem;line-height:1.7}
+.rl-chart .rl-cite{border-top:1px solid var(--line);padding-top:9px;margin-top:13px}
+.rl-tree{margin:17px auto 14px;max-width:440px;font-weight:670;font-size:.94rem;line-height:1.27;text-align:center}
+.rl-node{position:relative;border:1px solid var(--stem);padding:9px 6px;border-radius:7px;background:var(--fill);display:grid;align-content:center;color:var(--family)}
+.rl-node small{display:block;font-weight:450;color:var(--ink);font-size:.8rem;margin-top:3px}
+.rl-node.rl-main{color:var(--panel);background:var(--family);border-color:var(--family)}
+.rl-main small{color:inherit}
+.rl-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;position:relative}
+.rl-node+.rl-node,.rl-row+.rl-node,.rl-node+.rl-row{margin-top:18px}
+.rl-tree>.rl-node{width:66%;margin-inline:auto}
+.rl-tree>.rl-node+.rl-node:before,.rl-row+.rl-node:before,.rl-split:before{content:"";position:absolute;left:50%;height:18px;top:-19px;border-left:1px solid var(--stem)}
+.rl-pair:after{content:"+";font-size:1.25rem;color:var(--family);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.rl-row>.rl-node{margin:0}
+.rl-row.rl-split{margin-top:26px}
+.rl-split:before{height:13px;top:-26px}
+.rl-split:after{content:"";position:absolute;left:calc(25% - 6px);right:calc(25% - 6px);height:13px;top:-13px;border:1px solid var(--stem);border-bottom:0}
+.rl-row.rl-branch{margin-top:18px}
+.rl-branch>.rl-node{grid-column:2}
+.rl-branch>.rl-node:before,.rl-tree>.rl-row+.rl-row .rl-from:before{content:"";position:absolute;height:18px;top:-19px;left:50%;border-left:1px solid var(--stem)}
+.rl-row+.rl-row{margin-top:18px}
+.rl-tree .rl-lateral{border-style:dashed;background:transparent}
+.rl-record{display:grid;grid-template-columns:minmax(160px,1fr) 3fr;gap:18px;border-top:1px solid var(--line);padding:18px 0;break-inside:avoid}
+.rl-record h4{margin:0}.rl-record p:first-child{margin-top:0}
+.rl-record [lang=fa],.rl-chart [lang=fa],.rl-chart [lang=sa]{font-size:1.08rem}
+.rl-record small{color:var(--muted);font-weight:550}
+.rl-index .rl-key{border-left:3px solid var(--rust);padding-left:14px;margin:18px 0;font-size:.94rem}
+@container (max-width:745px){.rl-intro{grid-template-columns:1fr}.rl-index{padding:0}.rl-index a{padding:9px 0}.rl-map{max-width:620px;margin:auto}}
+@container (max-width:660px){.rl-grid,.rl-record{grid-template-columns:minmax(0,1fr)}.rl-record{gap:8px}.rl-chart h4{font-size:1.27rem}.rl-tree{font-size:.9rem}}
+@media(max-width:760px){.rl-head{scroll-margin-top:146px}}
+@media print{.rl-index a,.rl-map figcaption{display:none}.rl-map{max-width:150mm}.rl-intro{display:block}.rl-head{break-after:avoid}.rl-chart .rl-node{color:var(--ink);background:white}}
+.rl-flanks{margin:15px 0;font-size:.92rem}
+.rl-flanks dt{border-top:1px solid var(--line);padding-top:9px;color:var(--evergreen);font-weight:680}
+.rl-flanks dd{margin:0 0 9px}
+.rl-chart .rl-tree .rl-bend{margin-top:30px}
+.rl-bend:before{content:"";position:absolute;top:-30px;left:calc(25% - 6px);height:15px;width:calc(25% + 6px);box-sizing:border-box;border-bottom:1px solid var(--stem);border-right:1px solid var(--stem)}
+.rl-bend>.rl-node:first-child:before{content:"";position:absolute;top:-16px;left:50%;height:15px;border-left:1px solid var(--stem)}
+.rl-sib:after{content:"";position:absolute;left:calc(50% - 12px);top:50%;width:24px;border-top:1px dashed var(--stem)}
 </style></head>
 <body><div class="shell" id="shell">
 <aside class="rail" aria-label="Research navigation"><div class="brandrow"><a class="logo" href="#overview"><span class="monogram" lang="sa">वं</span><span><b>Vaṃśāvalī</b><small>Royal chronology · Research atlas</small></span></a><button class="mobile-toggle" id="mobileMenu" aria-expanded="false">☰ Menu</button></div><nav id="nav"><label class="control"><span class="caption">Find a topic</span><input type="search" id="navSearch" placeholder="e.g. Kuru, 836, Sanskrit"></label><div id="navGroups"></div><p id="navEmpty" hidden class="caption">No matching topic.</p></nav><div class="railfooter">30 Dec 2026 · Historical Association<br><a href="https://jayakumarpommala.github.io/ResearchPapers/index.html#overview">ResearchPapers atlas</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology" target="_blank" rel="noopener">Source branch</a></div></aside>
@@ -163,9 +225,10 @@
  <p>Greek accounts describe Sakas and Bactrians in the same battle at Plataea. Old Persian and Egyptian inscriptions also preserve names. No source checked independently places any of the seven groups at Kurukṣetra.</p></div>
  <dl><div><dt>7</dt><dd>Groups checked</dd></div><div><dt>4</dt><dd>Name or regional comparisons</dd></div><div><dt>0</dt><dd>Confirmed links to this war</dd></div></dl>
 </div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-lead"><div><div class="eyebrow">The battle test</div><p>What did the writers count when they used 11 and 7, or wrote eighteen as “two short of twenty”?</p></div><a href="#war-comparison">Check the numbers →</a></div>
 <div class="ha-lead"><div><div class="eyebrow">People &amp; inscriptions</div><p>What do sources say about speech, work and places? Compare the names Tochari and Pāradān in the separate translation register.</p></div><a href="#people-details">Read the profiles →</a></div>
+<div class="ha-lead"><div><div class="eyebrow">Balkh · Zābul · Gandhāra</div><p>Explore the regional map and <a href="#regional-family-trees">seven reconstructed family trees</a> across the Persian and Sanskrit accounts.</p></div><a href="#regional-lineages">Open the map →</a></div>
 <div class="ha-lead"><div><div class="eyebrow">A family connection?</div><p>The Persian accounts leave the king of Balkh unnamed. What would follow if he were Bāhlīka?</p></div><a href="#reconstructed-family-tree">View the family tree →</a></div>
 <h3>How the names compare in the original survey</h3>
 <p>Three groups have plausible name matches. Bāhlīkas have a geographical parallel in Bactria. The other three remain unresolved in that set of passages. The new profiles include additional geographic and linguistic comparisons. A dash means no secure equivalent was established here.</p>
@@ -177,7 +240,7 @@
 <section class="page ha" id="people-details" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Seven groups</div><h2>People &amp; inscriptions</h2>
 <p>Read what Greek, Persian, other Iranian and Egyptian sources say about names, languages, places and daily work. Each entry separates the recorded form from the later reading.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details" aria-current="page">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details" aria-current="page">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-lead"><div><div class="eyebrow">Three names worth distinguishing</div>
 <p>Strabo names the <b>Tochari</b> as people. A trilingual inscription lists <b>Pāradān</b> as a territory. Greek <b>Cambysene</b> is a district and leaves the Kāmboja identification open.</p></div></div>
 <div class="controls">
@@ -190,11 +253,171 @@
 <div id="pdList" class="ha-index"></div>
 </section>
 
+<section class="page ha" id="regional-lineages" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Regional lineages</div>
+<h2>The families of Balkh, Zābul and Gandhāra</h2>
+<p>Persian poetry places Sām’s maternal grandfather in Balkh. The Mahābhārata names Bāhlīka’s parents and his descendants. The Persian accounts leave the king unnamed, so identifying him with Bāhlīka remains a hypothesis.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages" aria-current="page">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<div class="rl-intro">
+<figure class="rl-map">
+<a href="Regional_Lineages_Balkh_Zabul_Gandhara.png" target="_blank" rel="noopener" aria-label="Open the full regional map in a new tab"><img src="Regional_Lineages_Balkh_Zabul_Gandhara.png" loading="lazy" decoding="async" width="1760" height="2020" alt="Relief map of the Hindu Kush, Sīstān and the Punjab. Marriage arcs join Balkh to Sīstān and Kabul to Zābulistān. Gandhāra lies around Peshawar and Taxila. Shorkot is a possible Śibi location."></a>
+<figcaption><a href="Regional_Lineages_Balkh_Zabul_Gandhara.png" target="_blank" rel="noopener">Open full map ↗</a><a href="Regional_Lineages_Balkh_Zabul_Gandhara.png" download>Download PNG · 1,760 × 2,020</a></figcaption>
+</figure>
+<div class="rl-index"><div class="eyebrow">Reading the map</div><h3>Two marriages across regions</h3>
+<p><b>Balkh and Sīstān.</b> Narīmān marries the daughter of the king of Balkh. Their son is Sām.</p>
+<p><b>Zābul and Kabul.</b> Sām’s son Zāl marries Rūdāba of Kabul. Their son is Rostam.</p>
+<p class="rl-key">The dashed arcs mark marriages. The travel routes are unknown. The map leaves Kekaya and Kāmboja unplaced.</p>
+<a href="#regional-family-trees"><span>01</span>Compare the Persian trees ↓</a>
+<a href="#regional-epic-families"><span>02</span>Trace the epic families ↓</a>
+<a href="#regional-evidence"><span>03</span>Check places, names and scripts ↓</a>
+<a href="#regional-hypothesis"><span>04</span>Test the shared grandfather ↓</a>
+<small>The sources span different periods. Rivers provide modern landmarks. The map draws no ancient borders. Relief from Mapzen terrain tiles and rivers from Natural Earth.</small>
+</div></div>
+
+<div class="rl-head" id="regional-family-trees"><div class="eyebrow">01 · Reconstructed family trees</div>
+<h3>Was Garšāsp Narīmān’s uncle or grandfather?</h3>
+<p>Both Persian accounts name Narīmān’s father. They disagree about where Garšāsp belongs. Read each tree downward. A plus sign joins parents, and a fork marks siblings. Only the branches relevant to this comparison appear.</p></div>
+<div class="rl-grid">
+<figure class="rl-chart rl-persia">
+<figcaption><div class="eyebrow">Asadī · Garšāspnāma</div><h4>Garšāsp as uncle</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="Garšāsp and Gūrang are brothers. Gūrang fathers Narīmān. Garšāsp raises his nephew.">
+<div class="rl-node">Eṯreṭ<small>House of Zābul</small></div>
+<div class="rl-row rl-split"><div class="rl-node">Garšāsp<small>Uncle and guardian</small></div><div class="rl-node">Gūrang<small>Father</small></div></div>
+<div class="rl-row rl-branch"><div class="rl-node rl-main">Narīmān</div></div>
+</div>
+<p>Gūrang dies when his son is an infant. Garšāsp raises the child, who regards his uncle as a father. Asadī uses <bdi lang="fa" dir="rtl">عمش</bdi> for the uncle.</p>
+<p class="rl-cite">Garšāspnāma <a href="https://ganjoor.net/asadi/garshaspname/sh17">§17</a> · <a href="https://ganjoor.net/asadi/garshaspname/sh108">§108</a></p>
+</figure>
+<figure class="rl-chart rl-persia">
+<figcaption><div class="eyebrow">Tārīkh-i Sīstān</div><h4>Garšāsp as grandfather</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="Garšāsp fathers Kūrang, who fathers Narīmān.">
+<div class="rl-node">Garšāsp<small>Grandfather</small></div>
+<div class="rl-node">Kūrang<small>Father</small></div>
+<div class="rl-node rl-main">Narīmān</div>
+</div>
+<p>The chronicle gives the descent explicitly in <bdi lang="fa" dir="rtl">نریمان ابن کورنگ بن گرشاسب</bdi>. Its longer genealogy continues through Sām, Dastān, Rostam and Farāmarz.</p>
+<p class="rl-cite">Tārīkh-i Sīstān <a href="https://dawawin.ir/nashenakhte-tarikh-sistan/tarikh-sistan/1/">§1</a> · <a href="https://dawawin.ir/nashenakhte-tarikh-sistan/tarikh-sistan/2/">§2</a> · <a href="https://dawawin.ir/nashenakhte-tarikh-sistan/tarikh-sistan/3/">§3</a></p>
+</figure>
+</div>
+<div class="rl-record"><div><h4>Earlier in Zābul</h4><small>Two men called Gūrang</small></div><div>
+<p>In Asadī’s earlier genealogy, Jamšīd and the daughter of Gūrang, ruler of Zābulistān, have a son named Tūr. The line runs through Šēdāsp, Ṭovorg, Šam and Eṯreṭ to Garšāsp. The younger Gūrang in §108 is Garšāsp’s brother. The name recurs across generations.</p>
+<p>The <a href="https://dawawin.ir/nashenakhte-tarikh-sistan/tarikh-sistan/1/">opening of the Tārīkh-i Sīstān</a> gives a different chain from Jamšīd through Tūr, Bīdāsp, Kūrang, Šahr and Eṯreṭ to Garšāsp. It places a second Kūrang below Garšāsp as Narīmān’s father.</p>
+<p class="rl-cite">Garšāspnāma <a href="https://ganjoor.net/asadi/garshaspname/sh12">§12</a> · <a href="https://ganjoor.net/asadi/garshaspname/sh15">§15</a> · <a href="https://ganjoor.net/asadi/garshaspname/sh16">§16</a> · <a href="https://ganjoor.net/asadi/garshaspname/sh17">§17</a></p></div></div>
+<div class="rl-record"><div><h4>The Avestan account</h4><small>A separate genealogy</small></div><div>
+<p>The Yasna names Θrita of the Sāma family and his sons Urvāxšaya and Kərəsāspa. In <i>naire.manā̊ kərəsāspō</i> the first word describes Kərəsāspa. Reading it as a separate father named Narīmān would import a later Persian relationship. Yašt 13.136 also associates Kərəsāspa with the Sāma family.</p>
+<p class="rl-cite"><a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest010.htm">Yasna 9.10–11</a> · <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest086.htm">Yašt 13.136</a></p></div></div>
+<div class="rl-grid">
+<figure class="rl-chart rl-persia">
+<figcaption><div class="eyebrow">Balkh · Sīstān</div><h4>Sām’s maternal family</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="The unnamed king of Balkh has an unnamed daughter. She and Narīmān are the parents of Sām. Sām fathers Zāl.">
+<div class="rl-row"><div class="rl-node">King of Balkh<small>Name unknown</small></div></div>
+<div class="rl-row rl-pair"><div class="rl-node rl-from">Princess of Balkh<small>Name unknown</small></div><div class="rl-node">Narīmān<small>Sīstān</small></div></div>
+<div class="rl-node rl-main">Sām</div><div class="rl-node">Zāl<small>Dastān</small></div>
+</div>
+<p>Narīmān claims kinship with the ruler of Balkh in <bdi lang="fa" dir="rtl">مرا نیز در تخمه هم گوهرست</bdi>. He brings his bride to Sīstān. Sām claims descent from Jamšīd in the Sāmnāma. Neither statement names the couple’s common ancestor or identifies the king’s father.</p>
+<p class="rl-cite">Garšāspnāma <a href="https://ganjoor.net/asadi/garshaspname/sh132">§132</a> · <a href="https://ganjoor.net/asadi/garshaspname/sh133">§133</a><br>Sāmnāma <a href="https://ganjoor.net/khajoo/samname/sh16">§16</a> · <a href="https://ganjoor.net/khajoo/samname/sh28">§28</a></p>
+</figure>
+<figure class="rl-chart rl-persia">
+<figcaption><div class="eyebrow">Zābul · Kabul</div><h4>Rostam’s two houses</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="Sām’s son Zāl marries Mehrāb’s daughter Rūdāba. Their son Rostam fathers Farāmarz.">
+<div class="rl-row"><div class="rl-node">Sām<small>Zābul</small></div><div class="rl-node">Mehrāb<small>Kabul</small></div></div>
+<div class="rl-row rl-pair"><div class="rl-node rl-from">Zāl<small>Dastān</small></div><div class="rl-node rl-from">Rūdāba<small>Of Kabul</small></div></div>
+<div class="rl-node rl-main">Rostam</div><div class="rl-node">Farāmarz</div>
+</div>
+<p>The Shāhnāma ties Sām’s family to Kabul through Zāl and Rūdāba. The two marriage links reach different generations. The princess of Balkh is Rostam’s paternal great-grandmother. Rūdāba is his mother.</p>
+<p class="rl-cite">Shāhnāma · Manūčehr <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh2">§2</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh4">§4</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh10">§10</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh19">§19</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh25">§25</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh26">§26</a> · <a href="https://ganjoor.net/ferdousi/shahname/shqad/sh4">Šaḡād §4</a></p>
+</figure>
+</div>
+<div class="rl-head" id="regional-epic-families"><div class="eyebrow">02 · The Sanskrit genealogies</div>
+<h3>How the Kuru, Gandhāra and Kāmboja houses meet</h3>
+<p>Gāndhārī’s marriage connects Gandhāra with the Kurus. A separate passage places warriors from all three houses in one army. It gives each group a different position in the formation.</p></div>
+<div class="rl-grid">
+<figure class="rl-chart">
+<figcaption><div class="eyebrow">Kekaya · Śibi · Kuru</div><h4>Bāhlīka’s mother and grandmother</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="The elder Bhīmasena and Sukumārī are the parents of Pratīpa. Pratīpa and Sunandā have three sons including Bāhlīka. His son Somadatta fathers Bhūriśravas.">
+<div class="rl-row rl-pair"><div class="rl-node">Bhīmasena<small>Earlier Kuru ancestor</small></div><div class="rl-node">Sukumārī<small>Kekaya</small></div></div>
+<div class="rl-row rl-pair rl-bend"><div class="rl-node">Pratīpa<small>Also called Paryaśravas</small></div><div class="rl-node">Sunandā<small>Śaibyā · Śibi</small></div></div>
+<div class="rl-node rl-main">Bāhlīka<small>Brother of Devāpi and Śantanu</small></div>
+<div class="rl-node">Somadatta</div><div class="rl-node">Bhūriśravas<small>Brother of Bhūri and Śala</small></div>
+</div>
+<p>Sukumārī is Bāhlīka’s paternal grandmother. Sunandā is his mother. The phrase <span lang="sa">बाह्लीको मातुलकुले</span> places Bāhlīka in his maternal uncle’s household. The passage leaves the uncle and his city unnamed.</p>
+<p class="rl-cite">Mahābhārata <a href="https://ambuda.org/texts/mahabharatam/1.90">1.90.45–46</a> · <a href="https://ambuda.org/texts/mahabharatam/5.147">5.147.27</a> · <a href="https://ambuda.org/texts/mahabharatam/1.177">1.177.14</a><br><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm">Bhāgavata 9.22.18–19</a></p>
+</figure>
+<figure class="rl-chart">
+<figcaption><div class="eyebrow">Gandhāra · Kuru</div><h4>Subala’s children</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="Subala of Gandhāra fathers Śakuni and Gāndhārī. Gāndhārī and Dhṛtarāṣṭra are the parents of Duryodhana. Śakuni is his maternal uncle.">
+<div class="rl-node">Subala<small>King of Gandhāra</small></div>
+<div class="rl-row rl-split"><div class="rl-node">Śakuni<small>Duryodhana’s maternal uncle</small></div><div class="rl-node">Gāndhārī<small>married Dhṛtarāṣṭra of the Kuru house</small></div></div>
+<div class="rl-row rl-branch"><div class="rl-node rl-main">Duryodhana</div></div>
+</div>
+<p>Śakuni escorts his sister to the Kuru household. The marriage episode describes her blindfold and her marriage to Dhṛtarāṣṭra. It supplies no earlier marriage or revenge motive. The epic calls Śakuni <span lang="sa">गान्धारराजः</span>. These verses give no Kāmboja parentage.</p>
+<p><b>Who was Subala’s father?</b> Mahābhārata 1.57.93 mentions Nagnajit and Subala together. Verse 5.47.69 refers to Nagnajit’s sons without naming them. Harivaṃśa 80.15 lists the two men separately. The <a href="https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_८/अध्यायः_१/ब्राह्मणम्_४">Śatapatha Brāhmaṇa 8.1.4.10</a> names Svarjit Nāgnajita. It does not identify him as Subala. Subala’s father remains uncertain.</p>
+<p class="rl-cite">Mahābhārata <a href="https://ambuda.org/texts/mahabharatam/1.103">1.103.9–16</a> · <a href="https://ambuda.org/texts/mahabharatam/1.107">1.107.24</a> · <a href="https://ambuda.org/texts/mahabharatam/5.30">5.30.27</a> · <a href="https://ambuda.org/texts/mahabharatam/1.57">1.57.93</a> · <a href="https://ambuda.org/texts/mahabharatam/5.47">5.47.69</a> · <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_harivaMza.htm">Harivaṃśa 80.15</a></p>
+</figure>
+</div>
+<div class="rl-grid">
+<figure class="rl-chart">
+<figcaption><div class="eyebrow">Kāmboja</div><h4>Sudakṣiṇa and his brother</h4></figcaption>
+<div class="rl-tree" role="img" aria-label="Sudakṣiṇa is the son and heir of an unnamed Kāmboja king. The Karṇa book also mentions Sudakṣiṇa’s unnamed younger brother.">
+<div class="rl-row"><div class="rl-node">King of Kāmboja<small>Personal name unknown</small></div></div>
+<div class="rl-row rl-sib"><div class="rl-node rl-main rl-from">Sudakṣiṇa<small>Son and heir</small></div><div class="rl-node rl-lateral">Younger brother<small>Unnamed in this passage</small></div></div>
+</div>
+<p>The Droṇa book calls Sudakṣiṇa <span lang="sa">पुत्रः काम्बोजराजस्य</span> and later identifies him as heir. The Karṇa book describes his younger brother. Only Sudakṣiṇa’s paternal relationship is explicit. The dashed line connects the brothers.</p>
+<p>A variant after 1.61.30b calls Candravarman a Kāmboja king. It gives no relationship to Sudakṣiṇa. The reference to Rājapura in 7.4.4 provides a geographic clue without identifying the royal capital.</p>
+<p class="rl-cite">Mahābhārata <a href="https://ambuda.org/texts/mahabharatam/7.67">7.67.59, 70</a> · <a href="https://ambuda.org/texts/mahabharatam/7.69">7.69.2</a> · <a href="https://ambuda.org/texts/mahabharatam/8.40">8.40.103–106</a> · <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm">1.61.30b, insertion *0556</a> · <a href="https://ambuda.org/texts/mahabharatam/7.4">7.4.4</a></p>
+</figure>
+<article class="rl-chart">
+<div class="eyebrow">Kurukṣetra · One deployment</div><h4>Where the three groups stood</h4>
+<p>In the Droṇa book, three consecutive verses place the families in the same formation. This is the clearest connection among the three groups in the passages examined.</p>
+<dl class="rl-flanks">
+<dt>Right wing · 7.19.9</dt><dd>Bhūriśravas, Śala, Śalya, Somadatta and Bāhlīka</dd>
+<dt>Left wing · 7.19.10</dt><dd>Sudakṣiṇa of Kāmboja with Vinda and Anuvinda of Avantī</dd>
+<dt>Rear · 7.19.11</dt><dd>Śakuni at the head of the Gandhāras</dd>
+</dl>
+<p>In the earlier muster, Sudakṣiṇa brings one <i>akṣauhiṇī</i> with Yavanas and Śakas. This military alliance leaves the family question open.</p>
+<p class="rl-cite">Mahābhārata <a href="https://ambuda.org/texts/mahabharatam/7.19">7.19.9–11</a> · <a href="https://ambuda.org/texts/mahabharatam/5.19">5.19.21</a></p>
+</article>
+</div>
+<div class="rl-record"><div><h4>An earlier generation</h4><small>Yayāti and Śarmiṣṭhā</small></div><div>
+<p>The Bhāgavata places Pūru, Anu and Druhyu in one generation. The Kuru line descends from Pūru. Anu’s line reaches Uśīnara and Śibi, whose sons include Madra and Kekaya. Druhyu’s line runs through Babhru, Setu and Ārabdha to a king named Gāndhāra.</p>
+<p>These names help explain the regional comparison. The passages leave a gap between that Gāndhāra and Subala. They also leave Sudakṣiṇa’s ancestry outside the reconstruction.</p>
+<p class="rl-cite"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm">Bhāgavata 9.18.33, 9.20–22, 9.23.1–4 and 9.23.14–15</a></p>
+</div></div>
+<div class="rl-head" id="regional-evidence"><div class="eyebrow">03 · Regional evidence</div>
+<h3>What the local names establish</h3>
+<p>These records identify regions, languages and groups. Each belongs to its own period. A place name alone cannot identify an individual in either family tree.</p></div>
+<div class="rl-record"><div><h4>Balkh and Bactria</h4><small>North of the Hindu Kush</small></div><div>
+<p>The Old Persian country list gives <bdi lang="peo">𐎲𐎠𐎧𐎫𐎼𐎡𐏁</bdi> <i>Bāxtriš</i>. Compare Avestan <i>bāxδīm</i>, Middle Persian <i>baxl ī bāmīg</i> and the Persian poem’s <bdi lang="fa" dir="rtl">بلخ بامی</bdi>. The map marks the city of Balkh within the wider region of Bactria. The resemblance to Bāhlīka is a geographic clue. The records cited here supply no link to Pratīpa or Somadatta.</p>
+<p>Documents from Bactria include administrative Aramaic. Later Bactrian inscriptions use an adapted Greek alphabet. Neither script identifies the unnamed king in Asadī’s poem.</p>
+<p class="rl-cite"><a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/aperst.htm#OPers._DNa_23">DNa 23</a> · <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest095.htm">Vīdēvdād 1.6</a> · <a href="https://titus.uni-frankfurt.de/texte/etcs/iran/miran/mpers/jamasp/jamast.htm">Šahrestānīhā §8</a> · <a href="https://khalilicollections.org/all-collections/aramaic-documents/">Aramaic documents</a> · <a href="https://www.iranicaonline.org/articles/bactrian-language/">Bactrian script</a></p>
+</div></div>
+<div class="rl-record"><div><h4>Gandhāra</h4><small>Peshawar and Taxila</small></div><div>
+<p>Old Persian <bdi lang="peo">𐎥𐎭𐎠𐎼</bdi> <i>Gadāra</i> occurs separately from <i>Bāxtriš</i> in DNa. Herodotus compares the equipment of the <span lang="grc">Γανδάριοι</span> and <span lang="grc">Βάκτριοι</span> in Xerxes’ army. That campaign supplies no evidence for the Kurukṣetra deployment.</p>
+<p>Gāndhārī is also the name of the regional language recorded in Kharoṣṭhī. Its use as a language name cannot identify the princess or establish the ancestry of her brother.</p>
+<p class="rl-cite"><a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/aperst.htm#OPers._DNa_24">DNa 24</a> · <a href="https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml">Herodotus 7.64–66 · Greek</a> · <a href="https://gandhari.org/grammar">Gāndhārī and Kharoṣṭhī</a></p>
+</div></div>
+<div class="rl-record"><div><h4>Śibi and Kekaya</h4><small>Punjab comparisons</small></div><div>
+<p>Arrian and Strabo describe the <span lang="grc">Σίβαι</span>. A possible comparison with Śibi explains the tentative marker at Shorkot. The Greek passages name neither Sunandā nor her brother. The later Śibi coin legends in Brāhmī belong to Madhyamikā, a separate geographical context.</p>
+<p>The river passage in Arrian reads <span lang="grc">Κηκέων</span> in the linked edition. Its proposed comparison with Kekaya remains uncertain. Sukumārī’s family affiliation alone does not locate her hometown.</p>
+<p class="rl-cite"><a href="https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0074/tlg002/tlg0074.tlg002.perseus-grc2.xml">Arrian, Indica 4.8 and 5.12 · Greek</a> · <a href="https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml">Strabo 15.1.33 · Greek</a> · <a href="https://indike.org/pramana/inp.archaeology.circle.western.1915-16.c4.s1.12">Śibi coin evidence</a></p>
+</div></div>
+<div class="rl-record"><div><h4>Kāmboja</h4><small>Location open</small></div><div>
+<p>Arrian’s <span lang="grc">Καμβισθόλοισι</span> occurs in a description of rivers. The Behistun inscription uses <i>Kabūjiya</i> as a personal name. Neither establishes a Kāmboja dynasty, its script or Sudakṣiṇa’s father.</p>
+<p>The assembly list reads Kamala in one Sanskrit edition and Kamaṭha in another. Neither passage calls him Sudakṣiṇa’s father. The plural <i>prapakṣāḥ</i> in 7.6.5 describes the deployment of Kāmboja troops. It gives no secure personal name for the younger brother.</p>
+<p class="rl-cite"><a href="https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/aperst.htm#OPers._DB1._28">Behistun I.28</a> · <a href="https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0074/tlg002/tlg0074.tlg002.perseus-grc2.xml">Indica 4.8 · Greek</a> · Mahābhārata <a href="https://ambuda.org/texts/mahabharatam/2.4">2.4.19</a> · <a href="https://sa.wikisource.org/wiki/महाभारतम्-02-सभापर्व-004">Sabhā 2.4.28</a> · <a href="https://ambuda.org/texts/mahabharatam/7.6">7.6.5</a></p>
+</div></div>
+<div class="rl-head" id="regional-hypothesis"><div class="eyebrow">04 · Conditional reconstruction</div><h3>Could Sām and Bhūriśravas be cousins?</h3></div>
+<p>If Bāhlīka were the unnamed king of Balkh, Pratīpa and Sunandā would be Sām’s maternal great-grandparents, Somadatta his maternal uncle, and Narīmān Bāhlīka’s son-in-law. Sām and Bhūriśravas would then be first cousins.</p>
+<div class="ha-lead"><div><div class="eyebrow">Unverified identification</div><p>No passage examined names the king of Balkh as Bāhlīka. The Persian, Iranian and Greek evidence here does not independently place Sām or Bhūriśravas at Kurukṣetra.</p></div><a href="#reconstructed-family-tree">Compare both branches →</a></div>
+<p class="kin-status">The family trees are separate from the 153 positions. No reigns, dates or chronological constants have been assigned or changed.</p>
+</section>
+
 <section class="page ha" id="sam-lineage" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Genealogy</div>
 <h2>Sām and the king of Balkh</h2>
 <p>Could Sām and Bhūriśravas have been first cousins? The answer depends on one identification. The Persian passages call Sām’s maternal grandfather the king of Balkh. They leave him unnamed. <a href="#reconstructed-family-tree">See the reconstructed family tree ↓</a></p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage" aria-current="page">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage" aria-current="page">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<p><a href="#regional-lineages">Regional map</a> · <a href="#regional-family-trees">Compare the Persian genealogies</a> · <a href="#regional-epic-families">Trace the Sanskrit families</a></p>
 <figure class="kin" aria-labelledby="kin-title">
 <figcaption id="kin-title"><span class="eyebrow">1. Two family lines</span>
 <label><input type="checkbox" id="kinTest" aria-controls="kinResult"> Test Bāhlīka as the king of Balkh</label></figcaption>
@@ -252,7 +475,7 @@
 <section class="page ha" id="war-identification" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Independent evidence</div><h2>Do the accounts describe the same war?</h2>
 <p>A battle can be known by more than one name. We checked which groups fought together, where they fought and what the text counts. The clearest shared military detail is the presence of Saka cavalry at Plataea.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="panel"><h3>Three tests for an alternative name</h3>
 <ol class="ha-sequence"><li><strong>Place and opponents</strong><p>A named place or an identifiable coalition can distinguish two campaigns even when groups recur.</p></li><li><strong>Duration</strong><p>Count days of fighting separately from calendar dates, journeys and sieges.</p></li><li><strong>Order of battle</strong><p>Check whether eleven and seven count comparable formations facing each other. Look for a distinctive sequence or shared location even where numbers are missing.</p></li></ol></div>
 <h3>What each account identifies</h3>
@@ -288,7 +511,7 @@
 
 <section class="page ha" id="greek-campaigns" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Greek</div><h2>Who stood together at Plataea?</h2><p>Herodotus gives the clearest external account of several relevant groups fighting together. His description also identifies the battlefield and the troops facing them.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <article class="panel"><h3>One part of the Persian line</h3>
 <div class="ha-strip" aria-label="Adjacent troops in the order described by Herodotus">
 <div><b lang="grc">Βάκτριοι</b>Bactrians</div><div><b lang="grc">Ἰνδοί</b>Indians</div><div><b lang="grc">Σάκαι</b>Sakas</div></div>
@@ -308,7 +531,7 @@
 
 <section class="page ha" id="iranian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Iranian languages</div><h2>Territories, peoples and victory prayers</h2><p>The Old Persian inscriptions place several relevant names in the same lists. The Avestan passages describe lands or invoke success against an adversary. Each has a different bearing on the war question.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Four Old Persian lists</h3>
 <p>The extracts give selected forms in inscription order. <i>Hiduš</i> helps locate the comparison. Listing an Indian territory alongside <i>Bāxtriš</i> and <i>Sakā</i> leaves open whether their troops fought together.</p>
 <div class="ha-index" id="haPersian"></div>
@@ -323,7 +546,7 @@
 
 <section class="page ha" id="egyptian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Egyptian</div><h2>What Egyptian records say about the fighting</h2><p>The Susa relief names subject peoples. The Kadesh poem gives the position of actual troops. The two documents concern different settings and cannot be combined into a single battle account.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Qadesh · four divisions on one side</h3>
 <div id="haKadesh" class="ha-index"></div>
 <p class="caption">The Karnak text uses <i>mšꜥ</i> for a military force. The names and marching positions distinguish four divisions. Hatti and its allies are the opponents. The inscription supplies no 11-against-7 order of battle.</p>
@@ -346,7 +569,7 @@
 
 <section class="page ha" id="war-comparison" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Comparing events</div><h2>18 days and 11 against 7</h2><p>No account checked describes two opposing forces of these sizes fighting for eighteen days. Several passages contain exactly the numbers we sought. Their units explain why they fail the test.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-strip"><div><b>11</b>Formations</div><div><b>18</b>Days of fighting</div><div><b>7</b>Opposing formations</div></div>
 <h3>What came closest?</h3><div id="haCounts" class="ha-index"></div>
 <h3>When a number is written another way</h3>
@@ -377,7 +600,7 @@
 
 <section class="page ha" id="war-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Primary evidence</div><h2>Original passages</h2><p>Search 82 selected passages and labels. Each entry links to an edition or photograph. English notes explain what the words refer to. The CSV contains the current selection.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#regional-lineages">Regional lineages</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
 <div class="controls"><label class="control grow">Search the passages<input id="haQuery" type="search" placeholder="Kadesh, 9.31, Sakā, armies…"></label><label class="control">Language<select id="haLanguage"></select></label><label class="control">Subject<select id="haTopic"></select></label><button id="haReset">Clear filters</button><button id="haDownload">Export CSV</button></div>
 <div id="haTotal" role="status"></div><div id="haReader" class="ha-index"></div>
 <h3>What was checked</h3>
@@ -435,7 +658,7 @@
 const D=JSON.parse(document.getElementById('research-data').textContent), R=D.r5, R4=D.r4, R6=D.r6, R7=D.r7, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])), norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(), matches=(x,q)=>norm(typeof x==='string'?x:JSON.stringify(x)).includes(norm(q)), integer=n=>Number(n).toLocaleString('en-US'), repo='https://github.com/JayaKumarPommala/ResearchPapers/blob/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology/';
 const navModel=[
  ["Start here",[['overview','Overview','153 dynasty 836'],['method','Research methodology','freeze evidence']]],
- ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["people-details", "People & inscriptions", "peoples occupations crafts language inscriptions later translations Tochari Pāradān Parthian wine"], ["sam-lineage", "Sām & Balkh", "Sam Balkh Bahlika Bāhlīka Pratīpa Bhurishravas Bhūriśravas Somadatta Narīmān Rostam genealogy Persian cousins reconstructed family tree"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
+ ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["people-details", "People & inscriptions", "peoples occupations crafts language inscriptions later translations Tochari Pāradān Parthian wine"], ["regional-lineages", "Regional lineages", "map genealogy family trees Balkh Zabul Zābul Sistan Sīstān Kabul Bactria Gandhara Gandhāra Kamboja Kāmboja Bāhlīka Bahlika Śibi Kekaya Shakuni Śakuni Subala Sudakṣiṇa Sudakshina Gāndhārī Bhūriśravas Sām Narīmān Rostam Jamšīd Garšāsp scripts"], ["sam-lineage", "Sām & Balkh", "Sam Balkh Bahlika Bāhlīka Pratīpa Bhurishravas Bhūriśravas Somadatta Narīmān Rostam genealogy Persian cousins reconstructed family tree"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
  ["Synchronized chronology",[['events','Event network','war rajasuya coronation Vajra Parikshit'],['dynasties','Dynasty lanes','all kingdoms Kuru Magadha'],['parallel','Early parallel houses','Matsya Vayu Brahmanda 257 251 261'],['late','Late parallel houses','Gupta Andhra Naga'],['genealogy','Genealogical paths','names alias Puru'],['interval836','836-year calculation','Maurya Ashoka 826 duration'],['clocks','Relative calendar intervals','Saptarsi Kali Yudhisthira Shaka']]],
  ["Megasthenes & patterns",[['classical','Greek & Latin evidence','153 154 Dionysus Pliny Arrian'],['counts','King count audit','Sethna Chandragupta hypothesis'],['dionysus','Dionysus identity','Pṛthu Balarāma Manu Sātvata'],['generation15','Fifteen-generation test','Śrīdhara Anu path 15 12'],['succession52','52 & 20-year succession','Soma Budha Pururavas Bimbisara Median Pali'],['slots153','153 king positions','Greek names unknown'],['patterns','Patterns & open questions','findings']]],
  ["Cross-language witnesses",[['external','China, Nepal, Tibet, Singapore','Chinese Tibetan Malay Sanskrit script genealogy'],['warpeoples','War peoples & Iran','Pahlava Persia Kamboja Saka Yavana DNa'],['riverpaths','Rivers & northern Eurasia','Russia Volga Rasa Ranha Rha Uttarakuru Oxus Slavic']]],
@@ -450,7 +673,7 @@ function csv(rows){if(!rows.length)return '';const keys=[...new Set(rows.flatMap
 function objectTable(rows,cols){if(!rows.length)return '<div class="noresults">No matching records.</div>';const ks=cols||[...new Set(rows.flatMap(r=>Object.keys(r)))];return table(ks,rows.map(r=>ks.map(k=>r[k]==null?'—':typeof r[k]==='object'?JSON.stringify(r[k]):r[k])),{sheet:true})}
 function renderNav(){const q=$('navSearch').value;let count=0;$('navGroups').innerHTML=navModel.map(([g,arr],idx)=>{const f=arr.filter(p=>matches(g+' '+p.join(' '),q));count+=f.length;if(!f.length)return '';return '<div class="navgroup"><button class="group" aria-label="'+esc(g)+'" aria-expanded="true"  data-group="'+idx+'">'+esc(g)+'</button><div class="navlinks">'+f.map(([id,label])=>'<a href="#'+id+'"'+(id===active?' aria-current="page"':'')+'>'+esc(label)+'</a>').join('')+'</div></div>'}).join('');$('navEmpty').hidden=count!==0;document.querySelectorAll('.group').forEach(b=>b.onclick=()=>{const show=b.getAttribute('aria-expanded')==='false';b.setAttribute('aria-expanded',String(show));b.nextElementSibling.hidden=!show})}
 let active='overview';
-function navigate(){const id=decodeURIComponent(location.hash.slice(1))||'overview';const tree=id==='reconstructed-family-tree';active=tree?'sam-lineage':pages.some(p=>p.id===id)?id:'overview';document.querySelectorAll('.page').forEach(p=>p.hidden=p.id!==active);const p=pages.find(p=>p.id===active),i=pages.indexOf(p);$('crumb').textContent=p.group+' / '+p.label;document.title=p.label+' | Vaṃśāvalī research atlas';$('pager').innerHTML=(i?'<a href="#'+pages[i-1].id+'">← '+esc(pages[i-1].label)+'</a>':'')+(i<pages.length-1?'<a href="#'+pages[i+1].id+'">'+esc(pages[i+1].label)+' →</a>':'');renderNav();$('shell').classList.remove('mobile-open');$('mobileMenu').setAttribute('aria-expanded','false');if(tree)$(id).scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo(0,0);updateProgress()}
+function navigate(){const id=decodeURIComponent(location.hash.slice(1))||'overview';const tree=id==='reconstructed-family-tree';const regional=['regional-family-trees','regional-epic-families','regional-evidence','regional-hypothesis'].includes(id);active=tree?'sam-lineage':regional?'regional-lineages':pages.some(p=>p.id===id)?id:'overview';document.querySelectorAll('.page').forEach(p=>p.hidden=p.id!==active);const p=pages.find(p=>p.id===active),i=pages.indexOf(p);$('crumb').textContent=p.group+' / '+p.label;document.title=p.label+' | Vaṃśāvalī research atlas';$('pager').innerHTML=(i?'<a href="#'+pages[i-1].id+'">← '+esc(pages[i-1].label)+'</a>':'')+(i<pages.length-1?'<a href="#'+pages[i+1].id+'">'+esc(pages[i+1].label)+' →</a>':'');renderNav();$('shell').classList.remove('mobile-open');$('mobileMenu').setAttribute('aria-expanded','false');if(tree||regional)$(id).scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo(0,0);updateProgress()}
 function updateProgress(){const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;$('progress').style.width=(max>0?Math.min(100,100*h.scrollTop/max):100)+'%'}
 $('navSearch').oninput=renderNav;$('mobileMenu').onclick=()=>{const on=$('shell').classList.toggle('mobile-open');$('mobileMenu').setAttribute('aria-expanded',String(on))};$('collapse').onclick=()=>$('shell').classList.toggle('compact');$('printBtn').onclick=()=>window.print();$('copyLink').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('copyLink').textContent='Copied'}catch(e){const t=document.createElement('textarea');t.value=location.href;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();$('copyLink').textContent='Copied'}setTimeout(()=>$('copyLink').textContent='Copy link',1300)};window.addEventListener('hashchange',navigate);window.addEventListener('scroll',updateProgress,{passive:true});
 $('overviewCards').innerHTML=[['classical','153','Checked classical editions'],['dynasties',R.dynasties.length,'Dynasty lanes'],['events','17','Relative events'],['diagnostics',D.logs.R07.length,'R07 diagnostic events']].map(x=>'<a class="card" href="#'+x[0]+'"><strong class="metric">'+esc(x[1])+'</strong><small>'+esc(x[2])+'</small></a>').join('');
