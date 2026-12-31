@@ -1856,6 +1856,191 @@ The chariot follows a route cleared by a mind-swift luminous instrument: route-e
 ---
 
 
+# Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
+
+31 December 2026 — Supplement to the existing Aśvin, Arjuna, cosmic-boundary and metrological investigations. The crucial distinction is that the epic expressly assigns celestial-vehicle carriage to **Saṃvaha**, whereas siddhāntic **Pravaha** is a common driver of celestial rotation. Neither is automatically an identified physical propulsion technology. All baseline cosmological positions, source-specific metrology and exclusions remain unchanged.
+
+## 1. Mahābhārata: the wind that carries celestial vehicles
+
+Śāntiparvan CE 12.315.31–52 is a continuous discourse by Vyāsa to Śuka, prompted by a powerful wind interrupting Vedic recitation. It introduces seven Vāyu paths, explains bodily winds, then distinguishes the cosmic functions. The decisive verse is CE 12.315.43:
+
+> योऽसौ वहति देवानां विमानानि विहायसा ।
+> चतुर्थः संवहो नाम वायुः स गिरिमर्दनः ॥
+
+Literal sense: the wind which carries the gods' aerial conveyances through the sky is the fourth, called Saṃvaha; it is mountain-crushing. The received Gītā Press verse 12.328.43 reads भूतानां rather than देवानां. Both preserve the explicit act of carrying vimānas, the fourth position and the name Saṃvaha. This is a positive text-level connection between a cosmic wind and aerial vehicles, not merely an analogy based on a word for speed.
+
+| CE passage | Wind | Function in this discourse |
+| --- | --- | --- |
+| 12.315.36 | Pravaha | Carries clouds associated with heat and smoke |
+| 12.315.37 | Āvaha | Second wind; moisture and lightning |
+| 12.315.38–40 | Udvaha | Third; rising of celestial lights, water and bodily udāna |
+| 12.315.41–43 | Saṃvaha | Cloud aggregation, precipitation and carriage of divine vimānas |
+| 12.315.44–45 | Vivaha | Violent wind and disruption of clouds |
+| 12.315.46–48 | Parivaha | Celestial waters, Ākāśagaṅgā, Soma and great speed |
+| 12.315.49–52 | Parāvaha | End of bodily life, contemplative immortality and non-return |
+
+Parivaha has the CE expression जवतां वरः (foremost among the swift); the received witness जयतां वरः is a consequential variant, not a metrological value. The no-return statement in 12.315.52 (यात्येव न निवर्तते) occurs in the context of Parāvaha, death, liberation and the sons of Dakṣa. It provides no license to declare it an event horizon or to assign the reversible journeys of Arjuna to it.
+
+Primary witness: [Mahābhārata CE 12.315 (Ambuda)](https://ambuda.org/texts/mahabharatam/12.315). Received numbering: Śānti 12.328.43, editions also indexed as section 329 or 336. The Nīlakaṇṭha-associated text reading is not itself an authenticated quotation of Nīlakaṇṭha's gloss; a complete manuscript/printed gloss collation for this chapter remains open.
+
+## 2. Purāṇic wind domains: the location of Saṃvaha
+
+Brahmāṇḍa Purāṇa, Madhyabhāga 2.5.79–89 enumerates seven strata from Earth to Dhruva, then defines their extents. The decisive 2.5.85 clause is:
+
+> सोमादूर्द्ध्वमधर्क्षेभ्यश्चतुर्थ संवहस्तु सः ॥
+
+Saṃvaha: above Soma (Moon), below the ṛkṣas (stellar/nakṣatra zone), fourth. The preceding and following verses confine Pravaha to the cloud-to-Sun domain and Udvaha to the Sun-to-Moon domain. The first Āvaha reaches clouds; the fifth Vivaha reaches the grahas; sixth Anuvaha reaches the sages; seventh Parivaha reaches Dhruva. Thus the carrier named in the Śāntiparvan can be compared with a separately attested cosmological location. This is cross-text correspondence, not an epic statement that every divine vehicle operates only in that band.
+
+Liṅga Purāṇa 1.53.36–39 independently supplies the seven divisions and names the seven objects in the same order (क्रमादिह). Its wind names in 53.37–38 are Āvaha, Pravaha, Anuvaha, Saṃvaha, Vivaha, Parāvaha, Parivaha. In the ordered celestial objects it names clouds, Sun, Moon, nakṣatras/zodiac, planets, the seven sages, and Dhruva. Liṅga uses Anuvaha for the third and Parāvaha for the sixth, unlike Brahmāṇḍa. Liṅga 1.53.39–40 puts Dhruva 15 niyutas (1,500,000 yojanas) above Earth's surface and the Sun one niyuta (100,000). Its preceding Lokāloka description concerns a light/dark boundary, not the same coordinate as the polar altitude.
+
+Vāyu Purāṇa, Uttarārdha 6.110–121 has a parallel sequence but the available transcription reads सुवह for the fourth and contains unclear forms in the fifth/sixth clauses. Preserve this reading independently; do not silently correct it to संवह. Printed-witness comparison is still needed for these damaged or variant readings.
+
+Kūrma Purāṇa 1.39.5–12 gives the same ordered wind names as Liṅga and an adjacent vertical astronomical ladder (Sun through Dhruva). The Kūrma numerical heights are not a universal modern geocentric distance scale.
+
+| Celestial level | Kūrma 1.39 altitude above Earth (yojanas) | Brahmāṇḍa band reaching that level | Liṅga corresponding ordered name |
+| --- | ---: | --- | --- |
+| Clouds | Not separately quantified here | Āvaha | Āvaha |
+| Sun | 100,000 | Pravaha | Pravaha |
+| Moon | 200,000 | Udvaha | Anuvaha |
+| Nakṣatras | 300,000 | Saṃvaha | Saṃvaha |
+| Mercury | 500,000 | Vivaha (planet zone) | Vivaha |
+| Venus | 700,000 | Vivaha (planet zone) | Vivaha |
+| Mars | 900,000 | Vivaha (planet zone) | Vivaha |
+| Jupiter | 1,100,000 | Vivaha (planet zone) | Vivaha |
+| Saturn | 1,300,000 | Vivaha (planet zone) | Vivaha |
+| Saptarṣi | 1,400,000 | Anuvaha | Parāvaha |
+| Dhruva | 1,500,000 | Parivaha | Parivaha |
+
+This is an ordered, source-specific z-ladder, not a 3D Cartesian reconstruction of the Milky Way. Kūrma's Svarga extends from the Sun to Dhruva; it does not assign coordinates to Indra's city Amarāvatī. The Moon-to-nakṣatra interval of 100,000 yojanas is a conditional cross-text reconstruction of the Saṃvaha band; it is not the length of Arjuna's recorded route. A radial Lokāloka boundary and these vertical strata cannot be identified without an independent geometric transformation. Brahmāṇḍa's outer shell traversal is a separate route problem.
+
+Primary witnesses: [Brahmāṇḍa Madhya 2.5](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_५); [Vāyu Uttarārdha 6](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_६); [Liṅga Pūrvabhāga 53](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_५३); [Kūrma 1.39](https://vmlt.in/books/kurmapurana/kupur-1-39).
+
+## 3. Vāyu routes to Indraloka and Brahmaloka in the Rāmāyaṇa
+
+Vālmīki Rāmāyaṇa CE 1.46.5 (received 1.47) assigns the newly differentiated Maruts to different domains:
+
+> ब्रह्मलोकं चरत्वेक इन्द्रलोकं तथापरः ।
+> दिवि वायुरिति ख्यातस्तृतीयोऽपि महायशाः ॥
+
+One is to move in Brahmaloka, another in Indraloka, a third in the sky; the remaining four move in the directions. This is independent evidence of separate wind domains, not a statement that merely entering a wind transports a human to Brahmaloka. The following original commentaries are kept separate:
+
+| Commentary | Sanskrit wording (selected, Devanāgarī normalized from searchable witness) | Implication |
+| --- | --- | --- |
+| Govindarāja, Rāmāyaṇabhūṣaṇa 1.47.4 | वातस्कन्धाः वातस्कन्धाभिमानिदेवताः | Presiding devatās of the wind divisions; divi interpreted as intermediate sky/Viṣṇupada |
+| Maheśvaratīrtha, Tattvadīpikā 1.47.3–4 | वर्तयेत्प्रवहश्चैव तथा मार्तण्डमण्डलम् | Pravaha rotates the Sun; wind-associated devatās safeguard their domains |
+| Amṛtakaṭaka 1.47 | ब्रह्मलोकं ब्रह्मस्थानं पालयन् चरतु | Moves protecting Brahmā's abode; calls the eldest Āvaha its guardian |
+
+Govindarāja's enumerated sequence places Saṃvaha before Udvaha; Maheśvaratīrtha's quoted functional list associates Saṃvaha with the Moon and Udvaha with the nakṣatras, a different ordering from the Brahmāṇḍa scheme. Amṛtakaṭaka's Āvaha as Brahmaloka guardian is not the low atmospheric Āvaha of the Purāṇic altitude ladder. Distinguish guardian assignment from kinematic medium, and do not collapse these three commentaries into one seven-layer model.
+
+Sources: [Vālmīki CE 1.46.5](https://indike.org/pramana/in.lit.ramayana.valmiki*crit.1.46.5); [Govindarāja](https://indike.org/pramana/in.lit.ramayana.valmiki!govindaraja.1.47); [Maheśvaratīrtha](https://indike.org/pramana/in.lit.ramayana.valmiki!mahesvaratirtha.1.47); [Amṛtakaṭaka](https://indike.org/pramana/in.lit.ramayana.valmiki!amrtakataka.47).
+
+## 4. Pravaha and Dhruva: the siddhāntic mechanism
+
+Sūryasiddhānta 2.1–4 gives invisible factors of planetary motion, ties planets by vāta-raśmis and describes pulls in different directions. Verse 2.3 supplies the named common driver:
+
+> प्रवहाख्यो मरुत्तांस्तु स्वोच्चाभिमुखमीरयेत् ।
+> पूर्वापरापकृष्टास्ते गतिं यान्ति पृथग्विधाः ॥
+
+Pravaha impels the planets toward the respective ucca; with east/west pulls they display differing motions. The reading पूर्वापराकृष्टाः appears in another digital edition. This material concerns the explanatory astronomy of śīghra, manda, ucca and pāta, not a chariot engine.
+
+Sūryasiddhānta 12.72–73 establishes the polar geometry. Pole elevation changes with travel toward Meru or the equator. Verse 12.73:
+
+> भचक्रं ध्रुवयोर्बद्धमाक्षिप्तं प्रवहानिलैः ।
+> पर्येत्यजस्रं तन्नद्धा ग्रहकक्षा यथाक्रमम् ॥
+
+The asterism circle is bound to **two** Dhruvas (grammatical dual ध्रुवयोः), driven around by Pravaha; planetary orbits bound to it follow. That is an explicit celestial-pole framework, not a textual identification of Dhruva with the centre of a galaxy or a black hole. the Purāṇic singular Dhruva and this siddhāntic pair must retain their independent geometries.
+
+### Original astronomical commentary collation
+
+Rāṅganātha, Gūḍhārthaprakāśaka on SS 12.73, explains ध्रुवयोः as दक्षिणोत्तरस्थिरतारयोः, the southern and northern fixed stars/poles; the rotating circle moves westward, and the orbits are bound by wind-threads. At SS 2.3 he asks ननु वायुरज्जुभिः कथं ग्रहाणामाकर्षणं सम्भवति — how could planets be attracted by wind-cords? He also offers an upacāra (figurative attribution) interpretation of the deity pulling an orbital cord as it alters its motion. Thus even within the traditional astronomical commentary there is a distinction between descriptive geometry and a literal aerodynamic rope.
+
+Kamalākara, Sauravāsanā, digital chapter 3.3 corresponding to SS 2.3, describes a special transparent ākāśa substance that does not obstruct sight or solar rays. Its moving form is compared with a great river's flow:
+
+> चलनेन महानदीप्रवाहरूपो वायुशब्देनोच्यते ।
+
+This is a genuine historical medium-model: moving ākāśa termed Vāyu, not necessarily terrestrial gas. Neither this commentary nor the root text specifies a tunnel, evacuated chamber, vacuum pressure gradient, stress-energy tensor or traversable wormhole.
+
+Parameśvara, Sūryasiddhāntavivaraṇa 2.3:
+
+> ग्रहाणां शीघ्रमन्दवक्रादयो गतिभेदाः प्रवहवशाद् भवन्ति ।
+
+He explains differing planetary motion including fast, slow and retrograde motion, relating it to the orbit centre's departure from the Earth's centre. The explanatory problem is planetary kinematics, not local transport. This supplies a third independent original commentary.
+
+Sources: [SS 2.3](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.2.3); [SS 12](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.12); [Rāṅganātha 2.3](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2.3); [Rāṅganātha printed text, including 12.73](https://jainqq.org/booktext/Surya_Siddhant/034621); [Kamalākara 3.3](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!kamalakara.3.3); [Parameśvara 2](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!paramesvara.2). The digital witnesses are transliterations; Devanāgarī excerpts are normalized rather than claims of a diplomatic manuscript edition.
+
+### Mathematical consequence and its limits
+
+A rotating celestial circle obeys ω = 2π/T and the speed of a point at perpendicular radius r is v = ωr. On an illustrative 86,400-second rotation, ω = 7.2722052 × 10⁻⁵ rad/s (15 degrees/hour); this is only a conventional day-scale angular-rate conversion, not a replacement for the exact siddhāntic sidereal constants. Different radii imply different tangential rates. The text does not provide a measured radial wind speed or a single material-flow speed. No inference to a speed of mind follows.
+
+In the Viṣṇu Purāṇa 2.12 Dhruva/planet linkage investigated in the earlier chapter, the spinning firebrand comparison is explanatory; the numerical solar motion and rates are separately audited there. No change is made to those constants, to the earlier 7.28% source-model discrepancy, or to the outstanding Vāyu southern interval residual. No verified Sanskrit gloss of Śrīdhara for the relevant VP 2.12 wind-linking passage has been newly recovered in this run; H. H. Wilson's secondary report of a commentator is not substituted for the original.
+
+## 5. Arjuna's two journeys: a common external support hypothesis
+
+Indraloka journey, CE Mahābhārata 3.43.1–2 / received 3.42.1–2: after the prescribed acts, Arjuna thinks of the king of gods' chariot; the radiant vehicle arrives with Mātali while Arjuna is thinking (रथो मातलिसंयुक्त आजगाम महाप्रभः). This supports a thought-linked arrival, but does not specify a communication protocol or establish that Arjuna's thinking propels the chariot. The next verses describe the equipment, a divine māyā-made vehicle, and its horses:
+
+> दश वाजिसहस्राणि हरीणां वातरंहसाम् ।
+> वहन्ति यं नेत्रमुषं दिव्यं मायामयं रथम् ॥
+
+CE 3.43.7. The epic explicitly names a driver and horses of wind-like speed. During the actual journey Arjuna crosses the celestial domain and sees stars whose great appearance is diminished by distance as seen from Earth (3.43.27–31). Tapas conditions access; it need not be the mechanical propellant. Combined with 12.315.43, a reasonable internal hypothesis is that a divinely constructed ratha with onboard/driver control may use an external celestial carrier domain. There is no explicit statement in Arjuna's episode naming Saṃvaha as that vehicle's carrier.
+
+Kṛṣṇa–Arjuna Brahmāṇḍa-crossing: retain the independent Bhāgavata 10.89 and Harivaṃśa CE 104 witnesses already documented. The former names chariot, horses, the dark region, Sudarśana as path-opening light, water agitated by wind, and the residence beyond the coverings. The latter independently asks how a long road became short and how the travellers went and returned so rapidly; yogaśakti is a variant addition, not universal CE wording. The manojava expression associated with Sudarśana is not automatically a chariot specification. Neither journey directly names Pravaha or Saṃvaha as its propulsion. No evidence permits identifying the two chariot routes as identical, setting Amarāvatī in the Moon–nakṣatra interval without qualification, or substituting Saṃvaha for the outer covering Vāyu.
+
+| Operational question | Indraloka journey | Kṛṣṇa–Arjuna crossing |
+| --- | --- | --- |
+| Vehicle | Mātali's divine ratha; horses; thought-linked arrival | Divine chariot with Kṛṣṇa and Arjuna |
+| Earth-to-sky movement | Explicit celestial journey | Explicit departure beyond ordinary realm |
+| General external support | Epic Saṃvaha provides a possible contextual carrier | Distinct water/wind/covering references; no named carrier |
+| Exceptional passage | Eligibility, divine construction, star-region observations | Dark region, disc illumination, cosmic waters, shortened-route question |
+| Return | Yes | Yes |
+| Speed from route and clock | Not determined | Not determined |
+| Relation to Lokāloka and Brahmāṇḍa | No direct crossing of the outer boundary reported | Outer-covering passage; not simply the same as Indraloka |
+
+Primary: [Mahābhārata CE 3.43](https://ambuda.org/texts/mahabharatam/3.43); previous chapters retain full crossing verses and original commentary evidence. For mechanism comparisons see the following Yogaśakti and spacetime chapters.
+
+## 6. What is the speed of mind? Independent Vedic and Nyāya tests
+
+Ṛgveda 6.9.5 calls the light ध्रुवं ज्योतिः and compares it with the swift mind. Sāyaṇa glosses ध्रुवम् as निश्चलम् and interprets the comparison with the mind's speed, invoking the Īśā Upaniṣad 4 motif. An immovable all-pervading light can be described as overtaking mind; the comparison does not require a body traversing a measured length. The earlier Aśvin register preserves the RV 1.118 chariot swifter than mind, the Ṛg 1.116 journey motifs, Sāyaṇa's kṣaṇa/jagat interpretation and Veṅkaṭamādhava's thought-completion reading. The Yakṣapraśna similarly says मनः शीघ्रतरं वातात् (mind swifter than wind); no specifically named Pravaha or numeric wind velocity appears in that comparison.
+
+Nyāyasūtra 3.2.56–59 addresses whether apprehension of multiple actions is simultaneous. NS 3.2.58:
+
+> अलातचक्रदर्शनवत् तदुपलब्धिराशुसञ्चारात् ।
+
+Vātsyāyana's original bhāṣya explains that rapid circulation of a firebrand hides perceptible succession; likewise rapid mental operations hide their actual sequence. His relevant clause is तथा बुद्धीनां क्रियाणां चाशुवृत्तित्वाद् विद्यमानः क्रमो न गृह्यते. This is a cognitive-sequence model, not a calibrated spatial mind velocity. The firebrand analogy in the Viṣṇu Purāṇa concerns celestial appearance; common metaphor is not identity of physical mechanism.
+
+Sources: [RV 6.9.5 with Sāyaṇa](https://rigveda.sanatana.in/describe/rikMandala/6.9.5); [Nyāyasūtra and Vātsyāyana, 3.2.56–59, SARIT](https://sarit.indology.info/apps/sarit-pm/vatsyayana-nyayabhasya.tex#page=170).
+
+### Conditional inequality and identifiability
+
+If one assumes an actual translational velocity in a common physical frame, the comparisons would suggest v_Aśvin > v_mind > v_wind. That assumption is not established: vāta is not named Pravaha, cognition can be compared figuratively, and the Aśvin route lacks a calibrated elapsed time and path length. A lower bound v_Aśvin ≥ D/τ on the faster chariot plus v_mind < v_Aśvin does not create an absolute numerical upper or lower bound on mind. For every candidate mind speed one can choose a still faster chariot satisfying both constraints. If, in contrast, the actual chariot speed were measured as V in the same frame and sense, one would obtain only v_mind < V, not equality.
+
+For a deliberately hypothetical straight crossing of the 100,000-yojana Moon–nakṣatra interval (combined Brahmāṇḍa/Kūrma model, not an observed journey), the conventional light-crossing threshold c = 299,792.458 km/s is:
+
+| Conditional unit | Distance | Time at c | Speed if crossing were exactly 1.28 s |
+| --- | ---: | ---: | ---: |
+| 12 km/yojana | 1,200,000 km | 4.003 s | 937,500 km/s (3.127 c) |
+| 14.6 km/yojana | 1,460,000 km | 4.870 s | 1,140,625 km/s (3.805 c) |
+
+These unit choices and the 1.28-second illustrative kṣaṇa are previously examined alternatives, not new adopted constants. The table is a falsifiability threshold only: no witness asserts that an Aśvin, Mātali, Arjuna or mind crossed this band in that duration. It would be invalid to present these numbers as derived mental or physical speeds. The larger conditional jagat trials in the earlier chapter retain independent distance and time uncertainties.
+
+## 7. Findings, rejected identifications and remaining evidence
+
+| Finding | Status |
+| --- | --- |
+| Saṃvaha explicitly carries celestial aircraft | Direct: MBh CE 12.315.43 |
+| Saṃvaha above Moon and below nakṣatras | Direct: Brahmāṇḍa 2.5.85; corroborative ordered list in Liṅga |
+| Pravaha drives connected celestial motion; two poles | Direct: SS 2.3, 12.72–73; Rāṅganātha supports polar interpretation |
+| Historical non-ordinary flowing medium | Direct commentary: Kamalākara's transparent moving ākāśa |
+| Winds assigned to Indraloka and Brahmaloka | Direct Rāmāyaṇa; original commentaries interpret guardianship differently |
+| Mātali's vehicle specifically uses Saṃvaha | Plausible context, not direct evidence |
+| Thought-linked summon is propulsion | Not established |
+| Vāyu is vacuum suction or a wormhole | No direct mechanics or modern physical identification |
+| Dhruva is a galactic-centre black hole | Not established; SS pole pair is explicitly different geometry |
+| Speed of mind in km/s | Underdetermined; qualitative comparison and cognitive sequence only |
+
+The resulting research model has two separate parts: celestial-vehicle carriage (epic Saṃvaha, a domain-to-domain contextual candidate) and celestial-motion kinematics (siddhāntic Pravaha, polar geometry). Indra's actual city coordinates, the transition from inner-domain winds to Brahmāṇḍa coverings, full Nīlakaṇṭha and VP 2.12 original-commentary collation, the Vāyu Purāṇa damaged wind names, and a distance-plus-clock measurement for any mind-speed comparison remain open. No modern tunnel, singularity or propulsion identification is promoted from hypothesis to evidence.
+
+---
+
 # Yogaśakti and shortened travel: manuscript and mechanism audit
 
 ## 1. The two questions: path and elapsed time
