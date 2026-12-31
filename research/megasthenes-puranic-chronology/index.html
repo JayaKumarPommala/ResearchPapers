@@ -70,6 +70,33 @@
 .ha-pair p{margin-bottom:0;font-size:.88rem}
 .ha-pair h3{margin:0}
 @media(max-width:970px){.ha-pair{grid-template-columns:1fr}}
+/* Historical Association · Sām and the king of Balkh */
+.kin{margin:1.4rem 0 2rem;border:1px solid #ccd5c4;border-radius:12px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+.kin figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;padding:13px 22px;background:var(--dark);color:var(--panel)}
+.kin figcaption .eyebrow{color:#f1d6a6}
+.kin label{display:flex;align-items:center;cursor:pointer;font-weight:600;font-size:.9rem;line-height:1.4;gap:10px;padding:3px 0}
+.kin label input{height:1.1rem;width:1.1rem;flex:none;accent-color:#996226;margin:0}
+.kin-body{padding:18px clamp(12px,3vw,30px) 22px}
+.kin-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--mid);row-gap:20px;--mid:clamp(28px,8vw,110px);max-width:770px;margin:0 auto 20px;text-align:center}
+.kin-head{font-size:.85rem;font-weight:650;color:var(--muted);margin-bottom:-10px}
+.kin-node{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 9px;border:1px solid #ccd6c4;border-radius:7px;background:#f8f8f0;line-height:1.35}
+.kin-node strong{font:600 clamp(1.07rem,2vw,1.36rem)/1.2 Georgia,serif}
+.kin-node small{font-size:.83rem;color:#51645b;margin-top:4px}
+.kin-node:not(.kin-top)::before{content:"";position:absolute;left:50%;top:-21px;height:20px;border-left:1.5px solid #729079}
+.kin-focus{background:#e4eddf;border-color:#b6cbb7}
+.kin-result{border-top:1px solid var(--line);padding-top:15px;font-size:.94rem}
+.kin-on{display:none}
+.kin:has(input:checked) .kin-off{display:none}
+.kin:has(input:checked) .kin-on{display:block;color:#795020}
+.kin:has(input:checked) .kin-top{background:#fcf2df;border-color:#b69061}
+.kin:has(input:checked) .kin-top:nth-child(3)::after{content:"?";position:absolute;left:calc(100% + 1px);width:var(--mid);top:50%;transform:translateY(-50%);font:bold 1.15rem/1.6 Georgia,serif;color:var(--accent);background:radial-gradient(circle at center,var(--panel) 10px,transparent 11px),repeating-linear-gradient(to right,var(--accent) 0 4px,transparent 4px 8px) center/100% 1px no-repeat}
+.kin-refs{list-style:none;padding:0;margin:1em 0}
+.kin-refs li{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(200px,29%) 1fr;gap:5px 20px;padding:14px 0;font-size:.94rem}
+.kin-refs li>a,.kin-refs li>div{justify-self:start}
+.kin-refs a{font-size:1.07rem}
+.kin-status{font-size:.86rem;color:var(--muted)}
+@media(max-width:680px){.kin-refs li{grid-template-columns:1fr}.kin-node small{font-size:.76rem}.kin-node{padding:11px 3px}.kin figcaption{padding:14px}.kin-cols{--mid:23px}.kin-head{font-size:.78rem}.kin-body{padding:13px 9px}.kin-node strong{font-size:1rem}}
+@media print{.kin{break-inside:avoid}.kin figcaption label{display:none}.kin figcaption .eyebrow{color:var(--ink)}}
 </style></head>
 <body><div class="shell" id="shell">
 <aside class="rail" aria-label="Research navigation"><div class="brandrow"><a class="logo" href="#overview"><span class="monogram" lang="sa">वं</span><span><b>Vaṃśāvalī</b><small>Royal chronology · Research atlas</small></span></a><button class="mobile-toggle" id="mobileMenu" aria-expanded="false">☰ Menu</button></div><nav id="nav"><label class="control"><span class="caption">Find a topic</span><input type="search" id="navSearch" placeholder="e.g. Kuru, 836, Sanskrit"></label><div id="navGroups"></div><p id="navEmpty" hidden class="caption">No matching topic.</p></nav><div class="railfooter">30 Dec 2026 · Historical Association<br><a href="https://jayakumarpommala.github.io/ResearchPapers/index.html#overview">ResearchPapers atlas</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology" target="_blank" rel="noopener">Source branch</a></div></aside>
@@ -89,9 +116,10 @@
  <p>Greek accounts describe Sakas and Bactrians in the same battle at Plataea. Old Persian and Egyptian inscriptions also preserve names. No source checked independently places any of the seven groups at Kurukṣetra.</p></div>
  <dl><div><dt>7</dt><dd>Groups checked</dd></div><div><dt>4</dt><dd>Name or regional comparisons</dd></div><div><dt>0</dt><dd>Confirmed links to this war</dd></div></dl>
 </div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association" aria-current="page">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-lead"><div><div class="eyebrow">The battle test</div><p>What did the writers count when they used 11 and 7, or wrote eighteen as “two short of twenty”?</p></div><a href="#war-comparison">Check the numbers →</a></div>
 <div class="ha-lead"><div><div class="eyebrow">People &amp; inscriptions</div><p>What do sources say about speech, work and places? Compare the names Tochari and Pāradān in the separate translation register.</p></div><a href="#people-details">Read the profiles →</a></div>
+<div class="ha-lead"><div><div class="eyebrow">A family connection?</div><p>The Persian accounts leave the king of Balkh unnamed. What would follow if he were Bāhlīka?</p></div><a href="#sam-lineage">Compare the two lineages →</a></div>
 <h3>How the names compare in the original survey</h3>
 <p>Three groups have plausible name matches. Bāhlīkas have a geographical parallel in Bactria. The other three remain unresolved in that set of passages. The new profiles include additional geographic and linguistic comparisons. A dash means no secure equivalent was established here.</p>
 <div class="controls"><label class="control grow">Find a group or a local form<input type="search" id="haSearch" placeholder="Pārada, Σάκαι, Yauna, Bactria…"></label><label class="control">Evidence<select id="haStatus"><option value="">All comparisons</option><option>Name comparison</option><option>Regional comparison</option><option>Unresolved</option></select></label><button id="haExport">Export CSV</button></div>
@@ -102,7 +130,7 @@
 <section class="page ha" id="people-details" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Seven groups</div><h2>People &amp; inscriptions</h2>
 <p>Read what Greek, Persian, other Iranian and Egyptian sources say about names, languages, places and daily work. Each entry separates the recorded form from the later reading.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details" aria-current="page">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details" aria-current="page">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-lead"><div><div class="eyebrow">Three names worth distinguishing</div>
 <p>Strabo names the <b>Tochari</b> as people. A trilingual inscription lists <b>Pāradān</b> as a territory. Greek <b>Cambysene</b> is a district and leaves the Kāmboja identification open.</p></div></div>
 <div class="controls">
@@ -115,10 +143,47 @@
 <div id="pdList" class="ha-index"></div>
 </section>
 
+<section class="page ha" id="sam-lineage" hidden>
+<div class="heading"><div><div class="eyebrow">Historical Association · Genealogy</div>
+<h2>Sām and the king of Balkh</h2>
+<p>Could Sām and Bhūriśravas have been first cousins? The answer depends on one identification. The Persian passages call Sām’s maternal grandfather the king of Balkh. They leave him unnamed.</p></div></div>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage" aria-current="page">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<figure class="kin" aria-labelledby="kin-title">
+<figcaption id="kin-title"><span class="eyebrow">Two family lines</span>
+<label><input type="checkbox" id="kinTest" aria-controls="kinResult"> Test Bāhlīka as the king of Balkh</label></figcaption>
+<div class="kin-body">
+<div class="kin-cols">
+<div class="kin-head">Kuru genealogy</div><div class="kin-head">Persian narratives</div>
+<div class="kin-node kin-top"><strong>Bāhlīka</strong><small>Son of Pratīpa<br>Brother of Śantanu</small></div>
+<div class="kin-node kin-top"><strong>King of Balkh</strong><small>Personal name and father unknown</small></div>
+<div class="kin-node"><strong>Somadatta</strong><small>Son of Bāhlīka</small></div>
+<div class="kin-node"><strong>Unnamed daughter</strong><small>Wife of Narīmān</small></div>
+<div class="kin-node kin-focus"><strong>Bhūriśravas</strong><small>Son of Somadatta</small></div>
+<div class="kin-node kin-focus"><strong>Sām</strong><small>Son of Narīmān and the king’s daughter</small></div>
+</div>
+<div class="kin-result" id="kinResult" aria-live="polite">
+<div class="kin-off"><b>Separate lineages.</b> The Persian texts establish the maternal link to Balkh. The king’s title alone leaves the relationship between the two families open.</div>
+<div class="kin-on"><b>Provisional identification.</b> If Bāhlīka was the king of Balkh, Somadatta and Sām’s mother share a father. Their sons would be first cousins.</div>
+</div>
+</div>
+</figure>
+<h3>What follows if the identification holds?</h3>
+<p>Pratīpa would be Sām’s maternal great-grandfather, Bāhlīka his maternal grandfather, and Somadatta his maternal uncle. Narīmān would be Bāhlīka’s son-in-law. The proposed link places Sām and Bhūriśravas in the same genealogical generation. It gives no dates or evidence that they fought together.</p>
+<p>Sām’s descendants continue through <b>Zāl, Rostam and Farāmarz</b>, respectively one, two and three generations below Sām. These relationships stand independently of the proposed identification.</p>
+<h3>Read the Persian passages</h3>
+<ol class="kin-refs">
+<li><a href="https://ganjoor.net/asadi/garshaspname/sh132" lang="fa" dir="rtl">گرشاسپ‌نامه، بخش ۱۳۲</a><span>Narīmān’s marriage arrangement with the daughter of the king of Balkh. Narīmān also claims shared descent with the ruler. The passage leaves their common ancestor unnamed.</span></li>
+<li><div><a href="https://ganjoor.net/khajoo/samname/sh16" lang="fa" dir="rtl">سام‌نامه، بخش ۱۶</a> · <a href="https://ganjoor.net/khajoo/samname/sh28" lang="fa" dir="rtl">۲۸</a></div><span>Sām’s mother is the king’s daughter. Sām identifies Narīmān as his father.</span></li>
+<li><div><a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh2" lang="fa" dir="rtl">شاهنامه، منوچهر ۲</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh25" lang="fa" dir="rtl">۲۵</a> · <a href="https://ganjoor.net/ferdousi/shahname/manoochehr/sh26" lang="fa" dir="rtl">۲۶</a> · <a href="https://ganjoor.net/ferdousi/shahname/shqad/sh4" lang="fa" dir="rtl">شغاد ۴</a></div><span>The births of Zāl and Rostam, and Rostam’s reference to his son Farāmarz.</span></li>
+</ol>
+<p class="note"><b>Evidence still needed.</b> The key test is whether a Persian or Iranian witness names the king of Balkh as a son of Pratīpa or a father of Somadatta. The Kuru genealogy is the comparison supplied by the project. These Persian passages do not supply it.</p>
+<p class="kin-status">Research status · <code>PROVISIONAL_GENEALOGICAL_LINK</code><br>The 153 positions and all reign totals remain unchanged.</p>
+</section>
+
 <section class="page ha" id="war-identification" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Independent evidence</div><h2>Do the accounts describe the same war?</h2>
 <p>A battle can be known by more than one name. We checked which groups fought together, where they fought and what the text counts. The clearest shared military detail is the presence of Saka cavalry at Plataea.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification" aria-current="page">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="panel"><h3>Three tests for an alternative name</h3>
 <ol class="ha-sequence"><li><strong>Place and opponents</strong><p>A named place or an identifiable coalition can distinguish two campaigns even when groups recur.</p></li><li><strong>Duration</strong><p>Count days of fighting separately from calendar dates, journeys and sieges.</p></li><li><strong>Order of battle</strong><p>Check whether eleven and seven count comparable formations facing each other. Look for a distinctive sequence or shared location even where numbers are missing.</p></li></ol></div>
 <h3>What each account identifies</h3>
@@ -154,7 +219,7 @@
 
 <section class="page ha" id="greek-campaigns" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Greek</div><h2>Who stood together at Plataea?</h2><p>Herodotus gives the clearest external account of several relevant groups fighting together. His description also identifies the battlefield and the troops facing them.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns" aria-current="page">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <article class="panel"><h3>One part of the Persian line</h3>
 <div class="ha-strip" aria-label="Adjacent troops in the order described by Herodotus">
 <div><b lang="grc">Βάκτριοι</b>Bactrians</div><div><b lang="grc">Ἰνδοί</b>Indians</div><div><b lang="grc">Σάκαι</b>Sakas</div></div>
@@ -174,7 +239,7 @@
 
 <section class="page ha" id="iranian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Iranian languages</div><h2>Territories, peoples and victory prayers</h2><p>The Old Persian inscriptions place several relevant names in the same lists. The Avestan passages describe lands or invoke success against an adversary. Each has a different bearing on the war question.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages" aria-current="page">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Four Old Persian lists</h3>
 <p>The extracts give selected forms in inscription order. <i>Hiduš</i> helps locate the comparison. Listing an Indian territory alongside <i>Bāxtriš</i> and <i>Sakā</i> leaves open whether their troops fought together.</p>
 <div class="ha-index" id="haPersian"></div>
@@ -189,7 +254,7 @@
 
 <section class="page ha" id="egyptian-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Egyptian</div><h2>What Egyptian records say about the fighting</h2><p>The Susa relief names subject peoples. The Kadesh poem gives the position of actual troops. The two documents concern different settings and cannot be combined into a single battle account.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages" aria-current="page">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <h3>Qadesh · four divisions on one side</h3>
 <div id="haKadesh" class="ha-index"></div>
 <p class="caption">The Karnak text uses <i>mšꜥ</i> for a military force. The names and marching positions distinguish four divisions. Hatti and its allies are the opponents. The inscription supplies no 11-against-7 order of battle.</p>
@@ -212,7 +277,7 @@
 
 <section class="page ha" id="war-comparison" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Comparing events</div><h2>18 days and 11 against 7</h2><p>No account checked describes two opposing forces of these sizes fighting for eighteen days. Several passages contain exactly the numbers we sought. Their units explain why they fail the test.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison" aria-current="page">War comparison</a><a href="#war-passages">Passage reader</a></nav>
 <div class="ha-strip"><div><b>11</b>Formations</div><div><b>18</b>Days of fighting</div><div><b>7</b>Opposing formations</div></div>
 <h3>What came closest?</h3><div id="haCounts" class="ha-index"></div>
 <h3>When a number is written another way</h3>
@@ -243,7 +308,7 @@
 
 <section class="page ha" id="war-passages" hidden>
 <div class="heading"><div><div class="eyebrow">Historical Association · Primary evidence</div><h2>Original passages</h2><p>Search 82 selected passages and labels. Each entry links to an edition or photograph. English notes explain what the words refer to. The CSV contains the current selection.</p></div></div>
-<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
+<nav class="ha-tabs" aria-label="Historical Association pages"><a href="#historical-association">Seven groups</a><a href="#people-details">People &amp; inscriptions</a><a href="#sam-lineage">Sām &amp; Balkh</a><a href="#war-identification">Independent accounts</a><a href="#greek-campaigns">Greek</a><a href="#iranian-passages">Persian &amp; Avestan</a><a href="#egyptian-passages">Egyptian</a><a href="#war-comparison">War comparison</a><a href="#war-passages" aria-current="page">Passage reader</a></nav>
 <div class="controls"><label class="control grow">Search the passages<input id="haQuery" type="search" placeholder="Kadesh, 9.31, Sakā, armies…"></label><label class="control">Language<select id="haLanguage"></select></label><label class="control">Subject<select id="haTopic"></select></label><button id="haReset">Clear filters</button><button id="haDownload">Export CSV</button></div>
 <div id="haTotal" role="status"></div><div id="haReader" class="ha-index"></div>
 <h3>What was checked</h3>
@@ -301,7 +366,7 @@
 const D=JSON.parse(document.getElementById('research-data').textContent), R=D.r5, R4=D.r4, R6=D.r6, R7=D.r7, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])), norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(), matches=(x,q)=>norm(typeof x==='string'?x:JSON.stringify(x)).includes(norm(q)), integer=n=>Number(n).toLocaleString('en-US'), repo='https://github.com/JayaKumarPommala/ResearchPapers/blob/research/megasthenes-puranic-chronology/research/megasthenes-puranic-chronology/';
 const navModel=[
  ["Start here",[['overview','Overview','153 dynasty 836'],['method','Research methodology','freeze evidence']]],
- ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["people-details", "People & inscriptions", "peoples occupations crafts language inscriptions later translations Tochari Pāradān Parthian wine"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
+ ["Historical Association", [["historical-association", "Seven groups", "Kurukshetra Kurukṣetra participants Yavana Śaka Kāmboja Bāhlīka Pahlava Pārada Tukhāra"], ["people-details", "People & inscriptions", "peoples occupations crafts language inscriptions later translations Tochari Pāradān Parthian wine"], ["sam-lineage", "Sām & Balkh", "Sam Balkh Bahlika Bāhlīka Pratīpa Bhurishravas Bhūriśravas Somadatta Narīmān Rostam genealogy Persian cousins family tree"], ["war-identification", "Independent accounts", "war alternate name Kaurava Kurukshetra Samantapancaka Hiranvati historical sources search"], ["greek-campaigns", "Greek campaigns", "Herodotus Greece Persia Plataea Salamis Ionians Marathon"], ["iranian-passages", "Avestan & Old Persian", "Iran Bactria DNa XPh DB Yašt Avesta Vīdēvdād Parthia"], ["egyptian-passages", "Egyptian texts", "Egypt Kadesh Qadesh Susa Egyptian hieroglyphs inscriptions Dor Tjeker"], ["war-comparison", "18 days · 11 against 7", "war under another name akshauhini akṣauhiṇī eighteen days armies Mahabharata"], ["war-passages", "Original passages", "Greek Avestan Persian Egyptian sources CSV"]]],
  ["Synchronized chronology",[['events','Event network','war rajasuya coronation Vajra Parikshit'],['dynasties','Dynasty lanes','all kingdoms Kuru Magadha'],['parallel','Early parallel houses','Matsya Vayu Brahmanda 257 251 261'],['late','Late parallel houses','Gupta Andhra Naga'],['genealogy','Genealogical paths','names alias Puru'],['interval836','836-year calculation','Maurya Ashoka 826 duration'],['clocks','Relative calendar intervals','Saptarsi Kali Yudhisthira Shaka']]],
  ["Megasthenes & patterns",[['classical','Greek & Latin evidence','153 154 Dionysus Pliny Arrian'],['counts','King count audit','Sethna Chandragupta hypothesis'],['dionysus','Dionysus identity','Pṛthu Balarāma Manu Sātvata'],['generation15','Fifteen-generation test','Śrīdhara Anu path 15 12'],['succession52','52 & 20-year succession','Soma Budha Pururavas Bimbisara Median Pali'],['slots153','153 king positions','Greek names unknown'],['patterns','Patterns & open questions','findings']]],
  ["Cross-language witnesses",[['external','China, Nepal, Tibet, Singapore','Chinese Tibetan Malay Sanskrit script genealogy'],['warpeoples','War peoples & Iran','Pahlava Persia Kamboja Saka Yavana DNa'],['riverpaths','Rivers & northern Eurasia','Russia Volga Rasa Ranha Rha Uttarakuru Oxus Slavic']]],
