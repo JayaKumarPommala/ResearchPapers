@@ -133,6 +133,34 @@ tr[id]{scroll-margin-top:85px}
 @media(max-width:358px){.paths a{display:flex}.paths .symbol{display:none}.hero{padding:20px 16px}.hero h1{font-size:1.38rem}.logo{gap:7px}.logo small{font-size:.66rem}}
 @media print{.paths a{box-shadow:none;break-inside:avoid}.paths{gap:8px}.hero .intro{width:auto}}
 
+.survey-box{display:none}
+.ready .survey-box{display:grid;grid-template-columns:1fr 1.2fr 1.2fr auto;gap:10px;align-items:end;padding:17px 18px 12px;background:#e7eddf;border:1px solid var(--line);border-radius:10px}
+.survey-box label{min-width:0;font-size:.82rem;line-height:1.8;font-weight:650}
+.survey-box :is(select,input,button){display:block;width:100%;font-size:.91rem;line-height:1.3;font-weight:400;margin-top:4px;min-height:43px}
+.survey-box output{grid-column:1/-1;color:var(--muted);font-size:.88rem}
+.method{margin:16px 0;padding:12px 16px;background:var(--light);border:1px solid var(--line);border-radius:8px;font-size:.93rem}
+.method summary{font-weight:650;color:#23654e}
+.work>h2{margin-bottom:0}
+.work{margin-top:2em;scroll-margin-top:125px}
+.record{scroll-margin-top:125px}
+.record:target{outline:2px solid var(--gold)}
+.record .eyebrow{letter-spacing:.09em}
+.record h3{font-size:1.55rem;margin:.3em 0}
+.record h3 a{color:var(--green);text-decoration:none}
+.record h3 a:hover{text-decoration:underline}
+.record .locator{font-size:.9rem;color:var(--muted)}
+.record .refs{margin-top:1em}
+.record .refs a:last-child{margin-left:auto}
+#commentaries blockquote{padding-left:1em;border-left:3px solid var(--gold)}
+#commentaries blockquote p{font:inherit}
+#overview .survey-link{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:16px 20px;margin:16px 0;background:var(--light);border:1px solid var(--line);border-radius:10px}
+.survey-link strong{display:block;font-family:var(--serif);font-size:1.31rem;font-weight:500}
+.survey-link a{font-weight:650}
+@media(max-width:1150px){.ready .survey-box{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.ready .survey-box{grid-template-columns:minmax(0,1fr)}.record .refs a:last-child{margin-left:0}.record h3{font-size:1.35rem}}
+@media print{.ready .survey-box,.record .refs a:last-child{display:none}.work>h2{break-after:avoid}.record{break-inside:avoid}}
+.record .compare{font-size:.9rem;margin-top:.9rem;padding-top:.65rem;border-top:1px solid var(--line);color:var(--muted)}
+
 </style>
 </head>
 <body>
@@ -148,28 +176,30 @@ tr[id]{scroll-margin-top:85px}
     <input id="search" type="search" placeholder="e.g. Kṛṣṇa, Ilā, kalpa" autocomplete="off">
     <div class="group"><button aria-expanded="true" aria-controls="group-0">Start here</button><div class="links" id="group-0">
 <a href="#overview" data-keywords="home study">Overview</a>
+<a href="#corpus" data-keywords="18 Puranas corpus register Arjuni Triśaṅku Somaśarman evidence 60">Sanskrit register</a>
+<a href="#commentaries" data-keywords="gloss Sayana Sankara Shankara Bhasya">Commentaries</a>
 </div></div>
-<div class="group"><button aria-expanded="true" aria-controls="group-1">Multiverse</button><div class="links" id="group-1">
+<div class="group"><button aria-expanded="true" aria-controls="group-3">Multiverse</button><div class="links" id="group-3">
 <a href="#worlds" data-keywords="multiverse multiple universes brahmanda brahmaṇḍa brahma visnu vishnu narada dwaraka lokas eggs Mahāviṣṇu">Many universes</a>
 <a href="#nested" data-keywords="multiverse Yashoda Yaśodā Krishna Kṛṣṇa Markandeya Kākabhuśuṇḍi Garuda Rāma Ramcharitmanas Ayodhya Vraja">Worlds within worlds</a>
 <a href="#journeys" data-keywords="Kakudmi Revatī time relativity Lokāloka Krishna Arjuna Brahmā Mahavishnu Sudarshana">Time across realms</a>
 </div></div>
-<div class="group"><button aria-expanded="true" aria-controls="group-4">Gender</button><div class="links" id="group-4">
+<div class="group"><button aria-expanded="true" aria-controls="group-6">Gender</button><div class="links" id="group-6">
 <a href="#gender" data-keywords="gender transgender Shikhandi Shikhandin Śikhaṇḍin Sthūṇa Bhangasvana Bhangashwana Ila Sudyumna Nārada Arjuna Yuvanashva Brihannala pregnancy">Embodiment and choice</a>
 <a href="#divine" data-keywords="gender Mohini Ardhanarishvara Śiva Shiva Vishnu Visnu Upanishad">Divine forms</a>
 <a href="#aravan" data-keywords="gender transgender tamil wedding Iravan Aravan Koovagam community festival Arjuna">Aravān at Koovagam</a>
 </div></div>
-<div class="group"><button aria-expanded="true" aria-controls="group-7">Multiple creations</button><div class="links" id="group-7">
+<div class="group"><button aria-expanded="true" aria-controls="group-9">Multiple creations</button><div class="links" id="group-9">
 <a href="#creations" data-keywords="multi creation multicreation sarga visarga dissolution pralaya kalpa Bhagavad Gita Rigveda Ṛgveda Brahmā yuga solar">Creation and renewal</a>
 <a href="#recurrence" data-keywords="recurring stories Ramayana Mahabharata Vyāsa Kākabhuśuṇḍi Vālmīki epic cycle">What returns?</a>
 <a href="#war" data-keywords="Mahabharata Arjuna Bhārata Vyāsa army days 18 divisions battles 11 7">The Kurukṣetra war</a>
 </div></div>
-<div class="group"><button aria-expanded="true" aria-controls="group-10">Across traditions</button><div class="links" id="group-10">
+<div class="group"><button aria-expanded="true" aria-controls="group-12">Across traditions</button><div class="links" id="group-12">
 <a href="#devi" data-keywords="gender multiverse creation Devi Bhagavata trimurti Brahmā Śiva śakti Vishnu transformation">The mirror of Devī</a>
 <a href="#sanskrit" data-keywords="original Devanagari Sanskrit स्त्रीत्वं सर्ग कल्प Ṛgveda Upaniṣad Mahabharata BG">Sanskrit passages</a>
 <a href="#sources" data-keywords="bibliography evidence text links methods download markdown">Sources and method</a>
 </div></div>
-<div class="group"><button aria-expanded="true" aria-controls="group-13">Appendix · Verse guides</button><div class="links" id="group-13">
+<div class="group"><button aria-expanded="true" aria-controls="group-15">Appendix · Verse guides</button><div class="links" id="group-15">
 <a href="#counts" data-keywords="Yoga Vasistha counts numbers episodes kalpas incarnation creation Vyāsa Bāṇa Rāma Kṛṣṇa">What recurs?</a>
 <a href="#chapter-2-3" data-keywords="Yoga Vasiṣṭha worlds 36 verses Śuka liberation brahma chapter Sanskrit">2.3 · Rāma and Vyāsa</a>
 <a href="#chapter-6-1-22" data-keywords="Yoga Vasistha creations meru astronomy 53 verses Bhusunda 6.23 manvantara Sanskrit">6.1.22 · Bhuśuṇḍa</a>
@@ -220,16 +250,414 @@ tr[id]{scroll-margin-top:85px}
   <span class="go">Follow the cycles →</span>
  </a>
 </div>
+<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>60 readings, including Vāyu and Devī Bhāgavata for comparison</small></div><a href="#corpus">Search the passages →</a></div>
 <div class="callout"><div><div class="eyebrow">Where the three themes meet</div>
 <p>The Goddess gives Brahmā, Viṣṇu and Śiva female forms. In the mirror of her toenail they recognize an entire world, including themselves.</p></div><a href="#devi">The mirror of Devī →</a></div>
 <div class="grid">
 <article class="panel"><h2>How long is a visit to Brahmā?</h2><p>While Kakudmī waits for a musical performance to end, twenty-seven cycles of four ages pass back home.</p><a href="#journeys">Compare time across realms →</a></article>
 <article class="panel"><h2>From Irāvān to Aravān</h2><p>Arjuna’s son appears as a warrior in the Sanskrit epic. At Koovagam, transgender women remember him in a wedding and a day of mourning.</p><a href="#aravan">Explore the Tamil tradition →</a></article>
 </div>
-<div class="pager"><span></span><a href="#worlds">Many universes →</a></div></section>
+<div class="pager"><span></span><a href="#corpus">Sanskrit register →</a></div></section>
+<section class="page" id="corpus"><div class="eyebrow">Primary texts</div><h1>Sanskrit passages by text</h1><p class="lead">60 selected passages across the eighteen Purāṇas, both Sanskrit epics and two further comparisons. The labels distinguish an event in the story from an image, a possibility or a statement about time.</p><div class="survey-box">
+<label>Theme<select id="topic-select"><option value="">All themes</option><option value="M">Multiverse (22)</option><option value="G">Gender and form (21)</option><option value="C">Multiple creations (17)</option></select></label>
+<label>Text<select id="work-select"><option value="">All 22 texts</option><optgroup label="Eighteen Purāṇas"><option value="br">Brahma Purāṇa (1)</option><option value="pa">Padma Purāṇa (4)</option><option value="vi">Viṣṇu Purāṇa (4)</option><option value="sh">Śiva Purāṇa (2)</option><option value="bh">Bhāgavata Purāṇa (3)</option><option value="na">Nārada Purāṇa (4)</option><option value="ma">Mārkaṇḍeya Purāṇa (2)</option><option value="ag">Agni Purāṇa (2)</option><option value="fv">Bhaviṣya Purāṇa (3)</option><option value="bv">Brahmavaivarta Purāṇa (3)</option><option value="li">Liṅga Purāṇa (2)</option><option value="va">Varāha Purāṇa (2)</option><option value="sk">Skanda Purāṇa (3)</option><option value="vm">Vāmana Purāṇa (2)</option><option value="ku">Kūrma Purāṇa (1)</option><option value="mt">Matsya Purāṇa (2)</option><option value="ga">Garuḍa Purāṇa (2)</option><option value="ba">Brahmāṇḍa Purāṇa (2)</option></optgroup><optgroup label="Two epics"><option value="mb">Mahābhārata (8)</option><option value="rm">Vālmīki Rāmāyaṇa (6)</option></optgroup><optgroup label="Additional comparison"><option value="vy">Vāyu Purāṇa (1)</option><option value="db">Devī Bhāgavata Purāṇa (1)</option></optgroup></select></label>
+<label>Find a passage<input type="search" id="passage-query" placeholder="Arjuni, कल्पे, 12.335…"></label>
+<button id="clear-passages" type="button">Clear</button>
+<output id="matches" aria-live="polite"></output></div><details class="method"><summary>Coverage, editions and limits</summary><p>The <a href="https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A7%E0%A5%A8/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A9">list in Bhāgavata Purāṇa 12.13.4–9</a> sets the eighteen titles for this survey. Vāyu and Devī Bhāgavata appear separately for comparison. The two epics include the Mahābhārata’s eighteen parvans and the Rāmāyaṇa’s seven kāṇḍas, including Uttara.</p>
+<p><strong>What each entry means.</strong> The Devanāgarī gives a short excerpt. The reference covers the surrounding argument or story. The English reading is an editorial summary. A single entry may draw on several verses. The theme marks the principal question, so totals count entries and include borderline cases. A hypothetical power to make worlds differs from a report of existing cosmic eggs. A divine form, alternate embodiment and a social role each require their own interpretation. A modern transgender identity cannot be assigned from a single Sanskrit expression.</p>
+<p><strong>Purāṇas.</strong> The <a href="https://dumps.wikimedia.org/sawikisource/20261201/">1 December 2026 Sanskrit Wikisource snapshot</a> yielded 6,511 eligible pages for the eighteen titles and 442 for the two comparisons. The index includes non-redirect article subpages with at least 350 Devanāgarī characters after basic cleanup. One page can hold several chapters. Some contain variant texts or annotations. Short fragments, differently titled material and missing chapters may escape this search. The source revision next to each excerpt identifies the reading used.</p>
+<p><strong>Epics.</strong> The <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh1-18u.zip">GRETIL Mahābhārata</a> yielded 1,995 distinct book-and-chapter keys from the main numbered lines. The search excludes starred and appendix material and the Harivaṃśa. Ambuda links open the corresponding chapter for reading. The <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml">GRETIL Rāmāyaṇa</a> yielded 606 such keys. Both electronic texts draw on work by Muneo Tokunaga and John Smith. Their Sanskrit is in Roman transliteration. The excerpts here render it in Devanāgarī, with word spacing sometimes joined. Numbering can differ across recensions.</p>
+<p><strong>How to read the results.</strong> Searches included forms of ब्रह्माण्ड, अण्डकोटि, स्त्रीभाव, पुंस्त्व, स्त्रीरूप, कल्पे कल्पे and सर्ग, with compound and spelling variants. Selected matches were read in context. Similar wording can reflect a shared tradition. An empty category records no selected passage in this register. The search cannot establish absence across manuscripts, and it does not establish a physical model of parallel universes.</p>
+</details><section class="work" data-work="br" id="work-br"><h2>Brahma Purāṇa</h2><small>Eighteen Purāṇas · 246 indexed pages</small><article class="verse record" id="text-br-1" data-theme="G">
+<div class="eyebrow">Gender and form · Restoration</div>
+<h3><a href="#text-br-1">Ila and the rite of bathing</a></h3>
+<div class="locator">Brahma Purāṇa · 108.23–29, 112–116</div>
+<blockquote lang="sa">अत्राभिषेकमात्रेण पुंस्त्वं प्राप्नोत्वयं नृपः</blockquote>
+<p>The king’s change in the forest leads to a request for restoration by ablution. The account associates the outcome with Gaurī and Śambhu. Compare the sacrifice in the Rāmāyaṇa.</p><div class="compare">Compare with <a href="#text-ma-1">Mārkaṇḍeya 108.6–15</a> · <a href="#text-rm-6">Vālmīki Rāmāyaṇa 7.81.12–24</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्मपुराणम्/अध्यायः_१०८">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=46389">Revision 46389 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="pa" id="work-pa"><h2>Padma Purāṇa</h2><small>Eighteen Purāṇas · 710 indexed pages</small><article class="verse record" id="text-pa-1" data-theme="M">
+<div class="eyebrow">Multiverse · Divine containment</div>
+<h3><a href="#text-pa-1">Two hundred beside Mahāviṣṇu</a></h3>
+<div class="locator">Padma Purāṇa · Pātāla 105.183–185</div>
+<blockquote lang="sa">तस्य पार्श्वद्वयं प्राप्य ब्रह्मांडानां शतद्वयम्</blockquote>
+<p>Mahāviṣṇu lies on the waters of dissolution. Two hundred cosmic eggs appear at his two sides. The verse goes on to place twenty near the feet and twenty near the head. The first number counts the group at his sides only.</p><div class="compare">Compare with <a href="#text-ba-1">Brahmāṇḍa Madhyabhāga 42.34</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_१०५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=372224">Revision 372224 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-pa-2" data-theme="M">
+<div class="eyebrow">Multiverse · Divine presence</div>
+<h3><a href="#text-pa-2">Rāma by the Sarayū</a></h3>
+<div class="locator">Padma Purāṇa · Pātāla 28.49–51</div>
+<blockquote lang="sa">तत्र ब्रह्मादयो देवास्तत्र ब्रह्मांडकोटयः</blockquote>
+<p>A depiction of Rāma at Ayodhyā places the gods beginning with Brahmā and crores of cosmic eggs there together. The repeated तत्र locates them in the scene. The passage offers no itinerary between them.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०२८">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=335925">Revision 335925 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-pa-3" data-theme="G">
+<div class="eyebrow">Gender and form · Transformation</div>
+<h3><a href="#text-pa-3">Arjuna becomes Arjunī</a></h3>
+<div class="locator">Padma Purāṇa · Pātāla 74.29, 72–73, 145, 193–195</div>
+<blockquote lang="sa">जलाभ्यंतरमाप्तासौ पुनरर्जुनतां गतः</blockquote>
+<p>Arjuna identifies himself early in the chapter. After entering the water he sees a female body and loses awareness of his former one. Verse 145 calls the figure Arjunī. The closing bath restores Arjuna. At Virāṭa’s court the epic centres on Bṛhannalā’s public role during concealment.</p><div class="compare">Compare with <a href="#text-na-2">Nārada Uttara 80.22–33</a> · <a href="#text-va-1">Varāha 125.54–58</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०७४">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=336098">Revision 336098 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-pa-4" data-theme="C">
+<div class="eyebrow">Multiple creations · Recurring beings</div>
+<h3><a href="#text-pa-4">A parallel account of the gods</a></h3>
+<div class="locator">Padma Purāṇa · Sṛṣṭi 6.39</div>
+<blockquote lang="sa">उत्पद्यंते विलीयंते कल्पेकल्पे तथैव च</blockquote>
+<p>The text describes the appearance and dissolution of divine groups in each kalpa. Read विलीयंते alongside प्रलीयन्ते in Matsya 6. The verbal parallel warrants comparison without assuming independent traditions.</p><div class="compare">Compare with <a href="#text-mt-2">Matsya 6.6–7</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_०६">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=334425">Revision 334425 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="vi" id="work-vi"><h2>Viṣṇu Purāṇa</h2><small>Eighteen Purāṇas · 125 indexed pages</small><article class="verse record" id="text-vi-1" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-vi-1">From one egg to many</a></h3>
+<div class="locator">Viṣṇu Purāṇa · 2.7.26–28</div>
+<blockquote lang="sa">अंडानां तु सहस्राणां सहस्राण्ययुतानि च</blockquote>
+<p>After describing a cosmic egg and its enclosures, the account broadens to great numbers of eggs of the kind just described. This change of scale is stronger evidence of plurality than a list of heavens alone.</p><div class="compare">Compare with <a href="#text-sh-2">Śiva Vāyavīya, Uttara 30.73–74</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/विष्णुपुराणम्/द्वितीयांशः/अध्यायः_७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=332974">Revision 332974 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-vi-2" data-theme="G">
+<div class="eyebrow">Gender and form · Inheritance</div>
+<h3><a href="#text-vi-2">Sudyumna’s share of the kingdom</a></h3>
+<div class="locator">Viṣṇu Purāṇa · 4.1.15–16</div>
+<blockquote lang="sa">सुद्युम्नस्तु स्त्रीपूर्वकत्वात् राज्यभागं न लेभे</blockquote>
+<p>The genealogy gives Sudyumna’s earlier female state as the reason he receives no royal share. It then records a grant of Pratiṣṭhāna on Vasiṣṭha’s advice. These details show how this account connects bodily history with inheritance.</p><div class="compare">Compare with <a href="#text-ma-1">Mārkaṇḍeya 108.6–15</a> · <a href="#text-li-2">Liṅga Pūrva 65.19–20</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/विष्णुपुराणम्/चतुर्थांशः/अध्यायः_१">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=417950">Revision 417950 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-vi-3" data-theme="G">
+<div class="eyebrow">Gender and form · Division</div>
+<h3><a href="#text-vi-3">Rudra divides</a></h3>
+<div class="locator">Viṣṇu Purāṇa · 1.7.12–15</div>
+<blockquote lang="sa">द्विधा स्त्रीत्वं पुरुषत्वं तथाकरोत्</blockquote>
+<p>The passage describes a division into female and male aspects, followed by further differentiation. This is a creation account in which one form supplies more than one aspect.</p><div class="compare">Compare with <a href="#text-bv-2">Brahmavaivarta Prakṛti 2.29</a> · <a href="#text-ga-1">Garuḍa Brahma (Mokṣa) 3.15–16</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/विष्णुपुराणम्/प्रथमांशः/अध्यायः_७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=330473">Revision 330473 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-vi-4" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-vi-4">A night equal to the day</a></h3>
+<div class="locator">Viṣṇu Purāṇa · 1.3.25</div>
+<blockquote lang="sa">तत्प्रमाणां हि तां रात्रिं तदन्ते सृजते पुनः</blockquote>
+<p>The night lasts as long as the day. At its end the creator creates again. The word पुनः makes recurrence explicit.</p><div class="compare">Compare with <a href="#text-mb-8">Mahābhārata 6.30.17–19</a> · <a href="#text-ma-2">Mārkaṇḍeya 48.45</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/विष्णुपुराणम्/प्रथमांशः/अध्यायः_३">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=203260">Revision 203260 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="sh" id="work-sh"><h2>Śiva Purāṇa</h2><small>Eighteen Purāṇas · 481 indexed pages</small><article class="verse record" id="text-sh-1" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-sh-1">The coverings belong to the eggs</a></h3>
+<div class="locator">Śiva Purāṇa · Vāyavīya, Uttara 2.41–42</div>
+<blockquote lang="sa">ब्रह्मांडान्यप्यसंख्यानि तेषामावरणानि च</blockquote>
+<p>The line distinguishes uncountable cosmic eggs from their coverings. Counting layers around one egg would answer a different question.</p><div class="compare">Compare with <a href="#text-bh-2">Bhāgavata 6.16.37</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_७_(वायवीयसंहिता)/उत्तर_भागः/अध्यायः_०२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=74508">Revision 74508 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-sh-2" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-sh-2">Inside an egg and beyond it</a></h3>
+<div class="locator">Śiva Purāṇa · Vāyavīya, Uttara 30.73–74</div>
+<blockquote lang="sa">भुवनान्यन्तरण्डस्य ततो ब्रह्माण्डकोटयः</blockquote>
+<p>The passage changes the unit of description mid-line. First come the worlds inside an egg, then crores of cosmic eggs. The second half continues beyond the egg and mentions worlds together with their rulers.</p><div class="compare">Compare with <a href="#text-vi-1">Viṣṇu 2.7.26–28</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_७_(वायवीयसंहिता)/उत्तर_भागः/अध्यायः_३०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=74537">Revision 74537 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="bh" id="work-bh"><h2>Bhāgavata Purāṇa</h2><small>Eighteen Purāṇas · 354 indexed pages</small><article class="verse record" id="text-bh-2" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-bh-2">An egg as small as an atom</a></h3>
+<div class="locator">Bhāgavata Purāṇa · 6.16.37</div>
+<blockquote lang="sa">सहाण्डकोटिकोटिभिस्तदनन्तः</blockquote>
+<p>Citraketu’s praise of Ananta distinguishes the seven coverings of the cosmic egg from the other eggs beside it. Even with crores upon crores of companions, the enclosed egg appears tiny in relation to Ananta.</p><div class="compare">Compare with <a href="#text-sh-1">Śiva Vāyavīya, Uttara 2.41–42</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_१६">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=106462">Revision 106462 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-bh-3" data-theme="G">
+<div class="eyebrow">Gender and form · Transformation</div>
+<h3><a href="#text-bh-3">A condition of entry into Ilāvṛta</a></h3>
+<div class="locator">Bhāgavata Purāṇa · 5.17.15</div>
+<blockquote lang="sa">यत्प्रवेक्ष्यतः स्त्रीभावस्तत्पश्चाद्वक्ष्यामि</blockquote>
+<p>The description of Ilāvṛta singles out Bhava as its sole male inhabitant. It attributes the change awaiting another male entrant to Bhavānī’s curse. Compare the forest episode about Ila in the Uttarakāṇḍa. This passage describes a rule for a place and names no individual visitor.</p><div class="compare">Compare with <a href="#text-rm-3">Vālmīki Rāmāyaṇa 7.78.11–16</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_५/अध्यायः_१७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=361328">Revision 361328 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-bh-1" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-bh-1">Creation in every kalpa</a></h3>
+<div class="locator">Bhāgavata Purāṇa · 2.6.38</div>
+<blockquote lang="sa">स एष आद्यः पुरुषः कल्पे कल्पे सृजत्यजः</blockquote>
+<p>The repeated locative कल्पे कल्पे distributes the act of creating over successive kalpas. The subject is the same primordial person throughout.</p><div class="compare">Compare with <a href="#text-vm-2">Vāmana 2.21–23</a> · <a href="#text-va-2">Varāha 2.11–12</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_२/अध्यायः_६">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=200169">Revision 200169 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="na" id="work-na"><h2>Nārada Purāṇa</h2><small>Eighteen Purāṇas · 207 indexed pages</small><article class="verse record" id="text-na-1" data-theme="M">
+<div class="eyebrow">Multiverse · Epithet</div>
+<h3><a href="#text-na-1">A name for the creator of many eggs</a></h3>
+<div class="locator">Nārada Purāṇa · Pūrva 82.61</div>
+<blockquote lang="sa">ब्रह्मांडकोटिजनको</blockquote>
+<p>A list of names calls the deity the progenitor of crores of cosmic eggs. The compound attests the idea in a hymn. It gives neither a sequence of creations nor a meeting of their creators.</p><div class="compare">Compare with <a href="#text-bv-3">Brahmavaivarta Śrīkṛṣṇajanma 69.83–84</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_८२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=48218">Revision 48218 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-na-4" data-theme="M">
+<div class="eyebrow">Multiverse · Epithet</div>
+<h3><a href="#text-na-4">An image compressed into one compound</a></h3>
+<div class="locator">Nārada Purāṇa · Pūrva 11.49</div>
+<blockquote lang="sa">असंख्याताण्डरोमाणं सर्वेशं सर्वकारणम्</blockquote>
+<p>The prayer to the primordial person brings together countless eggs and body hair in the compound असंख्याताण्डरोमाणम्. It gives less spatial detail than the account in Bhaviṣya.</p><div class="compare">Compare with <a href="#text-ba-2">Brahmāṇḍa Madhyabhāga 43.9</a> · <a href="#text-fv-3">Bhaviṣya Pratisarga IV, 25.210–214</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_११">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=368471">Revision 368471 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-na-2" data-theme="G">
+<div class="eyebrow">Gender and form · Transformation</div>
+<h3><a href="#text-na-2">Nārada sees himself as Nāradī</a></h3>
+<div class="locator">Nārada Purāṇa · Uttara 80.22–33</div>
+<blockquote lang="sa">ददर्श निजमात्मानं वनितारूपमद्भुतम्</blockquote>
+<p>The sage sees his own form as a woman. Verse 26 calls the figure नारदी. The episode involves Mādhavī, Vṛndā and a lake, with a return by verse 33. Keep this sequence distinct from the married life of Saubhāgyasundarī in the Devī Bhāgavata.</p><div class="compare">Compare with <a href="#text-pa-3">Padma Pātāla 74.29</a> · <a href="#text-va-1">Varāha 125.54–58</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_८०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=316006">Revision 316006 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-na-3" data-theme="C">
+<div class="eyebrow">Multiple creations · Changing names</div>
+<h3><a href="#text-na-3">The Narmadā across kalpas</a></h3>
+<div class="locator">Nārada Purāṇa · Pūrva 104.110</div>
+<blockquote lang="sa">कल्पे कल्पे पृथङ् नाम नर्मदायाः प्रकीर्तितम्</blockquote>
+<p>A synopsis mentions a different name for the river in each kalpa. The short notice supports variation between cycles. It does not give the river a parallel double.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१०४">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=48288">Revision 48288 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="ma" id="work-ma"><h2>Mārkaṇḍeya Purāṇa</h2><small>Eighteen Purāṇas · 43 indexed pages</small><article class="verse record" id="text-ma-1" data-theme="G">
+<div class="eyebrow">Gender and form · Transformation</div>
+<h3><a href="#text-ma-1">Ilā, Sudyumna and the hunt</a></h3>
+<div class="locator">Mārkaṇḍeya Purāṇa · 108.6–15</div>
+<blockquote lang="sa">इला समभवत्सद्यः सुद्युम्न इति विश्रुतः</blockquote>
+<p>Manu’s daughter Ilā becomes Sudyumna. A hunt brings another change, followed by the birth of Purūravas and a horse sacrifice. The sequence preserves both the genealogy of Manu and a sacrificial ending.</p><div class="compare">Compare with <a href="#text-vi-2">Viṣṇu 4.1.15–16</a> · <a href="#text-li-2">Liṅga Pūrva 65.19–20</a> · <a href="#text-br-1">Brahma 108.23–29</a> · <a href="#text-rm-6">Vālmīki Rāmāyaṇa 7.81.12–24</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायाः_१०६-११०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=130432">Revision 130432 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-ma-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-ma-2">Waking at the close of night</a></h3>
+<div class="locator">Mārkaṇḍeya Purāṇa · 48.45</div>
+<blockquote lang="sa">शर्वर्यन्ते प्रबुद्धस्य कल्पे कल्पे भवन्ति वै</blockquote>
+<p>The account connects the recurrence of creations in each kalpa with Brahmā’s awakening. This gives a temporal setting to a list of kinds of creation.</p><div class="compare">Compare with <a href="#text-mb-8">Mahābhārata 6.30.17–19</a> · <a href="#text-vi-4">Viṣṇu 1.3.25</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०४६-०५०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=403535">Revision 403535 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="ag" id="work-ag"><h2>Agni Purāṇa</h2><small>Eighteen Purāṇas · 381 indexed pages</small><article class="verse record" id="text-ag-1" data-theme="G">
+<div class="eyebrow">Gender and form · Divine form</div>
+<h3><a href="#text-ag-1">Viṣṇu and the nectar</a></h3>
+<div class="locator">Agni Purāṇa · 3.12–14</div>
+<blockquote lang="sa">विष्णुः स्त्रीरूपधृक्ततः</blockquote>
+<p>At the distribution of nectar the text describes Viṣṇu as bearing a female form. The short account has an epic counterpart in Mahābhārata 1.16–17.</p><div class="compare">Compare with <a href="#text-mb-3">Mahābhārata 1.16.39–1.17.9</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_३">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=137998">Revision 137998 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-ag-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Kinds of creation</div>
+<h3><a href="#text-ag-2">Nine sargas</a></h3>
+<div class="locator">Agni Purāṇa · 20.1–6</div>
+<blockquote lang="sa">ब्रह्मतो नव सर्गास्तु जगतो मूलहेतवः</blockquote>
+<p>The enumeration identifies nine creations proceeding from Brahmā. The enumeration classifies the products or stages of creation. Nine here counts kinds of sarga, with no assertion of nine complete universes.</p><div class="compare">Compare with <a href="#text-mb-7">Mahābhārata 12.335.36–40</a> · <a href="#text-mt-1">Matsya 145.1</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_२०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=272994">Revision 272994 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="fv" id="work-fv"><h2>Bhaviṣya Purāṇa</h2><small>Eighteen Purāṇas · 600 indexed pages</small><article class="verse record" id="text-fv-2" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-fv-2">This egg among many</a></h3>
+<div class="locator">Bhaviṣya Purāṇa · Pratisarga IV, 25.173–176</div>
+<blockquote lang="sa">तदङ्करोमकूपेषु ब्रह्माण्डाः कोटिशोऽभवन्</blockquote>
+<p>Verse 174 places crores of cosmic eggs in hair follicles. Verse 175 uses पृथक्पृथक् for their separateness and singles out “this cosmic egg” near the heart. Compare the eighteen great kalpas in verse 46 of this same chapter. Here the objects counted have changed.</p><div class="compare">Compare with <a href="#text-fv-1">Bhaviṣya Pratisarga IV, 25.45–47</a> · <a href="#text-fv-3">Bhaviṣya Pratisarga IV, 25.210–214</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=138006">Revision 138006 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-fv-3" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-fv-3">A second image in the same chapter</a></h3>
+<div class="locator">Bhaviṣya Purāṇa · Pratisarga IV, 25.210–214</div>
+<blockquote lang="sa">विष्णोस्तु रोमकूपेषु ब्रह्माण्डाः कोटिशोऽभवन्</blockquote>
+<p>Verse 213 explicitly locates cosmic eggs by the crore in Viṣṇu’s hair follicles. It follows a measure of day and night in verse 212. Putting a duration and a multitude beside each other shows how the text can change scale in two lines.</p><div class="compare">Compare with <a href="#text-fv-1">Bhaviṣya Pratisarga IV, 25.45–47</a> · <a href="#text-fv-2">Bhaviṣya Pratisarga IV, 25.173–176</a> · <a href="#text-ba-2">Brahmāṇḍa Madhyabhāga 43.9</a> · <a href="#text-na-4">Nārada Pūrva 11.49</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=138006">Revision 138006 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-fv-1" data-theme="C">
+<div class="eyebrow">Multiple creations · Cosmic periods</div>
+<h3><a href="#text-fv-1">Eighteen great kalpas</a></h3>
+<div class="locator">Bhaviṣya Purāṇa · Pratisarga IV, 25.45–47</div>
+<blockquote lang="sa">अष्टादश महाकल्पाः प्रकृतेश्च तनौ स्थिताः</blockquote>
+<p>In this passage Kalki places eighteen great kalpas in the body of Prakṛti and begins naming them. The counted units are periods of creation. This list alone cannot establish eighteen coexisting universes.</p><div class="compare">Compare with <a href="#text-fv-2">Bhaviṣya Pratisarga IV, 25.173–176</a> · <a href="#text-fv-3">Bhaviṣya Pratisarga IV, 25.210–214</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=138006">Revision 138006 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="bv" id="work-bv"><h2>Brahmavaivarta Purāṇa</h2><small>Eighteen Purāṇas · 284 indexed pages</small><article class="verse record" id="text-bv-1" data-theme="M">
+<div class="eyebrow">Multiverse · Dissolution</div>
+<h3><a href="#text-bv-1">What survives the loss of the eggs</a></h3>
+<div class="locator">Brahmavaivarta Purāṇa · Prakṛti 7.79</div>
+<blockquote lang="sa">एवं नश्यन्ति सर्वाणि ब्रह्माण्डान्यखिलानि च</blockquote>
+<p>The passage describes the destruction of all the cosmic eggs while distinguishing Goloka and Vaikuṇṭha from the things that perish. Compare the related formulation in Devī Bhāgavata 9.8.</p><div class="compare">Compare with <a href="#text-db-1">Devī Bhāgavata 9.8.75–76</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_२_(प्रकृतिखण्डः)/अध्यायः_०७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=400064">Revision 400064 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-bv-3" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-bv-3">A rule across all the eggs</a></h3>
+<div class="locator">Brahmavaivarta Purāṇa · Śrīkṛṣṇajanma 69.83–84</div>
+<blockquote lang="sa">ब्रह्माण्डेषु च सर्वेषु मर्यादा स्थापिता मया</blockquote>
+<p>The speaker describes a rule established in all cosmic eggs, according to which sages, gods and human beings act. The plural here raises a different question. What can be common to distinct creations?</p><div class="compare">Compare with <a href="#text-na-1">Nārada Pūrva 82.61</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_४_(श्रीकृष्णजन्मखण्डः)/अध्यायः_०६९">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=122399">Revision 122399 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-bv-2" data-theme="G">
+<div class="eyebrow">Gender and form · Division</div>
+<h3><a href="#text-bv-2">A left and a right side</a></h3>
+<div class="locator">Brahmavaivarta Purāṇa · Prakṛti 2.29</div>
+<blockquote lang="sa">स्त्रीरूपा वामभागांशाद्दक्षिणांशः पुमान्स्मृतः</blockquote>
+<p>An act of division associates the female form with the left and the male with the right. Body imagery gives the creation narrative a spatial order.</p><div class="compare">Compare with <a href="#text-vi-3">Viṣṇu 1.7.12–15</a> · <a href="#text-ga-1">Garuḍa Brahma (Mokṣa) 3.15–16</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_२_(प्रकृतिखण्डः)/अध्यायः_०२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=400061">Revision 400061 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="li" id="work-li"><h2>Liṅga Purāṇa</h2><small>Eighteen Purāṇas · 164 indexed pages</small><article class="verse record" id="text-li-1" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-li-1">Many eggs in the present</a></h3>
+<div class="locator">Liṅga Purāṇa · Uttara 10.44–47</div>
+<blockquote lang="sa">वर्तमानानि सर्वाणि ब्रह्मांडानि तदाज्ञया</blockquote>
+<p>Verse 45 puts the plural brahmāṇḍāni in the present, before the account turns to past and future eggs. The close wording shared with Kūrma makes these two witnesses to a formulation. Their agreement alone cannot establish its direction of transmission.</p><div class="compare">Compare with <a href="#text-ku-1">Kūrma Uttara 6.43–45</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः_१०">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=45874">Revision 45874 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-li-2" data-theme="G">
+<div class="eyebrow">Gender and form · Genealogy</div>
+<h3><a href="#text-li-2">Ilā in a list of descendants</a></h3>
+<div class="locator">Liṅga Purāṇa · Pūrva 65.19–20</div>
+<blockquote lang="sa">इला ज्येष्ठा वरिष्ठा च पुंस्त्वं प्राप च या पुरा</blockquote>
+<p>The genealogy singles out Ilā as the eldest and records the acquisition of a male state. The nearby name Sudyumna connects this short notice with the longer stories of Manu’s child.</p><div class="compare">Compare with <a href="#text-vi-2">Viṣṇu 4.1.15–16</a> · <a href="#text-ma-1">Mārkaṇḍeya 108.6–15</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_६५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=45878">Revision 45878 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="va" id="work-va"><h2>Varāha Purāṇa</h2><small>Eighteen Purāṇas · 220 indexed pages</small><article class="verse record" id="text-va-1" data-theme="G">
+<div class="eyebrow">Gender and form · Another life</div>
+<h3><a href="#text-va-1">Somaśarman lives a daughter’s life</a></h3>
+<div class="locator">Varāha Purāṇa · 125.54–58, 78–86, 131–132, 167–168</div>
+<blockquote lang="sa">अजायत ततः कन्या निषादस्य गृहे तदा</blockquote>
+<p>Somaśarman experiences birth as a daughter in a Niṣāda household. At the end, the deity explains that the fifty years of household life had not elapsed outside the experience of māyā. The passage ties embodiment to the experience of elapsed time.</p><div class="compare">Compare with <a href="#text-pa-3">Padma Pātāla 74.29</a> · <a href="#text-na-2">Nārada Uttara 80.22–33</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/वराहपुराणम्/अध्यायः_१२५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=127286">Revision 127286 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-va-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-va-2">The return to the waters</a></h3>
+<div class="locator">Varāha Purāṇa · 2.11–12</div>
+<blockquote lang="sa">कल्पे कल्पे तत्र संयामि भूयः</blockquote>
+<p>The divine speaker describes a return in each kalpa and the birth of the four-faced creator from the navel lotus during sleep. The image joins repeated time to the origin of Brahmā.</p><div class="compare">Compare with <a href="#text-vm-2">Vāmana 2.21–23</a> · <a href="#text-bh-1">Bhāgavata 2.6.38</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/वराहपुराणम्/अध्यायः_००२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=125835">Revision 125835 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="sk" id="work-sk"><h2>Skanda Purāṇa</h2><small>Eighteen Purāṇas · 1,726 indexed pages</small><article class="verse record" id="text-sk-1" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic time</div>
+<h3><a href="#text-sk-1">Brahmā places himself under time</a></h3>
+<div class="locator">Skanda Purāṇa · Māheśvara, Kaumārikā 7.19–20</div>
+<blockquote lang="sa">ब्रह्मांडान्यपि मां चैव गणना का भवादृशाम्</blockquote>
+<p>Brahmā tells a king that time reckons even the cosmic eggs and Brahmā himself. The plural serves a warning to a human ruler about the limits of his own power.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)/कौमारिकाखण्डः/अध्यायः_०७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=313952">Revision 313952 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-sk-2" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-sk-2">An image of immeasurable scale</a></h3>
+<div class="locator">Skanda Purāṇa · Māheśvara, Aruṇācala Māhātmya II, 13.2</div>
+<blockquote lang="sa">ईदृश्यः परितो लग्ना यस्मिन्ब्रह्मांडकोटयः</blockquote>
+<p>The speaker asks how one could measure that to which crores of such cosmic eggs cling on every side. The spatial image supplies a comparison of scale.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)/अरुणाचलमाहात्म्यम्_२/अध्यायः_१३">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=400012">Revision 400012 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-sk-3" data-theme="G">
+<div class="eyebrow">Gender and form · Divine form</div>
+<h3><a href="#text-sk-3">A maiden’s form at the banyan</a></h3>
+<div class="locator">Skanda Purāṇa · Avantī, Revā 67.74–76</div>
+<blockquote lang="sa">कृष्णेन च कृतं तस्मिन्कन्यारूपं च तत्क्षणात्</blockquote>
+<p>After describing a great banyan the account says Kṛṣṇa made a maiden’s form there. Seven other maidens appear in the following verse. The wording alone leaves open how the form was produced.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_५_(अवन्तीखण्डः)/रेवा_खण्डम्/अध्यायः_०६७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=66517">Revision 66517 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="vm" id="work-vm"><h2>Vāmana Purāṇa</h2><small>Eighteen Purāṇas · 101 indexed pages</small><article class="verse record" id="text-vm-1" data-theme="G">
+<div class="eyebrow">Gender and form · Composite form</div>
+<h3><a href="#text-vm-1">Ardhanārīśvara in a sacred landscape</a></h3>
+<div class="locator">Vāmana Purāṇa · 90.10</div>
+<blockquote lang="sa">अर्द्धनारीश्वरं पुण्ये माहेन्द्रे दक्षिणे गिरौ</blockquote>
+<p>A catalogue locates Ardhanārīśvara at a southern mountain. It attests the name of the composite form. This entry gives no narrative of a person changing sex.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/वामनपुराणम्/नवतितमोऽध्यायः">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=401016">Revision 401016 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-vm-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-vm-2">The night ends</a></h3>
+<div class="locator">Vāmana Purāṇa · 2.21–23</div>
+<blockquote lang="sa">रात्र्यन्ते सृजते लोकान् राजसं रूपमास्थितः</blockquote>
+<p>The passage relates divine forms to cosmic functions. At the end of night the deity assumes a form associated with rajas and creates the worlds.</p><div class="compare">Compare with <a href="#text-va-2">Varāha 2.11–12</a> · <a href="#text-bh-1">Bhāgavata 2.6.38</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/वामनपुराणम्/द्वितीयोऽध्यायः">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=48673">Revision 48673 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="ku" id="work-ku"><h2>Kūrma Purāṇa</h2><small>Eighteen Purāṇas · 99 indexed pages</small><article class="verse record" id="text-ku-1" data-theme="M">
+<div class="eyebrow">Multiverse · Cosmic eggs</div>
+<h3><a href="#text-ku-1">Three tenses of creation</a></h3>
+<div class="locator">Kūrma Purāṇa · Uttara 6.43–45</div>
+<blockquote lang="sa">अतीतान्यप्यसंख्यानि ब्रह्माण्डानि ममाज्ञया</blockquote>
+<p>The speaker surveys present cosmic eggs, looks back at countless past ones and then looks ahead to future ones. The phrase ममाज्ञया means “by my command.” Compare Liṅga, Uttara 10, where the same sequence appears in the third person.</p><div class="compare">Compare with <a href="#text-li-1">Liṅga Uttara 10.44–47</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/कूर्मपुराणम्-उत्तरभागः/षष्ठोऽध्यायः">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=46831">Revision 46831 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="mt" id="work-mt"><h2>Matsya Purāṇa</h2><small>Eighteen Purāṇas · 291 indexed pages</small><article class="verse record" id="text-mt-1" data-theme="C">
+<div class="eyebrow">Multiple creations · Nested periods</div>
+<h3><a href="#text-mt-1">What the number fourteen counts</a></h3>
+<div class="locator">Matsya Purāṇa · 145.1</div>
+<blockquote lang="sa">मन्वन्तराणि यानि स्युः कल्पे कल्पे चतुर्दश</blockquote>
+<p>Each kalpa contains fourteen manvantaras. They are intervals within the kalpa. A count of these intervals alone tells us nothing about the number of cosmic eggs.</p><div class="compare">Compare with <a href="#text-mb-7">Mahābhārata 12.335.36–40</a> · <a href="#text-ag-2">Agni 20.1–6</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_१४५">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=369411">Revision 369411 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mt-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Recurring beings</div>
+<h3><a href="#text-mt-2">Even the gods recur</a></h3>
+<div class="locator">Matsya Purāṇa · 6.6–7</div>
+<blockquote lang="sa">उत्पद्यन्ते प्रलीयन्ते कल्पेकल्पे तथैव च</blockquote>
+<p>The groups of gods described here come into being and dissolve in each kalpa. The wording is close to Padma, Sṛṣṭi 6.39, which uses a different verb for dissolution.</p><div class="compare">Compare with <a href="#text-pa-4">Padma Sṛṣṭi 6.39</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_६">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=343497">Revision 343497 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="ga" id="work-ga"><h2>Garuḍa Purāṇa</h2><small>Eighteen Purāṇas · 320 indexed pages</small><article class="verse record" id="text-ga-1" data-theme="G">
+<div class="eyebrow">Gender and form · Paired forms</div>
+<h3><a href="#text-ga-1">The relation between two forms</a></h3>
+<div class="locator">Garuḍa Purāṇa · Brahma (Mokṣa) 3.15–16</div>
+<blockquote lang="sa">स्त्रीरूपमेकं पुरुषं तथा परम्</blockquote>
+<p>The speaker distinguishes one female and one male form and asks the listener to contemplate their non-difference. There is no before-and-after sequence in this line.</p><div class="compare">Compare with <a href="#text-vi-3">Viṣṇu 1.7.12–15</a> · <a href="#text-bv-2">Brahmavaivarta Prakṛti 2.29</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः_३">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=51991">Revision 51991 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-ga-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Recurring beings</div>
+<h3><a href="#text-ga-2">Loss and generation</a></h3>
+<div class="locator">Garuḍa Purāṇa · Ācāra 107.1</div>
+<blockquote lang="sa">कल्पेकल्पे क्षयोत्पत्त्या</blockquote>
+<p>The opening connects the decline and generation of creatures with successive kalpas. The unit of change here is the population of beings.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_१०७">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=403018">Revision 403018 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="ba" id="work-ba"><h2>Brahmāṇḍa Purāṇa</h2><small>Eighteen Purāṇas · 159 indexed pages</small><article class="verse record" id="text-ba-1" data-theme="M">
+<div class="eyebrow">Multiverse · Divine containment</div>
+<h3><a href="#text-ba-1">Why Gaṇeśa is called Lambodara</a></h3>
+<div class="locator">Brahmāṇḍa Purāṇa · Madhyabhāga 42.34</div>
+<blockquote lang="sa">ब्रह्माण्डान्यखिलान्येव यस्मिंल्लंबोदरः स तु</blockquote>
+<p>The verse explains the name through the cosmic eggs contained in him. Its first half includes what was, what will be and what now is. The verse brings all three times into one image without explaining how their histories relate.</p><div class="compare">Compare with <a href="#text-pa-1">Padma Pātāla 105.183–185</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_४२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=270662">Revision 270662 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-ba-2" data-theme="M">
+<div class="eyebrow">Multiverse · Divine containment</div>
+<h3><a href="#text-ba-2">Cosmic eggs among the hairs</a></h3>
+<div class="locator">Brahmāṇḍa Purāṇa · Madhyabhāga 43.9</div>
+<blockquote lang="sa">यद्रोमसु ब्रह्माण्डानि विभान्ति</blockquote>
+<p>In a prayer to the Mother, the verse describes the cosmic eggs shining among the hairs of the one whose mother she is. Compare the preceding chapter’s explanation of Lambodara and the hair follicles in Bhaviṣya.</p><div class="compare">Compare with <a href="#text-fv-3">Bhaviṣya Pratisarga IV, 25.210–214</a> · <a href="#text-na-4">Nārada Pūrva 11.49</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_४३">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=48626">Revision 48626 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="mb" id="work-mb"><h2>Mahābhārata</h2><small>Two epics · 18 books</small><article class="verse record" id="text-mb-1" data-theme="M">
+<div class="eyebrow">Multiverse · Possibility</div>
+<h3><a href="#text-mb-1">Satyavatī addresses Bhīṣma</a></h3>
+<div class="locator">Mahābhārata · 1.97.19–21</div>
+<blockquote lang="sa">इच्छन्सृजेथास्त्रींल्लोकानन्यांस्त्वंस्वेनतेजसा</blockquote>
+<p>She says he could create another three worlds by his own power if he wished. The conditional praise matters. No creation follows this speech.</p><div class="compare">Compare with <a href="#text-rm-1">Vālmīki Rāmāyaṇa 1.59.20–32</a> · <a href="#text-mb-2">Mahābhārata 13.54.25–28</a></div>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/1.97">Ambuda · 1.97 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-2" data-theme="M">
+<div class="eyebrow">Multiverse · Possibility</div>
+<h3><a href="#text-mb-2">Cyavana’s power</a></h3>
+<div class="locator">Mahābhārata · 13.54.25–28</div>
+<blockquote lang="sa">इच्छन्नेषतपोवीर्यादन्यांल्लोकान्सृजेदपि</blockquote>
+<p>In praise of the sage’s austerity the speaker imagines Cyavana creating other worlds at will. This second conditional helps distinguish a power attributed to someone from worlds actually encountered.</p><div class="compare">Compare with <a href="#text-rm-1">Vālmīki Rāmāyaṇa 1.59.20–32</a> · <a href="#text-mb-1">Mahābhārata 1.97.19–21</a></div>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/13.54">Ambuda · 13.54 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-3" data-theme="G">
+<div class="eyebrow">Gender and form · Divine form</div>
+<h3><a href="#text-mb-3">Nārāyaṇa at the churning</a></h3>
+<div class="locator">Mahābhārata · 1.16.39–1.17.9</div>
+<blockquote lang="sa">स्त्रीरूपमद्भुतंकृत्वा</blockquote>
+<p>The epic gives the change two endpoints. Nārāyaṇa approaches the Dānavas in a female form in 1.16.39, then Hari lays that form aside in 1.17.9. This is an epic parallel to the Purāṇic Mohinī story.</p><div class="compare">Compare with <a href="#text-ag-1">Agni 3.12–14</a></div>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/1.16">Ambuda · 1.16 ↗︎</a><a href="https://ambuda.org/texts/mahabharatam/1.17">Return · 1.17 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-4" data-theme="G">
+<div class="eyebrow">Gender and form · Omen</div>
+<h3><a href="#text-mb-4">After Duryodhana falls</a></h3>
+<div class="locator">Mahābhārata · 9.57.55–57</div>
+<blockquote lang="sa">पुल्लिङ्गा इव नार्यस्तु स्त्रीलिङ्गाः पुरुषाभवन्</blockquote>
+<p>A report of reversed bodily signs appears beside rivers running backward. The word इव qualifies the description of the women. The narrator calls the surrounding events portents and gives no account of a lasting change.</p>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/9.57">Ambuda · 9.57 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-5" data-theme="G">
+<div class="eyebrow">Gender and form · Divine form</div>
+<h3><a href="#text-mb-5">The forms of Death</a></h3>
+<div class="locator">Mahābhārata · 12.250.27–31</div>
+<blockquote lang="sa">स्त्रीषु स्त्रीरूपिणी चैव तृतीयेषु नपुंसकम्</blockquote>
+<p>Brahmā describes how personified Death will take forms corresponding to men, women and a third group. The line uses तृतीयेषु and नपुंसकम्. Neither word establishes a present-day identity for an individual.</p>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/12.250">Ambuda · 12.250 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-6" data-theme="C">
+<div class="eyebrow">Multiple creations · Succession</div>
+<h3><a href="#text-mb-6">Bali and the succession of Indras</a></h3>
+<div class="locator">Mahābhārata · 12.220.39–42</div>
+<blockquote lang="sa">बहूनीन्द्रसहस्राणि दैतेयानां युगे युगे</blockquote>
+<p>Bali reminds Śakra that many holders of power have passed away with time. The passage speaks of successive ages. It does not place thousands of Indras together in one scene.</p>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/12.220">Ambuda · 12.220 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-7" data-theme="C">
+<div class="eyebrow">Multiple creations · Repeated creation</div>
+<h3><a href="#text-mb-7">Brahmā’s seven births</a></h3>
+<div class="locator">Mahābhārata · 12.335.36–40</div>
+<blockquote lang="sa">इदं च सप्तमं जन्म पद्मजं मेऽमितप्रभ</blockquote>
+<p>Brahmā enumerates birth through mind, sight, speech, hearing and the nose, followed by the egg and the lotus. Verse 40 connects his relationship to the deity with creation after creation. Seven counts Brahmā’s births here.</p><div class="compare">Compare with <a href="#text-ag-2">Agni 20.1–6</a> · <a href="#text-mt-1">Matsya 145.1</a></div>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/12.335">Ambuda · 12.335 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-mb-8" data-theme="C">
+<div class="eyebrow">Multiple creations · Cosmic cycle</div>
+<h3><a href="#text-mb-8">The return of the same multitude</a></h3>
+<div class="locator">Mahābhārata · 6.30.17–19</div>
+<blockquote lang="sa">भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते</blockquote>
+<p>In Bhagavad Gītā 8.19 Kṛṣṇa speaks of the same multitude of beings dissolving at night and emerging when day returns. The preceding verses place the cycle on Brahmā’s timescale.</p><div class="compare">Compare with <a href="#text-vi-4">Viṣṇu 1.3.25</a> · <a href="#text-ma-2">Mārkaṇḍeya 48.45</a></div>
+<div class="refs"><a href="https://ambuda.org/texts/mahabharatam/6.30">Ambuda · 6.30 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="rm" id="work-rm"><h2>Vālmīki Rāmāyaṇa</h2><small>Two epics · 7 books</small><article class="verse record" id="text-rm-1" data-theme="M">
+<div class="eyebrow">Multiverse · Celestial creation</div>
+<h3><a href="#text-rm-1">A new sky for Triśaṅku</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 1.59.20–32</div>
+<blockquote lang="sa">नक्षत्रमालाम् अपराम् असृजत्</blockquote>
+<p>Viśvāmitra creates another group of seven sages and a new array of stars in the south. He proposes another Indra or a world without Indra. The settlement keeps the stars in the sky and Triśaṅku among them. A second complete cosmic egg is never specified.</p><div class="compare">Compare with <a href="#text-mb-1">Mahābhārata 1.97.19–21</a> · <a href="#text-mb-2">Mahābhārata 13.54.25–28</a></div>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_1.059.021">GRETIL · 1.59.21ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-rm-3" data-theme="G">
+<div class="eyebrow">Gender and form · Divine form</div>
+<h3><a href="#text-rm-3">Śiva changes before Ila arrives</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 7.78.11–16</div>
+<blockquote lang="sa">कृत्वा स्त्रीभूतम् आत्मानम्</blockquote>
+<p>Śiva takes a female form to please the Goddess. The change extends to the beings in the forest. King Ila, son of Kardama, enters with his companions and finds the change applies to them as well.</p><div class="compare">Compare with <a href="#text-bh-3">Bhāgavata 5.17.15</a></div>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.078.012">GRETIL · 7.78.12ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-rm-4" data-theme="G">
+<div class="eyebrow">Gender and form · Alternation</div>
+<h3><a href="#text-rm-4">Ila and a limit on memory</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 7.78.26–29</div>
+<blockquote lang="sa">स्त्रीभावं न स्मरिष्यसि</blockquote>
+<p>The king requests alternating months. The Goddess specifies that memory of the other form will be absent in either month. This account names Kardama as the father in 7.78.14. The Bhāgavata genealogy of Manu’s child is a separate account.</p><div class="compare">Compare with <a href="#text-rm-5">Vālmīki Rāmāyaṇa 7.79.21–24</a></div>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.078.028">GRETIL · 7.78.28ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-rm-5" data-theme="G">
+<div class="eyebrow">Gender and form · Companions</div>
+<h3><a href="#text-rm-5">What happens to the retinue</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 7.79.21–24</div>
+<blockquote lang="sa">वाचं किंपुरुषीकृताः</blockquote>
+<p>Budha addresses the transformed companions and assigns them a place on the mountain. The text uses the designation kiṃpuruṣī for them. The narrative gives these companions a different future from the king’s.</p><div class="compare">Compare with <a href="#text-rm-4">Vālmīki Rāmāyaṇa 7.78.26–29</a></div>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.079.024">GRETIL · 7.79.24ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-rm-6" data-theme="G">
+<div class="eyebrow">Gender and form · Restoration</div>
+<h3><a href="#text-rm-6">The outcome of the Aśvamedha</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 7.81.12–24</div>
+<blockquote lang="sa">ततः प्रीतमना रुद्रः पुरुषत्वं ददौ पुनः</blockquote>
+<p>In the sacrificial conclusion, Rudra restores the king’s male state. The story uses the outcome to illustrate the efficacy of the horse sacrifice.</p><div class="compare">Compare with <a href="#text-br-1">Brahma 108.23–29</a> · <a href="#text-ma-1">Mārkaṇḍeya 108.6–15</a></div>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.081.019">GRETIL · 7.81.19ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article><article class="verse record" id="text-rm-2" data-theme="C">
+<div class="eyebrow">Multiple creations · Creation scene</div>
+<h3><a href="#text-rm-2">Earth raised from the waters</a></h3>
+<div class="locator">Vālmīki Rāmāyaṇa · 2.102.2–4</div>
+<blockquote lang="sa">स वराहस् ततो भूत्वा प्रोज्जहार वसुंधराम्</blockquote>
+<p>In Vasiṣṭha’s account, the immediately preceding subject is Brahmā. He assumes a boar form, raises Earth and creates the world with his sons. This passage describes one creation and supplies no count of earlier ones.</p>
+<div class="refs"><a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_2.102.003">GRETIL · 2.102.3ab ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="vy" id="work-vy"><h2>Vāyu Purāṇa</h2><small>Additional comparison · 113 indexed pages</small><article class="verse record" id="text-vy-1" data-theme="M">
+<div class="eyebrow">Multiverse · Hymn</div>
+<h3><a href="#text-vy-1">Arising and ceasing</a></h3>
+<div class="locator">Vāyu Purāṇa · Uttara 42.32</div>
+<blockquote lang="sa">यस्माद्भवन्ति ब्रह्माण्ड कोटयो न भवन्ति च</blockquote>
+<p>The hymn attributes both the coming into being and the ceasing of crores of cosmic eggs to a single source. It leaves the timing of individual eggs open.</p>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_४२">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=402855">Revision 402855 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><section class="work" data-work="db" id="work-db"><h2>Devī Bhāgavata Purāṇa</h2><small>Additional comparison · 329 indexed pages</small><article class="verse record" id="text-db-1" data-theme="C">
+<div class="eyebrow">Multiple creations · Recreation</div>
+<h3><a href="#text-db-1">A new creation in the interval of a blink</a></h3>
+<div class="locator">Devī Bhāgavata Purāṇa · 9.8.75–76</div>
+<blockquote lang="sa">निमेषान्तरकालेन पुनः सृष्टिक्रमेण च</blockquote>
+<p>The account of the loss of the cosmic eggs closely resembles Brahmavaivarta, Prakṛti 7. The following line turns to the return of creation, using the interval of an eye-blink as its measure.</p><div class="compare">Compare with <a href="#text-bv-1">Brahmavaivarta Prakṛti 7.79</a></div>
+<div class="refs"><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०८">Sanskrit chapter ↗︎</a><a href="https://sa.wikisource.org/w/index.php?oldid=75063">Revision 75063 ↗︎</a><a href="#corpus">Back to filters ↑</a></div></article></section><div class="pager"><a href="#overview">← Overview</a><a href="#commentaries">Commentaries →</a></div></section>
+<section class="page" id="commentaries"><div class="eyebrow">Interpretation</div><h1>Commentaries</h1><p class="lead">These notes identify the words supplied by a commentator. Each note gives the base passage first and quotes the gloss separately. The three glosses are outside the primary passage count.</p><h2>Bhagavad Gītā 8.19 · The same multitude</h2>
+<p>The verse at Mahābhārata 6.30.19 calls the multitude at the return of day <em>sa evāyam</em>, “this very same one.” It has just described the coming of day and night.</p>
+<blockquote lang="sa">
+<p>यः पूर्वस्मिन् कल्प आसीत् स एवायं नान्यः</p>
+</blockquote>
+<p>The commentary attributed to Śaṅkara identifies the multitude with the one in the previous kalpa. In the introduction to 8.19 he connects this reading to the relation between past acts and their consequences. This addresses continuity of beings. It leaves the details of any recurring war or personal history open.</p>
+<p><a href="https://ambuda.org/texts/mahabharatam/6.30">Base text in the Mahābhārata</a> · <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhagavadgItA-comm.htm">GRETIL commentary, search for BhGS_8.19</a></p>
+<h2>Ṛgveda 10.190.3 · As before</h2>
+<p>The hymn uses <em>yathāpūrvam</em> when describing the arrangement of the Sun and Moon. The following words belong to Sāyaṇa’s explanation.</p>
+<blockquote lang="sa">
+<p>यथापूर्वं पूर्वस्मिन् कल्पे अकल्पयत् सृष्टवान् तथैवागामिन्यपि कल्पे कल्पयिष्यतीत्यर्थः</p>
+</blockquote>
+<p>Sāyaṇa reads “as before” across a preceding and a coming kalpa. The hymn itself supplies the comparison. The gloss specifies the time periods.</p>
+<p><a href="https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%AF%E0%A5%A6">Hymn and Sāyaṇa’s gloss, revision 340861</a></p>
+<h2>Appendix · Two kinds of Rāmāyaṇa</h2>
+<p>The shorter recension of the supplementary text calls the work in question a <em>jñānaśāstra</em>. The gloss on Laghu-Yogavāsiṣṭha 6.1.164–165 distinguishes two kinds of composition.</p>
+<blockquote lang="sa">
+<p>रावणवधार्थानां ज्ञानशास्त्ररूपाणां च रामायणानां</p>
+</blockquote>
+<p>The commentator distinguishes tellings about the defeat of Rāvaṇa from tellings that teach knowledge. This gloss belongs to the supplementary comparison. The Vālmīki Rāmāyaṇa passages in the register come from the independent seven-book Sanskrit text.</p>
+<p><a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A7">Laghu text and gloss, revision 329749</a></p>
+<div class="refs"><a href="#corpus">Return to the primary passages →</a></div><div class="pager"><a href="#corpus">← Sanskrit register</a><a href="#worlds">Many universes →</a></div></section>
 <section class="page" id="worlds"><div class="eyebrow">Multiverse</div><h1>Many universes</h1><p class="lead">How can one universe contain many realms, yet be only one of countless universes? Two Purāṇas make that distinction through the image of a cosmic egg.</p><h2>What fits inside one brahmāṇḍa?</h2>
 <p>The Devī Bhāgavata describes a <em>brahmāṇḍa</em> as extending from Pātāla to Brahmaloka. Its many realms, seas and islands all belong to one cosmic egg. The text then asks the reader to imagine such an egg in each pore of Mahāviṣṇu, with a Brahmā, Viṣṇu and Śiva in each. The scale changes twice, first from a realm to a universe, then from one universe to a multitude.</p>
 <p><a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%AF/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A9">Devī Bhāgavata 9.3.5–18, 51–61</a></p>
+<h2>When a text counts cosmic eggs</h2>
+<p>Śiva Purāṇa, Vāyavīya Uttara 30.74, begins with the worlds inside one egg and then moves to crores of eggs. The noun changes from <em>bhuvanāni</em> to <em>brahmāṇḍakoṭayaḥ</em>. A list of realms alone would miss the change in scale.</p>
+<p>A second distinction appears within Bhaviṣya Purāṇa, Pratisarga IV, chapter 25. Verse 46 names eighteen great kalpas. Verses 174–175 describe separate cosmic eggs and single out this one. Verse 213 locates cosmic eggs in Viṣṇu’s hair follicles. The first number belongs to an account of time. The later verses describe a multitude existing in relation to a body.</p>
+<p><a href="#text-sh-2">Śiva 30.74</a> · <a href="#text-fv-2">Bhaviṣya 25.174–175</a> · <a href="#work-ku">The paired Kūrma and Liṅga passages</a></p>
 <h2>Brahmā measures himself</h2>
 <p>In his prayer to Kṛṣṇa, Brahmā measures his own body in spans of his hand. He pictures himself inside an egg surrounded by the elements. From another perspective, whole eggs pass like dust through the pores of Kṛṣṇa’s body. Elsewhere the Bhāgavata describes clusters of these eggs.</p>
 <p><a href="https://vedabase.io/en/library/sb/10/14/11/">Bhāgavata Purāṇa 10.14.11</a> · <a href="https://vedabase.io/en/library/sb/3/11/41/">Bhāgavata Purāṇa 3.11.41</a></p>
@@ -239,7 +667,7 @@ tr[id]{scroll-margin-top:85px}
 <h2>Many presences in one city</h2>
 <p>Nārada visits one palace after another in Dvārakā and finds Kṛṣṇa engaged in different activities. This story gives another meaning to multiplicity. The observer moves from household to household within a single city.</p>
 <p><a href="https://vedabase.io/en/library/sb/10/69/">Bhāgavata Purāṇa 10.69</a></p>
-<div class="pager"><a href="#overview">← Overview</a><a href="#nested">Worlds within worlds →</a></div></section>
+<div class="refs"><a href="#corpus">Search the Sanskrit register →</a><a href="#commentaries">Read commentary notes →</a></div><div class="pager"><a href="#commentaries">← Commentaries</a><a href="#nested">Worlds within worlds →</a></div></section>
 <section class="page" id="nested"><div class="eyebrow">Multiverse</div><h1>Worlds within worlds</h1><p class="lead">Yaśodā sees her own village inside her child. Mārkaṇḍeya walks through a world inside a child. Kākabhuśuṇḍi sees many versions of the same city. What happens when an observer finds a place inside the vision?</p><h2>Yaśodā sees herself</h2>
 <p>Asked to open his mouth after the other boys report that he ate earth, Kṛṣṇa reveals mountains, oceans, stars and living beings. Yaśodā recognizes Vraja and herself among them. The woman looking into her son’s mouth is also part of the world she sees there.</p>
 <p><a href="https://vedabase.io/en/library/sb/10/8/37-39/">Bhāgavata Purāṇa 10.8.37–39</a></p>
@@ -280,16 +708,23 @@ tr[id]{scroll-margin-top:85px}
 <h2>Arjuna in Virāṭa’s court</h2>
 <p>During the Pāṇḍavas’ concealment, Arjuna takes the name Bṛhannaḍā, also known as Bṛhannalā, and offers to teach music and dance. In the audience with Virāṭa, Arjuna uses the words for both son and daughter. The scene tells us how Arjuna presents this role at court.</p>
 <p><a href="https://ambuda.org/texts/mahabharatam/4.2">Mahābhārata 4.2.22–24</a> · <a href="https://ambuda.org/texts/mahabharatam/4.10">Mahābhārata 4.10.8–11</a></p>
+<h2>When the text calls Arjuna Arjunī</h2>
+<p>A different story in the Padma Purāṇa takes Arjuna to the water. The protagonist sees a female body, the narrative uses the name Arjunī at verse 145, and a later bath restores Arjuna at verse 194. The words <em>punar arjunatāṃ gataḥ</em> mark the return. This explicit sequence gives us a reason to read the episode separately from the year of concealment.</p>
+<p>The Nārada Purāṇa also connects water, a sage’s female form and a change of name. Its Nāradī episode has a different setting and outcome from the story of Saubhāgyasundarī below.</p>
+<p><a href="#text-pa-3">Padma, Pātāla 74</a> · <a href="#text-na-2">Nārada, Uttara 80</a></p>
 <h2>Ilā and Sudyumna</h2>
 <p>In the Bhāgavata account, Ilā becomes Sudyumna following Vasiṣṭha’s prayer. Entering a sacred forest brings a further transformation. Ilā and Budha become the parents of Purūravas. Śiva later grants Sudyumna a life alternating between male and female forms by the month.</p>
 <p><a href="https://vedabase.io/en/library/sb/9/1/">Bhāgavata Purāṇa 9.1.16–40</a> · <a href="https://vedabase.io/en/library/sb/9/1/38-39/">The monthly alternation at 9.1.38–39</a></p>
+<h2>Who changes with Ila?</h2>
+<p>The Uttarakāṇḍa of the Rāmāyaṇa follows the king’s companions as well as the king. Budha assigns them a life on the mountain. In the king’s case, the Goddess specifies what Ila can remember in each month. Rudra later restores the male state after a sacrifice. The epic calls the king Kardama’s son, while the Mārkaṇḍeya Purāṇa begins with Manu’s daughter. Keeping the family lines separate lets us see what the two accounts share.</p>
+<p><a href="#work-rm">Rāmāyaṇa 7.78–81</a> · <a href="#work-ma">Mārkaṇḍeya 108</a></p>
 <h2>Nārada remembers another life</h2>
 <p>Nārada bathes in a lake, takes a female form and loses the memory of being a sage. As Saubhāgyasundarī, Nārada lives through marriage, parenthood and bereavement. Another immersion restores the earlier form and recognition of Viṣṇu on the bank. Memory gives this story its central question. Who can recognize both lives as their own?</p>
 <p><a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%AC/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%AE">Devī Bhāgavata 6.28.43–47</a> · <a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%AC/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%AF">Devī Bhāgavata 6.29.12–17, 61–65</a></p>
 <h2>Yuvanāśva carries a child</h2>
 <p>Thirsty during the night, the king drinks consecrated water meant for the ritual’s intended recipients. Māndhātā is born from his side. The account continues to call Yuvanāśva the child’s father. Pregnancy, parental role and gender identity are separate questions here.</p>
 <p><a href="https://vedabase.io/en/library/sb/9/6/">Bhāgavata Purāṇa 9.6.25–34</a></p>
-<div class="pager"><a href="#journeys">← Time across realms</a><a href="#divine">Divine forms →</a></div></section>
+<div class="refs"><a href="#corpus">Search the Sanskrit register →</a><a href="#commentaries">Read commentary notes →</a></div><div class="pager"><a href="#journeys">← Time across realms</a><a href="#divine">Divine forms →</a></div></section>
 <section class="page" id="divine"><div class="eyebrow">Gender</div><h1>Divine forms and the self</h1><p class="lead">The Upaniṣad asks what can be said of a self that takes different bodies. Two Purāṇic stories instead describe the work a divine form performs.</p><h2>One self, many bodies</h2>
 <p>One verse of the Śvetāśvatara Upaniṣad addresses the divine as woman, man, boy, girl and an older person leaning on a staff. A second passage says that the embodied self is beyond the categories it lists and becomes associated with the body it takes. Together they ask how far a bodily description can reach.</p>
 <p><a href="https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D/%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%83_%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83">Śvetāśvatara Upaniṣad 4.3</a> · <a href="https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D/%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%AE%E0%A4%83_%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83">Śvetāśvatara Upaniṣad 5.10</a></p>
@@ -310,8 +745,12 @@ tr[id]{scroll-margin-top:85px}
 <p>The festival documents how living participants interpret a sacred story. Modern terms such as transgender can describe the people who use them today. The epic passages record particular changes of body, social roles or preferences, and rarely tell us which present-day terms a character would choose.</p>
 <div class="pager"><a href="#divine">← Divine forms</a><a href="#creations">Creation and renewal →</a></div></section>
 <section class="page" id="creations"><div class="eyebrow">Multiple creations</div><h1>Multiple creations</h1><p class="lead">The texts use creation in several senses. A creator can arrange a cosmos as before, bring forth different kinds of beings or begin a new cycle after dissolution. Counting one of these tells us little about the number of the others.</p><h2>The Sun and Moon as before</h2>
-<p>The Ṛgveda describes the arranger setting out the Sun and Moon <em>yathāpūrvam</em>, “as before.” The phrase suggests an earlier pattern. Sāyaṇa’s commentary on the same page interprets that comparison in terms of a previous and a coming kalpa. The word <em>kalpa</em> belongs to the commentary’s explanation here.</p>
-<p><a href="https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%AF%E0%A5%A6">Ṛgveda 10.190.3 and Sāyaṇa’s commentary</a></p>
+<p>The Ṛgveda describes the arranger setting out the Sun and Moon <em>yathāpūrvam</em>, “as before.” The phrase suggests an earlier pattern. The hymn leaves the length of the interval unspecified.</p>
+<p><a href="https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%AF%E0%A5%A6">Ṛgveda 10.190.3</a></p>
+<h2>A new sky and a seventh birth</h2>
+<p>Viśvāmitra creates a second group of seven sages and an array of southern stars for Triśaṅku. The negotiations that follow distinguish what he has already created from his proposal for another Indra. The resulting sky has new inhabitants, while the passage leaves the number of complete cosmic eggs unstated.</p>
+<p>In the Mahābhārata, Brahmā calls the lotus his seventh birth. The previous six include birth from an egg. The number seven belongs to the creator’s own history. Compare Agni Purāṇa 20, where nine <em>sargas</em> classify kinds of creation, and Matsya 145, where fourteen <em>manvantaras</em> divide each kalpa.</p>
+<p><a href="#text-rm-1">Rāmāyaṇa 1.59</a> · <a href="#text-mb-7">Mahābhārata 12.335</a> · <a href="#work-ag">Agni 20</a> · <a href="#work-mt">Matsya 145</a></p>
 <h2>Sarga and visarga</h2>
 <p>The Bhāgavata distinguishes the emergence of basic elements, sensory capacities and mental faculties (<em>sarga</em>) from the further work of ordering and differentiating creation (<em>visarga</em>). Its account of kinds of creation moves through categories such as plants, animals and human beings. These are distinctions within the process of creation.</p>
 <p><a href="https://vedabase.io/en/library/sb/2/10/3/">Bhāgavata Purāṇa 2.10.3</a> · <a href="https://vedabase.io/en/library/sb/3/10/">Bhāgavata Purāṇa 3.10.14–28</a></p>
@@ -321,7 +760,7 @@ tr[id]{scroll-margin-top:85px}
 <h2>Creation returns</h2>
 <p>In the Bhagavad Gītā, Kṛṣṇa tells Arjuna that beings return to his nature at a kalpa’s close. He brings them forth again at its beginning. The next verse repeats the idea through <em>punaḥ punaḥ</em>, “again and again.” The passage leaves open how closely one cycle resembles another.</p>
 <p><a href="https://vedabase.io/en/library/bg/9/7/">Bhagavad Gītā 9.7</a> · <a href="https://vedabase.io/en/library/bg/9/8/">Bhagavad Gītā 9.8</a></p>
-<div class="note">For the distinction between realms within one creation and many separate cosmic eggs, see <a href="#worlds">Many universes</a>.</div><div class="pager"><a href="#aravan">← Aravān at Koovagam</a><a href="#recurrence">What returns? →</a></div></section>
+<div class="refs"><a href="#corpus">Search the Sanskrit register →</a><a href="#commentaries">Read commentary notes →</a></div><div class="note">For the distinction between realms within one creation and many separate cosmic eggs, see <a href="#worlds">Many universes</a>.</div><div class="pager"><a href="#aravan">← Aravān at Koovagam</a><a href="#recurrence">What returns? →</a></div></section>
 <section class="page" id="recurrence"><div class="eyebrow">Multiple creations</div><h1>What returns with a new creation?</h1><p class="lead">An Ayodhyā in another universe, a new age of the world and another telling of an epic are different kinds of recurrence. The texts describe different things staying the same.</p><h2>Familiar figures in different worlds</h2>
 <p>Kākabhuśuṇḍi sees an Ayodhyā and a royal family in each world. Even the observer has counterparts. His devotion turns on what he recognizes as constant across the differences, the same Rāma in every world.</p>
 <p><a href="https://www.hinduhistory.in/granth/ramcharitmanas/read/uttara-kanda/81/">Rāmcaritmānas, Uttarakāṇḍa 81</a></p>
@@ -329,9 +768,9 @@ tr[id]{scroll-margin-top:85px}
 <p>Vasiṣṭha describes sages who share a name, family resemblance or disposition. Some lives match closely, others only in part. He foresees other Vyāsas and Vālmīkis. That leaves a real question about the identity of a poet whose name returns.</p>
 <p><a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A8_(%E0%A4%AE%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%81%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A9">Yoga Vāsiṣṭha 2.3.19–29</a> · <a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">Mokṣopāya 2.3.18–27</a></p>
 <h2>A story can disappear and be composed again</h2>
-<p>Bhuśuṇḍa remembers an earlier Bhārata that people have forgotten. He calls its present composition the seventh. His nearby count of twelve concerns a Rāmāyaṇa that teaches knowledge. The shorter recension’s commentary distinguishes this work from the story of Rāvaṇa’s defeat.</p>
+<p>Bhuśuṇḍa remembers an earlier Bhārata that people have forgotten. He calls its present composition the seventh. His nearby count of twelve concerns a Rāmāyaṇa that teaches knowledge.</p>
 <p>The speaker counts compositions here. Deducing a number of wars, surviving manuscripts or incarnations from these figures would require separate evidence.</p>
-<p><a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A8%E0%A5%A8">Yoga Vāsiṣṭha 6.1.22.19–32</a> · <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A7">Laghu-Yogavāsiṣṭha 6.1.164–169 and commentary</a></p>
+<p><a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A8%E0%A5%A8">Yoga Vāsiṣṭha 6.1.22.19–32</a> · <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A7">Laghu-Yogavāsiṣṭha 6.1.164–169</a></p>
 <div class="refs"><a href="#counts">Compare all 23 counts in the verse guide →</a></div><div class="pager"><a href="#creations">← Creation and renewal</a><a href="#war">The Kurukṣetra war →</a></div></section>
 <section class="page" id="war"><div class="eyebrow">Epic narratives</div><h1>Did the war recur seven times?</h1><p class="lead">The Mahābhārata counts armies and days. A later account describes the seventh composition of the Bhārata. These passages leave the number of Kurukṣetra wars open.</p><div class="grid"><article class="panel"><h2>Seven and eleven</h2><p>Seven divisions join the Pāṇḍavas and eleven join Duryodhana.</p><a href="https://ambuda.org/texts/mahabharatam/5.19">Mahābhārata 5.19.13, 27 ↗︎</a></article><article class="panel"><h2>Eighteen days</h2><p>A single verse gives the number of divisions and the duration of the battle.</p><a href="https://ambuda.org/texts/mahabharatam/15.16">Mahābhārata 15.16.3 ↗︎</a></article></div><h2>Comparing the retelling</h2><p>In the Yoga Vāsiṣṭha (YV) and the corresponding Mokṣopāya (MU) passage, Bhuśuṇḍa remembers a lost composition.</p><article class="verse"><div class="eyebrow">YV 6.1.22.27 · MU 6.23.27</div><blockquote lang="sa">एतत्तु सप्तमं वारं क्रियते विस्मृतिं गतम् ।</blockquote><p>“This, having been forgotten, is being composed for the seventh time.” The preceding verse identifies the work as the Bhārata.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div></article><p>The most useful comparison lies nine verses apart. When Bhuśuṇḍa counts conflicts in YV 6.1.22.18 he uses <strong>अष्टौ संग्रामान्</strong>, “eight battles,” and identifies Bāṇa. At 26–27 the subject is <strong>भारतम्</strong>, a work previously made by Vyāsa, and the verb <strong>क्रियते</strong> means “is being made.” The literary setting of verses 19–25 and the reference to forgetting explain why “is being composed” fits here.</p>
 <article class="verse"><div class="eyebrow">YV 6.1.52.31 · MU 6.56.33</div><blockquote lang="sa">अष्टादशात्राक्षौहिण्यो घटिष्यन्त्यत्र भीषणाः ।</blockquote><p>Eighteen formidable army divisions will assemble here.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०५२">Yoga Vāsiṣṭha 6.1.52 ↗︎</a><a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/advaita/moksop_u.htm">Mokṣopāya 6.56 ↗︎</a></div></article><div class="table war"><table>
@@ -391,9 +830,11 @@ tr[id]{scroll-margin-top:85px}
 </ul>
 <h2>Editions and translations</h2>
 <p>The text links identify the edition and passage behind each account. Sanskrit excerpts use Devanāgarī. The English explanations summarize the argument in context. The Rāmcaritmānas is in Awadhi and the Caitanya-caritāmṛta is a Bengali devotional work. Verse numbers can vary between editions, especially for the Mahābhārata.</p>
+<h2>Coverage of the Sanskrit search</h2>
+<p>The <a href="#corpus">passage register</a> covers all eighteen titles in the Bhāgavata list, the Sanskrit Mahābhārata and Rāmāyaṇa, with Vāyu and Devī Bhāgavata as two further comparisons. The index covers available digital texts. Entries report selected passages checked in context. A missing theme in a title remains an open question. The <a href="#commentaries">commentary notes</a> distinguish later explanations from the words of the base text.</p>
 <h2>A closer textual comparison</h2>
 <p>The <a href="#chapter-2-3">supplementary verse guide</a> compares the 89 verses of Yoga Vāsiṣṭha 2.3 and 6.1.22 in groups, with parallels in the Mokṣopāya and selected readings from the Laghu-Yogavāsiṣṭha. It records where verse numbering or wording differs.</p>
-<div class="refs"><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/study.md">Main study ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/verse-guide.md">Supplementary verse guide ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/multiverse-genders-multicreation/research/multiverse-genders-multicreation">Source branch ↗︎</a></div><h2>Browse the sources</h2><div class="grid"><section class="panel"><h3>Devī Bhāgavata and Śiva Purāṇa</h3><ul><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०३">Devī Bhāgavata 9.3.5–18, 51–61</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२८">Devī Bhāgavata 6.28.43–47</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२९">Devī Bhāgavata 6.29.12–17, 61–65</a></li><li><a href="https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_०३">Śiva Purāṇa, Śatarudra Saṃhitā 3.1–22</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०३">Devī Bhāgavata 3.3.15–29</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०४">Devī Bhāgavata 3.4.6–9, 14–22</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०६">Devī Bhāgavata 3.6.4–7</a></li></ul></section><section class="panel"><h3>Bhāgavata Purāṇa</h3><ul><li><a href="https://vedabase.io/en/library/sb/10/14/11/">Bhāgavata Purāṇa 10.14.11</a></li><li><a href="https://vedabase.io/en/library/sb/3/11/41/">Bhāgavata Purāṇa 3.11.41</a></li><li><a href="https://vedabase.io/en/library/sb/10/69/">Bhāgavata Purāṇa 10.69</a></li><li><a href="https://vedabase.io/en/library/sb/10/8/37-39/">Bhāgavata Purāṇa 10.8.37–39</a></li><li><a href="https://vedabase.io/en/library/sb/9/3/">Bhāgavata Purāṇa 9.3.29–34</a></li><li><a href="https://vedabase.io/en/library/sb/9/3/32/">The count at 9.3.32</a></li><li><a href="https://vedabase.io/en/library/sb/10/13/40/">Bhāgavata Purāṇa 10.13.40</a></li><li><a href="https://vedabase.io/en/library/sb/10/89/">Bhāgavata Purāṇa 10.89.45–62</a></li><li><a href="https://vedabase.io/en/library/sb/9/1/">Bhāgavata Purāṇa 9.1.16–40</a></li><li><a href="https://vedabase.io/en/library/sb/9/1/38-39/">The monthly alternation at 9.1.38–39</a></li><li><a href="https://vedabase.io/en/library/sb/9/6/">Bhāgavata Purāṇa 9.6.25–34</a></li><li><a href="https://vedabase.io/en/library/sb/8/9/">Bhāgavata Purāṇa 8.9</a></li><li><a href="https://vedabase.io/en/library/sb/2/10/3/">Bhāgavata Purāṇa 2.10.3</a></li><li><a href="https://vedabase.io/en/library/sb/3/10/">Bhāgavata Purāṇa 3.10.14–28</a></li><li><a href="https://vedabase.io/en/library/sb/12/4/">Bhāgavata Purāṇa 12.4.2–6</a></li></ul></section><section class="panel"><h3>Devotional works and living traditions</h3><ul><li><a href="https://vedabase.io/en/library/cc/madhya/21/">Caitanya-caritāmṛta, Madhya 21.60–71</a></li><li><a href="https://www.hinduhistory.in/granth/ramcharitmanas/read/uttara-kanda/81/">Rāmcaritmānas, Uttarakāṇḍa 81</a></li><li><a href="https://sa.wikisource.org/wiki/श्वेताश्वतरोपनिषत्/चतुर्थः_अध्यायः">Śvetāśvatara Upaniṣad 4.3</a></li><li><a href="https://sa.wikisource.org/wiki/श्वेताश्वतरोपनिषत्/पञ्चमः_अध्यायः">Śvetāśvatara Upaniṣad 5.10</a></li><li><a href="https://www.sahapedia.org/thousand-weddings-and-funeral-koovagam-festival-and-cult-aravan">Sahapedia • Koovagam festival and the cult of Aravān</a></li></ul></section><section class="panel"><h3>Mahābhārata and Bhagavad Gītā</h3><ul><li><a href="https://ambuda.org/texts/mahabharatam/3.186">Mahābhārata 3.186.83–114</a></li><li><a href="https://ambuda.org/texts/mahabharatam/13.12">Mahābhārata 13.12.9, 22 and 44–49</a></li><li><a href="https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-192">Mahābhārata, Udyoga Parvan 5.192.1–6, 45–50</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.2">Mahābhārata 4.2.22–24</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.10">Mahābhārata 4.10.8–11</a></li><li><a href="https://ambuda.org/texts/mahabharatam/6.86">Mahābhārata 6.86.6–11, 27–37</a></li><li><a href="https://vedabase.io/en/library/bg/9/7/">Bhagavad Gītā 9.7</a></li><li><a href="https://vedabase.io/en/library/bg/9/8/">Bhagavad Gītā 9.8</a></li><li><a href="https://ambuda.org/texts/mahabharatam/5.19">Mahābhārata 5.19.13 and 27</a></li><li><a href="https://ambuda.org/texts/mahabharatam/6.19">Mahābhārata 6.19.1</a></li><li><a href="https://ambuda.org/texts/mahabharatam/15.16">Mahābhārata 15.16.3</a></li></ul></section><section class="panel"><h3>Vedic hymns and Upaniṣads</h3><ul><li><a href="https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९०">Ṛgveda 10.190.3 and Sāyaṇa’s commentary</a></li></ul></section></div><h2>Verse guide editions</h2><ul>
+<div class="refs"><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/study.md">Main study ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/passages.md">Sanskrit register ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/commentaries.md">Commentaries ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/verse-guide.md">Supplementary verse guide ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/multiverse-genders-multicreation/research/multiverse-genders-multicreation">Source branch ↗︎</a></div><h2>Browse the sources</h2><div class="grid"><section class="panel"><h3>Devī Bhāgavata and Śiva Purāṇa</h3><ul><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०३">Devī Bhāgavata 9.3.5–18, 51–61</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२८">Devī Bhāgavata 6.28.43–47</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२९">Devī Bhāgavata 6.29.12–17, 61–65</a></li><li><a href="https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_०३">Śiva Purāṇa, Śatarudra Saṃhitā 3.1–22</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०३">Devī Bhāgavata 3.3.15–29</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०४">Devī Bhāgavata 3.4.6–9, 14–22</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०६">Devī Bhāgavata 3.6.4–7</a></li></ul></section><section class="panel"><h3>Bhāgavata Purāṇa</h3><ul><li><a href="https://vedabase.io/en/library/sb/10/14/11/">Bhāgavata Purāṇa 10.14.11</a></li><li><a href="https://vedabase.io/en/library/sb/3/11/41/">Bhāgavata Purāṇa 3.11.41</a></li><li><a href="https://vedabase.io/en/library/sb/10/69/">Bhāgavata Purāṇa 10.69</a></li><li><a href="https://vedabase.io/en/library/sb/10/8/37-39/">Bhāgavata Purāṇa 10.8.37–39</a></li><li><a href="https://vedabase.io/en/library/sb/9/3/">Bhāgavata Purāṇa 9.3.29–34</a></li><li><a href="https://vedabase.io/en/library/sb/9/3/32/">The count at 9.3.32</a></li><li><a href="https://vedabase.io/en/library/sb/10/13/40/">Bhāgavata Purāṇa 10.13.40</a></li><li><a href="https://vedabase.io/en/library/sb/10/89/">Bhāgavata Purāṇa 10.89.45–62</a></li><li><a href="https://vedabase.io/en/library/sb/9/1/">Bhāgavata Purāṇa 9.1.16–40</a></li><li><a href="https://vedabase.io/en/library/sb/9/1/38-39/">The monthly alternation at 9.1.38–39</a></li><li><a href="https://vedabase.io/en/library/sb/9/6/">Bhāgavata Purāṇa 9.6.25–34</a></li><li><a href="https://vedabase.io/en/library/sb/8/9/">Bhāgavata Purāṇa 8.9</a></li><li><a href="https://vedabase.io/en/library/sb/2/10/3/">Bhāgavata Purāṇa 2.10.3</a></li><li><a href="https://vedabase.io/en/library/sb/3/10/">Bhāgavata Purāṇa 3.10.14–28</a></li><li><a href="https://vedabase.io/en/library/sb/12/4/">Bhāgavata Purāṇa 12.4.2–6</a></li></ul></section><section class="panel"><h3>Devotional works and living traditions</h3><ul><li><a href="https://vedabase.io/en/library/cc/madhya/21/">Caitanya-caritāmṛta, Madhya 21.60–71</a></li><li><a href="https://www.hinduhistory.in/granth/ramcharitmanas/read/uttara-kanda/81/">Rāmcaritmānas, Uttarakāṇḍa 81</a></li><li><a href="https://sa.wikisource.org/wiki/श्वेताश्वतरोपनिषत्/चतुर्थः_अध्यायः">Śvetāśvatara Upaniṣad 4.3</a></li><li><a href="https://sa.wikisource.org/wiki/श्वेताश्वतरोपनिषत्/पञ्चमः_अध्यायः">Śvetāśvatara Upaniṣad 5.10</a></li><li><a href="https://www.sahapedia.org/thousand-weddings-and-funeral-koovagam-festival-and-cult-aravan">Sahapedia • Koovagam festival and the cult of Aravān</a></li></ul></section><section class="panel"><h3>Mahābhārata and Bhagavad Gītā</h3><ul><li><a href="https://ambuda.org/texts/mahabharatam/3.186">Mahābhārata 3.186.83–114</a></li><li><a href="https://ambuda.org/texts/mahabharatam/13.12">Mahābhārata 13.12.9, 22 and 44–49</a></li><li><a href="https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-192">Mahābhārata, Udyoga Parvan 5.192.1–6, 45–50</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.2">Mahābhārata 4.2.22–24</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.10">Mahābhārata 4.10.8–11</a></li><li><a href="https://ambuda.org/texts/mahabharatam/6.86">Mahābhārata 6.86.6–11, 27–37</a></li><li><a href="https://vedabase.io/en/library/bg/9/7/">Bhagavad Gītā 9.7</a></li><li><a href="https://vedabase.io/en/library/bg/9/8/">Bhagavad Gītā 9.8</a></li><li><a href="https://ambuda.org/texts/mahabharatam/5.19">Mahābhārata 5.19.13 and 27</a></li><li><a href="https://ambuda.org/texts/mahabharatam/6.19">Mahābhārata 6.19.1</a></li><li><a href="https://ambuda.org/texts/mahabharatam/15.16">Mahābhārata 15.16.3</a></li></ul></section><section class="panel"><h3>Vedic hymns and Upaniṣads</h3><ul><li><a href="https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९०">Ṛgveda 10.190.3</a></li></ul></section></div><h2>Verse guide editions</h2><ul>
 <li><strong>YV</strong> · <a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A8_(%E0%A4%AE%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%81%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A9">Mumukṣuvyavahāra 2.3</a> and <a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A8%E0%A5%A8">Nirvāṇa, first half 6.1.22</a>. Sanskrit Wikisource. The “1” after book 6 marks the first half of Nirvāṇa.</li>
 <li><strong>MU</strong> · <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/advaita/moksop_u.htm">GRETIL electronic text of the critical Mokṣopāya</a>, edited under Walter Slaje’s direction. The relevant editions are Krause-Stinner (2011) for book 2 and Krause-Stinner and Stephan (2018) for book 6, part 1. Search the page for MU_2,3.5, MU_6,23.48, MU_6,56.33 or MU_6,62.16. Separate chapter views are available for <a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">2.3</a> and <a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">6.23</a>. These views display the same work.</li>
 <li><strong>LY</strong> · <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A7">Laghu-Yogavāsiṣṭha 6.1.154–175 with Sanskrit commentary</a>. The bracketed verse numbers distinguish the base verses from their glosses. Observations about omissions apply to this parallel passage only.</li>
@@ -639,7 +1080,7 @@ tr[id]{scroll-margin-top:85px}
 <tr id="yv-6-1-22-12">
 <td data-label="YV verses">12–14</td>
 <td data-label="MU verses">12–14</td>
-<td data-label="What the passage says">YV counts five restorations of Earth by the tortoise, a twelfth ocean churning and three descents of Earth through Hiraṇyākṣa. MU 12 changes the first scene to gods raised from the ocean, compared to tortoises. LY 158 and its gloss agree with YV on Kūrma.</td>
+<td data-label="What the passage says">YV counts five restorations of Earth by the tortoise, a twelfth ocean churning and three descents of Earth through Hiraṇyākṣa. MU 12 changes the first scene to gods raised from the ocean, compared to tortoises. LY 158 agrees with YV on Kūrma.</td>
 </tr>
 <tr id="yv-6-1-22-15">
 <td data-label="YV verses">15–16</td>
@@ -821,6 +1262,37 @@ tr[id]{scroll-margin-top:85px}
     box.querySelector('button').onclick=()=>{reset[page.id]();query.focus()}
     filter()
   })
+  const work = el('work-select')
+  const theme = el('topic-select')
+  const phrase = el('passage-query')
+  const volumes = all('.work',el('corpus')).map(section=>({
+    section,
+    records: all('.record',section).map(row=>({
+      row, text: normalize(row.textContent.replace(/\s+/g,' '))
+    }))
+  }))
+  function choosePassages(){
+    let visible=0, books=0
+    const words=normalize(phrase.value).split(' ')
+    volumes.forEach(({section,records})=>{
+      let found=false
+      const allowed=!work.value || work.value===section.dataset.work
+      records.forEach(({row,text})=>{
+        row.hidden=!(allowed && (!theme.value || row.dataset.theme===theme.value)
+                     && words.every(w=>text.includes(w)))
+        if(!row.hidden){visible++;found=true}
+      })
+      section.hidden=!found
+      if(found)books++
+    })
+    el('matches').textContent=visible
+      ? visible+' passage'+(visible===1?'':'s')+' in '+books+' text'+(books===1?'':'s')
+      : 'No passages match. Clear a filter or try a shorter word.'
+  }
+  theme.onchange=work.onchange=phrase.oninput=choosePassages
+  reset.corpus=()=>{work.value=theme.value=phrase.value='';choosePassages()}
+  el('clear-passages').onclick=()=>{reset.corpus();phrase.focus()}
+  choosePassages()
   let current
   function progress(){
     const max = document.documentElement.scrollHeight-innerHeight
