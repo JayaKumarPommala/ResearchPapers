@@ -1,5 +1,6 @@
 /* DOM contract and interaction tests, no network or browser dependency. */
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const html=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
@@ -31,7 +32,7 @@ const script=html.split('<script>')[1].split('</script>')[0];
 vm.runInContext(script,ctx);
 const run=x=>vm.runInContext(x,ctx);
 const check=(name,fn)=>{fn();console.log('PASS',name)};
-check('page registry and links',()=>{assert.equal(run('pages.length'),34);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
+check('page registry and links',()=>{assert.equal(run('pages.length'),35);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
 check('overview',()=>assert.equal((ids.get('overviewCards').innerHTML.match(/class="card"/g)||[]).length,4));
 check('event network',()=>{assert.equal(run("reach('R','K')"),true);assert.equal(run("reach('K','L')||reach('L','K')"),false);ids.get('eventA').value='K';ids.get('eventB').value='L';run('compare()');assert.match(ids.get('eventRelation').innerHTML,/Order not established/);});
 check('dynasty lanes',()=>{assert.match(ids.get('laneCount').textContent,/19 of 19/);ids.get('laneSearch').value='Kuru';run('renderLanes()');assert.match(ids.get('lanes').innerHTML,/Kuru/);});
@@ -50,9 +51,9 @@ check('R07 pair constraints',()=>{assert.equal(run("sum7('known_pairs')"),254);a
 check('R07 ethnonym filtering',()=>{ids.get('r07PeopleSearch').value='Pahlava';run('r07PeopleRender()');assert.match(ids.get('r07PeopleTable').innerHTML,/Parthava/);assert.equal(run('r07PeopleRows().length'),1);});
 check('R07 river and commentary filters',()=>{ids.get('r07RiverSearch').value='Volga';run('r07RiverRender()');assert.match(ids.get('r07RiverTable').innerHTML,/Rha/);assert.match(ids.get('commentList').innerHTML,/Sāyaṇa/);assert.match(ids.get('r07RiverPassages').innerHTML,/phalarasaḥ/);});
 check('Historical Association navigation and sources',()=>{
-  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),9);
+  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),10);
   assert.equal(run("pages.find(p=>p.id==='sam-lineage').group"),'Historical Association');
-  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,9);
+  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,10);
   assert.match(html,/PROVISIONAL_GENEALOGICAL_LINK/);
   assert.equal(run('haTexts.length'),82);
   assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),82);
@@ -136,5 +137,35 @@ check('Reconstructed family tree and direct link',()=>{
  assert.match(markup,/2\. Reconstructed family tree/);
  for(const name of ['Pratīpa','Śantanu','Bāhlīka','Somadatta','Bhūriśravas','Unnamed princess','Narīmān','Sām','Zāl','Rostam','Farāmarz'])assert.ok(markup.split('class="bt-sr"')[0].includes(name),name);
  assert.ok(markup.includes('bt-proposed')&&markup.includes('King of Balkh?'));
+});
+
+
+check('Regional map, family trees and source links',()=>{
+  const file='Regional_Lineages_Balkh_Zabul_Gandhara.png';
+  const img=fs.readFileSync(new URL('./'+file,import.meta.url));
+  const digest=value=>createHash('sha256').update(value).digest('hex');
+  assert.equal(digest(img),'2beb3838e714ab5b79e297923843328757e7378b87a0741193d1bd4f6979e808');
+  assert.equal(img.readUInt32BE(16),1760);
+  assert.equal(img.readUInt32BE(20),2020);
+  const region=html.split('id="regional-lineages"')[1].split('</section>')[0];
+  assert.ok(region.includes('<img src="'+file+'"'));
+  assert.equal((region.match(/class="rl-tree"/g)||[]).length,7);
+  assert.equal(run("pages.find(p=>p.id==='regional-lineages').group"),'Historical Association');
+  for(const nav of html.matchAll(/<nav class="ha-tabs".*?<\/nav>/g)){
+    assert.equal((nav[0].match(/href="#regional-lineages"/g)||[]).length,1);
+    assert.equal((nav[0].match(/aria-current="page"/g)||[]).length,1);
+  }
+  for(const id of ['regional-family-trees','regional-epic-families','regional-evidence','regional-hypothesis']){
+    let jumped=false;
+    ids.get(id).scrollIntoView=()=>{jumped=true};
+    location.hash='#'+id;run('navigate()');
+    assert.equal(run('active'),'regional-lineages');
+    assert.ok(jumped);
+  }
+  for(const term of ['Garšāsp as uncle','Garšāsp as grandfather','Gāndhārī','Sudakṣiṇa','Sunandā','Sukumārī','7.19.9–11','Unverified identification'])assert.ok(region.includes(term));
+  const rows=JSON.parse(ids.get('research-data').textContent).datasets['Historical hypothesis 153'];
+  // Preserve every field of the original 153 records, including source and status.
+  assert.equal(digest(JSON.stringify(rows)),'cc6e9d699fd4d77082978134dd3dd1fa534482ec89cc5a426e83c24872a31ec3');
+  assert.deepEqual(rows.map(x=>Number(x.ordinal)),Array.from({length:153},(_,i)=>i+1));
 });
 console.log('All static-atlas contract tests passed.');

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a fully self-contained static atlas from frozen local source registers."""
+"""Build the atlas HTML from frozen registers. Keep the regional map PNG beside it."""
 import csv, json
 from pathlib import Path
 P=Path(__file__).resolve().parent
