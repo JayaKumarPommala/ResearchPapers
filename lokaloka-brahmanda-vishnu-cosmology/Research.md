@@ -277,7 +277,7 @@ Ten thousand horses (harīṇām), with wind-like speed, carry the dazzling divi
 
 The Southern recension commentary at 3.169.33 (parallel to CE 3.164) explicitly glosses **मायामयमिवात्यद्भुतम्**: as if māyā-made, exceedingly wondrous. It does not identify fuel, a physical propulsion principle or a metric. The digital page labels this simply ṭīkā rather than a named author; no attribution to Nīlakaṇṭha is made. Its 3.169.11 gloss identifies devayāna as vimāna; that does not make all celestial conveyances the same type.
 
-[Southern recension and ṭīkā, 3.169](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/10_nivAtakavachayuddhaparva/169_arjunena_svasya_astrashixAvarNanam/) · [Nīlakaṇṭha's Mahābhārata commentary catalogue](https://indike.org/pramana/in.lit.mahabharata.vyasa%21nilakantha) (specific 3.42 gloss not retrievable in this pass; do not infer it from the catalogue).
+[Southern recension and ṭīkā, 3.169](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/10_nivAtakavachayuddhaparva/169_arjunena_svasya_astrashixAvarNanam/) · [Nīlakaṇṭha's Mahābhārata commentary catalogue](https://indike.org/pramana/in.lit.mahabharata.vyasa%21nilakantha) (the 3.42 gloss was subsequently recovered; see the Amarāvatī and Nīlakaṇṭha collation below).
 
 ## B. Rescue journey: independent vidyā, then Kṛṣṇa's chariot
 
@@ -2038,6 +2038,184 @@ These unit choices and the 1.28-second illustrative kṣaṇa are previously exa
 | Speed of mind in km/s | Underdetermined; qualitative comparison and cognitive sequence only |
 
 The resulting research model has two separate parts: celestial-vehicle carriage (epic Saṃvaha, a domain-to-domain contextual candidate) and celestial-motion kinematics (siddhāntic Pravaha, polar geometry). Indra's actual city coordinates, the transition from inner-domain winds to Brahmāṇḍa coverings, full Nīlakaṇṭha and VP 2.12 original-commentary collation, the Vāyu Purāṇa damaged wind names, and a distance-plus-clock measurement for any mind-speed comparison remain open. No modern tunnel, singularity or propulsion identification is promoted from hypothesis to evidence.
+
+---
+
+# Amarāvatī, Nīlakaṇṭha and Vāyu variants: location and propulsion resolution
+
+31 December 2026 — Follow-up to the Pravaha–Saṃvaha and Arjuna chapter. The new result is a direct Sanskrit collation demonstrating that the name Amarāvatī appears in two separate Purāṇic spatial descriptions, including both descriptions within Liṅga Purāṇa itself. Nīlakaṇṭha's original Vanaparvan commentary is now retrieved. Source positions, geometrical assumptions, and physical interpretation are kept separate; previous metrological baselines are not altered.
+
+## 1. Amarāvatī on Meru: summit-city reconstruction
+
+Liṅga Purāṇa 1.48.2–9 describes Meru as 100,000 yojanas in total vertical extent, 16,000 below the reference ground and 84,000 above, with summit width 32,000 yojanas. Verse 9 locates Indra's city by the clause:
+
+> अमरावती पूर्वभागे ।
+
+Kūrma Purāṇa 1.44.10 (1.46.10 in the Wikisource numbering) independently specifies:
+
+> तत्रैव पर्वतवरे शक्रस्य परमा पुरी ।
+> नाम्नामरावती पूर्वे सर्वशोभासमन्विता ॥
+
+The chapter describes the cities of the directional guardians on the mountain, not the Sun's daily orbit at this point. Thus there is direct east-on-Meru evidence, not simply a modern inference from Indra being Dikpāla of east. The Kūrma variants include different names for the other guardians' cities and should retain their own lists.
+
+Devī Bhāgavata 8.7.6–11: Brahmā's central city is on Meru's summit; its stated extent is 10,000 yojanas; it is square. Eight golden cities are arranged around it according to directions and form, each 2,500 yojanas in extent. The first two named cities are Manovatī (Brahmā) and Amarāvatī (Indra):
+
+> मेरोर्नव पुराणि स्युर्मनोवत्यमरावती ॥
+
+Bhāgavata 5.16.7, 28–29 provides analogous summit and nine-city geometry. Its root has the 32,000-yojana summit width and eight directional cities with quarter measure. Śrīdhara and Viśvanātha on 5.16.7 agree that 84,000 yojanas of Meru are externally visible; on 5.16.29 their transmitted commentary gives the quarter measure and identifies the cities from other Purāṇas.
+
+> तुरीयमानेन सार्धद्विसहस्रप्रमाणेन ।
+
+In the two commentary witnesses, the ordered names begin Manovatī, Amarāvatī. The clause यथादिशं प्राच्यादिदिक्षु establishes east onward. These are direct original Sanskrit commentary confirmations of the order and size; there is no numerical distance from the central city's centre to the eastern city's centre.
+
+Sources: [Liṅga 1.48 Sanskrit](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_४८); [Kūrma 1.44](https://vmlt.in/books/kurmapurana/kupur-1-44); [Kūrma alternate 1.46](https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/षड्चत्वारिंशत्तमोऽध्यायः); [Devī Bhāgavata 8.7](https://www.hindi.satsangdhara.net/deviP/deviP-08-07.htm); [Bhāgavata 5.16 with Śrīdhara and Viśvanātha](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/16_bhuvana-kosha-varNane/).
+
+### Coordinate bounds and one reproducible placement (not a textual city-centre measurement)
+
+Let the Meru axis be x=y=0, east +x, north +y, ground z=0. Use the original Bhāgavata/root-commentary and Devī Bhāgavata summit model, with matching Liṅga height. In an idealized horizontal summit-plane calculation, B=(0,0,84000) yojanas represents the centre of Brahmā's Manovatī; the summit diameter is 32,000, the summit radius 16,000 if circular. The Sanskrit establishes that Amarāvatī lies to the east of Manovatī. The following additional assumptions are explicit and are not declarations of an ancient surveyed map: (1) the summit is a circular disk, (2) both cities are axis-aligned squares whose given linear extents are side lengths, (3) the eastern city's centre is on y=0, (4) the cities do not overlap and the smaller city lies entirely on the summit. The quarter measure may be a general linear extent rather than a surveyed side; this is why these are conditional.
+
+For a central square of side 10,000 and an eastern square of side 2,500, the smallest centre separation allowing no interior overlap is 5,000 + 1,250 = 6,250. The far corners of the eastern square impose (x+1,250)² + 1,250² ≤ 16,000². Hence:
+
+| Parameter | Yojanas | Evidence class |
+| --- | ---: | --- |
+| Visible summit z | 84,000 | Root plus Śrīdhara/Viśvanātha and Liṅga |
+| Summit width | 32,000 | Root |
+| Central city extent | 10,000 | Devī Bhāgavata, supported by quarter gloss |
+| Directional city extent | 2,500 | Original commentary |
+| East-centre lower bound | 6,250 | Conditional non-overlap model |
+| East-centre upper bound | 14,701.097 | Conditional circular summit and square-corner model |
+| Tangent-city example A=(6250,0,84000) | 6,250 east | Chosen illustrative placement, not unique |
+
+The entire permitted interval in this model is x∈[6250,14701.097], y=0, z=84000. No Sanskrit verse chooses a value within the interval. Removing the model assumptions makes the location less constrained, not more precisely known. With the previously used illustrative 14.6 km/yojana, the conditional x interval is 91,250–214,636 km and the summit z is 1,226,400 km; these are cosmographic unit conversions, not verified astronomical positions.
+
+## 2. Amarāvatī on Mānasottara: the separate solar-circuit coordinate
+
+The decisive new control is Liṅga Purāṇa 1.54.1–5, a different chapter from 1.48, which explicitly introduces the motion of celestial bodies inside the egg and declares:
+
+> मानसोपरि माहेन्द्री प्राच्यां मेरोः पुरी स्थिता ॥
+> अमरावती संयमनी सुखा चैव विभा क्रमात् ॥
+
+Verse 54.2ab places Indra's city on Mānasa, east of Meru; 54.3cd names the four cities Amarāvatī, Saṃyamanī, Sukhā and Vibhā respectively. Verses 4 onward explain the solar circuit; Mānasottara is named again later in this same chapter. This is not merely an identically named directional guardian of another Purāṇa: both coordinates are present within Liṅga. The text therefore supports a distinction between the eastern summit city of 1.48 and the eastern solar-circuit station of 1.54, or an unharmonized cosmographic variation. It does not supply a transformation that identifies them as one Euclidean point, nor explicitly declares them two separate historical towns.
+
+Viṣṇudharmottara 1.6.9–11 independently places the Pūrvadik city's location on the summit of Mānasottara. The critical location clause is मेरोस्तु पूर्वदिग्भागे मानसोत्तरमूर्धनि. The previous independently frozen VDP ring model locates the midpoint of Puṣkara (Mānasottara) at r=15,750,000 yojanas, with mountain height 50,000 above its own base (1.6.10; niyuta=100,000 by the previously documented internal closure). This is a separate source-specific coordinate, not the altitude of the first city. Viṣṇu Purāṇa 2.8.8–9 calls the eastern solar station of Śakra Vasvokasārā; Bhāgavata 5.21.7 calls Indra's corresponding eastern station Devadhānī. These are functional correspondences by occupant, direction and solar circuit, not proof that every occurrence of these names names a single geographical point. Even the lexical Vasvokasārā is elsewhere a name of Kubera's city, so the governing clause controls the identification.
+
+| Solar circuit source | Eastern city/name | Spatial constraint |
+| --- | --- | --- |
+| Liṅga 1.54.2–3 | Amarāvatī | On Mānasa east of Meru |
+| Viṣṇudharmottara 1.6.9–11 | Indra's eastern city | On Mānasottara summit; prior conditional r=15.75 M |
+| Viṣṇu 2.8.8–9 | Vasvokasārā of Śakra | East on Mānasottara |
+| Bhāgavata 5.21.7 | Devadhānī | Eastern station of Indra on the solar route |
+| Sāmba 18.1–4 | Amarāvatī | East of Sumeru; solar phases at four stations (not an independently measured radius) |
+
+Primary: [Liṅga 1.54](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_५४); [VDP 1.6](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_००६); [Viṣṇu 2.8](https://library.livingbliss.org/puranas/vishnu/2-8); [Bhāgavata 5.21.7](https://vedabase.io/en/library/sb/5/21/7/); [Sāmba 18](https://bharatkosha.org/hi/granth/samba-purana-hindi/adhyay/अष्टादशोऽध्यायः-९१).
+
+### Śaṅkara and Ānandagiri explicitly distinguish the solar model and the Upaniṣadic time account
+
+Chāndogya 3.8–10 describes a succession of increasingly extensive divine enjoyment periods through different sunrise/sunset directions (the Madhuvidyā context). Śaṅkara's bhāṣya explicitly notes an apparent conflict with the Purāṇic model, where sunrise/sunset periods in the four guardian cities are equal because the solar circuit around Meru on Mānasottara is equal:
+
+> मानसोत्तरस्य मूर्धनि मेरोः प्रदक्षिणावृत्तेस्तुल्यत्वात् ।
+
+Ānandagiri's ṭīkā on this very passage cites Viṣṇu 2.8.16 and Liṅga 1.54.2–10, expressly confirming the eastern Amarāvatī station. He explains normal visibility relations: when the Sun is overhead at Amarāvatī, it rises in Saṃyamanī; the other cities correspond to different phases. He also quotes a Vāyu-prokta passage placing the Sun at midday in Amarāvatī when Saṃyamana has sunrise, Sukhā midnight and Vibhā sunset. This quotation is identified here as Ānandagiri's citation of Vāyu, not a newly collated Vāyu chapter number.
+
+The commentator resolves the different Upaniṣadic periods in terms of durations of divine habitation/enjoyment and departure from the cities, not by making the physical solar circuit itself slower or faster for each city. Another part of the explanation addresses observer-dependent directions and light through the gap between mountain walls. It is a traditional geometrical and exegetical reconciliation, not measured gravitational time dilation. It also expressly distinguishes Mānasottara and Sumeru as two mountains in the observer model. This makes it unsound to collapse their city coordinates into a single radius.
+
+Sources: [Śaṅkara and Ānandagiri, Chāndogya 3.8–10](https://vishvasa.github.io/vedAH_sAma/tANDyam/ChAndogya-brAhmaNam/ChAndogyopaniShat/shankaraH/sarva-prastutiH/3/08/); [Ānandagiri original Sanskrit, Sringeri Advaita Śāradā](https://advaitasharada.sringeri.net/read/anandagiri-chandogya/3-8/); [printed Sanskrit page 245](https://sa.wikisource.org/wiki/पृष्ठम्:छान्दोग्योपनिषत्_%28शाङ्करभाष्यसमेता%29.pdf/१५४).
+
+### Which Amarāvatī did Arjuna visit?
+
+The first-person CE 3.164.42–43 names Śakra's Amarāvatī and says न तां भासयते सूर्यो — the Sun does not illuminate it. This distinguishes the narrative's lighting condition from the solar-station description in Liṅga 1.54, where the Sun's passage determines observed phases. The self-luminous realm may fit the Meru-associated divine-city description better than a simple solar-clock station; that is a discriminating clue, not a proof of identity. A self-luminous city could still be part of a cosmographic solar reference frame. The epic never names its host mountain nor gives an east-Meru distance, so the exact choice cannot be established.
+
+Relative to Dhruva: the previously frozen Viṣṇu/Kūrma vertical sky ladder places Dhruva at 1.5 million yojanas above the stated Earth reference. The Meru summit z=84,000 belongs to the distinct cosmography above. It is not valid to subtract these as a measured city-to-Dhruva distance or infer that the city is inside the Moon-to-stars Saṃvaha band merely from its name. Relative to Lokāloka: both textual city models lie on the interior side of their associated cosmographies. In the frozen VDP radial model the outer face of Lokāloka is r=25.4 M, so it is 9.65 M radially beyond the 15.75 M Mānasottara midline; this is not the epic flight path. No Lokāloka or Brahmāṇḍa shell crossing occurs explicitly in the Indraloka ascent. Do not import the Kṛṣṇa–Arjuna rescue route into this itinerary.
+
+## 3. Nīlakaṇṭha directly on Arjuna's chariot: recovered original Sanskrit
+
+The earlier unavailability of the specific Vanaparvan gloss is now resolved for the digital witness. The Bhāratabhāvadīpa on the Bombay/Chitrashala vulgate is available by navigating through its Vanaparvan chapter index. Nīlakaṇṭha's chapter 3.42 corresponds to CE 3.43 and chapter 3.168 to CE 3.164 (received and Southern chapter numbers differ). The following selected original Sanskrit phrases are transliterated to Devanāgarī from the digitized witness, without attributing the adjacent root verse to the commentary.
+
+| Vulgate commentary location | Nīlakaṇṭha's original gloss | Travel-mechanism evidence |
+| --- | --- | --- |
+| 3.42.3 | पाटयन् द्विधाकुर्वन् | Parting/splitting as described in the vehicle's appearance |
+| 3.42.5 | वायुस्फोटाः वेगवशाद्वायुं जनयन्तः | Generating wind by reason of speed; context is items of equipment on the ratha |
+| 3.42.8 | वैजयन्तं नाम्ना देवेन्द्रध्वजम् | Vaijayanta explicitly the banner, not a drive |
+| 3.42.19 | येमे नियमितवान् | Mātali restrained/controlled the horses |
+| 3.42.34 | विप्रकृष्टत्वात् दूरत्वात् | The apparent minuteness of large bodies is due to being far away (digitized IAST dūratvāt; normalized Devanāgarī दूरत्वात्) |
+| 3.42.37 | आत्मनैव सूर्यादिवत्प्रभान्ति | Self-luminous celestial places, like the Sun |
+| 3.42.42 | अमरावतीं नाम्ना | Destination identified by name, without coordinates |
+| 3.43.4 | तपआदीनां ... स्वर्गसाधनत्वं विधीयते | Tapas and other qualifications are prescribed as means to Svarga, not a vehicle engine |
+| 3.165.1 (CE 3.161 return) | हरिभिरश्वैः सम्प्रयुक्तम्; महेन्द्रस्य वाहं रथम् | Haris explicitly horses and Indra's vāha explicitly a chariot |
+| 3.168.11 | देवयानैर्विमानैः | Marut groups arrive in divine conveyances; devayāna interpreted as vimānas |
+| 3.168.14 | यथास्थानं प्राच्यामिन्द्रं, प्रतीच्यां वरुणम् | Directional assembly: Indra east, Varuṇa west; not a measured city position |
+| 3.168.32 | मायामयमिवात्यद्भुतम् | As if māyā-made, exceedingly wondrous; no machinery or fuel specified |
+| 3.168.39 | रथस्य भ्रमणेऽपि दृढासन इत्यर्थः | Arjuna remains firmly seated despite the chariot's movement |
+
+An especially important clue is 3.42.5: Nīlakaṇṭha interprets vāyusphoṭas as wind-generating by velocity. In 3.43.4–6 CE the surrounding list describes multiple pieces of equipment, not an engine schematic: his gloss separates high-speed wind effects from the actual carrier. Do not reverse the causal direction, invent a vacuum chamber, or use it to claim a specified jet/rocket propulsion system. No dimensions, flow rate, thrust, fuel, mass, acceleration or control law appears. The root CE 3.43.7 uses वहन्ति, with horses as grammatical subject carrying the chariot. CE 3.164.35 states Mātali is a hayāśāstra expert who urges on the team; the commentator reinforces real vehicle handling in the narrative.
+
+Nīlakaṇṭha also comments on the return to the family, where the same chariot is horse-yoked; and on the later separate journey with Mātali, 3.169.7–8 (CE 3.166.6–7), where one pāṭha has āśliṣya, interpreted as grasping and raising a low wheel, while the preferred text has a descent. He glosses prādravat as प्रकर্ষेण वेगवानभूत्. The commentary supplies a vehicle-and-wheel narrative, not a concealed numerical propulsion principle. That later expedition is a separate itinerary from the Indraloka ascent; its descent is not a route to Amarāvatī.
+
+Sources: [Nīlakaṇṭha 3.42](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.42); [3.43](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.43); [3.165](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.165); [3.168](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.168); [3.169](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.169); [CE 3.43](https://ambuda.org/texts/mahabharatam/3.43); [CE 3.164](https://ambuda.org/texts/mahabharatam/3.164). The searchable commentary has gaps and occasional verse-alignment shifts; use its own vulgate verse identifiers and the root CE independently.
+
+## 4. Vāyu Purāṇa variants: positive witness collation and a manuscript omission
+
+Vāyu Purāṇa Uttarārdha 6.110–121 corresponds to inclusive-chapter 68.110–121. The chapter's general, seven-stage order from Earth through Sun, Moon, stellar region, planetary region, sages to Dhruva remains stable. The previous section recorded digital uncertainty concerning the fourth and sixth names. Printed-text witnesses now confirm that the readings are not simply differences invented by transliteration.
+
+The page transcription of the older Sanskrit/Hindi edition (Wikisource scan page 618) prints 68.117–118 in parentheses and contains the explicit apparatus note:
+
+> धनुश्चिह्नान्तर्गतग्रन्थो घ. पुस्तके नास्ति ।
+
+The text inside parentheses is absent in manuscript घ. The bracketed material names the fourth Suvaha and fifth Vivaha. This is a consequential manuscript omission, not merely a spelling variant. The witness omitting these lines cannot be assigned the missing names by silently inserting Brahmāṇḍa's readings. The earlier positional list of all seven strata remains present.
+
+| Domain | Vāyu 68.114–120 witnesses | Parallel Brahmāṇḍa 2.5.82–88 | Liṅga 1.53.36–39 | Result |
+| --- | --- | --- | --- | --- |
+| Earth → clouds | आवह | आवह | आवह | Stable name |
+| Clouds → Sun | प्रवह | प्रवह | प्रवह | Stable name despite damaged cloud spelling |
+| Sun → Moon | उद्वह | उद्वह | अनुवह | Name variant, same ordered position |
+| Moon → nakṣatras | सुवह (68.117) | संवह | संवह | Genuine transmitted Suvaha reading; 68.117–118 absent in MS घ |
+| Nakṣatras → planets | विवह (68.118); यक्षेभ्यः in one reading | ऋक्षेभ्यः, विवह | विवह | Domain recoverable by preceding position list and parallel; variant ऋक्ष/यक्ष preserved |
+| Planets → Saptarṣi | पराहत (68.119) | अनुवह | परावह | Positive printed name, not assumed OCR correction |
+| Saptarṣi → Dhruva | परिवह | परिवह | परिवह | Stable name |
+
+The Sanskrit/Hindi Tārīnīśa Jhā text and the Sanskrit/English Narinder Sharma edition both preserve सुवह and पराहत (the latter p. 36). Their version of the fourth's stellar expression is नक्षत्रेभ्यः or तथर्क्षेभ्यः, depending on edition. The printed bracket/apparatus identifies an actual strand of transmission missing the two verses. These editions may share a textual lineage; their agreement does not count as multiple independent manuscripts. Preserve each witness's readings and the bracketed status. No assertion is made that Suvaha is necessarily the original Saṃvaha or vice versa, only that they occupy the corresponding fourth position where the passage is present; the epic's direct vehicle-carrying claim applies specifically to its संवह.
+
+Sources: [Vāyu scan-page transcription 618 with apparatus](https://sa.wikisource.org/wiki/पृष्ठम्:वायुपुराणम्.djvu/६१८); [Vāyu Uttarārdha 6](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_६); [Narinder Sharma, vol. 2 p. 36](https://www.explorehinduheritage.in/public/pdf/Vayu%20Purana/Vayu%20Purana%202%20-%20Narinder%20Sharma.pdf#page=38); [Brahmāṇḍa 2.5](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_५); [Liṅga 1.53](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_५३).
+
+For the Mahābhārata wind discourse (CE 12.315.31–52, received 12.328/336), the previous devānām/bhūtānām and javatām/jayatām variants remain valid as separately attested root readings. Nīlakaṇṭha's digital Śāntiparvan index currently stops at 12.200 despite its work-level "complete text" description; the corresponding Vishvasa transcription skips the late Śānti passage as well. The 1901 Ainapure edition containing Sauptika, Strī, Śānti is identified precisely as ASI accession 8999, 846 pages (see [ASI catalogue via Sanskritdocuments](https://sanskritdocuments.org/scannedbooks/ASI_Catalog/Catalog/ASIPage_308.html) and [IGNCA digitized books catalogue](https://ignca.gov.in/PDF_data/ASI_Library_digitized_books.pdf#page=673)); the linked PDF could not be opened in this run. The original Nīlakaṇṭha Śānti gloss on Saṃvaha therefore remains uncollated, not disproven, and no gloss is fabricated. The recovered original Vanaparvan glosses above do not fill that lacuna.
+
+## 5. Speed of mind: use the same compound as a control, not a universal velocity
+
+CE 3.164.35 describes Mātali urging horses मनोमारुतरंहसः, swift as mind/wind. The same expression is attested in terrestrial travel independently: CE 5.135.29 describes Dāruka's horses, and CE 7.137.4 and 9.22.10 contain the same epithet for terrestrial horses/chariots. Therefore the expression is not unique to vehicles traversing celestial domains. If every occurrence were interpreted as the same invariant translational velocity, the same numerical speed would have to be assigned to ordinary chariots as to Indra's celestial vehicle. This is not supported by the narrative. It is a strong internal linguistic falsification of treating the compound by itself as a calibrated value.
+
+Nīlakaṇṭha at vulgate 3.43.32 (CE 3.44.32), discussing mental faculties, makes a direct distinction:
+
+> मनः संकल्पविकल्पात्मकम् ।
+
+Mind is characterized by conception and alternative deliberation, distinct from citta's attention and buddhi's determination. This independently supports the previous Nyāya sequence analysis; it is not a definition of spatial velocity.
+
+Sources: [Arjuna's CE retelling 3.164](https://ambuda.org/texts/mahabharatam/3.164); [terrestrial comparison, CE 5.135](https://ambuda.org/texts/mahabharatam/5.135); [CE 7.137](https://ambuda.org/texts/mahabharatam/7.137); [CE 9.22](https://ambuda.org/texts/mahabharatam/9.22); [Nīlakaṇṭha 3.43.32](https://indike.org/pramana/in.lit.mahabharata.vyasa!nilakantha.3.43).
+
+Even if Aśvin vehicles surpass mind and mind surpasses wind, the comparisons lack a measured distance/time pair and a common operational physical interpretation. A known destination coordinate is not a known trajectory from Arjuna's actual mountain, and the five years of absence are not a one-way flight clock. Arjuna's re-telling contains no numeric outbound duration. The source-specific summit height and the separate Mānasottara radius cannot be substituted for the chariot's actual traveled distance. The earlier solar rates and kṣaṇa trials remain conditional, not reinterpreted as mind speed. The speed of mind in km/s remains mathematically underdetermined. To obtain even a physical upper bound on mind, a calibrated actual velocity of the faster comparative vehicle in the same frame and sense would be required.
+
+
+### 5.4 Dhruva's mind and the celestial wheel: a separate textual lead
+
+Liṅga Purāṇa 1.54.26–30 places Dhruva in the wheel analogy, describes the day as thirty muhūrtas, and then reads:
+
+> गणो मुनिज्योतिषां तु मनसा तस्य सर्पति । अधिष्ठितः पुनस्तेन भानुस्त्वादाय तिष्ठति ॥ ५४.२९ ॥
+
+The subject of *sarpati* (moves/creeps) is *gaṇo munijyotiṣām*, the group of sages' luminaries. *Manasā tasya* is instrumental, “by his mind,” with Dhruva as the contextual referent. This is important evidence for the relation **Dhruva — mind — celestial movement** in the same chapter that treats the solar circuit and Amarāvatī. But the motion asserted by the grammar belongs to the group, not to mind as a propagating object. The thirty-muhūrta day is a celestial-cycle duration, not a measured transit time of mind. Neither the distance travelled by mind nor an independently specified mental travel duration occurs here. Consequently this passage does not supply a numerical speed of mind, or identification of a physical signal or engine. No original Sanskrit commentary specifically glossing 1.54.29 was recovered in this pass.
+
+Source: [Liṅga Purāṇa 1.54, Sanskrit](https://vmlt.in/books/lingapurana/lipur-1-54), especially 26–30.
+
+## 6. Resolution ledger
+
+| Outstanding question | New result | Residual |
+| --- | --- | --- |
+| Direction and summit-city dimensions | East of Manovatī; 10,000 central and 2,500 directional extents; z=84,000 within summit model | City-centre distance not explicit; conditional bounded model provided |
+| Solar-circuit Amarāvatī | Liṅga 1.54 and original Ānandagiri identify the east-Mānasottara station | Same name as eastern Meru city; no stated coordinate transformation |
+| Arjuna's actual destination | Named Amarāvatī, self-luminous; Nīlakaṇṭha confirms distance-based appearance and divine city name | No mountain identification or unique 3D route in the ascent |
+| Propulsion | Horses carry; reins and qualified driver; Nīlakaṇṭha recognizes wind generated by velocity and firm seating | No explicit specific Saṃvaha coupling, fuel, vacuum chamber or technical engine |
+| Vāyu variants | Suvaha and Parāhata positively attested; MS घ omits bracketed 68.117–118 | Full manuscript stemma and late Śānti Nīlakaṇṭha gloss unavailable |
+| Mind velocity | Same mind-wind compound applied to ordinary terrestrial vehicles; no measured speed | No identifiable numerical km/s from these texts |
+
+No claims of modern wormhole, black-hole, superluminal propulsion or global astronomical location are elevated to textual or empirical findings. Previous frozen metrology and source-specific geometry are retained, with the new conditional local summit bounds explicitly distinguished from the existing VDP ring model.
 
 ---
 
