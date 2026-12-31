@@ -1714,6 +1714,148 @@ Synthesis: a newly sourced numeric solar reference and a new explicit body–min
 
 ---
 
+# Solar-rate collation and Vāyu-supported celestial vehicles
+
+31 December 2026 — follow-up to the Aśvin and Arjuna evidence register. A traditional numerical reconciliation is now independently recovered for the mean Mānasottara rate; a distinct Bhāgavata rate remains unresolved. Original Sanskrit, commentary readings and calculations are kept separate.
+
+## 1. The quarter-circuit: direct Sanskrit commentary confirmation
+
+[Bhāgavata 5.21.10](https://vedabase.io/en/library/sb/5/21/10/) — root:
+
+> यदा चैन्द्र्याः पुर्याः प्रचलते पञ्चदशघटिकाभिर्याम्यां सपादकोटिद्वयं योजनानां सार्धद्वादशलक्षाणि साधिकानि चोपयाति ॥
+
+Śrīdhara Svāmī and Viśvanātha Cakravartin both explicitly read the unspecified excess as 25,000, not an inferred correction by a modern calculator:
+
+> साधिकानि पञ्चविंशतिसहस्राधिकानि ॥
+
+Vīrarāghava independently gives that same excess, with the arithmetic by the rule of three (त्रैराशिकगणितेन). [Printed original Sanskrit, p. 495 (PDF page 511)](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=511).
+
+Vijayadhvaja Tīrtha's commentary printed at 5.21.12 reiterates the fourfold quarter calculation, yielding 95,100,000 yojanas. [Printed p. 499 (PDF page 515)](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=515). This is consistent with 5.21.7 and Vāsudeva's interpretation of the devarathāhnya (see previous section). 23,775,000 ÷ 7.5 muhūrtas = 3,170,000 yojanas/muhūrta. This is a solar circuit, not a timing of Arjuna or the Aśvins.
+
+## 2. Śrīdhara's independent reconciliation through Vāyu Purāṇa
+
+[Vāyu Purāṇa 50.120–121 (two-part recension)](https://vishvasa.github.io/purANam/vAyu-purANam/dvi-khaNDa-saMskaraNam/1/50/):
+
+> योजनाग्रान्मुहूर्त्तस्य इमां सङ्ख्यां निबोधत ।
+> पूर्णं शतसहस्राणामेकत्रिंशत्तु सा स्मृता ॥ ५०.१२० ॥
+> पञ्चाशत्तु तथान्यानि सहस्राण्यधिकानि तु ।
+> मौहूर्त्तिकी गतिर्ह्येषा सूर्यस्य तु विधीयते ॥ ५०.१२१ ॥
+
+[Brahmāṇḍa Purāṇa, Pūrvabhāga 21.64–66 (parallel)](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः_२१):
+
+> अंशांशकं तु मेदिन्यां मुहूर्त्तेनैव गच्छति ।
+> योजनाग्रान्मुहूर्त्तस्य इह संख्यां निबोधत ॥ २१.६४ ॥
+> पूर्णे शतसहस्राणामेकत्रिंशाधिकं स्मृतम् ।
+> पंचाशत्तु तथान्यानि सहस्राण्यधिकानि च ॥ २१.६५ ॥
+> मौहूर्त्तिकी गतिर्ह्येषा सूर्यस्य तु विधीयते ।
+
+Both roots give 31 lakhs + 50,000 + an unspecified excess. Śrīdhara's Ātmaprakāśa, in his extended gloss corresponding to Viṣṇu Purāṇa 2.8.27 (digitized record 34.34), quotes the Vāyu verses and explicitly supplies the excess:
+
+> अधिकानि चेति विंशतिसहस्राणीति ज्ञेयम् ।
+
+[Original Sanskrit in Roman transliteration](https://indike.org/pramana/in.purana.visnu!sridhara.34) — Devanagari transliteration above. Thus the rate is 3,100,000 + 50,000 + 20,000 = **3,170,000 yojanas per muhūrta**. Over 30 muhūrtas = **95,100,000**; over 7.5 = **23,775,000**. No constant has been changed. The two Purāṇic parallel texts may share a textual ancestry and are not counted as statistically independent observations.
+
+Important remaining variant: Vāyu 50.123–124 and Brahmāṇḍa 21.69–70 state the southern circuit as nine crores plus forty-five lakhs (94,500,000).
+
+> सर्पते दक्षिणायान्तु काष्ठायां तन्निबोधत ।
+> नवकोट्यः प्रसङ्ख्याता योजनैः परिमण्डलम् ॥ ५०.१२३ ॥
+> तथा शतसहस्राणि चत्वारिंशच्च पञ्च च ।
+> अहोरात्रात्पतङ्गस्य गतिरेषा विधीयते ॥ ५०.१२४ ॥
+
+Śrīdhara's same gloss proposes a further five lakhs by interpreting ca:
+
+> चत्वारिंशच्च पञ्च चेति चकारात् पञ्चलक्षाणि ज्ञेयानि । अन्यथा परिमण्डलापूर्त्तेः ।
+
+Literal sum = 95,000,000 after that addition; a residual 100,000 against 95,100,000 remains. Do not silently supply another lakh or rewrite the received verse. The implied rate and the literal circumference witness are different evidence records.
+
+## 3. The ancient commentary itself flags the 3,400,800 discrepancy
+
+[Bhāgavata 5.21.12](https://vedabase.io/en/library/sb/5/21/12/):
+
+> एवं मुहूर्तेन चतुस्त्रिंशल्लक्षयोजनान्यष्टशताधिकानि सौरो रथस्त्रयीमयोऽसौ चतसृषु परिवर्तते पुरीषु ॥
+
+Bhagavatprasādācārya's original Sanskrit commentary explicitly discusses सौररथभ्रमणम् (rotation of the solar chariot) versus the rotation of the jyotiścakra and the nonagreement of calculations. It does not settle the choice. See the actual printed Sanskrit and its accompanying translation, [p. 500 (PDF page 516)](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=516). The page translation also mentions 2,000 yojanas plus a gavyūh per kṣaṇa; its parenthetical 1.6 seconds is a translator's conversion, not proof that Sāyaṇa uses this clock. Full diplomatic transcription of this dense commentary and its underlying edition remain outstanding.
+
+Jīva Gosvāmī on the same text explicitly specifies the Mānasottara route, not other places:
+
+> मानसोत्तरमार्गे न त्वन्यत्र
+
+The next part distinguishes the route from the shorter one discussed by jyotiḥśāstra. Śrīdhara and Viśvanātha's brief 5.21.12 glosses explain the ritual expression trayīmaya rather than changing the number. [Printed p. 499 (PDF page 515)](https://soolabablog.com/wp-content/uploads/2018/08/commentaries-danavir-goswami.pdf#page=515). These are distinct commentarial responses, not a consensus that both rates refer to different physical frames.
+
+| Witness / model | Yojanas per muhūrta | Yojanas in 30 muhūrtas | Status |
+| --- | ---: | ---: | --- |
+| Bhāgavata 5.21.7, 10–11; Śrīdhara, Vīrarāghava, Viśvanātha, Vijayadhvaja | 3,170,000 | 95,100,000 | Quarter and full circuit agree |
+| Vāyu 50.120–121 and Brahmāṇḍa 21.64–66, with Ātmaprakāśa's 20,000 gloss | 3,170,000 | 95,100,000 | Corroborates mean rate |
+| Vāyu 50.123–124 / Brahmāṇḍa 21.69 literal southern circumference | 3,150,000 (base rate with no extra) | 94,500,000 | Literal variant; distinct scope |
+| Śrīdhara's additional five-lakh circumference gloss | 3,166,666.667 (implied daily mean) | 95,000,000 | Residual 100,000 |
+| Bhāgavata 5.21.12 literal | 3,400,800 | 102,024,000 | +6,924,000 (+7.280757%) |
+
+At the literal 5.21.12 rate a 95,100,000-yojana circuit would take 27.964008 muhūrtas, rather than 30. A single fast muhūrta plus 29 at 3,162,041.379 yojanas/muhūrta could reproduce the daily total mathematically; the verse does not establish that piecewise schedule. No time dilation or different muhūrta convention is demonstrated.
+
+## 4. Multi-rate motion and the rotating reference system
+
+[Viṣṇu Purāṇa 2.8.39–42 root and Śrīdhara Ātmaprakāśa](https://indike.org/pramana/in.purana.visnu!sridhara.34) distinguish the rotating hub and outer part of a potter's wheel, Dhruva retaining its location, and differences in daytime/nighttime motion.
+
+> कुलालचक्रनाभिस्तु यथा तत्रैव वर्तते ।
+> ध्रुवस्तथा हि मैत्रेय तत्रैव परिवर्तते ॥ २.८.४० ॥
+> उभयोः काष्ठयोर्मध्ये भ्रमतो मण्डलानि च ।
+> दिवा नक्तं च सूर्यस्य मन्दा शीघ्रा च वै गतिः ॥ २.८.४१ ॥
+> मन्दाह्नि यस्मिन्नयने शीघ्रा नक्तं तदा गतिः ।
+> शीघ्रा निशि यदा चास्य तदा मन्दा दिवा गतिः ॥ २.८.४२ ॥
+
+Śrīdhara explicitly discusses differing rāśi measures despite the sameness of the day-night path — अहोरात्रगम्यमार्गस्य समानत्वेऽपि राशिप्रमाणभेदात् (transliterated from record 34.36). This admits a distinction between local/segment motion and the whole circuit within that textual model; it does not resolve 5.21.12 automatically. A rotating reference system with different rates is not a measured spacetime metric, and does not identify Meru or Dhruva with a galactic black hole.
+
+## 5. A specific named Vāyu-supported celestial transport mechanism
+
+[Viṣṇu Purāṇa 2.12.24–28, critical edition](https://indike.org/pramana/in.purana.visnu*crit.2.12) — sequential original Sanskrit, Devanagari transliteration of the Roman edition:
+
+> एते मया ग्रहाणां वै तवाख्याता रथा नव ।
+> सर्वे ध्रुवे महाभाग प्रबद्धा वायुरश्मिभिः ॥ २.१२.२४ ॥
+> ग्रहर्क्षताराधिष्ण्यानि ध्रुवे बद्धान्यशेषतः ।
+> भ्रमन्त्युचितचारेण मैत्रेयानिलरश्मिभिः ॥ २.१२.२५ ॥
+> यावन्त्यश्चैव तारास्तास्तावन्तो वातरश्मयः ।
+> सर्वे ध्रुवे निबद्धास्ते भ्रमन्तो भ्रामयन्ति तम् ॥ २.१२.२६ ॥
+> तैलपीडा यथा चक्रं भ्रमन्तो भ्रामयन्ति वै ।
+> तथा भ्रमन्ति ज्योतींषि वातविद्धानि सर्वशः ॥ २.१२.२७ ॥
+> अलातचक्रवद्यान्ति वातचक्रेरितानि तु ।
+> यस्माज्ज्योतींषि वहति प्रवहस्तेन स स्मृतः ॥ २.१२.२८ ॥
+
+The text specifies nine graha chariots connected to Dhruva through vāyu-raśmis; stars and celestial stations follow their proper courses; the oil-press and whirling firebrand are analogies; the carrying Vāyu is explicitly named Pravaha. The coupling is reciprocal in 2.12.26 (the revolving links also cause Dhruva to revolve). It is not a statement that an ordinary atmospheric jet or vacuum suction transports Arjuna.
+
+Viṣṇucittīya (digital record 34.22–28, [original Sanskrit](https://indike.org/pramana/in.purana.visnu!visnucitta.34)) glosses dhiṣṇyāni as vimānāni (धिष्ण्यानि विमानानि) and relates ucitacāra to differing graha motions, citing Kūrma Purāṇa; it does not identify these vehicles as Arjuna's chariot. The digitized Śrīdhara chapter indexing is imperfect; a verse-aligned commentary on 2.12.24–28 has not been verified there. Ratnagarbha's catalogue was located but not a usable verse-level reading.
+
+[Bhāgavata 5.23.3](https://vedabase.io/en/library/sb/5/23/3/) independently describes Dhruva-supported celestial groups propelled by Vāyu, with the comparison to clouds and falcons:
+
+> ध्रुवमेवावलम्ब्य वायुनोदीर्यमाणा आकल्पान्तं परिचङ्क्रमन्ति नभसि
+
+This concerns recurring internal celestial circulation rather than crossing Brahmāṇḍa. It corroborates the relevance of a Vāyu-carried motion model but does not establish the same Vāyu as Nityānandamuni's boundary-crossing carrier.
+
+## 6. Apply the distinction to Arjuna, Aśvins, and manojava
+
+[Bhāgavata 10.89.46–50](https://vedabase.io/en/library/sb/10/89/50/) has the divine chariot, named horses losing direction in darkness, Kṛṣṇa sending his own disc forward and the disc opening the way. In 10.89.50, मनोजवं qualifies सुदर्शनम्, not the chariot:
+
+> तमः सुघोरं गहनं कृतं महद्
+> विदारयद् भूरितरेण रोचिषा ।
+> मनोजवं निर्विविशे सुदर्शनं
+> गुणच्युतो रामशरो यथा चमूः ॥ ५० ॥
+
+The chariot follows a route cleared by a mind-swift luminous instrument: route-enabling support, not a stated propulsion speed of the chariot. Compare the precise terms without conflation:
+
+| Narrative/model | Mobile entity | Supporting entity or operation | Route or speed evidence |
+| --- | --- | --- | --- |
+| Arjuna and Kṛṣṇa, Bhāgavata 10.89.46–56 | Divine chariot, horses, passengers | Sudarśana sent ahead; Kṛṣṇa's yogic power | Crosses Lokāloka, darkness, light and water; disc is manojava; no timed distance |
+| Harivaṃśa, Ś1 variant *1135 | The journey and return | Yogaśakti in this manuscript | Explicit shortened traversal; no numerical interval |
+| Aśvin Ṛgveda 1.118.1 | Aśvin ratha | Wind/bird-like travel comparison | Chariot faster than mind; Sāyaṇa's one-kṣaṇa jagat circuit lacks a calibrated length or time |
+| Viṣṇu Purāṇa 2.12.24–28 | Graha chariots / celestial stations | Pravaha, vāyu-raśmi, Dhruva linkage | Recurrent motion; not a boundary crossing |
+| Bṛhadāraṇyaka 3.3.2, Nityānandamuni | Pārikṣita travellers | Falcon-form Indra hands over to Vāyu; Vāyu takes them into itself | Narrow opening at the cosmic boundary; no measured transit |
+| Bhāgavata 11.15.21, Śrīdhara and Madhva witnesses | Yogin's body | Mind, following Vāyu, dhāraṇā | Mind-directed bodily travel; no numeric rate |
+| Bhāgavata 3.23.12 | Kardama's vimāna | Yoga; explicitly kāmaga | Will-directed vehicle, not a timed inter-universe trajectory |
+
+**Result.** There is now a directly attested Purāṇic distinction between celestial trajectory support (Pravaha/Dhruva) and exceptional passage support (Sudarśana or the Vāyu carrier in other texts). The shared language of mind-speed does not imply one mechanism. No explicit source recovered says Arjuna's chariot enters a Vāyu suction chamber or uses the specific Pravaha linkage. Sāyaṇa's jagat and kṣaṇa remain uncalibrated; the numeric solar mean cannot be substituted for mind-speed. A traversable shortcut, black-hole or field-guided transport analogy remains speculative, not verified physics. No changes to frozen spatial coordinates, yojana standards, earlier Arjuna witnesses or the exclusions of Mārkaṇḍeya and Indradyumna.
+
+---
+
+
 # Yogaśakti and shortened travel: manuscript and mechanism audit
 
 ## 1. The two questions: path and elapsed time
