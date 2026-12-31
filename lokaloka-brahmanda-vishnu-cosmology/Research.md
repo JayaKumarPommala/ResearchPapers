@@ -33,7 +33,7 @@ Sātvata Tantra, as quoted in Caitanya-caritāmṛta, Madhya 20.251 and Rūpa Go
 
 [Quoted Sanskrit — CC Madhya 20.251](https://vedabase.io/en/library/cc/madhya/20/251/) · [Laghu-bhāgavatāmṛta 1.2](https://indike.org/pramana/in.sampradaya.vaisnava.gaudiya.siddhanta.bhagavata.laghubhagavatamrta.1.2)
 
-The operative terms are महतः स्रष्टृ (creator of mahat), अण्डसंस्थितम् (situated within the egg), and सर्वभूतस्थम् (situated in all beings). The independent Sātvata Tantra manuscript was not established in this investigation. The names and the exact threefold assignment belong to the systematic Gauḍīya model.
+The operative terms are महतः स्रष्टृ (creator of mahat), अण्डसंस्थितम् (situated within the egg), and सर्वभूतस्थम् (situated in all beings). A standalone Sanskrit edition has now been located (see variant audit); an independent manuscript apparatus and the archetypal wording have not been established. The names and the exact threefold assignment belong to the systematic Gauḍīya model.
 
 | Form | Associated water / abode | Position and function |
 |---|---|---|
@@ -154,7 +154,7 @@ This Upapurāṇa supplies an unusually useful directional and quantitative witn
 
 - 1.6.18–21: Lokāloka is 10,000 yojanas in height and width; the Sun, Moon, planets and stars do not go beyond it.
 - 1.6.22: दर्भोदकसमुद्रस्तु लोकालोकं समन्ततः — Darbhodaka surrounds Lokāloka; the dark water context is important. The identity of Darbhodaka with Garbhodaka is not established.
-- 1.6.23–27: the text gives niyuta-based measurements, including a measure from Meru to the far shore of Garbhodaka (मेरुमध्यात्समुद्रस्य पारं गर्भोदकस्य तु). The transmitted readings and niyuta unit require independent verification. If niyuta = 100,000, three crore plus fifteen niyuta gives 31,500,000 yojanas. Do not treat this conditional result as a fixed radius.
+- 1.6.23–27: the text gives niyuta-based measurements, including a measure from Meru to the far shore of Garbhodaka (मेरुमध्यात्समुद्रस्य पारं गर्भोदकस्य तु). The independent arithmetic in the new reconstruction supports niyuta = 100,000 and a 31,500,000-yojana outer extent under the stated ring-width and gold-tract assumptions; the transmitted readings remain subject to collation.
 - 1.6.28: a Viṣṇuloka in the salt-ocean context east of Meru.
 - 1.6.35–39: Kṣīrārṇava, Śvetadvīpa, the Lord with Lakṣmī reclining on Śeṣa, rainy-season yoganidrā, and a 25,000-yojana maṇḍala. Directional readings are not uniform across direct witness and later quotation.
 
@@ -204,7 +204,7 @@ The difference from 500 million is 3.4 million, or 1.7 million on each side. Thi
 
 ## Textual controls
 
-Viṣṇucitta's 126.75 million measure is a different geometry and must not be averaged with Viśvanātha's results. The present study identifies accessible editions and commentarial snippets, not a full manuscript apparatus. Further work must read complete commentaries in context before freezing spatial dimensions.
+Viṣṇucitta's 126.75 million measure is a different geometry and must not be averaged with Viśvanātha's results. The reconstruction section now compares independent commentarial geometries, with assumptions and residuals. Full manuscript collation remains outstanding.
 
 ---
 
@@ -256,7 +256,7 @@ Working convention inherited from the user's metrological research: 1 yojana = 1
 | Viṣṇu / Viṣṇudharmottara Lokāloka width and height | 10,000 | 146,000 | Different claim from Bhāgavata mountain measure |
 | Śvetadvīpa maṇḍala, Viṣṇudharmottara | 25,000 | 365,000 | Meaning of maṇḍala not resolved as radius |
 | Śvetadvīpa, attributed Brahmāṇḍa quotation | 100,000 | 1,460,000 | Quoted, independent locus pending |
-| Garbhodaka shore, conditional niyuta | 31,500,000 | 459,900,000 | Unit and reading provisional |
+| Garbhodaka shore, conditional niyuta | 31,500,000 | 459,900,000 | Internally closed under stated assumptions; textual collation remains |
 | Bhāgavata quarter measure / Viśvanātha | 125,000,000 | 1,825,000,000 | Not automatically radius |
 | Viṣṇucitta's Meru-to-exterior measure | 126,750,000 | 1,850,550,000 | Distinct model |
 | Sun-to-aṇḍa measure, Bhāgavata | 250,000,000 | 3,650,000,000 | Context of 5.20.43 |
@@ -305,16 +305,16 @@ This register is a source-location audit across the conventional eighteen Mahāp
 | Viṣṇu | [2.4](https://nithinpalal.com/granthalaya/purana/vishnu/2-4), 2.8 commentaries — direct cosmography. |
 | Śiva | [Umā-saṃhitā 18.75–76](https://soolabablog.com/wp-content/uploads/2018/05/shiva-purana-cosmography-iii-8-22.pdf#page=46) — secondary witness; 1,000/10,000 variation requires Sanskrit comparison. |
 | Bhāgavata | [5.20](https://indike.org/pramana/in.purana.bhagavata.5.20), 5.23, 3.8, 3.26, 3.11, 10.1, 10.14, 10.89 — direct principal evidence. |
-| Nārada | Original relevant locus pending; don't substitute Nārada Pāñcarātra. |
+| Nārada | 1.3.41–45; 1.13.29; 1.16.53 — original Sanskrit located; see variant audit. Not Nārada Pāñcarātra. |
 | Mārkaṇḍeya | [54.1–3](https://indike.org/pramana/in.purana.markandeya.54.1-3) — inquiry about Lokāloka. |
 | Agni | [119.27–28](https://indike.org/pramana/in.purana.agni.119) — located cosmography. |
 | Bhaviṣya | [1.133.21](https://www.wisdomlib.org/hinduism/book/bhavishya-purana-sanskrit/d/doc1260394.html) — lexical locus only; no complete spatial assignment. |
 | Brahmavaivarta | [3.42.46–51](https://indike.org/pramana/in.purana.brahmavaivarta%2Agurumandalseries1957.3.42), Prakṛti 3 and 4.131 — nested creation and Śvetadvīpa. |
 | Liṅga | [70.65–66](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_७०) — direct Lokāloka locus. |
-| Varāha | Relevant original passage pending. |
+| Varāha | 66.3; 72.8; 74–75; 85–88 — Sanskrit located; Gomeda/Puṣkara sequence. |
 | Skanda | [6.1.80.27](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc798941.html) — Śvetadvīpa/Kṣīroda. |
-| Vāmana | Relevant original passage pending. |
-| Kūrma | Relevant original passage pending. |
+| Vāmana | 6.67–70; 34.57–62; 58.4–5 — original Sanskrit, milk ocean and Śvetadvīpa. |
+| Kūrma | 1.48.12–18 — original Sanskrit, 10,000 wall and shell enclosing darkness. |
 | Matsya | [124.83–84, 96](https://www.sanskritsahitya.org/matsyapuranam/124) — solar boundary and guardians. |
 | Garuḍa | [1.54](https://eternalraga.com/en/scriptures/puranas/garuda-purana/1/54) — concentric order and fifty-crore measure, variation in oceans. |
 | Brahmāṇḍa | [1.3.31](https://indike.org/pramana/in.purana.brahmanda.1.3), [1.1.73](https://indike.org/pramana/in.purana.brahmanda.1.1.73), [1.21](https://indike.org/pramana/in.purana.brahmanda.1.21) — containment and boundaries. |
@@ -327,7 +327,7 @@ This register is a source-location audit across the conventional eighteen Mahāp
 | Devī Bhāgavata | [8.14](https://dharmagranth.dev/scripture/devibhagavat/chapter/206/) — Lokāloka; [9.3](https://satishsanthanam.bitbucket.io/datafiles/B09/C03/9.3.html) — Mahāvirāṭ/Kṣudravirāṭ. |
 | Viṣṇudharmottara | [1.6](https://indike.org/pramana/in.purana.upa.vaisnava.visnudharmottara.1) — oceans, directions, dimensions. |
 | Mahābhārata | [12.323.23](https://indike.org/pramana/in.lit.mahabharata.vyasa.narayaniya.12.323.23) — Śvetadvīpa north of Kṣīroda. |
-| Sātvata Tantra | [Quoted three-Puruṣa verse](https://vedabase.io/en/library/cc/madhya/20/251/); standalone witness pending. |
+| Sātvata Tantra | [Quoted three-Puruṣa verse](https://vedabase.io/en/library/cc/madhya/20/251/); standalone Paṭala 1 Sanskrit witness located; three readings retained in variant audit. |
 | Laghu-bhāgavatāmṛta | [1.2](https://indike.org/pramana/in.sampradaya.vaisnava.gaudiya.siddhanta.bhagavata.laghubhagavatamrta.1.2); synthesis and source quotations. |
 | Brahma-saṃhitā | [5.48](https://vedabase.io/en/library/bs/5/48/) — duration associated with breath. |
 | Caitanya-caritāmṛta | [Ādi 5](https://vedabase.io/en/library/cc/adi/5/) and [Madhya 20](https://vedabase.io/en/library/cc/madhya/20/) — systematic theological mapping. |
@@ -335,9 +335,132 @@ This register is a source-location audit across the conventional eighteen Mahāp
 
 ---
 
+# Three-dimensional reconstruction and numerical closure
+
+## Coordinate conventions and what can be solved
+Use yojanas, not kilometres, for all geometry. Let Meru be the origin of the horizontal bhu-maṇḍala section; +x east, +y north, +z above the chosen reference plane. Define r = √(x²+y²). A ring [a,b] is the domain a ≤ r ≤ b, not a unique point. The plane z=0, circular symmetry, and spherical rendering of an egg with equal axial and transverse measures are modelling conventions. The texts do not specify a universal astronomical Cartesian frame. Neither the outer shell's thickness nor the coordinates of the divine body may be invented.
+
+## Viṣṇudharmottara 1.6: internally closed geometry
+The direct Sanskrit chapter gives Jambū's central radius of 50,000, a sequence of lands and seas, fresh water beyond Puṣkara, a golden tract, a mountain 10,000 high and wide (1.6.18), and the dark outer ocean (1.6.22–26). In this witness the ocean beyond Śāka is milk, not the Bhāgavata sequence. Verse 8 omits some intermediate links; Varāha 88 independently confirms the Gomeda–sugarcane ocean–Puṣkara order. The exact missing wording is not restored.
+
+[Viṣṇudharmottara 1.6, original Sanskrit](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_००६) · [Varāha 88, original Sanskrit](https://github.com/vishvAsa/purANam_vaiShNavam/blob/content/varAha-purANam/088.md)
+
+| Ring / boundary | Inner r (yojanas) | Outer r (yojanas) |
+|---|---:|---:|
+| Jambū | 0 | 50,000 |
+| Salt | 50,000 | 150,000 |
+| Śāka | 150,000 | 350,000 |
+| Milk (Kṣīroda) | 350,000 | 550,000 |
+| Kuśa | 550,000 | 950,000 |
+| Ghee | 950,000 | 1,350,000 |
+| Krauñca | 1,350,000 | 2,150,000 |
+| Curds | 2,150,000 | 2,950,000 |
+| Śālmala | 2,950,000 | 4,550,000 |
+| Surā | 4,550,000 | 6,150,000 |
+| Gomeda | 6,150,000 | 9,350,000 |
+| Sugarcane (parallel witness) | 9,350,000 | 12,550,000 |
+| Puṣkara | 12,550,000 | 18,950,000 |
+| Fresh water | 18,950,000 | 25,350,000 |
+| Golden tract, additive reading | 25,350,000 | 25,390,000 |
+| Lokāloka wall | 25,390,000 | 25,400,000 |
+| Dark outer water | 25,400,000 | 31,500,000 |
+
+The dyadic sequence gives R(seven lands and seas) = 50,000 + 100,000 + 2 × Σ(k=1…6) 100,000·2ᵏ = 25,350,000. Mānasottara is in Puṣkara, model midpoint r = 15,750,000; 1.6.10 gives 50,000 for its extent and height under the inferred niyuta.
+
+Verse 1.6.18: **अयुतं योजनानां तु विस्तरेणोच्छ्रयेण च** (10,000 in width and height). Read 1.6.16–17 additively as 20,000 + 10,000 + 5,000 + 5,000. Then the outer face of Lokāloka is 25,400,000, not Brahmāṇḍa itself.
+
+Let N denote the value of niyuta. Verse 23 gives the surrounding Darbhodaka as 61N; verses 25–26 give the Meru-to-Garbhodaka far shore as 30,000,000 + 15N. Test the same outer extent:
+
+**25,400,000 + 61N = 30,000,000 + 15N**
+
+**46N = 4,600,000; N = 100,000; R = 31,500,000 yojanas; residual = 0.**
+
+This is a conditional internal closure, not a free fit of astronomical units. It supports interpreting the two ocean names as co-referential radial extents in this chapter. It does not prove their textual identity: the witness has दर्भोदक in verse 22 and गर्भोदक in verse 25, and the text of verses 26–27 is visibly lacunose. The initial ring widths and additive gold reading are necessary assumptions; the result is a consistency check, not an independent manuscript collation. Verse 24 equates axial and transverse extent; if the far shore is the inner shell and the egg is spherical, its inner diameter is 63,000,000 yojanas. At unchanged 14.6 km/yojana, R = 459,900,000 km and D = 919,800,000 km. Shell thickness remains unknown.
+
+## Three Puruṣas: regions, not fabricated points
+| Form or abode | Spatial constraint | Precision |
+|---|---|---|
+| Kāraṇodakaśāyī | Outside individual eggs, in the causal ocean of the three-Puruṣa model | No global radius, origin, egg spacing or coordinates |
+| Garbhodakaśāyī | Inside an individual egg; reclining in creation water; lotus-born Brahmā | No unique (x,y,z); do not automatically equate VDP's outer dark annulus with his reclining site |
+| Kṣīrodakaśāyī / milk-ocean abode, VDP 1.6.35–39 | East of Meru, within r = 350,000–550,000 in this model | At r = 450,000, θ = 0, z = 0 only as illustrative midpoint; height unknown |
+| Kṣīrodakaśāyī antaryāmin | Present in all beings | Distributed theological presence, not a point mass |
+| Śvetadvīpa, VDP 1.6.38–39 | Same eastern milk-ocean sector; maṇḍala measure 25,000 | Shape, meaning of extent, z and exact centre unspecified |
+| Salt-ocean Viṣṇuloka, VDP 1.6.28–34 | East within r = 50,000–150,000 | Distinct yoganidrā abode, not equated with any named Puruṣa |
+| Vaijayanta, VDP 1.6.46–54 | Northeast milk-ocean sector; mountain length, width and height 10,000 | Midpoint northeast illustrative (318,198; 318,198; unknown z); distinct named location |
+
+VDP's **मेरोस्तु पूर्वदिग्भागे मध्ये क्षीरार्णवस्य तु** (1.6.35) fixes direction and relative location, not the exact centre of a circle or a height. The subsequent island is in the same direction (1.6.38). In contrast, Mahābhārata's north of the milk ocean is referenced to the ocean itself; Rūpa's south reading is preserved separately. These must not be averaged into one direction.
+
+## Independent commentary models, not one averaged map
+All coordinates below are in million yojanas (M). In the Bhāgavata and Viṣṇu models below the working cross-sectional diameter is 500 M and the reference shell-interior radius 250 M. The ring sequence and gold tract are separately interpreted by each commentator.
+
+| Witness / model | Lokāloka inner r | Lokāloka outer r | Height | Dark region to shell |
+|---|---:|---:|---:|---|
+| Viṣṇudharmottara conditional closure | 25.390 | 25.400 | 0.010 | 25.400–31.500 |
+| Viśvanātha on Bhāgavata 5.20.38 | 41.100 | 166.100 | 125 | 166.100–248.300; 1.700 residual to r=250 |
+| Gaṅgāsahāya on Bhāgavata 5.20.38 | Not separated | 125 (boundary convention) | Not fixed by this arithmetic | 125–250 |
+| Śrīdhara on Viṣṇu 2.4.94–96, first-width reading | 126.750 | 126.760 | 0.010 | 126.760–250 |
+| Viṣṇucitta on Viṣṇu 2.4 | 126.740 (inferred using 0.010 width) | 126.750 | 0.010 under common base reading | 126.750–250 |
+
+Viśvanātha: R(Mānasottara) = 15.75; R(fresh-water sea outer face) = 25.35; gold tract = 15.75; thus wall inner edge = 41.10. His 125-M width and height yield outer edge 166.10; dark region width 82.20 leads to 248.30. Do not fill the 1.70-M residual with an invented layer. [Sanskrit gloss in 5.20.38 witness](https://vedabase.io/en/library/sb/5/20/38/).
+
+Gaṅgāsahāya's Anvitārthaprakāśikā: Meru to Lokāloka and Lokāloka to the egg's shell each measure twelve and a half crore; the commentary includes the two mountains in the associated ground measures. The boundary at 125 is therefore a convention, not an assertion of a zero-width physical mountain. [Original Sanskrit gloss](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.125.59).
+
+Śrīdhara on Viṣṇu 2.4: in the first model the internal lands/seas diameter is 50.70 M, golden tract on each side 101.40 M, then the two sides of a 0.010-M wall: diameter 253.52 M; dark-region combined width 246.48 M, exactly closing 500 M. An additional height reading and alternate golden-tract interpretation are recorded as variants rather than mixed in the displayed first-width model. Viṣṇucitta gives the Meru-to-Lokāloka exterior measure 126.75 M; subtracting the 10,000 width to place the inner edge is a reconstruction convention. [Original Sanskrit commentary witnesses](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/shrIdhara-viShNu-chittau/2/04_plaxa-shAlmalAdi-dvIpa-varNanam/).
+
+## Garbhodaka: distinguish geometrical traditions
+The Bengali Caitanya-caritāmṛta Ādi 5.94–98 supplies an equal length/breadth of 50 crore and a half-egg filled with water. In a centred spherical visualization this may be represented by x²+y²+z² ≤ (250 M)² and z ≤ 0, with the other half for the worlds. The choice of z=0 cutting plane is illustrative, not an independently textually measured altitude. This is later Bengali testimony, not a Sanskrit Purāṇa or a proof of an exact spherical volume. [Original Bengali/IAST witness](https://vedabase.io/en/library/cc/adi/5/96/).
+
+The Sanskrit Yatīndramatadīpikā 69–72 has the enclosure sequence **तदन्धतमो गर्भोदकेन । तदण्डकटाहेन ।** Its Garbhodaka encloses dark space before the egg's shell, a different construction from the half-filled egg, and the plane/extent descriptions must be read in context. [Original Sanskrit text in printed edition](https://www.estudantedavedanta.net/Yatindramatadipika%20of%20Srinivasacharya%20-%20Swami%20Adidevananda.pdf#page=123). The 50- and 100-crore measures must not be conflated. VDP's dark annulus can be compared with this type of enclosure, but neither gives a precise position of Garbhodakaśāyī's body. The causal ocean remains outside the per-egg coordinate system.
+
+---
+
+# Sanskrit variant and commentary audit
+
+## Direct Purāṇic witnesses newly located
+| Text and locus | Original Sanskrit key phrase or reading | What is established |
+|---|---|---|
+| Nārada 1.3.41–45 | लोकालोकश्च भूम्यन्ते | Lokāloka at edge of the land; Meru-centred oceans; milk beyond Śāka, distinct from Bhāgavata |
+| Nārada 1.13.29; 1.16.53 | क्षीरोदस्योत्तरं तीरम् | Kṣīroda abode; gods reach north shore to address Mahāviṣṇu, which need not mean the technical causal-ocean form |
+| Varāha 66.3; 72.8; 74–75; 85–88 | श्वेतद्वीपं गतः पूर्वं नारदः; सकललोकालोकव्यापी | Narada's visit and worship, pervasive Nārāyaṇa, independent Gomeda/sugarcane/Puṣkara sequence; ocean order not identical to VDP |
+| Vāmana 6.67–70; 34.57–62; 58.4–5 | श्वेतद्वीपनिवासी यः; यत्रास्ते शेषपर्यङ्के चतुर्मूर्तिर्जनार्दनः | Cosmic egg, milk ocean, Śvetadvīpa, Śeṣa couch and fourfold Janārdana; Trikūṭa rises from ocean; no fixed galactic coordinate |
+| Kūrma 1.48.12–18 | योजनानां सहस्राणि दश; तमश्चाण्डकटाहेन | Explicit 10,000 Lokāloka height and equal width; darkness within shell; many eggs with fourteen worlds and seven tenfold coverings |
+| Śiva Umā 5.18.75–76 | सहस्राण्यचलो हि सः; योजनायुतविस्तृतः | Two accessible Sanskrit witnesses preserve the same wording; width explicitly 10,000; height as many thousands, read with Kūrma and Viṣṇu parallels |
+
+[Nārada GRETIL Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm) · [Varāha 88 Sanskrit](https://github.com/vishvAsa/purANam_vaiShNavam/blob/content/varAha-purANam/088.md) · [Vāmana GRETIL Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAmanapurANa1-69.htm) · [Kūrma 1.48 Sanskrit](https://nithinpalal.com/granthalaya/purana/kurma/1-48) · [Śiva Umā 5.18 Sanskrit, witness 1](https://www.transliteral.org/pages/z201012194012818/view) · [Witness 2](https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_५_(उमासंहिता)/अध्यायः_१८).
+
+The Śiva height wording does not unambiguously state 1,000. Its width is an ayuta (10,000); the equal-height reading of 10,000 is supported by independent parallels, not by silently emending Śiva. The accessible Vāmana GRETIL text spans chapters 1–69; absence of a located Lokāloka match there is not proof of absence in other recensions or supplements.
+
+## Three-Puruṣa wording: independent Sātvata witness, three readings
+A separately published Sātvata Tantra Sanskrit text (romanized) is now located. Paṭala 1.30 has dvitīyaṃ tu anu-saṃsthitam (transliterated from the printed romanization), while Laghu-bhāgavatāmṛta 1.2.8.p2 has dvitīyaṃ tantu-saṃsthitam and CC Madhya 20.251 has dvitīyaṃ tv aṇḍa-saṃsthitam. The Jīva Paramātma-sandarbha §2 text also transmits a tantu reading, attributing the verse to a nāradīya tantra. Different printed witnesses must remain distinct.
+
+| Witness | Reading (normalized display, not critical emendation) |
+|---|---|
+| Sātvata Tantra 1.30 | द्वितीयं तु अनु-संस्थितम् |
+| Laghu-bhāgavatāmṛta 1.2.8.p2 | द्वितीयं तन्तु-संस्थितम् |
+| Caitanya-caritāmṛta Madhya 20.251 | द्वितीयं त्वण्ड-संस्थितम् |
+
+[Sātvata Tantra Sanskrit romanization, Paṭala 1](https://veda.harekrsna.cz/library/Satvata_tantra_sa_en.pdf) · [Laghu-bhāgavatāmṛta 1.2.8.p2](https://indike.org/pramana/in.sampradaya.vaisnava.gaudiya.siddhanta.bhagavata.laghubhagavatamrta.1.2.8.p2) · [Jīva, Paramātma-sandarbha original Sanskrit](https://ignca.gov.in/sanskrit/3_paramatma_sandarbha.pdf) · [CC Madhya 20.251](https://vedabase.io/en/library/cc/madhya/20/251/).
+
+The separately transmitted Paṭala 1.33–34 describes the interior extent of fifty crore, seven tenfold coverings and Puruṣa's entry. Verse 1.33 does not explicitly repeat the unit; the yojana attribution is contextual. Verses 37–38 give fourteen worlds and verse 40 the sustaining inner-controller relationship. This independently corroborates the functional inside-egg interpretation without requiring the uncertain original reading of verse 30 to be reconstructed from one later quotation. A standalone edition is now located; a historical manuscript apparatus and the archetypal reading are not established.
+
+## Śvetadvīpa quotation and direction variants
+Rūpa Laghu-bhāgavatāmṛta 1.2.34 identifies the milk-ocean Viṣṇu as an expansion of Garbhodakaśāyī. 1.2.39–41 preserves a south-direction source; 1.2.43–44 quotes a Brahmāṇḍa attribution with a golden island extent of 100,000; 1.2.45 preserves the north-of-milk-ocean tradition; 1.2.46 attributes the pure-water north reading to Padma. The independent exact Brahmāṇḍa and Padma loci remain unlocated; direct Padma 6.237.1–2 supports Hari's Śvetadvīpa residence, not that specific direction. Distinguish the 25,000 maṇḍala in VDP from the 100,000 attributed Brahmāṇḍa extent. [Rūpa's Sanskrit](https://indike.org/pramana/in.sampradaya.vaisnava.gaudiya.siddhanta.bhagavata.laghubhagavatamrta.1.2) · [Padma 6.237](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit).
+
+## Remaining genuine limits
+- The VDP 61/15-niyuta equation is solved conditionally. Its lacunose verses, Darbhodaka/Garbhodaka spelling, golden-tract reading, and applicability across editions still require manuscript-level collation.
+- Exact attributed Brahmāṇḍa/Padma Śvetadvīpa quotation loci and Nārada Pāñcarātra chapter numbering are not yet independently established.
+- The Sātvata Paṭala 1.30 variants are documented, not resolved to a single archetype. Other commentarial editions, including alternate Śrīdhara numerical readings, remain to be collated comprehensively.
+- All eighteen Mahāpurāṇas' relevant evidence is registered at the level actually inspected; this is not a manuscript-complete survey. No missing Sanskrit was reconstructed from translations.
+- Precise three-dimensional boundaries in a mathematical model are possible; exact locations for the divine bodies, causal ocean extent, shell thickness, absolute height of Śvetadvīpa, and coordinates in observed galactic space are underdetermined. No black-hole or Galactic-centre identity follows from the original Sanskrit. The 14.6 km/yojana baseline is unchanged. No 60× scale factor has been introduced.
+
+---
+
 # Findings and unresolved questions
 
 ## Findings retained
+
+- The conditional Viṣṇudharmottara 1.6 reconstruction now gives niyuta = 100,000 and a zero-residual outer extent of 31,500,000 yojanas; separate commentary models remain distinct.
+- A standalone Sātvata Tantra Sanskrit witness and direct Sanskrit passages in Nārada, Varāha, Vāmana and Kūrma are now located; uncertain original readings remain distinguished.
 
 - Lokāloka is contained in Brahmāṇḍa (Brahmāṇḍa 1.3.31); the boundary of illumination is not identical to the egg's shell.
 - Sātvata Tantra's quoted threefold formulation distinguishes creator of mahat, the one situated within each egg, and the one present in all beings. Later Gauḍīya writings associate these with Kāraṇodaka, Garbhodaka and Kṣīrodaka.
@@ -350,11 +473,11 @@ This register is a source-location audit across the conventional eighteen Mahāp
 
 ## Next investigations
 
-1. Complete independent original Sanskrit searches in Nārada, Varāha, Vāmana and Kūrma; check the Śiva numerical variant; collate all other located loci and editions.
-2. Locate the separately transmitted Sātvata Tantra witness and the exact Brahmāṇḍa/Padma verses quoted by Rūpa; label quotation variants.
-3. Resolve Garbhodaka versus Darbhodaka, niyuta's value and the direction variants in Viṣṇudharmottara.
-4. Reconstruct separate 3D geometries from Śrīdhara, Viṣṇucitta, Viśvanātha and other original commentaries, with every coordinate and dimensional convention documented.
+1. Direct Sanskrit loci in Nārada, Varāha, Vāmana and Kūrma are now located; the Śiva reading is compared. Remaining: manuscript and recension collation.
+2. Standalone Sātvata witness located; three readings documented. Locate the exact independent Brahmāṇḍa/Padma verses quoted by Rūpa.
+3. Conditional numerical closure obtained for VDP; collate ocean names, lacunae and direction variants against additional editions.
+4. Separate 3D models now reconstructed from Śrīdhara, Viṣṇucitta, Viśvanātha, Gaṅgāsahāya and VDP. Preserve explicit assumptions; verify remaining textual variants.
 5. Test the Dhruva and stellar hierarchy from the original texts before introducing a galactic model. Derive any 60× relation independently.
 6. Keep textual claims, metrological conversion and astrophysical hypotheses in separate ledgers. Do not change constants or choose geometry to produce a desired match.
 
-**Status:** archival baseline of the research identified so far. No manuscript-complete or all-Purāṇa-complete claim is made.
+**Status:** expanded Sanskrit evidence register and independently modelled 3D reconstruction; no manuscript-complete or all-Purāṇa-complete claim is made.
