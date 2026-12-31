@@ -25,6 +25,7 @@ These five focused chapters bring the source passages and the two research chain
 - [5. Chāndogya 8.4 → Maitrāyaṇīya 6.15 → Brahmaloka and the distinction between ordinary time and transcendence of time](index.html#brahmaloka-time-transcendence)
 
 - [Vāyu and Brahmāṇḍa crossing — comparative transport mechanism](index.html#vayu-brahmanda-crossing)
+- [Śyena and Garuḍa Amṛta expeditions — narrative transport and gateway mechanisms](index.html#syena-garuda-amrita)
 
 ## Evidence policy
 
@@ -692,6 +693,190 @@ A Vāyu-as-cosmic-transport-field model can be proposed only as an analogy; no s
 **Commentary audit status:** directly inspected Śaṅkara on BU 3.3.2, Madhva on the Bhujyu-brāhmaṇa (and his Tattva-/Parama-saṃhitā quotations), Raghūttama on the same, Śrīdhara and Viśvanātha on BhP 2.2.23, and Madhva's alternative parsing there. Southern Mahābhārata readings and its available ṭīkā were checked against CE. The rescue verse glosses of Śrīdhara, Vaṃśīdhara, Jīva's Laghu-vaiṣṇava-toṣaṇī and Viśvanātha were also directly located. Original Sanskrit of Sureśvara's Vārttika, Ānandagiri, Raṅgarāmānuja, Sāyaṇa/Kavīndra on the corresponding Śatapatha passage, the remaining Bhāgavata schools and Harivaṃśa commentaries on the exact rescue verses were searched but not reliably retrieved for this locus. These remain marked unverified rather than absent. An exhaustive manuscript/commentary collation remains outstanding.
 
 Related chapters: [Arjuna travel operations](index.html#arjuna-travel-operations) · [Śaṅkara's Brahmāṇḍa opening](index.html#shankara-brahmanda-opening) · [Brahmaloka attainment — independent](index.html#brahmaloka-attainment) · [Yogaśakti and shortened route](index.html#yoga-travel).
+
+---
+
+# Śyena, Garuḍa and the Amṛta expeditions — narrative transport and gateway mechanisms
+
+**Scope (31 December 2026):** Study the entire mission sequence: commission, preparation, outbound travel, restriction or failed attempt, special access, retrieval, return and delivery. The focus is the Amṛta expedition of Garuḍa, not the independent Gālava journey. That separate passenger-flight episode is not used to reconstruct this route. Keep the Vedic Soma traditions, epic Amṛta narrative, Vāyu-assisted cosmic crossing and two returned journeys of Arjuna as independent witnesses. The comparison establishes literary and exegetical relationships, not a common physical apparatus. Previous cosmological constants, Brahmaloka attainment and coordinate models are frozen.
+
+## 1. Ṛgveda: a complete retrieval, not just a bird image
+
+Ṛgveda 4.26.1–3 begins with the identification of the speaker with Manu, Sūrya and Indra-like accomplishments; 4–7 shifts to the swift Suparṇa carrying the gods' Soma/havis to Manu. The excursion itself is compressed into successful carrying from distant higher heaven, travel along a broad route, delivery and praise. 4.27.1–5 then supplies the confinement/escape imagery, forcible retrieval, the guardian Kṛśānu's pursuit, loss of a feather and the final reception of Soma by Indra. These are two connected hymns, not one linear prose itinerary; the first-person embryo/fort imagery must not be inserted as physical gates along the outward route.
+
+**Ṛgveda 4.26.4: source verse, unaccented Devanāgarī**
+
+> प्र सु ष विभ्यो मरुतो विरस्तु प्र श्येनः श्येनेभ्य आशुपत्वा ।
+> अचक्रया यत्स्वधया सुपर्णो हव्यं भरन्मनवे देवजुष्टम् ॥
+
+The Śyena is praised above birds; the Suparṇa brings the divine offering for Manu. Verses 5–6 describe the broad path (पथोरुणा), mind-like speed (मनोजवा), distance and higher heaven. Verse 7 describes delivery and the effect of Soma on Indra. The numbers in 4.26.7 concern the Soma/libation complex, not route distances.
+
+**Sāyaṇa's original Sanskrit: a vehicle interpretation.** In Vedārthaprakāśa on 4.26.4 he explicitly glosses:
+
+> अचक्रया चक्रवर्जितया स्वधया रथेन । अत्र स्वधाशब्दो रथवाची ।
+
+In this commentary Suparṇa carries the Soma by a *wheel-less chariot*, and Sāyaṇa cites the parallel expression in RV 10.27.19. This is a real classical vehicle reading rather than a modern extrapolation from bird imagery. It does not mean that the root text unambiguously specifies an aircraft. Griffith's contrasting translation treats the movement as without a car; swadhā is not explicitly ratha in the mantra. Dayānanda's presentation instead takes acakrayā in terms of non-circular motion, so the competing analyses must not be silently reconciled. On 4.26.5 Sāyaṇa identifies the broad path as the route through antarikṣa, and the speed as mind-like; there is no measured acceleration or time. On 4.26.6 the origin is a higher, distant dyuloka.
+
+**Ṛgveda 4.27: pursuit and return.** 4.27.1 contains the famous hundred iron fortresses and swift Śyena escape. Sāyaṇa explicitly reads these as bodies confining the self of Vāmadeva (पुरः शरीराणि), citing a verse about leaving the womb by yoga in bird form. This is a reason not to count 100 literal metal barriers on the way to Soma. 4.27.3–4 describes the Soma retrieval and Kṛśānu's attack; a feather falls. Sāyaṇa identifies Kṛśānu as Soma's guardian and directly cites Aitareya Brāhmaṇa 3.26 for the injured left-foot nail. He distinguishes the verse's bird/feather image from the Brāhmaṇa account of Gāyatrī. The parallel rescue of Bhujyu is a comparison, not another stage of this expedition. 4.27.5 concludes with the offering for Indra.
+
+**Independent Meru reference — Ṛgveda 1.93.6 and Sāyaṇa.**
+
+> आन्यं दिवो मातरिश्वा जभारामथ्नादन्यं परि श्येनो अद्रेः ।
+
+This first half distinguishes two recoveries: Mātariśvan brings Agni from heaven; Śyena takes Soma from the rock/mountain. Sāyaṇa identifies Mātariśvan with Vāyu and the Śyena with bird-shaped Gāyatrī:
+
+> पक्ष्याकारा गायत्री । मेरोरुपर्यवस्थितात् स्वर्गात् ।
+
+The commentary interprets the Soma source as Svarga situated above Meru. This is the strongest newly identified *commentarial* positional constraint. It is not a Meru coordinate in the mantra, and it does not say Vāyu propelled the Śyena: Vāyu brings the other object, Agni. This distinction prevents combining both agents into one flight mechanism.
+
+Sources: [RV 4.26, Sanskrit and Sāyaṇa](https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_४.२६) · [Sāyaṇa 4.26, searchable Sanskrit](https://indike.org/pramana/in.veda.samhita.rg!sayana.4.26) · [multiple presentations including Dayānanda](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/04/026/) · [Sāyaṇa 4.27](https://indike.org/pramana/in.veda.samhita.rg!sayana.4.27) · [RV 1.93, original and Sāyaṇa](https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.९३) · [RV 10.27.19 padapāṭha](https://indike.org/pramana/in.veda.samhita.rg!padapatha.10.27.19).
+
+## 2. Taittirīya Saṃhitā 6.1.6 — the direct Kadrū–Suparṇī narrative
+
+The complete anuvāka is about ritual Soma acquisition. Its opening story is remarkably close to the later epic: Kadrū and Suparṇī compete; Kadrū wins; the losing mother is told to obtain Soma as her redemption. The destination is specified as the third heaven from here. The text also identifies this Kadrū with the earth, that Suparṇī with the upper region, and the metres as her offspring. These equivalences are explicit in the mūla rather than a modern symbolic imposition.
+
+> तृतीयस्याम् इतो दिवि सोमस् तम् आ हर तेनात्मानं निष्क्रीणीष्वेति ।
+
+The mother commissions her offspring. Jagatī ascends but fails to reach the destination and returns losing two syllables; Triṣṭubh likewise fails and returns losing two. Their losses are linked to dīkṣā, cattle, dakṣiṇā and tapas. Gāyatrī ascends with four syllables, assisted by the goat and its light (अजया ज्योतिषा); she succeeds and brings back Soma and the four lost syllables, attaining eight. With two feet and mouth she holds the three savanas; this explains the relative potency of the ritual pressings. On the way back Viśvāvasu intercepts Soma, keeping it for three nights. The gods redeem it with Vāc in female form; the story concludes with the ritual rules for buying Soma. The three nights concern detention of Soma, not outbound or return travel time.
+
+**Bhaṭṭa Bhāskara's original commentary:** he explains that Suparṇī raises sons for deliverance from distress and is treated as a slave by Kadrū. At the successful attempt he reads the goat as an assisting entity, not an engine:
+
+> अजया सहायभूतया ।
+
+He explains that the goat by its own radiance approaches/contains Soma for Gāyatrī, and Gāyatrī retrieves it along with the four syllables lost by the others. The metre is explicitly recovered as an eight-syllable pāda. Thus the complete narrative includes mission eligibility, failed attempts, assistance, retrieval and interception, but its own structure is sacrificial and metrical. No technical wing design, altitude, pressure, or vehicle dimensions are given.
+
+**Taittirīya Brāhmaṇa 3.2.1 (opening):** the Soma source is again the third heaven, followed by Gāyatrī's retrieval and the fallen leaf/feather becoming parṇa. Sāyaṇa adds that the counting begins from Earth and the intended destination is Svarga; Bhaṭṭa Bhāskara comments on dyuloka/the three-world word. Sāyaṇa explicitly directs the reader back to TS 6.1.6 and the Bahvṛca Brāhmaṇa Soma account. This is an indigenous exegetical link between those Vedic witnesses, not a modern inference from similarity.
+
+Sources: [TS 6.1.6 original Sanskrit with accents and numbering](https://vedshala.org/hi/taittiriya-samhita/6/1/6) · [TS original and Bhaṭṭa Bhāskara's Sanskrit commentary](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/ArSheya-kANDa-vibhAgaH/2_saumyam/2_Adhvaryava-brAhmaNam/06_aruNayA_gavA_somakrayaNavidhAnam/) · [TB 3.2.1 original, Bhaṭṭa Bhāskara and Sāyaṇa](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/2_darsha-pUrNa-mAsAdi/01_vatsApAkaraNam/).
+
+## 3. Aitareya Brāhmaṇa 3.25–27 — failed range, safe-return formula and cargo
+
+The gods and seers ask how Soma from the other world can reach them. They dispatch the metres; the text itself says they take bird form and rise:
+
+> ते सुपर्णा भूत्वोदपतन् ।
+
+The Aitareya calls the story Sauparṇa. In 3.25 all metres initially have four syllables, unlike the initial counts in TS. Jagatī flies half the route, becomes exhausted, leaves three syllables and returns with dīkṣā and tapas; Triṣṭubh travels farther than halfway, becomes exhausted, leaves one syllable and returns with dakṣiṇā. The relative half-route observation distinguishes failed range from successful access, but has no absolute distance. Do not mix TS and Aitareya initial counts.
+
+At 3.26 Gāyatrī asks the gods for an all-purpose safe-passage blessing; the formula anticipates both outbound and returned travel:
+
+> स्वस्त्येव गच्छति स्वस्ति पुनरागच्छति ।
+
+Gāyatrī then frightens the guardians, takes Soma with her feet and mouth and gathers the abandoned syllables. Kṛśānu's attack removes a nail from her left foot. The subsequent transformation of the components of the arrow forms an etiological narrative, not measurements of flight equipment. 3.27 explicitly maps the cargo held in right foot, left foot and mouth to the three savanas; the gods repair the relative potency of the latter two. So the return/delivery is intrinsic to the sacrifice. Unlike the Upaniṣadic crossing, the text does not say that her passengers are placed inside Vāyu.
+
+**Ṣaḍguruśiṣya's original Sanskrit vṛtti, adhyāya 13, khaṇḍas 1–3:** the commentary explains that Triṣṭubh became tired after proceeding a little farther on the path (पथि श्रान्ता बभूव), and glosses the requested svastyayana as a named mantra for safe passage. It reads the expedition in the context of the ritual pressings rather than giving a physical propulsion equation. The searchable edition has OCR defects; quotations here are limited to clear wording and checked against the original chapter. Its local khaṇḍa numbering corresponds to Aitareya 3.25–27.
+
+Sources: [Aitareya Brāhmaṇa pañcikā 3, original 3.25–27](https://sa.wikisource.org/wiki/ऐतरेय_ब्राह्मणम्/पञ्चिका_३_(तृतीय_पञ्चिका)) · [Aitareya 3.26 original alternate witness](https://vedshala.org/aitareya-brahmana/3/26) · [Ṣaḍguruśiṣya-vṛtti, adhyāya 13 Sanskrit](https://vishvasa.github.io/vedAH_Rk/shAkalam/aitareya-brAhmaNam/ShaD-guru-shiShya-vRttiH_01-15-adhyAyAH/13/).
+
+## 4. Śatapatha Brāhmaṇa 3.6.2.1–15 — the razor-edged moving access barrier
+
+The Mādhyandina Brāhmaṇa presents the gods' desire for Soma in heaven. They produce Suparṇī and Kadrū; a contest follows over who can see farther, including the white horse across water, its tether/tail and wind. The text itself explains those objects ritually (altar, Agni, stake and cord). Suparṇī checks the view, acknowledges defeat, and is required to obtain Soma for her redemption. She creates the metres; Gāyatrī retrieves Soma from heaven.
+
+At 3.6.2.9 Soma is enclosed between two golden kuśīs, with sharp edges repeatedly closing together:
+
+> हिरण्मय्योर्ह कुश्योरन्तरवहित आस । ते ह स्म क्षुरपवी निमेषं निमेषमभिसंधत्तः ।
+
+This is the strongest Vedic *structural* counterpart to the epic rotating razor-edged yantra. Both describe a protected celestial substance and dangerous access. Crucially the very next sentence identifies the pair as dīkṣā and tapas (दीक्षातपसौ हैव ते आसतुः), and the guardians as Gandharvas identified with ritual hearths. In 3.6.2.10–12 she cuts the two parts, gives these to the gods as initiation and austerity, and removes Soma using khadira; the subsequent passage explains theft while guarding and the restoration of the ritual share. 3.6.2.15 completes the redemption and ritual merit.
+
+No rotating wheel, spokes, measured angular speed, or contraction of Gāyatrī's body appears in this Brāhmaṇa. Nimeṣa marks repeated closure, not the time of the total expedition. The apparent similarity to the epic is valuable precisely because the corresponding mechanisms differ. The rite explicitly transforms the guarded-substance story into the structure of Soma sacrifice, rather than identifying a stellar or astronomical portal.
+
+Sources: [Śatapatha Brāhmaṇa 3.6.2 full Sanskrit](https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_३/अध्यायः_६/ब्राह्मण_२) · [independent segmented Sanskrit presentation](https://sanskritvidya.com/hi/library/satapathabrahmana/59). The separate Kāṇva recension and external Harisvāmin/Sāyaṇa commentary at this particular passage are not yet collated; the ritual identification above is in the Mādhyandina root itself.
+
+## 5. Garuḍa's Amṛta expedition — Mahābhārata CE 1.18–30
+
+Read the narrative from the Kadrū–Vinatā wager and enslavement, not as an isolated flight. As in the Vedic redemption stories, the losing mother's freedom depends upon fetching the celestial substance. CE 1.18.2–7 has their wager over the white horse Uccaiḥśravas and Kadrū's claim of a black tail (कृष्णवालम्); her sons are directed to disguise its appearance. This preserves a closely matched horse-and-tail contest against the ŚB 3.6.2.4–7 story, although the latter describes a contest of far vision and supplies ritual identifications. The episode gives flight preparations, changes in Garuḍa's body, geographic stopovers, the celestial guards and several successive access operations. It does not name a separate craft on the outbound leg; Viṣṇu chooses Garuḍa as his own vehicle only on the return.
+
+| Stage (CE) | Narrative operation | What it constrains |
+|---|---|---|
+| 1.18–23 | Wager, sea crossing, enslavement; Garuḍa carries the serpents to the ocean-surrounded island; task of bringing Amṛta | Prior capacity to carry others; mission motivation, not a Brahmāṇḍa crossing |
+| 1.24–25 | Vinatā's protection invocation; Garuḍa obtains food, visits Kaśyapa and the elephant/tortoise, seeks a perch; a large branch breaks with Vālakhilyas attached | Preparation, bodily flight and cargo; wing wind affects environment |
+| 1.26.1–26 | Gandhamādana; Kaśyapa redirects him to an uninhabited snowy mountain; Garuḍa releases branch and eats, after rescuing sages | 100,000 yojanas is this preceding travel segment; not Earth–Indraloka range |
+| 1.26.27–46 | Departure from mountain summit, omens in heaven; Bṛhaspati explains the Vālakhilya origin and Garuḍa's ability to change form; Indra prepares guards | Celestial ascent; no Meru–Dhruva coordinate or shell crossing |
+| 1.27 | Flashback: Vālakhilya tapas and Kaśyapa's reconciliation of the future second Indra with Brahmā's appointed Indra | Garuḍa assigned kingship of birds before birth; not identical with Purandara |
+| 1.28.1–21 | Arrives among the gods; wing-raised dust obscures visibility; Indra commissions Vāyu to clear dust; visibility restored; Garuḍa overcomes the guards | Vāyu acts on the environment, not as stated vehicle; Tridiva is reached already |
+| 1.28.22–25 | Further in, flame surrounds the Amṛta area, is intensified by wind; Garuḍa fetches river water with many mouths, extinguishes flame and adopts a smaller body | Separate thermal and bodily-access operations, after celestial arrival |
+| 1.29.1–9 | Luminous form, sees a constantly rotating sharp-edged iron yantra, contracts and passes between spokes, overcomes two guardians below the wheel | Local guarded repository access; neither wheel nor fire is identified with Lokāloka |
+| 1.29.10–16 | Lifts Amṛta; breaks the yantra during exit, leaves without drinking; meets Viṣṇu in the sky, gains boons of immortality and position above him; Viṣṇu chooses him as mount/flag | Cargo return; relationship of divine vehicle established afterward |
+| 1.29.17–23; 1.30 | Indra pursues; Garuḍa relinquishes a feather; agrees Indra may recover Soma once deposited; returns to mother, deposits it, Indra returns to Tridiva with it | Both outbound and return; Vinatā freed; cargo returns to heaven independently |
+
+**Distance anchor (CE 1.26.20–21):**
+
+> ततः स शतसाहस्रं योजनान्तरमागतः । कालेन नातिमहता गरुडः पततां वरः ॥
+
+The explicit 100,000 yojanas is travelled before the final departure from the snowy mountain summit. Under the frozen 14.6 km/yojana experiment it is 1,460,000 km (12 km gives 1,200,000 km). The phrase “not much time” supplies no calibrated duration. Neither a speed nor Indraloka altitude can be solved. No factor of 60 or new unit is introduced.
+
+**Original Vāyu action (CE 1.28.8–9):**
+
+> विक्षिपेमां रजोवृष्टिं तवैतत्कर्म मारुत ।
+> अथ वायुरपोवाह तद्रजस्तरसा बली ।
+
+Indra tells Marut to disperse the dust; powerful Vāyu carries the dust away. Verse 23 independently describes the flame being fanned by wind. These are environmental effects in the text and do not state that Garuḍa was sucked into a vacuum, or carried in Vāyu's body. Wing motion, dust, combustion, river water and body changes are narrated before the actual wheel gate.
+
+**Original form-change and gate (CE 1.28.25 and 1.29.4):**
+
+> ततः प्रचक्रे वपुरन्यदल्पं प्रवेष्टुकामोऽग्निमभिप्रशाम्य ।
+> अरान्तरेणाभ्यपतत्संक्षिप्याङ्गं क्षणेन ह ॥
+
+In the complete sequence, Garuḍa deliberately adopts another smaller body after extinguishing fire, then passes between the wheel's spokes. He does not transfer into a second carrier and his form is not said to be a yogin's liṅga-śarīra. Verse 1.29.10 explicitly has him destroying the device on the way out. Return from Tridiva is essential to the story.
+
+**Nīlakaṇṭha Caturdhara, northern received 1.33.4, 10, 13, 18:** His Bharatabhāvadīpa explains the spokes as elements linking hub and rim, and Garuḍa's contracted body as aṇutara (made smaller): अङ्गं सङ्क्षिप्य अणुतरं कृत्वा. On verse 10 he construes the breaking of the yantra, taking the Amṛta vessel and flying out as the sequence. The reading in his received text adds a striking return line:
+
+> वव्राज तरसा वेगाद्वायुं स्पर्धन्महाजवः ।
+
+His gloss explains the swift Garuḍa as wishing to surpass Vāyu (वायुं जेतुमिच्छन्). This is a distinct received-text reading at 1.33.18, not CE 1.29.17 itself. It reinforces an independently moving Garuḍa in the return sequence, not wind suction. On 1.33.13 Nīlakaṇṭha identifies the place above Viṣṇu with the flag. Vādirāja's Lakṣaślokālaṅkāra similarly explains the flag above Viṣṇu's chariot. Both confirm where Garuḍa sits in this relationship; neither identifies the Amṛta route with the Upaniṣadic shell seam.
+
+The southern/Kumbhakoṇa presentation 1.32.24 preserves the many-mouths water-gathering wording and ṭīkā's numerical interpretation (90 × 90); the commentary connects the action to drinking from rivers. Preserve the textual variant rather than treating the number as an engineered intake array. CE 1.28.24 likewise has navatyā navatīḥ. In CE 1.27.20, 35 Garuḍa is designated Indra of birds; he is not said to have been enthroned as the existing Deva-Indra and later demoted. In 1.28.7 the CE calls the disturbed region Tridivālaya. In 1.30.17 Indra returns to Tridiva; no explicit name Amarāvatī appears in this Amṛta gate sequence.
+
+Sources: [CE 1.18](https://ambuda.org/texts/mahabharatam/1.18) · [1.19](https://ambuda.org/texts/mahabharatam/1.19) · [1.20](https://ambuda.org/texts/mahabharatam/1.20) · [1.23](https://ambuda.org/texts/mahabharatam/1.23) · [1.24](https://ambuda.org/texts/mahabharatam/1.24) · [1.25](https://ambuda.org/texts/mahabharatam/1.25) · [1.26](https://ambuda.org/texts/mahabharatam/1.26) · [1.27](https://ambuda.org/texts/mahabharatam/1.27) · [1.28](https://ambuda.org/texts/mahabharatam/1.28) · [1.29](https://ambuda.org/texts/mahabharatam/1.29) · [1.30](https://ambuda.org/texts/mahabharatam/1.30) · [northern 1.32, commentary](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/01_Adiparva/05_AstIkaparva/02_kadrU-paNa-bandhaH/032_devaparAjayaH/) · [northern 1.33, original Nīlakaṇṭha and Vādirāja](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/01_Adiparva/05_AstIkaparva/02_kadrU-paNa-bandhaH/033_viShNusaMyogaH/) · [southern 1.32, original Sanskrit and ṭīkā](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/01_Adiparva/05_AstIkaparva/02_kadrU-paNa-bandhaH/032_devaparAjayaH/).
+
+## 6. The Vāyu-assisted crossing — a different, explicit carrier transfer
+
+The Bṛhadāraṇyaka 3.3.1–2 question is where the Pārikṣitas went; cosmographic boundaries are then given, including a razor-edge or fly-wing-sized opening. In the narrative both Indra as Suparṇa and Vāyu act, but the cargo is travellers rather than Soma.
+
+> तानिन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत् । तान् वायुरात्मनि धित्वा तत्रागमयत् ।
+
+The sequence is primary carrier → aperture region → handover of travellers → Vāyu incorporates/conveys them → Aśvamedha destination. It reports no return, no rotating device and no contraction of Indra's bird body. The related Śatapatha 14.6.3.2 is a second recension-related witness. This is not the same Brāhmaṇa episode as ŚB 3.6.2's Soma gate, even though both contain restricted access imagery.
+
+Śaṅkara's bhāṣya specifically gives the order loka → Lokāloka → Aloka → surrounding ocean → shell seam. He explains the limitation of the formed prior agent and interprets Vāyu as Sūtrātman. The razor-edge expression in the root describes size of the opening, not a moving blade. This is a stronger topological statement than the epic Amṛta repository, but it remains exegesis, not an empirically measured throat.
+
+Madhva's original bhāṣya explicitly quotes Parama-saṃhitā identifying the prior Indra as Garuḍa, with two forms: सौपर्णं पौरुषं. This creates the genuine commentarial bridge to the Mahābhārata's bird-kingship episode. He further quotes Tattva-saṃhitā on the Hari-opened directional apertures and liberation of the Kāmadevas. It is specific to his liberative reading; Madhva does not identify the Amṛta retrieval with this handover. Raghūttama Ṭippaṇī's contextual Caturmukha gloss for Vāyu and directional suṣira have already been recorded in the preceding chapter.
+
+In Bhāgavata 2.2.23 Śrīdhara and Viśvanātha explicitly locate yogins' liṅga-śarīra within Vāyu; Śrīdhara extends the itinerary beyond Brahmāṇḍa. That corroborates the concept of an alternative mode of conveyance within the theological system. Madhva's alternative inner-Self interpretation stays separate. BU 5.10.1 independently describes Vāyu opening a way like a chariot-wheel hub; BU 3.7.2 gives Vāyu as the thread binding worlds and beings. Neither gives an actual physical wheel or fluid-powered craft. Śrīdhara's and Viśvanātha's subtle-body reading also does not say that the yogins become physically minute birds. See [full original-commentary evidence](index.html#vayu-brahmanda-crossing) for the exact quotations and variant sources.
+
+Sources: [BU 3.3.2](https://upanishads.org.in/u/brihadaranyaka/p/3.3.2) · [Śatapatha 14.6.3.2](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-sanskrit/d/doc1058707.html) · [Śaṅkara Sanskrit](https://thevyasa.in/granth/brihadaranyak-upanishad-with-shankar-bhashya-gita-press-gora/p-701-710/) · [Madhva Sanskrit](https://anandamakaranda.in/Bruhadaranyaka) · [Raghūttama Sanskrit](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani) · [BhP 2.2.23 with Śrīdhara](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/23).
+
+## 7. Comparative synthesis: three mechanisms and two distinct kinds of gates
+
+The lineage of literary motifs is now substantially strengthened: Kadrū/Suparṇī wager and redemption in TS and ŚB; bird-shaped Gāyatrī and repeated attempts in AB; actual razor-edged guards in ŚB; the epic mother/serpent wager, Amṛta, dangerous protections, bird and return. The new Sāyaṇa readings supply a wheel-less chariot and above-Meru destination. Sāyaṇa explicitly links his RV 4.27 commentary to AB; his TB commentary links TS and Bahvṛca traditions. These are direct commentarial cross-references rather than similarities alone.
+
+| Witness | Carrier / support | Critical boundary action | Payload / return |
+|---|---|---|---|
+| RV 4.26–27; Sāyaṇa | Śyena; wheel-less ratha in bhāṣya; broad antarikṣa route | Overcomes protection, pursued by Kṛśānu | Soma; returns/delivers |
+| TS 6.1.6 | Metres; Gāyatrī with goat/light as support | Earlier attempts fail; successful Gāyatrī; interception | Soma, syllables; recovered through exchange |
+| AB 3.25–27 | Metres become Suparṇas; safe-passage blessing | Fatigue on earlier attempts; guardians and pursuit | Soma held using feet/mouth; pressings |
+| ŚB 3.6.2 | Gāyatrī created by Suparṇī | Razor-edged pair closing each blink; cut apart; identified with dīkṣā/tapas | Soma; redemption; ritual context |
+| MBh CE 1.23–30 | Garuḍa's extraordinary bodily flight; Vāyu clears dust | Extinguishes flame, contracts to pass rotating yantra, breaks it on exit | Amṛta; returns and delivers; Indra takes it back |
+| BU 3.3.2 + Śaṅkara/Madhva | Indra/Suparṇa → Vāyu; divine identification differs | Narrow shell aperture, carrier change; travellers within Vāyu | Travel to Aśvamedha/Pārikṣita or liberative destination; no return reported |
+| MBh CE 3.43, 3.164 | Mātali, Indra's ratha, wind-swift horses | Eligibility to board; celestial ascent; no shell crossing | Arjuna returns bodily after service |
+| HV CE 102–104 | Kṛṣṇa's ratha, Arjuna driving, cakra, Kṛṣṇa personally enters | Stilled ocean, mountain gap, dense darkness, opening | Children recovered; Arjuna stays on chariot at radiant entry; return |
+| BhP 10.89 | Kṛṣṇa's ratha and Sudarśana | Lokāloka, darkness, light, windswept waters; Vaṃśīdhara interprets seven coverings | Arjuna and Kṛṣṇa reach Puruṣa and return with children |
+
+**Gate type A — protected internal repository:** Soma/Amṛta chamber with guardians and moving sharp-edged barrier; already within heaven in the two narratives where specified. The barrier guards a substance, not a cosmic world boundary. Śatapatha's razor-edged pair maps explicitly to rite; Garuḍa's wheel has spokes.
+
+**Gate type B — world boundary / carrier discontinuity:** Upaniṣadic shell aperture with transfer to Vāyu, which receives travellers. Harivaṃśa and Bhāgavata rescue have a distinct opening made by Sudarśana; no transfer to Vāyu. Even the word cakra serves opposite functions in the Garuḍa and Arjuna accounts (obstacle versus route-opening support). The BU 5.10 hub comparison is yet another independent aperture analogy.
+
+**Spatial register:** (1) TS/TB: third heaven; Sāyaṇa counts from Earth and identifies Svarga. (2) Sāyaṇa RV 1.93.6: Svarga above Meru; no metric altitude. (3) MBh Garuḍa: Gandhamādana to unnamed snowy mountain, then Tridiva and protected repository; no stated Meru, Dhruva, Lokāloka or shell-crossing coordinate. (4) MBh Arjuna to Indra: destination Amarāvatī (CE 3.43), separately linked to Meru's surrounding city system by BhP 5.16.28–29 and Viśvanātha's quoted Purāṇic names; not proof that Amṛta's guarded place is Amarāvatī. (5) Śaṅkara BU: shell aperture beyond Lokāloka/Aloka and surrounding waters in his source-specific model. (6) BhP rescue and Vaṃśīdhara: beyond Lokāloka, seven coverings in gloss and chariot entering water. These are relative positions; they cannot yet be placed in one calibrated Cartesian coordinate system. No new 3D coordinates are fabricated.
+
+Sources for independent location checks: [Arjuna CE 3.43](https://ambuda.org/texts/mahabharatam/3.43) · [BhP 5.16.28](https://vedabase.io/en/library/sb/5/16/28/) · [BhP 5.16.29 and commentary](https://vedabase.io/en/library/sb/5/16/29/) · [BhP 10.89](https://vedabase.io/en/library/sb/10/89/) · [existing Arjuna travel operations](index.html#arjuna-travel-operations).
+
+## 8. Test the proposed pressure-assisted tunnel, not merely the words
+
+A sealed capsule in an ideal pressure-driven passage could experience a force F = (P₁ − P₂)A, where A is the effective area on which the pressure difference acts. For a sustained acceleration, the differential must be maintained and the carrier must couple to the flow or pressure. A vacuum is low pressure, not a pulling agent; pressure on the other side can push. Ordinary aerodynamic wings also require a surrounding medium. A vacuum on both sides supplies no pressure-difference force. The texts give no measured pressures, flow densities, shell-passage diameter, coupling force, power source or calibrated acceleration/timing.
+
+Garuḍa's flight explicitly involves dust, wind, water and flame, then a deliberately smaller form and an engineered-looking guardian wheel. Vāyu removes dust before the flame barrier, not the air inside a tunnel. In the received version Garuḍa competes with wind on return. Thus a pressure-assisted engineering analogy is testable as a speculative model, but it does not currently explain or derive this journey from the texts. In the Vedic passages the ritual metres are agents, in the BU commentary the carrier becomes Sūtrātman, and in the Bhāgavata commentary the body is liṅga-śarīra. Treating these as ordinary gas forces would erase the explicit source distinctions.
+
+An alternate hypothesis is a change in accessible route or mode of transportation, rather than ordinary propulsion. The texts repeatedly depict restricted access, failed attempts, enabling assistance and subsequent delivery. Arjuna's separate returned journey may be compared with a reversible spacetime shortcut, but an ordinary black-hole event horizon is inconsistent with return from its interior, and no source supplies a wormhole geometry or observed clock pair. The new material improves the narrative constraints; it neither proves an ancient vacuum device nor rules out every possible speculative transport model.
+
+**Conclusion and open work:** Strongest established additions are Sāyaṇa's explicit wheel-less chariot and Meru–Svarga readings; the detailed Kadrū–Suparṇī narrative with failed flights; ŚB's repeatedly closing razor-edged pair; Nīlakaṇṭha's wheel-spoke and smaller-body explanation plus a return-flight wind comparison; and the clear separation between Soma cargo retrieval and the BU traveller transfer. The exact physical travel mechanism remains underdetermined. Primary text and specific original commentary loci have been checked, including Sāyaṇa, Bhaṭṭa Bhāskara, Ṣaḍguruśiṣya, Nīlakaṇṭha and Vādirāja, alongside previously verified Śaṅkara, Madhva, Raghūttama, Śrīdhara and Viśvanātha. Further critical edition/apparatus collation, Veṅkaṭamādhava's verse-aligned RV gloss, complete Sāyaṇa on TS/AB, Harisvāmin or Sāyaṇa on the specific ŚB Soma passage, the Kāṇva ŚB rendition, and all independent cited saṃhitā manuscripts remain open; no claim of all surviving commentaries or of technological identification is made. No changes to previous cosmological constants, Brahmaloka attainment or frozen spatial coordinates.
 
 ---
 
