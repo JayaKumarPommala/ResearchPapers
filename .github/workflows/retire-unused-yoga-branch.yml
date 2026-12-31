@@ -1,0 +1,21 @@
+name: Retire the unused Yoga Vasistha branch
+on:
+  push:
+    branches: [multiverse-genders-multicreation]
+    paths: [.github/workflows/retire-unused-yoga-branch.yml]
+permissions:
+  contents: write
+jobs:
+  retire:
+    if: github.repository == 'JayaKumarPommala/ResearchPapers' && github.event.before == 'e45422b3515337443e8b07abe09c9753074c4552'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove the old branch only if it is still at the original commit
+        run: |
+          set -eu
+          old=refs/heads/research/yoga-vasistha
+          original=e45422b3515337443e8b07abe09c9753074c4552
+          test "$(git ls-remote --refs origin "$old" | cut -f1)" = "$original"
+          git push --force-with-lease="$old:$original" origin ":$old"
