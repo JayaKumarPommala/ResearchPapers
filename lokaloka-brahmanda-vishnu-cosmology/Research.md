@@ -880,6 +880,534 @@ An alternate hypothesis is a change in accessible route or mode of transportatio
 
 ---
 
+# Aśvin travel, vehicles and the speed of mind: Ṛgvedic evidence audit
+
+
+Research addition, 31 December 2026. This chapter isolates the Aśvins' own journeys and the passages where the vehicle, route, speed or interval is explicitly described. It preserves earlier cosmological findings and does not use Mārkaṇḍeya or Indradyumna as travel evidence.
+
+
+## 1. Corpus, editions and coverage
+
+
+The starting deity index lists 67 dedicated or mixed Aśvin hymns (595 numbered Aśvin verse positions). Ṛgveda 8.5 is an independently verified omission: the deity heading and Sāyaṇa assign verses 1–36 and the first half of 37 to the Aśvins; 37b–39 are gift praise. The resulting audit covers 68 hymn records, 632 numbered Aśvin positions (631.5 whole-verse equivalents), and 793 full-hymn context positions. All 68 Śākala root texts were retrieved; deity-relevant positions were text-screened and travel passages examined in context. This is a defined deity register, not a claim that every indirect Aśvin mention across all 1,028 hymns or every manuscript is inventoried.
+
+
+Sāyaṇa's hymn-level Sanskrit commentary was retrieved for all 68 records from Pramāṇa or Sanskrit Wikisource, with fallback checks for digital numbering/availability (8.57.4, 8.42.6, 5.77, 7.71 and 10.131). RV 1.184.6 is a commentary cross-reference to the same closing verse at 1.183.6. Selected original Veṅkaṭamādhava and Madhva readings were checked independently; the digital catalogue also identifies other traditional commentators, but their full surviving manuscripts have not been collated. No claim of line-by-line comparison of all available original commentaries is made. Root excerpts are in Devanāgarī; original commentary passages are preserved separately, with IAST retained where the digital witness provides only IAST.
+
+
+- [Aśvin deity index — initial 67-hymn register](https://readthevedas.com/vedas/gods/ashvins/)
+
+- [RV 8.5 root and commentary — omitted hymn](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AB)
+
+## 2. The decisive Sanskrit evidence: speed of mind
+
+
+**Ṛgveda 1.118.1 — The chariot exceeds the speed of the mortal mind** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AE)
+
+> आ वां रथो अश्विना श्येनपत्वा सुमृळीकः स्ववाँ यात्वर्वाङ् ।
+> यो मर्त्यस्य मनसो जवीयान्त्रिवन्धुरो वृषणा वातरंहाः ॥१॥
+
+
+**Sāyaṇa on 1.118.1 — original Sanskrit** — [source](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.118)
+
+> तद्यथा वेगेन कृत्स्नं जगत् व्याप्नोति ततोऽप्यतिशयेन क्षणमात्रादेव सर्वं जगत् पर्यटतीत्यर्थः ।
+
+
+The root says the chariot is swifter than the mortal mind (मनसो जवीयान्), falcon-flying, triple-framed and wind-swift. Sāyaṇa adds that, as the mind pervades the entire jagat through its speed, the chariot surpasses it and goes around the whole jagat in just a kṣaṇa. This is a genuine commentarial travel-time expression, not a numerical assertion in the Ṛgvedic root. Jagat is not assigned a measured spatial extent or a modern cosmological geometry, and kṣaṇa is not here calibrated.
+
+
+**Veṅkaṭamādhava on RV 1.118.1 — original Sanskrit in IAST (corpus 124.1)** — [source](https://indike.org/pramana/in.veda.samhita.rg%21venkatamadhava.124.1)
+
+> martyasya manaso'pi vegavattaro manuṣyo yadāśvinau cintayitvā viratamatirbhavati tataḥ prāgevāgacchati manaso javīyān
+
+
+Veṅkaṭamādhava instead emphasizes arrival before the human finishes thinking of the Aśvins. Both commentators indicate exceptional swiftness, but their descriptions do not supply a common measured route or a clock reading.
+
+
+**Ṛgveda 8.73.2 — Faster even than a blink** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AD%E0%A5%A9)
+
+> निमिषश्चिज्जवीयसा रथेना यातमश्विना ।
+> अन्ति षद्भूतु वामवः ॥२॥
+
+
+The form निमिषश्चिज्जवीयसा is a comparison with a blink. Sāyaṇa explains the exceptional velocity of the chariot bringing them to the sacrifice. A blink is a time comparator, but the hymn does not state distance to the sacrifice or an actual measured journey duration.
+
+
+**Ṛgveda 10.39.12 — Ṛbhus fashion the mind-surpassing chariot** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A9%E0%A5%AF)
+
+> आ तेन यातं मनसो जवीयसा रथं यं वामृभवश्चक्रुरश्विना ।
+> यस्य योगे दुहिता जायते दिव उभे अहनी सुदिने विवस्वतः ॥१२॥
+
+
+**Ṛgveda 5.77.3 — Mind and wind comparisons** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AB.%E0%A5%AD%E0%A5%AD)
+
+> हिरण्यत्वङ्मधुवर्णो घृतस्नुः पृक्षो वहन्ना रथो वर्तते वाम् ।
+> मनोजवा अश्विना वातरंहा येनातियाथो दुरितानि विश्वा ॥३॥
+
+
+**Ṛgveda 7.68.3 — Crossing the regions with mental swiftness** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AE)
+
+> प्र वां रथो मनोजवा इयर्ति तिरो रजांस्यश्विना शतोतिः ।
+> अस्मभ्यं सूर्यावसू इयानः ॥३॥
+
+
+Sāyaṇa on 5.77.3 associates the speed with mind and wind; on 7.68.3 he interprets rajāṃsi as regions/worlds crossed. Neither defines an SI velocity or proves that mind is a propagating physical entity. In 1.117.15, the dual मनोजवसा addresses the two Aśvins; one should not automatically transfer every epithet to the machine's engine.
+
+
+## 3. Bhujyu's rescue: the strongest independently timed journey
+
+
+**Ṛgveda 1.116.3 — Tugra's abandoned son and the water-excluding airborne vessels** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> तुग्रो ह भुज्युमश्विनोदमेघे रयिं न कश्चिन्ममृवाँ अवाहाः ।
+> तमूहथुर्नौभिरात्मन्वतीभिरन्तरिक्षप्रुद्भिरपोदकाभिः ॥३॥
+
+
+**Ṛgveda 1.116.4 — Three nights and three days, three chariots and six horses** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> तिस्रः क्षपस्त्रिरहातिव्रजद्भिर्नासत्या भुज्युमूहथुः पतंगैः ।
+> समुद्रस्य धन्वन्नार्द्रस्य पारे त्रिभी रथैः शतपद्भिः षळश्वैः ॥४॥
+
+
+**Ṛgveda 1.116.5 — The hundred-oared vessel and unsupported sea** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> अनारम्भणे तदवीरयेथामनास्थाने अग्रभणे समुद्रे ।
+> यदश्विना ऊहथुर्भुज्युमस्तं शतारित्रां नावमातस्थिवांसम् ॥५॥
+
+
+**Sāyaṇa 1.116.4 — key duration expression** — [source](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.116)
+
+> त्रिभिरहोरात्रैः प्रापयामासतुरिति
+
+
+Sāyaṇa reconstructs Tugra as a king attacked by an enemy from another island, who dispatches his son with a force by ship. The ship is damaged by wind; Bhujyu calls on the Aśvins. They take him from the sea and restore him to the parental home. He takes the three nights and three days as three day-night cycles, not six independent full days.
+
+
+**Veṅkaṭamādhava 1.116.3 — vessel passage** — [source](https://indike.org/pramana/in.veda.samhita.rg%21venkatamadhava.122.3)
+
+> antarīkṣeṇa gacchantībhiḥ suśliṣṭatvādapraviṣṭodakābhiḥ
+
+
+**Veṅkaṭamādhava 1.116.4 — journey interval** — [source](https://indike.org/pramana/in.veda.samhita.rg%21venkatamadhava.122.4)
+
+> bhujyustribhirahorātraiḥ samudramadhyāt svagṛhaṃ nītaḥ
+
+
+Veṅkaṭamādhava independently reads a journey by vessels travelling through antarikṣa that do not admit water, and three day-night cycles from mid-ocean to home; the hundred movement aids are not a distance. The route descriptions need not be forced into one machine specification: the witnesses describe ships, chariots, birds/steeds, wings and oars. The narrative supplies neither distance in yojanas nor coordinates of the island or shore.
+
+
+**Ṛgveda 1.117.14 — Bhujyu and bird-like carriers** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AD)
+
+> युवं तुग्राय पूर्व्येभिरेवैः पुनर्मन्यावभवतं युवाना ।
+> युवं भुज्युमर्णसो निः समुद्राद्विभिरूहथुरृज्रेभिरश्वैः ॥१४॥
+
+
+**Ṛgveda 1.117.15 — Homeward rescue and mind-speed** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AD)
+
+> अजोहवीदश्विना तौग्र्यो वां प्रोळ्हः समुद्रमव्यथिर्जगन्वान् ।
+> निष्टमूहथुः सुयुजा रथेन मनोजवसा वृषणा स्वस्ति ॥१५॥
+
+
+**Ṛgveda 1.119.4 — Self-yoked birds/steeds** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AF)
+
+> युवं भुज्युं भुरमाणं विभिर्गतं स्वयुक्तिभिर्निवहन्ता पितृभ्य आ ।
+> यासिष्टं वर्तिर्वृषणा विजेन्यं दिवोदासाय महि चेति वामवः ॥४॥
+
+
+**Ṛgveda 1.158.3 — Taugrya rescued by vessels** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AB%E0%A5%AE)
+
+> युक्तो ह यद्वां तौग्र्याय पेरुर्वि मध्ये अर्णसो धायि पज्रः ।
+> उप वामवः शरणं गमेयं शूरो नाज्म पतयद्भिरेवैः ॥३॥
+
+
+**Ṛgveda 1.182.5 — Winged vessel** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A8)
+
+> युवमेतं चक्रथुः सिन्धुषु प्लवमात्मन्वन्तं पक्षिणं तौग्र्याय कम् ।
+> येन देवत्रा मनसा निरूहथुः सुपप्तनी पेतथुः क्षोदसो महः ॥५॥
+
+
+**Ṛgveda 1.182.6 — Four vessels** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A8)
+
+> अवविद्धं तौग्र्यमप्स्वन्तरनारम्भणे तमसि प्रविद्धम् ।
+> चतस्रो नावो जठलस्य जुष्टा उदश्विभ्यामिषिताः पारयन्ति ॥६॥
+
+
+**Ṛgveda 1.182.7 — The support in the sea** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A8)
+
+> कः स्विद्वृक्षो निष्ठितो मध्ये अर्णसो यं तौग्र्यो नाधितः पर्यषस्वजत् ।
+> पर्णा मृगस्य पतरोरिवारभ उदश्विना ऊहथुः श्रोमताय कम् ॥७॥
+
+
+**Ṛgveda 6.62.6 — Dustless atmospheric paths and wheel-less routes** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AC.%E0%A5%AC%E0%A5%A8)
+
+> ता भुज्युं विभिरद्भ्यः समुद्रात्तुग्रस्य सूनुमूहथू रजोभिः ।
+> अरेणुभिर्योजनेभिर्भुजन्ता पतत्रिभिरर्णसो निरुपस्थात् ॥६॥
+
+
+**Ṛgveda 7.69.7 — Tireless winged carriers** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AF)
+
+> युवं भुज्युमवविद्धं समुद्र उदूहथुरर्णसो अस्रिधानैः ।
+> पतत्रिभिरश्रमैरव्यथिभिर्दंसनाभिरश्विना पारयन्ता ॥७॥
+
+
+**Ṛgveda 10.143.5 — Rescue across the expanse** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%AA%E0%A5%A9)
+
+> युवं भुज्युं समुद्र आ रजसः पार ईङ्खितम् ।
+> यातमच्छा पतत्रिभिर्नासत्या सातये कृतम् ॥५॥
+
+
+At RV 6.62.6 Sāyaṇa explains the paths as आन्तरिक्षैः ... मार्गैः (atmospheric pathways), without dust, and योजनेभिः as ratha-yuktaiḥ, harnessed to the chariot; it is not a numbered yojana distance. RV 1.30.18 similarly uses समानयोजन for shared yoking, and Sāyaṇa in that context takes samudra as antarikṣa. Thus samudra must be interpreted per passage; the sea of the Bhujyu account cannot be automatically replaced with a vacuum or intergalactic ocean.
+
+
+## 4. Other completed trips and durations
+
+
+| Journey or event | Reference | Route or vehicle | Time evidence | Distance |
+| --- | --- | --- | --- | --- |
+| Bhujyu rescue | 1.116.3–5; 1.117.14–15; 6.62.6; 1.182.5–7 | Sea/midair to home; vessels, chariots, winged carriers | Three day-night cycles | Unspecified |
+| Vimada and bride | 1.116.1 | Chariot from marriage event | Not specified | Unspecified |
+| Jāhuṣa | 1.116.20 | Chariot via traversable paths, through mountains | At night; not an elapsed time | Unspecified |
+| Rebha | 1.116.24; 1.117.12 | Extraction from captivity/well | Ten nights and nine days describe captivity, not travel | Unspecified |
+| Atri | 1.116.8; 1.117.3; 5.78.4 | Rescue from distress/pit; bird-flight analogy | Unspecified | Unspecified |
+| Seven rivers | 7.67.8 | Single yoking and passage through seven streams | One yoking, not a time unit | Number of rivers, not length |
+| Sacrificial arrival | 8.73.2; 1.118.1 | Chariot | Blink/mind comparison; Sāyaṇa one kṣaṇa for whole jagat | Unspecified |
+| Sūryā's wedding | 10.85.9–16 (context) | Mental chariot symbolism and Aśvins' three-wheeled vehicle | No elapsed travel clock | Unspecified |
+
+
+**Ṛgveda 1.116.1 — Vimada's marriage transport** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> नासत्याभ्यां बर्हिरिव प्र वृञ्जे स्तोमाँ इयर्म्यभ्रियेव वातः ।
+> यावर्भगाय विमदाय जायां सेनाजुवा न्यूहतू रथेन ॥१॥
+
+
+**Ṛgveda 1.116.20 — Jāhuṣa's night evacuation** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> परिविष्टं जाहुषं विश्वतः सीं सुगेभिर्नक्तमूहथू रजोभिः ।
+> विभिन्दुना नासत्या रथेन वि पर्वताँ अजरयू अयातम् ॥२०॥
+
+
+**Ṛgveda 1.116.24 — Rebha and the period of confinement** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AC)
+
+> दश रात्रीरशिवेना नव द्यूनवनद्धं श्नथितमप्स्वन्तः ।
+> विप्रुतं रेभमुदनि प्रवृक्तमुन्निन्यथुः सोममिव स्रुवेण ॥२४॥
+
+
+**Ṛgveda 5.78.4 — Atri and eagle-like movement** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AB.%E0%A5%AD%E0%A5%AE)
+
+> अत्रिर्यद्वामवरोहन्नृबीसमजोहवीन्नाधमानेव योषा ।
+> श्येनस्य चिज्जवसा नूतनेनागच्छतमश्विना शंतमेन ॥४॥
+
+
+**Ṛgveda 7.67.8 — Seven rivers; single yoking** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AD)
+
+> एकस्मिन्योगे भुरणा समाने परि वां सप्त स्रवतो रथो गात् ।
+> न वायन्ति सुभ्वो देवयुक्ता ये वां धूर्षु तरणयो वहन्ति ॥८॥
+
+
+**Ṛgveda 10.24.6 — Blessing for outward and return journeys, not a completed flight** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A8%E0%A5%AA)
+
+> मधुमन्मे परायणं मधुमत्पुनरायनम् ।
+> ता नो देवा देवतया युवं मधुमतस्कृतम् ॥६॥
+
+
+## 5. Vehicle structure, movement and Vāyu
+
+
+**Ṛgveda 1.34.2 — Three wheels, supports and recurring daily/nightly journeys** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A9%E0%A5%AA)
+
+> त्रयः पवयो मधुवाहने रथे सोमस्य वेनामनु विश्व इद्विदुः ।
+> त्रय स्कम्भास स्कभितास आरभे त्रिर्नक्तं याथस्त्रिर्वश्विना दिवा ॥२॥
+
+
+**Ṛgveda 1.34.9 — Three wheels and frames, donkey yoking** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A9%E0%A5%AA)
+
+> क्व त्री चक्रा त्रिवृतो रथस्य क्व त्रयो वन्धुरो ये सनीळाः ।
+> कदा योगो वाजिनो रासभस्य येन यज्ञं नासत्योपयाथः ॥९॥
+
+
+**Ṛgveda 1.34.12 — Three-world reach** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A9%E0%A5%AA)
+
+> आ नो अश्विना त्रिवृता रथेनार्वाञ्चं रयिं वहतं सुवीरम् ।
+> शृण्वन्ता वामवसे जोहवीमि वृधे च नो भवतं वाजसातौ ॥१२॥
+
+
+**Ṛgveda 1.183.1 — Bird-flight resemblance and triple wheels** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A9)
+
+> तं युञ्जाथां मनसो यो जवीयान्त्रिवन्धुरो वृषणा यस्त्रिचक्रः ।
+> येनोपयाथः सुकृतो दुरोणं त्रिधातुना पतथो विर्न पर्णैः ॥१॥
+
+
+**Ṛgveda 1.183.6 — Devayāna, the paths of the gods** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A9)
+
+> अतारिष्म तमसस्पारमस्य प्रति वां स्तोमो अश्विनावधायि ।
+> एह यातं पथिभिर्देवयानैर्विद्यामेषं वृजनं जीरदानुम् ॥६॥
+
+
+**Ṛgveda 8.5.2 — Mind-yoked vehicle** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AB)
+
+> नृवद्दस्रा मनोयुजा रथेन पृथुपाजसा ।
+> सचेथे अश्विनोषसम् ॥२॥
+
+
+**Ṛgveda 7.69.2 — Mind-yoking** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AF)
+
+> स पप्रथानो अभि पञ्च भूमा त्रिवन्धुरो मनसा यातु युक्तः ।
+> विशो येन गच्छथो देवयन्तीः कुत्रा चिद्याममश्विना दधाना ॥२॥
+
+
+**Ṛgveda 8.9.12 — Indra, Vāyu and Viṣṇu associations** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AF)
+
+> यदिन्द्रेण सरथं याथो अश्विना यद्वा वायुना भवथः समोकसा ।
+> यदादित्येभिरृभुभिः सजोषसा यद्वा विष्णोर्विक्रमणेषु तिष्ठथः ॥१२॥
+
+
+The threefold structure is repeated, but no single blueprint or propulsion theory is supplied. Sāyaṇa on 1.34.12 associates unobstructed motion in the three worlds; on 7.69.2 he connects mind-yoking with the worshippers' praise, and on 8.9.12 glosses Vāyu association as shared residence (समाननिवासौ), Indra as sharing the chariot and Viṣṇu's strides as three worlds. This does not establish Vāyu as a vacuum pump, a wormhole, or an accelerator. Madhva's original 1.34 commentary also permits a theological reading of universal movement, with Hari as the ultimate referent; it is not an independent engineering specification.
+
+
+- [Madhva on RV 1.34.1 (digital corpus 46.1)](https://indike.org/pramana/in.veda.samhita.rg%21madhva.46.1)
+
+**Ṛgveda 1.47.7 — Together with the Sun's rays** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%AA%E0%A5%AD)
+
+> यन्नासत्या परावति यद्वा स्थो अधि तुर्वशे ।
+> अतो रथेन सुवृता न आ गतं साकं सूर्यस्य रश्मिभिः ॥७॥
+
+
+Sāyaṇa reads सूर्यॊदयकाल (sunrise time). Sharing a dawn or solar association does not measure the speed of light. Nor does devayāna itself show physical crossing of Lokāloka or the Brahmāṇḍa shell.
+
+
+## 6. Independent wedding context: the mental vehicle
+
+
+**Ṛgveda 10.85.10 — Mind as chariot** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%AE%E0%A5%AB)
+
+> मनो अस्या अन आसीद्द्यौरासीदुत च्छदिः ।
+> शुक्रावनड्वाहावास्तां यदयात्सूर्या गृहम् ॥१०॥
+
+
+**Ṛgveda 10.85.12 — Mind-made vehicle and vyāna as axle** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%AE%E0%A5%AB)
+
+> शुची ते चक्रे यात्या व्यानो अक्ष आहतः ।
+> अनो मनस्मयं सूर्यारोहत्प्रयती पतिम् ॥१२॥
+
+
+**Ṛgveda 10.85.14 — Aśvins arrive on three-wheeled vehicle** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%AE%E0%A5%AB)
+
+> यदश्विना पृच्छमानावयातं त्रिचक्रेण वहतुं सूर्यायाः ।
+> विश्वे देवा अनु तद्वामजानन्पुत्रः पितराववृणीत पूषा ॥१४॥
+
+
+**Ṛgveda 10.85.15 — A wheel's location questioned** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%AE%E0%A5%AB)
+
+> यदयातं शुभस्पती वरेयं सूर्यामुप ।
+> क्वैकं चक्रं वामासीत्क्व देष्ट्राय तस्थथुः ॥१५॥
+
+
+**Ṛgveda 10.85.16 — Two wheels known, one hidden** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%AE%E0%A5%AB)
+
+> द्वे ते चक्रे सूर्ये ब्रह्माण ऋतुथा विदुः ।
+> अथैकं चक्रं यद्गुहा तदद्धातय इद्विदुः ॥१६॥
+
+
+Sāyaṇa explains the wedding cart as manomaya, the hearing faculties as wheels and vyāna as a supporting/moving wind. In the adjacent verses the Aśvins' vehicle is described with three wheels; the two known wheels are associated with the Sun and Moon and the hidden third with the year. The bride's mental chariot symbolism must be kept distinct from the Aśvins' chariot. This is particularly relevant when testing a physical-machine interpretation: the corpus itself presents ritual, mental and astronomical mechanics as well as rescue narratives.
+
+
+## 7. Can a speed of mind be derived quantitatively?
+
+
+Let D_B be the actual Bhujyu rescue route in kilometres and assume modern 24-hour days. The interval is t_B = 3 × 24 × 3600 = 259,200 s; average rescue speed is v_B = D_B / 259,200 km/s. D_B is not given. This interval is not evidence for the instantaneous speed of the vehicle or of mind.
+
+
+RV 1.118.1 establishes a qualitative inequality, v_chariot > v_mind, if its comparison is modelled as physical speed. Sāyaṇa supplies a statement about traversing the entire jagat in a single kṣaṇa: if D_J were an independently established route length and τ a calibrated kṣaṇa, v_chariot would be at least D_J/τ. Both parameters are missing; this lower bound on the chariot alone does not determine mind speed. RV 8.73.2 gives a blink-relative swiftness expression, not the corresponding distance.
+
+
+Conditional later metrology only: Bhāgavata Purāṇa 3.11.7–8 gives 3 nimeṣas per kṣaṇa, 5 kṣaṇas per kāṣṭhā, 15 kāṣṭhās per laghu, 15 laghus per nāḍikā, 2 nāḍikās per muhūrta. Adopting a 24-minute nāḍikā yields 1 kṣaṇa = 1.28 s and 1 nimeṣa = 0.4266667 s. For comparison, light at 299,792.458 km/s covers 383,734.346 km in 1.28 s. These are conditional arithmetic results from a later metrological system, not Sāyaṇa's established clock or a measured distance for jagat.
+
+
+- [Bhāgavata Purāṇa 3.11.7](https://vedabase.io/en/library/sb/3/11/7/)
+
+- [Bhāgavata Purāṇa 3.11.8](https://vedabase.io/en/library/sb/3/11/8/)
+
+Śaṅkara's Īśāvāsya Upaniṣad 4 commentary independently explains that the mind reaches even a remote Brahmaloka by conception (saṅkalpa) in a moment. This is mental representation, not demonstrated transmission of a signal, body or vehicle.
+
+
+**Śaṅkara, Īśāvāsya 4 — original Sanskrit** — [source](https://sanskritdocuments.org/doc_upanishhat/ishabhaashhya.html)
+
+> इह देहस्थस्य मनसो ब्रह्मलोकादिदूरगमनं सङ्कल्पेन क्षणमात्राद्भवति
+
+
+| Test | Status |
+| --- | --- |
+| Named traveller and rescue endpoints | Established in Bhujyu narrative |
+| Explicit elapsed interval | Three day-night cycles |
+| Distance with numerical unit | Not found in defined register |
+| Mind-surpassing speed comparison | Explicit in several hymns |
+| Chariot circuit of jagat in one kṣaṇa | Sāyaṇa's commentary, not a root measurement |
+| Common measured path and clock | Absent |
+| Numerical physical speed of mind | Not derivable |
+| Equivalence with speed of light / wormhole | Not established |
+
+
+## 8. Relation to Arjuna and Garuḍa
+
+
+The admissible comparison is at the level of presentation: an ordinary observer faces an extraordinary route, a specially furnished carrier is used, and a narrative can emphasize shortened duration or unusually rapid movement. The Bhujyu story explicitly supplies an elapsed interval and atmospheric/water passage, whereas Arjuna's exceptional chariot journey and Garuḍa's Soma/Amṛta journey have their own endpoints, agents and access conditions. No passage in this Aśvin register identifies the carrier with the Vāyu-assisted cosmic-boundary passage, or establishes a common tube, black hole, wormhole, propulsion system, Meru/Dhruva coordinate or crossing of Lokāloka/Brahmāṇḍa. Keep the journeys independent until an explicit connection is found.
+
+
+## 9. Full 68-hymn evidence register
+
+
+| Ṛgveda | Aśvin scope | Travel-related screening | Sanskrit root | Sāyaṇa |
+| --- | --- | --- | --- | --- |
+| 1.3 | Verses 1–3 of 12 | Arrival to Soma | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.3) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.3) |
+| 1.15 | Verse 11 of 12 | Seasonal Soma rite | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.15) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.15) |
+| 1.22 | Verses 1–4 of 21 | Dawn, best chariot; proximity to sacrificer | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.22) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.22) |
+| 1.30 | Verses 17–19 of 22 | Single yoking; sky-ocean and wheel | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.30) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.30) |
+| 1.34 | All 12 verses | Triple wheels/supports; recurring night/day journeys | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.34) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.34) |
+| 1.46 | All 15 verses | Winged carrier and solar dawn path | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.46) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.46) |
+| 1.47 | All 10 verses | Three-frame vehicle and solar rays at dawn | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.47) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.47) |
+| 1.92 | Verses 16–18 of 18 | Golden path and dawn chariot | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.92) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.92) |
+| 1.112 | All 25 verses | Rescue catalogue, remote Sun | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.112) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.112) |
+| 1.116 | All 25 verses | Bhujyu, Jāhuṣa, Vimada, Rebha and Atri | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.116) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.116) |
+| 1.117 | All 25 verses | Bhujyu and mind-speed; Rebha extraction | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.117) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.117) |
+| 1.118 | All 11 verses | Mind-surpassing flight, falcon and wind | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.118) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.118) |
+| 1.119 | All 10 verses | Mind-like vehicle; self-yoked rescue of Bhujyu | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.119) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.119) |
+| 1.120 | All 12 verses | Invocation and healing | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.120) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.120) |
+| 1.139 | Verses 3–5 of 11 | Golden vehicle, straight celestial route | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.139) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.139) |
+| 1.157 | All 6 verses | Sunrise; three-wheeled vehicle | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.157) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.157) |
+| 1.158 | All 6 verses | Taugrya rescue | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.158) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.158) |
+| 1.180 | All 10 verses | Around heaven and across waters | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.180) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.180) |
+| 1.181 | All 9 verses | Celestial horses and mind-speed | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.181) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.181) |
+| 1.182 | All 8 verses | Winged vessel and rescue fleet | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.182) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.182) |
+| 1.183 | All 6 verses | Triple wheels, bird flight, devayāna | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.183) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.183) |
+| 1.184 | All 6 verses | Wedding and repeated devayāna expressions | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.1.184) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.184) |
+| 2.39 | All 8 verses | Boat, winds and wheels in similes | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.2.39) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.2.39) |
+| 2.41 | Verses 7–9 of 21 | Request to approach with gifts | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.2.41) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.2.41) |
+| 3.58 | All 9 verses | Divine paths and regions | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.3.58) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.3.58) |
+| 4.15 | Verses 9 and 10 of 10 | Somaka longevity, not a transit | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.4.15) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.4.15) |
+| 4.43 | All 7 verses | Heaven and sky-ocean passage | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.4.43) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.4.43) |
+| 4.44 | All 7 verses | Golden chariot, heaven and earth; bride | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.4.44) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.4.44) |
+| 4.45 | All 7 verses | Dawn vehicle dispersing darkness | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.4.45) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.4.45) |
+| 5.73 | All 10 verses | Distant or near arrival; waters | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.73) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.5.73) |
+| 5.74 | All 10 verses | Location questions and approaching chariot | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.74) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.5.74) |
+| 5.75 | All 9 verses | Mind-yoked horses, temporal imagery | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.75) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.5.75) |
+| 5.76 | All 5 verses | Recurring temporal windows and mountains/waters | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.76) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.5.76) |
+| 5.77 | All 5 verses | Golden chariot with mind/wind speed | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.77) | [Commentary](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AB.%E0%A5%AD%E0%A5%AD) |
+| 5.78 | All 9 verses | Atri and bird flight; birth imagery distinct | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.5.78) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.5.78) |
+| 6.62 | All 11 verses | Bhujyu and dustless atmospheric route | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.6.62) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.6.62) |
+| 6.63 | All 11 verses | Mind-like speed and Sūryā marriage | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.6.63) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.6.63) |
+| 7.67 | All 10 verses | Seven streams in one yoking | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.67) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.67) |
+| 7.68 | All 9 verses | Crossing regions; Bhujyu | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.68) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.68) |
+| 7.69 | All 8 verses | Heaven-earth routes, mind-yoking and Bhujyu | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.69) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.69) |
+| 7.70 | All 7 verses | River/ocean; mountain imagery | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.70) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.70) |
+| 7.71 | All 6 verses | Dawn/night and chariot | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.71) | [Commentary](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AD%E0%A5%A7) |
+| 7.72 | All 5 verses | Cardinal directions | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.72) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.72) |
+| 7.73 | All 5 verses | Directions and morning approach | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.73) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.73) |
+| 7.74 | All 6 verses | Swift horses and chariot | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.7.74) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.7.74) |
+| 8.5 | All 39 verses (verify) | Dawn and mind-yoked vehicle; separate gift praise | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.5) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.5) |
+| 8.8 | All 23 verses | Sky, midair and near/distant arrival | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.8) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.8) |
+| 8.9 | All 21 verses | Indra, Vāyu and Viṣṇu associations | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.9) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.9) |
+| 8.10 | All 6 verses | Locations and antarikṣa | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.10) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.10) |
+| 8.18 | Verse 8 of 22 | Healing invocation | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.18) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.18) |
+| 8.22 | All 18 verses | Chariot, Sūryā and swift aid | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.22) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.22) |
+| 8.26 | Verses 1–19 of 25 | Vehicle; night imagery, not elapsed transit | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.26) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.26) |
+| 8.35 | All 24 verses | Bird-flight imagery and recurring approach | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.35) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.35) |
+| 8.42 | Verses 4–6 of 6 | Soma invitation | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.42) | [Commentary](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AA%E0%A5%A8) |
+| 8.57 | All 4 verses | Vehicle to pressing | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.57) | [Commentary](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%AB%E0%A5%AD) |
+| 8.73 | All 18 verses | Blink-relative velocity | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.73) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.73) |
+| 8.85 | All 9 verses | Donkey and three-frame vehicle | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.85) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.85) |
+| 8.86 | All 5 verses | Distant summons | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.86) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.86) |
+| 8.87 | All 6 verses | Dawn and golden routes | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.87) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.87) |
+| 8.101 | Verses 7 and 8 of 16 | Arrival to offerings | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.8.101) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.8.101) |
+| 10.24 | Verses 4–6 of 6 | Outward/return blessing and fire-drill ritual | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.24) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.24) |
+| 10.39 | All 14 verses | Ṛbhus construct mind-surpassing vehicle | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.39) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.39) |
+| 10.40 | All 14 verses | Dawn and rescue catalogue | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.40) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.40) |
+| 10.41 | All 3 verses | Three-wheeled vehicle and recurring offerings | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.41) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.41) |
+| 10.106 | All 11 verses | Bird-wing and other similes | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.106) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.106) |
+| 10.131 | Verses 4 and 5 of 7 | Indra/Namuci aid, not measured travel | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.131) | [Commentary](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7%E0%A5%A6.%E0%A5%A7%E0%A5%A9%E0%A5%A7) |
+| 10.143 | All 6 verses | Bhujyu brought across expanse | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.143) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.143) |
+| 10.184 | Verse 3 of 3 | Conception, not travel | [Root](https://indike.org/pramana/in.veda.samhita.rg%2Asakala.10.184) | [Commentary](https://indike.org/pramana/in.veda.samhita.rg%21sayana.10.184) |
+
+
+## 10. Additional original travel verses
+
+
+**Ṛgveda 1.30.18 — Same yoking** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A9%E0%A5%A6)
+
+> समानयोजनो हि वां रथो दस्रावमर्त्यः ।
+> समुद्रे अश्विनेयते ॥१८॥
+
+
+**Ṛgveda 1.30.19 — Wheel and heaven** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A9%E0%A5%A6)
+
+> न्यघ्न्यस्य मूर्धनि चक्रं रथस्य येमथुः ।
+> परि द्यामन्यदीयते ॥१९॥
+
+
+**Ṛgveda 1.112.13 — Remote Sun** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%A8)
+
+> याभिः सूर्यं परियाथः परावति मन्धातारं क्षैत्रपत्येष्वावतम् ।
+> याभिर्विप्रं प्र भरद्वाजमावतं ताभिरू षु ऊतिभिरश्विना गतम् ॥१३॥
+
+
+**Ṛgveda 1.117.2 — Journey description** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AD)
+
+> यो वामश्विना मनसो जवीयान्रथः स्वश्वो विश आजिगाति ।
+> येन गच्छथः सुकृतो दुरोणं तेन नरा वर्तिरस्मभ्यं यातम् ॥२॥
+
+
+**Ṛgveda 1.118.4 — Chariot route** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AE)
+
+> आ वां श्येनासो अश्विना वहन्तु रथे युक्तास आशवः पतंगाः ।
+> ये अप्तुरो दिव्यासो न गृध्रा अभि प्रयो नासत्या वहन्ति ॥४॥
+
+
+**Ṛgveda 1.119.1 — Travel description** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%A7%E0%A5%AF)
+
+> आ वां रथं पुरुमायं मनोजुवं जीराश्वं यज्ञियं जीवसे हुवे ।
+> सहस्रकेतुं वनिनं शतद्वसुं श्रुष्टीवानं वरिवोधामभि प्रयः ॥१॥
+
+
+**Ṛgveda 1.180.10 — Heaven and waters** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A6)
+
+> तं वां रथं वयमद्या हुवेम स्तोमैरश्विना सुविताय नव्यम् ।
+> अरिष्टनेमिं परि द्यामियानं विद्यामेषं वृजनं जीरदानुम् ॥१०॥
+
+
+**Ṛgveda 1.181.3 — Horse imagery** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%A7.%E0%A5%A7%E0%A5%AE%E0%A5%A7)
+
+> आ वां रथोऽवनिर्न प्रवत्वान्सृप्रवन्धुरः सुविताय गम्याः ।
+> वृष्ण स्थातारा मनसो जवीयानहम्पूर्वो यजतो धिष्ण्या यः ॥३॥
+
+
+**Ṛgveda 4.43.5 — Sky-ocean** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AA.%E0%A5%AA%E0%A5%A9)
+
+> उरु वां रथः परि नक्षति द्यामा यत्समुद्रादभि वर्तते वाम् ।
+> मध्वा माध्वी मधु वां प्रुषायन्यत्सीं वां पृक्षो भुरजन्त पक्वाः ॥५॥
+
+
+**Ṛgveda 7.69.1 — Chariot route** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AF)
+
+> आ वां रथो रोदसी बद्बधानो हिरण्ययो वृषभिर्यात्वश्वैः ।
+> घृतवर्तनिः पविभी रुचान इषां वोळ्हा नृपतिर्वाजिनीवान् ॥१॥
+
+
+**Ṛgveda 7.69.3 — Golden vehicle** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AD.%E0%A5%AC%E0%A5%AF)
+
+> स्वश्वा यशसा यातमर्वाग्दस्रा निधिं मधुमन्तं पिबाथः ।
+> वि वां रथो वध्वा यादमानोऽन्तान्दिवो बाधते वर्तनिभ्याम् ॥३॥
+
+
+**Ṛgveda 8.10.6 — Space between heaven and earth** — [source](https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83_%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%82_%E0%A5%AE.%E0%A5%A7%E0%A5%A6)
+
+> यदन्तरिक्षे पतथः पुरुभुजा यद्वेमे रोदसी अनु ।
+> यद्वा स्वधाभिरधितिष्ठथो रथमत आ यातमश्विना ॥६॥
+
+
+Audit limits: original Sanskrit root and Sāyaṇa sources are linked for all 68 register records. Selected original Sanskrit commentarial passages are quoted, while the entire surviving commentary tradition, manuscripts and indirect mixed-deity/allusion register remain beyond the verified scope. A numerical speed must remain unresolved unless an independent source establishes both distance and duration for the same mind-like journey.
+
+
+---
+
 # Yogaśakti and shortened travel: manuscript and mechanism audit
 
 ## 1. The two questions: path and elapsed time
