@@ -24,6 +24,8 @@ These five focused chapters bring the source passages and the two research chain
 - [4. Independent gateway evidence — Pārikṣitas, Gāyantikā and Arjuna’s chariot](index.html#boundary-travel-chain)
 - [5. Chāndogya 8.4 → Maitrāyaṇīya 6.15 → Brahmaloka and the distinction between ordinary time and transcendence of time](index.html#brahmaloka-time-transcendence)
 
+- [Vāyu and Brahmāṇḍa crossing — comparative transport mechanism](index.html#vayu-brahmanda-crossing)
+
 ## Evidence policy
 
 - **Direct:** located passage in an accessible Sanskrit textual witness.
@@ -536,6 +538,160 @@ Sources: [Morris & Thorne, 1988 (DOI)](https://doi.org/10.1119/1.15620) · [NASA
 ## 8. Evidence freeze
 
 Newly verified: 3.43 ritual/boarding and optical terms with the Southern ṭīkā; CE 3.165–171 independent vehicle-operation controls; Vaiṣṇavī vidyā as a specifically marked *1127 witness; same-Purāṇa four-direction spatial and solar-clock comparison; the midnight-to-half-day event ordering. Previously verified Gāyantikā and yogaśakti interpretations retained as separate textual witnesses. No changes to cosmological constants, Brahmaloka attainment chapter or prior independent model coordinates. Exhaustive commentary manuscript collation and physical mechanism remain open.
+
+---
+
+<a id="vayu-brahmanda-crossing"></a>
+
+# Vāyu and Brahmāṇḍa crossing — comparative transport mechanism
+
+**Scope (31 December 2026):** retain the returned bodily journeys of Arjuna as the central research question. The Vedic sacrificial and yogic itineraries are independent controls, not a replacement for the previous Brahmaloka-attainment chapter. No constants, astronomical coordinates or earlier witness readings are changed. The new result is a specifically attested Vāyu-associated mode of subtle-body transport, alongside a distinct chariot-assisted rescue.
+
+## 1. The two Vedic witnesses — precisely who is transferred?
+
+Bṛhadāraṇyaka Upaniṣad 3.3.1 asks about the Pārikṣitas after a conversation about the limits of the worlds (लोकानामन्तान्). 3.3.2 places their destination where Aśvamedha sacrificers go, then gives the nested cosmography and the narrow gap. The same passage occurs in the Mādhyandina Śatapatha Brāhmaṇa 14.6.3.2. It is a recension-related textual witness, not an independent historical expedition.
+
+> तानिन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत् ।
+> तान् वायुरात्मनि धित्वा तत्रागमयत् ।
+
+The accusative plural तान् refers to the travellers, not a bird. सुपर्णो भूत्वा is the prior agent's assumed form; वायवे is the dative recipient; आत्मनि धित्वा means placing them in himself; आगमयत् is causative conveyance. The text does not say that Vāyu is a wing, vehicle engine or a wind which pushes a chariot.
+
+The Śatapatha/Mādhyandina wording explicitly ends the transfer at यत्र पारिक्षिता अभवन्, where the Pārikṣitas were; the Kāṇva transmission used in the earlier chapter has यत्राश्वमेधयाजिनोऽभवन्, where the Aśvamedha performers were. Both preserve the handover; the former also adds सर्वमायुरेति to the closing fruit of knowledge. Neither mūla calls the destination Brahmaloka or gives the traveller's elapsed time. Some editions read तानैन्द्रः instead of तानिन्द्रः; this variant is not a licence to collapse the distinct commentary interpretations.
+
+Sources: [Bṛhadāraṇyaka 3.3.2, Sanskrit and variants](https://upanishads.org.in/u/brihadaranyaka/p/3.3.2) · [IIT Kanpur Sanskrit](https://heritage.iitk.ac.in/BRU/3.3.2) · [Śatapatha Brāhmaṇa Mādhyandina 14.6.3.2](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-sanskrit/d/doc1058707.html).
+
+## 2. Śaṅkara — a carrier change at the cosmic-shell aperture
+
+The bhāṣya explicitly supplies the topology absent from the mūla: Lokāloka surrounds the loka; Aloka lies beyond; the surrounding ocean is the Purāṇic Ghanoda; the aperture lies between the cosmic egg shells. Do not identify that final aperture with Lokāloka itself.
+
+> मूर्तत्वान्नास्त्यात्मनो गतिस्तत्रेति ।
+> तान् पारिक्षितान् वायुः आत्मनि धित्वा स्थापयित्वा स्वात्मभूतान्कृत्वा तत्र तस्मिन् अगमयत् ।
+
+The commentary identifies Indra as the Supreme Lord associated with the Aśvamedha fire altar and describes the assumed bird with wings and tail. The reason for the handover is the limitation of the prior formed agent. Vāyu makes the travellers part of himself, then carries them onward. This states a theological change of carrying agency and mode, not a mechanical shrinking of a physical body. Śaṅkara's concluding gloss treats Vāyu as the inner principle of moving and stationary beings and the aggregate as Sūtrātman (सूत्रात्मना वायुरेव). Thus Vāyu is not restricted to ordinary atmospheric gas.
+
+Source: [Original Śaṅkara Bhāṣya, BU 3.3.2, scanned Sanskrit edition pp. 695–696](https://thevyasa.in/granth/brihadaranyak-upanishad-with-shankar-bhashya-gita-press-gora/p-701-710/) and [RKMVU Sanskrit transcription](https://cs.rkmvu.ac.in/~tamal/shankara/read.html?c=3-3&w=brihadaranyakabhashya-vartika).
+
+## 3. Madhva and Raghūttama — Garuḍa, Vāyu and an alternative reading of identity
+
+Madhvācārya's Bṛhadāraṇyaka Bhāṣya gives a profoundly different interpretation. At 3.3.1 he identifies the Pārikṣitas with Pradyumnas; at 3.3.2 he identifies Aśvamedha performers with Indras, not merely ordinary human sacrificers. He quotes the Parama-saṃhitā:
+
+> इन्द्रनामा तु गरुडः सामर्थ्यादेव कथ्यते ।
+> तस्य रूपद्वयं नित्यं सौपर्णं पौरुषं तथा ॥
+
+Here Indra is a name of Garuḍa, owing to his power; he has bird and human forms. The quoted verses say Garuḍa takes the Kāmadevas and hands them over in the context of liberation; Vāyu takes them within his own body (स्वशरीरस्थान्) and brings them to the liberated Indras' destination associated with Viṣṇu as Pradyumna. This is an explicitly divine, liberative context, not a report of mechanical passenger flight. The text then distinguishes Hari as the supreme goal.
+
+In the same bhāṣya Madhva quotes the Tattva-saṃhitā, describing an egg of golden material opened by Hari, a narrow opening in every direction, and Suparṇa handing the liberated Kāmas over to Vāyu by that route. The text also gives the extent of the egg as 50 crore yojanas. This is a quoted commentarial cosmography; the independent original manuscripts of Parama-saṃhitā and Tattva-saṃhitā have not been verified. It cannot be used as an independent third witness to the same event or as a new modern calibration.
+
+Raghūttama Tīrtha's Ṭippaṇī on the Bhujyu-brāhmaṇa explicitly explains the Garuḍa identification, the two forms, and a further crucial nuance:
+
+> अत्र वायुशब्देन चतुर्मुखो विवक्षितः ।
+> सर्वतो दिक्षु सुषिरमस्ति ।
+
+The first gloss appears immediately after the discussion of the handover: here the word Vāyu intends Caturmukha (four-faced Brahmā). Preserve it as this commentator's contextual referent, not a blanket statement about every use of Vāyu or about the next clause. The second gloss explains the directional openings as a consequence of Hari opening the shell. The same ṭippaṇī glosses the route (तेन मार्गेण) beyond Maṇḍodaka. Earlier distinctions over 32 devarathāhnya and muhūrta remain unchanged.
+
+Sources: [Madhva Bhāṣya, Bhujyu-brāhmaṇa, Sanskrit lines 1723–1753](https://anandamakaranda.in/Bruhadaranyaka) · [Raghūttama Ṭippaṇī, Bhujyu-brāhmaṇa, lines 610–616](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani).
+
+| Interpretation | First carrier | Recipient / mode | Destination |
+|---|---|---|---|
+| Mūla | Indra as Suparṇa | Vāyu places travellers within himself | Pārikṣitas / Aśvamedha destination |
+| Śaṅkara | Indra as Lord associated with Aśvamedha fire | Vāyu as aggregate vital principle; prior formed agent cannot proceed | Aśvamedha performers' realm |
+| Madhva's quoted authority | Garuḍa, named Indra, assumes bird form | Vāyu receives and contains liberated Kāmas | Liberated Indras; Viṣṇu as Pradyumna |
+| Raghūttama | Garuḍa as distinct from Purandara | Caturmukha gloss in the handover; directional suṣira | Dvaita liberative context |
+
+## 4. The connecting principle — Vāyu as Sūtra, not simply moving air
+
+Bṛhadāraṇyaka 3.7.2:
+
+> वायुर्वै गौतम तत्सूत्रम् । वायुना वै गौतम सूत्रेणायं च लोकः परश्च लोकः सर्वाणि च भूतानि संदृब्धानि भवन्ति ।
+
+Vāyu is the thread by which this world, the other world and all beings are held together. The rest of the prose compares death with the unstringing of limbs. 3.7.7 distinguishes an inner controller who governs Vāyu from within; it does not make Vāyu the ultimate independent ruler. These adjacent passages support the cosmic and vital reading of 3.3.2, not a measured field theory.
+
+BU 5.10.1 describes the departing person reaching Vāyu, who opens a way like the hole of a chariot wheel (रथचक्रस्य खम्); the person then ascends to the Sun and Moon. Brahmasūtra 4.3.2 and 4.3.4 treat the Devayāna stages as ordered guiding agents. This is an aperture and conductor analogy, not evidence of a physical wheel powering flight or of a common gateway at specific coordinates.
+
+An astronomical Vāyu is independently present in Bhāgavata 5.23.3:
+
+> ध्रुवमेवावलम्ब्य वायुनोदीर्यमाणा आकल्पान्तं परिचङ्क्रमन्ति ।
+
+The celestial lights are depicted circling with Dhruva as support and Vāyu impelling them. The comparison later invokes cloud and bird motion and karma-determined courses. Vāyu has a cosmographic motion/support role here; no identity with a gravity field, dark matter or a physically measured stellar wind has been established. This does not relocate the shell aperture to Dhruva, Meru or a galaxy's centre.
+
+Sources: [BU 3.7.2](https://upanishads.org.in/u/brihadaranyaka/p/3.7.2) · [3.7.7](https://upanishads.org.in/u/brihadaranyaka/p/3.7.7) · [BU 5.10.1](https://heritage.iitk.ac.in/BRU/5.10.1) · [Bhāgavata 5.23.3](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1244973.html) · [existing Devayāna analysis](index.html#gateway-mechanism-audit).
+
+## 5. The strongest independent Purāṇic parallel — pavanāntarātmanām
+
+Bhāgavata 2.2.22–23 concerns yogins seeking higher realms and retaining mind and senses. Verse 23 states:
+
+> योगेश्वराणां गतिमाहुरन्तर्बहिस्त्रिलोक्याः पवनान्तरात्मनाम् ।
+> न कर्मभिस्तां गतिमाप्नुवन्ति विद्यातपोयोगसमाधिभाजाम् ॥ २.२.२३ ॥
+
+Śrīdhara Svāmī, Bhāvārthadīpikā, explicitly extends the route outside Brahmāṇḍa (ब्रह्माण्डाद् बहिश्च) and supplies the reason:
+
+> अत्र हेतुः—पवनस्यान्तः आत्मा लिङ्गशरीरं येषामिति ।
+
+The liṅga-śarīra of these yogins is within Pavana/Vāyu. Viśvanātha Cakravartī's Sārārthadarśinī gives the same interpretation: पवनस्यान्तरात्मा लिङ्गशरीरं येषां तेषाम् (transliterated from the Sanskrit commentary witness). This is the closest independently identifiable semantic parallel to the Upaniṣad's Vāyu incorporating the travellers. The attribution is to the named commentaries, not an explicit quotation of BU by these commentators.
+
+Madhva's Bhāgavata-tātparya instead reads the compound as the inner Self of even Vāyu, or as Vāyu and that inner Self together:
+
+> पवनस्याप्यन्तरात्मा यस्तं पवनश्चान्तरात्मा चेति वा ।
+
+This is a distinct theological parsing. The online Sanskrit transcription of his following quotations has questionable readings; those are not used as a basis for a transport mechanism. The same compilation records a short Vaṃśīdhara gloss on the outer/inner going, and no separate explanation by Jīva Gosvāmin at this verse; absence from this transcription is not proof of absence from every edition.
+
+Crucially, trilokī and Brahmāṇḍa are not synonymous in the base verse. Śrīdhara's and Viśvanātha's commentaries explicitly include Maharloka and above and then outside Brahmāṇḍa. This is the source of the stronger boundary claim. The surrounding 2.2.24–31 still describes a subtle yogic path, not Arjuna's returned chariot journey. No body-mass reduction, energy conversion, or technical propulsion principle is specified.
+
+Sources: [Bhāgavata 2.2.23 with original Śrīdhara Sanskrit](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/23) · [Sanskrit commentary transcriptions of Madhva, Śrīdhara, Viśvanātha and others (Roman script; selected excerpts transliterated)](https://www.premabase.com/srimad-bhagavatam/c02/ch02/v023/index.html).
+
+## 6. Arjuna's two journeys — identify what actually does the carrying
+
+**Indraloka (Mahābhārata CE 3.43.7, 14–19).** Ten thousand horses carry the divine, māyā-made chariot; the horses are described as वातरंहसाम् (swift as wind). Mātali drives and controls them, and Indra authorizes a return. Arjuna himself contrasts the rarity of access with hundreds of Rājasūya and Aśvamedha sacrifices:
+
+> मातले गच्छ शीघ्रं त्वमारोहस्व रथोत्तमम् ।
+> राजसूयाश्वमेधानां शतैरपि सुदुर्लभम् ॥ ३.४३.१५ ॥
+
+This is a particularly useful comparison because Aśvamedha appears in the Upaniṣad, while here even hundreds of sacrifices make the chariot very difficult to attain. The passage differentiates exceptional access from sacrificial merit. It does not identify the Vedic Pārikṣitas with Arjuna, and the horse speed comparison is not a claim that Vāyu himself operates his craft. No shell crossing is reported during this Indraloka ascent. The Southern 3.42.15–17 corroborates rarity/eligibility and varies the wording of the next pāda. [CE 3.43](https://ambuda.org/texts/mahabharatam/3.43) · [Southern edition and ṭīkā](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/05_indralokAbhigamanaparva/01_svarvRttAntam/042_arjunasya_svargaprasthAnam/).
+
+**Brahmin's sons (Harivaṃśa CE 103.17–25).** The mountains give a chariot passage (विवरं ... रथमार्गः). In darkness the horses stop trying. The cakra opens the path; Kṛṣṇa enters the radiance while Arjuna and the brāhmaṇa remain on the chariot:
+
+> रथ एव स्थितश्चाहं स च ब्राह्मणसत्तमः ॥ (१०३.२५, उत्तरार्धः)
+
+Kṛṣṇa later identifies himself with both the darkness and its splitter (104.13: अहं तमो घनीभूतम् ... अहमेव च पाटकः). Arjuna distinguishes short route from short time in 104.6–7; only manuscript Ś1 adds योगशक्त्या at *1135. The Lokāloka crossing appears in insertion *1128, not in CE main text. The phrase ākāśa in 103.22 describes open space made visible by the cakra; it is not the Upaniṣadic shell aperture simply because both use that word. In this witness the vehicle remains outside the final radiant entry; no transfer of Arjuna into Vāyu is mentioned. [CE and apparatus HV 103–104](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm).
+
+**Bhāgavata 10.89.46–52, 60–61.** Kṛṣṇa takes Arjuna on his divine chariot westward. It crosses Lokāloka; the four horses lose their course in darkness, and the Sudarśana opens the route. Arjuna follows its passage (द्वारेण चक्रानुपथेन), sees the radiance and closes his eyes. Both travellers encounter the exalted Puruṣa and return with the sons. Neither Vāyu as carrier nor abandoning the gross body is stated. The explicit verse on the wind is the next stage, after the radiance:
+
+> ततः प्रविष्टः सलिलं नभस्वता ।
+> बलीयसैजद् बृहदूर्मिभूषणम् ॥ (१०.८९.५२, पूर्वार्धः)
+
+Nabhasvatā (instrumental singular, with balīyasā) denotes a powerful wind. Ejat (trembling/moving) describes salilam, water adorned by large waves. The wind acts upon the waters in which the radiant palace is seen, not grammatically upon the chariot or Arjuna. It is therefore evidence for a wind-like agency in the described exterior-water region, not proof of a Vāyu-powered chariot or identification of this wind with the Upaniṣadic transporter. The root verse does not name those waters Kāraṇodaka; use that label only as the theological interpretive model retained earlier. [Bhāgavata 10.89.51](https://vedabase.io/en/library/sb/10/89/51/) · [10.89.52 original Sanskrit](https://vedabase.io/en/library/sb/10/89/52/) · [complete Sanskrit chapter 10.89](https://vislesaka.sastranidhi.org/puranatilakam/canto/10/chapter/89).
+
+**New classical rescue commentaries — decisive corroboration and a variant location.** The Gauḍīya presentation's verse numbers here are one higher than the widely used Bhāgavata numbering (its 10.89.43 = standard 42, 51 = standard 50, 52 = standard 51, 53 = standard 52). Match incipits, not numbers.
+
+- On विद्यामास्थाय (standard 42), Vaṃśīdhara's Bhāvārthadīpikā-prakāśa defines the vidyā as मनुष्यागम्यगमनसामर्थ्यकरीम् — conferring the capacity to travel to places inaccessible to humans. This resolves the earlier outstanding functional gloss, but not the vidyā's origin, mantra or physical mechanism; no explicit Vāyu connection appears in this gloss.
+- On कृतं तमः (standard 50), Śrīdhara, Bhāvārthadīpikā, glosses प्रकृतिपरिणामरूपं नालोकाभावमात्रम्: darkness is a transformation of prakṛti, not mere absence of light. Vaṃśīdhara and Jīva (Laghu-vaiṣṇava-toṣaṇī) explicitly cite Harivaṃśa's mud-like darkness, पङ्कभूतं हि तिमिरं, linking the two rescue witnesses in classical commentary. Viśvanātha also treats this as prakṛti transformation; elsewhere in the passage he interprets the loss of course of the transcendent horses as part of divine līlā for the wonder of the observers. None of these constitutes evidence of modern exotic matter or an event horizon.
+- On द्वारेण चक्रानुपथेन (standard 51), Śrīdhara describes the passage following the cakra into the luminous region beyond darkness. Vaṃśīdhara explicitly adds सप्तावरणभेदेन — by breaking through seven coverings. Thus a traditional exegetical shell-crossing identification **does exist** for Arjuna's rescue, although no dimensions, shell aperture coordinates or Vāyu carriage are given. Do not project his seven-covering gloss back into the mūla or conflate it with the Vedic shell seam. He also explicitly quotes the Harivaṃśa continuation about Kṛṣṇa's radiance.
+- On ततः प्रविष्टः सलिलम् (standard 52), Śrīdhara identifies the building as Mahākālapura and explains the rising large waves. Vaṃśīdhara says रथेन सलिलं प्रविष्टम् (the chariot entered the water). Both Vaṃśīdhara and Jīva identify the water as Virajā, citing the Padma Purāṇa Uttarakhaṇḍa teaching that Virajā lies between Pradhāna and Paravyoman. In the same discussion Vaṃśīdhara cites the Mṛtyuñjaya Tantra and then identifies the Brahma-amṛta ocean as Kāraṇārṇava and the building within its waters as Mahākālapura. Keep this layered commentarial identification intact; do not silently select one name or replace the root salila. The cited Padma and Tantra passages have not been independently collated for edition/numbering. Jīva's gloss treats the wind as a cause of the extraordinary description; neither commentator says Vāyu carried the travellers. This is the strongest independent original-commentary support so far for a chariot entering water beyond the coverings.
+
+Sources: [Gauḍīya Sanskrit commentary register, Bhāgavata 10.89, vidyā / darkness / passage / water (numbered 43, 51–53)](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=iast) · [seven-covering passage, same register](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=newa) · [vidyā gloss, same register](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=lepcha).
+
+## 7. Mechanism reconstruction — three distinct operations, not one physical gateway
+
+| Passage | Conveyance or agent | Boundary action | Recorded outcome |
+|---|---|---|---|
+| BU 3.3.2, Śaṅkara | Suparṇa → Vāyu | Prior formed carrier cannot continue through the shell aperture; Vāyu incorporates travellers | Aśvamedha destination; no return recounted |
+| BU 3.3.2, Madhva/Raghūttama | Garuḍa → Vāyu (contextual Caturmukha gloss) | Hari-opened directional passage; divine/liberative transfer | Viṣṇu-associated liberated destination |
+| BhP 2.2.23, Śrīdhara/Viśvanātha | Liṅga-śarīra within Vāyu | Yogic access inside/outside trilokī, including beyond Brahmāṇḍa in gloss | Progressive release itinerary, not ordinary bodily return |
+| MBh CE 3.43 | Indra's ratha, Mātali, wind-swift horses | Eligibility to board; celestial ascent | Indraloka visit and return |
+| HV CE 103–104 | Kṛṣṇa's ratha, Arjuna as driver, cakra; Kṛṣṇa personally enters radiance | Stilled sea, mountain opening, darkness split; route shortened | Arjuna remains in ratha at radiant entry; all return |
+| BhP 10.89 | Kṛṣṇa's ratha, horses, cakra | Lokāloka crossing, darkness cleared, radiance, wind-agitated water | Both see Puruṣa; children restored |
+
+**Topological constraint:** loka → Lokāloka → Aloka → outer water → shell aperture is Śaṅkara's interpretation of BU 3.3.2. The Madhva tradition gives a separate directional-opening model. BhP 10.89 goes beyond Lokāloka into darkness, then light, then water; it does not enumerate a shell seam by the Vedic razor-edge description. Vaṃśīdhara's independent commentary interprets it as crossing seven coverings and the chariot entering the ensuing water; this is the strongest classical bridge to Brahmāṇḍa crossing, not to Vāyu carriage. HV gives its own northern route and mountain passage. No evidence so far identifies their apertures, exact surfaces or crossing coordinates.
+
+**Mechanism conclusion:** in the Upaniṣadic and the Śrīdhara/Viśvanātha yogic readings the special carrier or medium is Vāyu, with the traveller incorporated in him or with the subtle body within him. In Arjuna's returned journeys there is explicitly a separate vehicle, driver and extraordinary route-enabling agency. The strongest common abstraction is *agent-dependent access at a limiting region*, not identical propulsion or a demonstrated wormhole.
+
+## 8. Physical interpretation and commentary coverage
+
+A Vāyu-as-cosmic-transport-field model can be proposed only as an analogy; no source here specifies a physical field equation, stress-energy tensor, coupling, speed, acceleration, field density, traversable wormhole metric or clock calibration. The presence of wind beyond darkness in BhP 10.89.52 is not itself an observed astronomical measurement. A chariot passing through and returning from inside an ordinary classical black-hole event horizon would contradict that model's causal structure. No evidence establishes an event horizon, wormhole or black hole for these journeys. A useful next test is whether any original epic commentary explicitly identifies the travel agency with Vāyu rather than with Kṛṣṇa or Sudarśana.
+
+**Commentary audit status:** directly inspected Śaṅkara on BU 3.3.2, Madhva on the Bhujyu-brāhmaṇa (and his Tattva-/Parama-saṃhitā quotations), Raghūttama on the same, Śrīdhara and Viśvanātha on BhP 2.2.23, and Madhva's alternative parsing there. Southern Mahābhārata readings and its available ṭīkā were checked against CE. The rescue verse glosses of Śrīdhara, Vaṃśīdhara, Jīva's Laghu-vaiṣṇava-toṣaṇī and Viśvanātha were also directly located. Original Sanskrit of Sureśvara's Vārttika, Ānandagiri, Raṅgarāmānuja, Sāyaṇa/Kavīndra on the corresponding Śatapatha passage, the remaining Bhāgavata schools and Harivaṃśa commentaries on the exact rescue verses were searched but not reliably retrieved for this locus. These remain marked unverified rather than absent. An exhaustive manuscript/commentary collation remains outstanding.
+
+Related chapters: [Arjuna travel operations](index.html#arjuna-travel-operations) · [Śaṅkara's Brahmāṇḍa opening](index.html#shankara-brahmanda-opening) · [Brahmaloka attainment — independent](index.html#brahmaloka-attainment) · [Yogaśakti and shortened route](index.html#yoga-travel).
 
 ---
 
