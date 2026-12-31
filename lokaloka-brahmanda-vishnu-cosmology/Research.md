@@ -1408,6 +1408,312 @@ Audit limits: original Sanskrit root and Sāyaṇa sources are linked for all 68
 
 ---
 
+# Jagat, kṣaṇa and mind–Vāyu travel: quantitative cross-check
+
+
+Follow-up to the Aśvin corpus audit, 31 December 2026. Two independently sourced leads are now available: a traditional numerical interpretation of the devarathāhnya measure in Bṛhadāraṇyaka 3.3.2, and a direct body–mind–Vāyu connection in Bhāgavata 11.15.21. Their relation to Aśvin and Arjuna travel is tested rather than presumed. Prior Purāṇic cosmological coordinates, previous conclusions and excluded narratives remain unchanged.
+
+
+## 1. Sāyaṇa’s jagat is not demonstrated to be a fixed spatial distance
+
+
+**Sāyaṇa on Ṛgveda 1.118.1** — [source](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/01/118/)
+
+> तद्यथा वेगेन कृत्स्नं जगत् व्याप्नोति ततोऽप्यतिशयेन क्षणमात्रादेव सर्वं जगत् पर्यटतीत्यर्थः ।
+
+
+Pary-aṭ is to go about/traverse; vyāp is to pervade or encompass. The comparison moves from the mental encompassing of the whole jagat to the chariot's extraordinary circuit. It does not spell out a radius, diameter, circumference, number of worlds, Lokāloka, Brahmāṇḍa, or the length or clock of the journey. The addition is Sāyaṇa’s, not an independently timed verse-level event.
+
+
+**Raṅganātha on the same verse — selected phrases** — [source](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/01/118/)
+
+> रथः- लक्ष्यप्रापकगतिभूतर्तप्रतीकरथः । ... मनसः। जवीयान्- वेगवत्तरः।
+
+
+Raṅganātha gives a distinct ṛta-symbolic chariot reading and a comparative meaning for javīyān; there is no fixed jagat extent or kṣaṇa number. In RV 1.118.6 he reads the sea as saṃsāra-samudra and Taugrya as jīva; preserve this allegorical witness independently of Sāyaṇa’s literal rescue narrative. At RV 1.183.1 both commentators again gloss the chariot as faster than mind, and Sāyaṇa offers three types of stations or gold, silver, copper as alternatives for tridhātu; this does not specify a propulsion law.
+
+
+- [RV 1.183.1 original Sanskrit and both commentaries](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/01/183/)
+
+**RV 1.115.1 — another use of jagat** — [source](https://vedshala.org/hi/rigveda/1/115/1?b=sayana-rv)
+
+> चित्रं देवानामुदगादनीकं चक्षुर्मित्रस्य वरुणस्याग्नेः ।
+> आप्रा द्यावापृथिवी अन्तरिक्षं सूर्य आत्मा जगतस्तस्थुषश्च ॥
+
+
+Sāyaṇa glosses jagataḥ as jaṅgamasya (moving beings) and tasthuṣaḥ as sthāvarasya (stationary beings). Thus jagat is not a universal technical synonym for any one geometrical region.
+
+
+## 2. Ṛgveda 10.58: what the mind reaches
+
+
+**RV 10.58.2** — [source](https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-058/)
+
+> यत्ते दिवं यत्पृथिवीं मनो जगाम दूरकम् ।
+> तत्त आ वर्तयामसीह क्षयाय जीवसे ॥२॥
+
+
+**RV 10.58.8** — [source](https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-058/)
+
+> यत्ते सूर्यं यदुषसं मनो जगाम दूरकम् ।
+> तत्त आ वर्तयामसीह क्षयाय जीवसे ॥८॥
+
+
+**RV 10.58.10** — [source](https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-058/)
+
+> यत्ते विश्वमिदं जगन्मनो जगाम दूरकम् ।
+> तत्त आ वर्तयामसीह क्षयाय जीवसे ॥१०॥
+
+
+**RV 10.58.12** — [source](https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-058/)
+
+> यत्ते भूतं च भव्यं च मनो जगाम दूरकम् ।
+> तत्त आ वर्तयामसीह क्षयाय जीवसे ॥१२॥
+
+
+| Verse | Reach of manas |
+| --- | --- |
+| 1 | Yama Vaivasvata |
+| 2–4 | Heaven, earth and four directions |
+| 5–7 | Ocean, rays/path imagery, waters and plants |
+| 8–9 | Sun, Dawn and mountains |
+| 10 | All this jagat |
+| 11 | Most distant regions |
+| 12 | What has been and what will be |
+
+
+**Raṅganātha on RV 10.58.10** — [source](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/10/058/)
+
+> विश्वमिदं जगत्- सर्वमेनं लोकम्।
+
+
+**Sāyaṇa on RV 10.58.12 — selected original phrase** — [source](https://vishvasa.github.io/vedAH_Rk/shAkalam/saMhitA/sarva-prastutiH/10/058/)
+
+> कृत्स्नं प्रपञ्चमुक्तं भवति । तत्र सर्वत्र गतं मनो जीवनाय निवासाय चावर्तयामः ॥
+
+
+This is a mind-restoration hymn, not a vehicle itinerary. The last verse and its commentary extend the idea of manas-gamana to temporal domains as well as spatial ones. Its jagat cannot be reduced to a numerical orbital circumference. Do not conflate Bhujyu, Tugra’s son in the Ṛgvedic rescue hymns, with Bhujyu Lāhyāyani, the questioner in Bṛhadāraṇyaka 3.3.
+
+
+**Śaṅkara on Īśāvāsya Upaniṣad 4** — [source](https://www.ancientknowledge.in/hi/isha-upanishad-shankaracharya/4/)
+
+> इह देहस्थस्य मनसो ब्रह्मलोकादिदूरगमनं सङ्कल्पेन क्षणमात्राद्भवतीत्यतो मनसो जविष्ठत्वं लोके प्रसिद्धम् ।
+
+
+This is a particularly close parallel to Sāyaṇa: the mind situated in the body can reach even Brahmaloka by saṅkalpa, in just a moment. The Upaniṣad says the stationary Self is still swifter than mind; Śaṅkara explains it by already-present consciousness, not a physical vehicle or signal. Mental representation, extraordinary bodily transit and chariot movement must be separately indexed.
+
+
+## 3. New quantitative witness: devarathāhnya as a measured solar circuit
+
+
+**Bṛhadāraṇyaka 3.3.2 — Kāṇva root excerpt** — [source](https://heritage.iitk.ac.in/BRU/3.3.2)
+
+> द्वात्रिंशतं वै देवरथाह्न्यान्ययं लोकः । तं समन्तं पृथिवी द्विस्तावत्पर्येति । तां समन्तं पृथिवीं द्विस्तावत्समुद्रः पर्येति ।
+
+
+**Śaṅkara — extent and boundary** — [source](https://heritage.iitk.ac.in/BRU/section/655/read?script=kn)
+
+> देव आदित्यः तस्य रथो देवरथः तस्य रथस्य गत्या अह्ना यावत्परिच्छिद्यते देशपरिमाणं तत् देवरथाह्न्यम् ... तावत्परिमाणोऽयं लोकः लोकालोकगिरिणा परिक्षिप्तः ।
+
+
+**Nityānandamuni, Mitākṣarā — explicit day-night interpretation** — [source](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/kANvam/shatapatha-brAhmaNam/17_bRhadAraNyakopaniShat/nityAnandamuniH/bRhadAraNyakopanipanmitAxarA/)
+
+> देव आदित्यस्तस्य रथो देवरथस्तस्यैकाहोरात्रावच्छिन्नगतिवेगेन यावान्देशो मीयते तावान्देश एकदेवरथाह्न्यं
+
+
+Śaṅkara links the 32-fold spatial measure to the loka enclosed by Lokāloka, the sphere of karmic experience. Nityānandamuni explicitly uses a full ahorātra rather than just daylight. The Mādhyaṃdina Śatapatha 14.6.3.2 (Weber and Śrīdhara-related presentations) also has the number 32. A separate modern manuscript comparison PDF shows an OCR-apparent śatam reading, but it is not corroborated by these original-text witnesses and is not adopted as an established variant.
+
+
+- [Mādhyaṃdina Śatapatha 14.6.3.2, root](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-sanskrit/d/doc1058707.html)
+
+**Vāsudeva-prakāśikā — transmitted verse 197** — [source](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/)
+
+> अहोरात्रेण यावन्तं देशं गच्छति भास्करः ।
+> द्वात्रिंशद्गुणितः सो ऽयं भूर्लोकः कथितो बुधैः ॥ १९७ ॥
+
+
+**Vāsudeva’s commentary — Mānasottara** — [source](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/)
+
+> मानसोत्तर-मण्डल-परिमाणं तु- योजनानां लक्षोत्तरसार्द्धनवकोट्य इति पुराणानुरोध्यर्थः
+
+
+This is the newly recovered numeric bridge: the commentator explicitly sets devarathāhnya equal to the extent of the daily Sun route on Mānasottara. Lakṣottara-sārdha-nava-koṭi = 9.5 crore + 1 lakh = 95,100,000 yojanas. The commentary gloss on the next verse independently defines 32 times that extent as the sun-illuminated locus. The commentary’s earlier quotations refer to Śaiva Āgama and Purāṇic geometry; their exact source edition and independent manuscript readings are not yet established.
+
+
+**Bhāgavata 5.21.7 — matching independent route number** — [source](https://vedabase.io/en/library/sb/5/21/7/)
+
+> एवं नव कोटय एकपञ्चाशल्लक्षाणि योजनानां मानसोत्तरगिरिपरिवर्तनस्योपदिशन्ति
+
+
+The same figure occurs explicitly in the Purāṇa (9 crore + 51 lakh), with four directional cities around Meru: Indra’s Devadhānī east, Yama’s Saṃyamanī south, Varuṇa’s Nimlocanī west, Soma’s Vibhāvarī north. This provides a conventional solar-route length, not an Aśvin route length. The daily circuit is 95,100,000 yojanas, and the commentarial 32-fold linear extent is 3,043,200,000 yojanas. The root describes spatial measure; it does not require a circular Aśvin trajectory of exactly that length.
+
+
+**Vāsudeva’s metrological quotation (Nigama-pariśiṣṭa)** — [source](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/)
+
+> चतुर्विंशोङ्गुलो हस्तश्चतुर्हस्तं धनुः स्मृतम् ।
+> धनुःशतानि क्रोशो ऽष्टावष्टकोशं तु योजनम्
+
+
+This witness gives 24 aṅgula per hasta, 4 hasta per dhanus, 800 dhanus per krośa and 8 krośa per yojana (final kośa wording retained as printed). Thus 1 yojana = 6,400 dhanus = 614,400 aṅgula in that convention. No absolute metre value follows without an independent calibration of aṅgula. Do not replace earlier frozen yojana standards.
+
+
+## 4. Independent consistency tests of the solar distance
+
+
+**Bhāgavata 5.21.10 — Indra to Yama** — [source](https://vedabase.io/en/library/sb/5/21/10/)
+
+> यदा चैन्द्र्याः पुर्याः प्रचलते पञ्चदशघटिकाभिर्याम्यां सपादकोटिद्वयं योजनानां सार्धद्वादशलक्षाणि साधिकानि चोपयाति ॥
+
+
+The conventional commentarial interpretation adds 25,000 for sādhikāni: 22,500,000 + 1,250,000 + 25,000 = 23,775,000 yojanas in 15 ghaṭikās. The published explanatory gloss supplies 25,000; the root itself leaves the excess unspecified. Four such quarters reproduce 95,100,000. This is useful corroboration of the Mānasottara number and identifies a specific Indra-city route, without locating Arjuna’s Indraloka in that city.
+
+
+**Bhāgavata 5.21.12 — another rate** — [source](https://vedabase.io/en/library/sb/5/21/12/)
+
+> एवं मुहूर्तेन चतुस्त्रिंशल्लक्षयोजनान्यष्टशताधिकानि सौरो रथस्त्रयीमयोऽसौ चतसृषु परिवर्तते पुरीषु ॥
+
+
+The received verse gives 3,400,800 yojanas per muhūrta. A 30-muhūrta day gives 102,024,000, not 95,100,000: difference 6,924,000 yojanas, or +7.280757% relative to 95.1 million. No silent correction or common-speed fit is permitted. It is a consistency issue if both are assumed to describe uniform speed on the same fixed daily circle; a manuscript/commentarial resolution remains open.
+
+
+**Bhāgavata 5.20.38 — independent cosmic extent** — [source](https://vedabase.io/en/library/sb/5/20/38/)
+
+> एतावाँल्लोकविन्यासो मानलक्षणसंस्थाभिर्विचिन्तितः कविभिः स तु पञ्चाशत्कोटिगणितस्य भूगोलस्य तुरीयभागोऽयं लोकालोकाचलः ॥
+
+
+The Purāṇic witness gives bhūgola 500,000,000 yojanas and Lokāloka a quarter thereof. In 5.20.37 Lokāloka marks the illuminated three-world limit with rays up to Dhruva. The Vāsudeva-derived 32 × 95.1 million linear measure is 6.0864 times the 500-million measure. A direct identification as one and the same diameter or radius is therefore numerically inconsistent under identical units/geometry. The quantities may refer to different geometric notions or cosmological traditions. Neither is forced into the other; no existing spatial coordinates are changed.
+
+
+- [Bhāgavata 5.20.37 original root](https://vedabase.io/en/library/sb/5/20/37/)
+
+## 5. Kṣaṇa is not a single universal time unit
+
+
+**Bhāgavata 3.11.7** — [source](https://srimad-bhagavatam.vidhyamitra.com/3/11/7/)
+
+> निमेषस्त्रिलवो ज्ञेय आम्नातस्ते त्रयः क्षणः ।
+> क्षणान् पञ्च विदुः काष्ठां लघु ता दश पञ्च च ॥
+
+
+**Bhāgavata 3.11.8, first part** — [source](https://vedabase.io/en/library/sb/3/11/8/)
+
+> लघूनि वै समाम्नाता दश पञ्च च नाडिका ।
+> ते द्वे मुहूर्तः
+
+
+Adopting a 24-minute nāḍikā, 1 kṣaṇa = 1,440/(15 × 15 × 5) = 1.28 s; nimeṣa = 0.4266667 s. This is conditional on that clock, not a definition demonstrated in Sāyaṇa’s passage.
+
+
+**Yoga-sūtra 3.52 with Vyāsa — atom-related interval** — [source](https://sambhasha.ksu.ac.in/yogasutram/%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83%20vyasabhashya.pdf#page=23)
+
+> क्षणतत्क्रमयोः संयमाद्विवेकजं ज्ञानम् ।
+> यावता वा समयेन चलितः परमाणुः पूर्वदेशं जहाति उत्तरदेशम् उपसम्पद्येत सः कालः क्षणः ।
+
+
+The Yoga bhāṣya defines a minimal interval by a paramāṇu leaving one position for the next. Without its speed and displacement there is no seconds conversion. The Siddhāntaśiromaṇi, Madhyamādhikāra, Kālamānādhyāya 17, in a different computational convention, equates kṣaṇa to two nāḍīs (a muhūrta), 2,880 s when 1 civil day = 86,400 s. The printed OCR is imperfect; the published Sanskrit transliteration independently verifies the ratio. The numerical time scales differ by a factor 2,250. Neither can be silently assigned to Sāyaṇa’s kṣaṇamātra.
+
+
+- [Siddhāntaśiromaṇi edition and commentary, Kālamāna](https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-siddhntairomai00bhskuoft-text/chapter-2.html)
+
+- [Independent transcription of Sanskrit verses 16–17, footnote 56](https://scispace.com/pdf/mathematics-of-a-mantra-1ty1edwwv6.pdf#page=17)
+
+## 6. Conditional Aśvin speed models — not a measurement
+
+
+Let S = 95,100,000 yojanas per daily solar circuit. Let the 32-fold extent L = 32S. For a hypothetical path D = L and time τ, v = L/τ. The dimensionless comparison with the prescribed mean solar motion S/86,400 is 32 × 86,400/τ. This model requires two unsupported identifications: Sāyaṇa’s entire jagat equals Vāsudeva’s illuminated loka, and traversing that jagat means travelling a path of length L. It also requires choosing a clock. The comparison can only constrain the hypothetical chariot; it cannot solve v_mind from v_chariot > v_mind.
+
+
+| Clock assumed | Path length (yojana) | Rate (yojana/s) | Ratio to prescribed mean solar rate | At 12–14.6 km/yojana, multiple of c |
+| --- | --- | --- | --- | --- |
+| Bhāgavata time ladder, 1.28 s | 3,043,200,000 | 2,377,500,000 | 2,160,000 | 95,165.836–115,785.101 |
+| Siddhāntaśiromaṇi convention, 2,880 s | 3,043,200,000 | 1,056,666.667 | 960 | 42.296–51.460 |
+| Vyāsa’s atom-related kṣaṇa | 3,043,200,000 | Not numerically determinable | Not numerically determinable | Not determinable |
+| Sāyaṇa’s uncalibrated kṣaṇamātra | Unspecified | Not numerically determinable | Not numerically determinable | Not determinable |
+
+
+The kilometre range is a sensitivity test using two earlier research conventions, not a new length standard or conversion inferred from the source. The one-kṣaṇa path, physical speed and contemporaneous time definition are unobserved. If ordinary local physical transport were meant, both numerical hypotheses exceed c (299,792.458 km/s); relativity excludes superluminal local transmission by massive objects or signals. A mental representation does not send a signal to its imagined destination. A spacetime shortcut could be explored as an explicitly hypothetical model but these Sanskrit witnesses provide no metric, stress-energy, traversal demonstration or observational confirmation.
+
+
+- [Modern local speed-limit definition (Max Planck Institute’s Einstein Online)](https://www.einstein-online.info/en/explandict/speed-of-light/)
+
+## 7. Independent evidence: actual body–mind–Vāyu correspondence
+
+
+**Bhāgavata 11.15.6 — manojava among siddhis** — [source](https://vedabase.io/en/library/sb/11/15/6-7/)
+
+> अनूर्मिमत्त्वं देहेऽस्मिन् दूरश्रवणदर्शनम् ।
+> मनोजवः कामरूपं परकायप्रवेशनम् ॥६॥
+
+
+**Bhāgavata 11.15.21 — mechanism stated separately from the other siddhis** — [source](https://vedabase.io/en/library/sb/11/15/21/)
+
+> मनो मयि सुसंयोज्य देहं तदनुवायुना ।
+> मद्धारणानुभावेन तत्रात्मा यत्र वै मनः ॥२१॥
+
+
+**Śrīdhara Svāmī, Bhāvārthadīpikā — selected conclusion** — [source](https://vislesaka.sastranidhi.org/puranatilakam/canto/11/chapter/15/verse/21)
+
+> यत्र मनो याति तत्रात्म देहो यातीत्यर्थः । ... यत्र याति तदनु तत्र देहो यातीति ।
+
+
+Śrīdhara reads mind, body and the Vāyu following the mind as united in Kṛṣṇa by dhāraṇā; his two alternative grammatical analyses both conclude that the body goes where the mind goes. The digitised source identifies the Sanskrit commentary as Śrīdhara Svāmī. This is distinct from Śaṅkara’s notion of merely imagining a distant object while remaining in the body.
+
+
+**Madhva, Bhāgavatatātparyanirṇaya — distinct root witness and gloss** — [source](https://anandamakaranda.in/Bhagavatatatparyanirnaya)
+
+> मनो मनसि संयोज्य देहं तदनु वायुना । मद्धारणानुभावेन तत्रात्मा यत्र वै मनः ॥२१॥
+> मनसि मनस्तत्त्वे । वायुना संयोज्य । मनोऽनुदेहं मनस्तत्त्वे मद्धारणा॥२१॥
+
+
+Madhva’s edition preserves मनो मनसि संयोज्य in place of मनो मयि सुसंयोज्य; he explains manasi as manastattva and the joining with Vāyu. Retain the witness separately. This is a genuine textual/commentarial difference, not silently normalized into Śrīdhara’s received root.
+
+
+**Yoga-sūtra 3.48 and Vyāsa’s gloss** — [source](https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF_(%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D))
+
+> ततो मनोजवित्वं विकरणभावः प्रधानजयश्च ॥
+> कायस्यानुत्तमो गतिलाभो मनोजवित्वम् ।
+
+
+**Bhojadeva, Rājamārtaṇḍa 3.48** — [source](https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF_(%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D))
+
+> शरीरस्य मनोवदनुत्तमगतिलाभो मनोजवित्वम् ।
+
+
+Both Yoga commentators explicitly distinguish bodily acceleration/mobility from the separate siddhi of sense activity without bodily dependence. Bhoja describes the body gaining unsurpassed movement like the mind. These are traditional accounts of extraordinary bodily mobility; they do not provide a kinematic or engineering measurement.
+
+
+For Bhāgavata 11.15.21, the Pramāṇa catalogue lists seventeen commentary traditions (one Marathi). Most linked entries are commentary catalogues or partial digitizations rather than verse-aligned witnesses at this location; Śrīdhara’s original commentary was obtained through Viśleṣaka, and Madhva through the independent Anandamakaranda text. No claim that every commentary at this verse was retrieved or compared is made.
+
+
+- [Commentary catalogue/list of witnesses](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.11.15.21)
+
+## 8. Vāyu through the Brahmāṇḍa boundary — corroborating detail
+
+
+**Nityānandamuni, Mitākṣarā on Bṛhadāraṇyaka 3.3.2 — fine opening** — [source](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/kANvam/shatapatha-brAhmaNam/17_bRhadAraNyakopaniShat/nityAnandamuniH/bRhadAraNyakopanipanmitAxarA/)
+
+> स्वस्य स्थूलत्वेनोक्तच्छिद्रद्वारा वहिर्गमनासंभवात् । वायुः पुनस्तान्पारिक्षितानात्मनि स्वस्मिन्धित्वा स्थापयित्वा स्वात्मभूतान्कृत्वा तत्रागमयत्
+
+
+The commentator expressly says the gross carrier cannot pass through the specified opening, and Vāyu receives the Pārikṣitas within itself, makes them of its own nature and conveys them onward. Vāsudeva’s independent prose commentary likewise invokes the grossness of the falcon-form carrier and the inability to exit through the opening. This is a traditional mechanism involving a change of carrier/condition at the boundary, not a statement of vacuum suction, air pressure, a known spacecraft or black-hole event horizon.
+
+
+- [Vāsudeva on the handoff to Vāyu (Mādhyaṃdina)](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/)
+
+| Evidence | Agent or modality | What is actually established in the text | Not established |
+| --- | --- | --- | --- |
+| RV 10.58 / Īśā 4 bhāṣya | Mind / saṅkalpa | Mental reach of remote domains, including past/future or Brahmaloka | Body or vehicle reaches the destination |
+| RV 1.118.1 / 1.183.1 | Aśvin chariot | Comparison to mind and unobstructed bird/wind-like movement | Which engine or fixed speed |
+| Bhāgavata 11.15.21 / Yoga 3.48 | Body with mind and accompanying Vāyu, dhāraṇā | Explicit traditional account of bodily mind-like mobility | Numerical bodily speed or measured physics |
+| Bṛhadāraṇyaka 3.3.2 and commentaries | Falcon-form carrier then Vāyu | Transfer at very narrow cosmic opening | Ordinary-air suction or measurable wormhole |
+| Arjuna with Kṛṣṇa | Exceptionally enabled chariot | Distinct narrative and its own shortened-transit evidence (previous chapter) | Identity with the mechanism of any other passage |
+
+
+Synthesis: a newly sourced numeric solar reference and a new explicit body–mind–Vāyu textual parallel make the comparison more precise. However, they are not proof of a common transport technology, and the prior physical-location and travel conclusions remain unchanged. Priority unresolved points: identify the specific meaning of Sāyaṇa's whole jagat in this locus, independently calibrate his kṣaṇa, collate the Purāṇic solar-rate discrepancy, and find any explicit link between the Aśvins' ratha and Arjuna's chariot. All surviving commentary manuscripts have not been collated.
+
+
+---
+
 # Yogaśakti and shortened travel: manuscript and mechanism audit
 
 ## 1. The two questions: path and elapsed time
