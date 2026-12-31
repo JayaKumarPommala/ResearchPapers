@@ -2,6 +2,8 @@
 
 ## Research question
 
+**Research correction:** [Brahmaloka attainment](index.html#brahmaloka-attainment) is treated independently of Arjuna’s returned bodily journeys. The previous gateway-index addition was reverted; spatial models remain textual, not a route for physical attainment.
+
 Where are Kāraṇodakaśāyī, Garbhodakaśāyī and Kṣīrodakaśāyī Viṣṇu positioned in relation to their oceans, Brahmāṇḍa, Lokāloka, the seven dvīpas and the celestial system? Can any of these be identified with the galactic centre or a black hole?
 
 **Principal finding:** the Purāṇic descriptions distinguish a cosmic egg, a boundary of illumination inside that egg, water within and around the egg, and the theological functions of the three Puruṣas. They do not establish a physical identity with a galaxy, black hole, or event horizon.
@@ -19,7 +21,7 @@ These five focused chapters bring the source passages and the two research chain
 - [1. Bṛhadāraṇyaka Upaniṣad 3.3.2 — Crossing the cosmic boundary](index.html#brihadaranyaka-cosmic-boundary)
 - [2. Śaṅkarācārya explicitly connects this passage to Brahmāṇḍa](index.html#shankara-brahmanda-opening)
 - [3. Chāndogya Upaniṣad — A gateway to another world](index.html#chandogya-world-gateway)
-- [4. Bṛhadāraṇyaka 3.3.2 → Śaṅkara's Brahmāṇḍa opening → Mahābhārata's Gāyantikā gateway → Harivaṃśa's shortened chariot journey](index.html#boundary-travel-chain)
+- [4. Independent gateway evidence — Pārikṣitas, Gāyantikā and Arjuna’s chariot](index.html#boundary-travel-chain)
 - [5. Chāndogya 8.4 → Maitrāyaṇīya 6.15 → Brahmaloka and the distinction between ordinary time and transcendence of time](index.html#brahmaloka-time-transcendence)
 
 ## Evidence policy
@@ -1854,7 +1856,7 @@ See the independent [Chāndogya 8.4 and Maitrāyaṇīya 6.15 time comparison](i
 
 # 4. Bṛhadāraṇyaka 3.3.2 → Śaṅkara's Brahmāṇḍa opening → Mahābhārata's Gāyantikā gateway → Harivaṃśa's shortened chariot journey
 
-## The spatial and transport chain
+## Independent textual witnesses — not a connected route
 
 | Evidence step | Original Sanskrit anchor | Relationship |
 |---|---|---|
@@ -1941,7 +1943,7 @@ The journey involves Kṛṣṇa's chariot with named horses; Dāruka is replace
 
 The Lokāloka crossing is explicit in Harivaṃśa's D1/D2/D5 addition *1128, and separately Bhāgavata 10.89.47. It is not explicit in the constituted Harivaṃśa main text. The yogaśakti clause is Ś1's separate reading *1135, not part of *1128. Do not merge the witnesses into a single manuscript.
 
-## What the chain establishes
+## What the independent evidence establishes
 
 - A distinct boundary and specially enabled passage occur in multiple textual accounts.
 - The Mahābhārata identifies Nara–Nārāyaṇa with Arjuna and Kṛṣṇa (5.48.20), strengthening the comparison of exceptional travellers.
@@ -2061,9 +2063,9 @@ See [spacetime shortcuts and unequal clocks](index.html#spacetime) and [modern s
 
 <a id="gateway-mechanism-audit"></a>
 
-# 6. Connected gateways — the Devayāna, guided passage and Brahmaloka as an intermediate gateway
+# 6. Devayāna and Brahmaloka as intermediate attainment — separate epic journeys
 
-**Evidence update (31 December 2026).** The connection is stronger than resemblance, but only where an explicit source connects the routes. Preserve three distinctions: a guided postmortem/yogic passage, the sacrificial Pārikṣit passage, and exceptional epic travel with return. Do not identify their passengers, portals or endpoints automatically.
+**Evidence update (31 December 2026).** Connections are accepted only where a classical source explicitly links the passages. The Devayāna applies to the qualified aspirant; exceptional epic journeys do not form part of that itinerary. Preserve three distinctions: a guided postmortem/yogic passage, the sacrificial Pārikṣit passage, and exceptional epic travel with return. Do not identify their passengers, portals or endpoints automatically.
 
 ## 1. The Vedic road between worlds and its physical-travel limitations
 
@@ -2207,7 +2209,7 @@ The shift from ordinary body to subtle passage is explicit at 2.2.25, अणी�
 | Bhāgavata 10.89.47–59 | Seven dvīpas, Lokāloka, dense darkness, radiance, causal waters, palace | Kṛṣṇa and Arjuna on chariot; Sudarśana clears path | Return with children |
 | Kakudmī, Bhāgavata 9.3 | Brahmaloka assembly, then Earth | Travel with Revatī; no speed or craft physics specified in this witness | Return after terrestrial yuga lapse |
 
-**Strongest defensible causal pattern:** eligibility → appropriate support/guide → passage through an otherwise restrictive threshold → realm reached → possible distinct onward stage. The Vedic passages are explicitly harmonized by the Vedānta commentators. The Harivaṃśa's shortening question and Ś1 yogaśakti variant support a comparison to exceptionally enabled travel, but the returned bodily travellers differ from the non-returning Vedic/yogic cases. Nīlakaṇṭha's गायन्तिका बिलविशेषः is a particular cavity, with a snow/perishing gloss, not a gravitational horizon. No classical commentator yet located equates this cavity, the solar gate, the shell aperture, Virajā and the chariot's mountain opening as one point.
+**Separate mechanisms:** spiritual qualification and guided departure must not be equated with temporary exceptional embodied travel. Compare thresholds only as independent evidence. The Vedic passages are explicitly harmonized by the Vedānta commentators. The Harivaṃśa's shortening question and Ś1 yogaśakti variant support a comparison to exceptionally enabled travel, but the returned bodily travellers differ from the non-returning Vedic/yogic cases. Nīlakaṇṭha's गायन्तिका बिलविशेषः is a particular cavity, with a snow/perishing gloss, not a gravitational horizon. No classical commentator yet located equates this cavity, the solar gate, the shell aperture, Virajā and the chariot's mountain opening as one point.
 
 **Scope of commentary audit:** original excerpts verified here for Śaṅkara, Rāmānuja, Madhva and Tattvamañjarī, Śrīdhara, Viṣṇucitta and Viśvanātha (next section), as well as the earlier Nīlakaṇṭha and Raghūttama material retained above. The wider complete textual collation of Sureśvara, Ānandagiri, Raṅgarāmānuja, other Vedānta schools and remaining Mahābhārata/Bhāgavata commentaries is not claimed. The TTD Bhāgavata commentary volume was located, but OCR was too unreliable to assign all 2.2.24–31 clauses with confidence. No fabricated readings are supplied.
 
@@ -2342,7 +2344,268 @@ The earlier Lokāloka radial cross-section (Bhāgavata 5.20.34–43) and this ax
 - Kṣīrodakaśāyī: earlier Śvetadvīpa/ambient inner presence witnesses remain; no justified equation of this Viṣṇu form with Dhruva, central black hole or the extra-cosmic palace. The term Viṣṇupada is not alone a specific Puruṣa identification.
 - Kāraṇodakaśāyī: outside the individual cosmic egg in the causal-water/many-eggs tradition. Arjuna's rescue ends at the narrative Mahāviṣṇu palace beyond darkness; do not equate this destination with Satyaloka simply because Nārada sees Nara–Nārāyaṇa there in the epic.
 
-**Result:** the location of Brahmaloka *inside* the egg, above Dhruva/Maharloka/Janaloka/Tapoloka, and still below the shell is now fixed within these commentary models. The relation Brahmaloka → further qualified passage is independently explicit. No original Sanskrit or commentary verified here gives a unique Earth-based astronomical distance, exact Gāyantikā-to-shell connection, metric tensor or physical portal geometry. The previous science and independent Kakudmī clocks remain unchanged. A wormhole analogy may describe a connected threshold network, not establish the technology or identity of any astronomical object.
+**Result:** the location of Brahmaloka *inside* the egg, above Dhruva/Maharloka/Janaloka/Tapoloka, and still below the shell is now fixed within these commentary models. The relation Brahmaloka → further qualified passage is independently explicit. No original Sanskrit or commentary verified here gives a unique Earth-based astronomical distance, exact Gāyantikā-to-shell connection, metric tensor or physical portal geometry. The previous science and independent Kakudmī clocks remain unchanged. A speculative physical shortcut analogy is restricted to the exceptional epic travel narrative; it is not an explanation of meditative attainment or a demonstrated network of gateways.
+
+---
+
+<a id="brahmaloka-attainment"></a>
+
+# 8. Brahmaloka attainment — dhyāna, bhakti, japa and sūkṣma śarīra
+
+**Revised evidence audit, 31 December 2026.** Attainment (प्राप्ति / अभिसम्पत्ति) and a returned bodily journey (सशरीरगमन / गतागतम्) must not be equated. This chapter supersedes any suggestion of a single physical gateway or propulsion mechanism shared by the Upaniṣadic aspirant and Arjuna. The previous 29-work gateway-index commit was explicitly reversed on the research and publication branches; the earlier original witnesses and independent epic evidence are retained. No change is made to cosmological constants, yojana choice or geometric reconstruction. The analysis is textual, not a scientific demonstration of a subtle body or a practical instruction for departing the body.
+
+## A. Vedic Saṃhitā — direct Brahmaloka wording and Sāyaṇa's alternatives
+
+**Atharvaveda Śaunaka 19.71.1 (the entire single-mantra sūkta):**
+
+> स्तु॒ता मया॑ वर॒दा वे॑दमा॒ता प्र चो॑दयन्तां पावमा॒नी द्वि॒जाना॑म् ।
+> आयुः॑ प्रा॒णं प्र॒जां प॒शुं की॒र्तिं द्रवि॑णं ब्रह्मवर्च॒सम् ।
+> मह्यं॑ द॒त्त्वा व्र॑जत ब्रह्मलो॒कम् ॥ १ ॥
+
+[Accented Sanskrit, Vedic Heritage Portal](https://vedicheritage.gov.in/hi/samhitas/atharvaveda-samhitas/shaunaka-samhita/kanda-19-sukta-071/) · [Sāyaṇa's Saṃhitā bhāṣya, Sanskrit](https://indike.org/pramana/in.veda.samhita.atharva*saunaka!sayana.19.71)
+
+**Sāyaṇa, original Sanskrit excerpts (Devanāgarī transliteration of linked Roman e-text):**
+
+> स्वानुष्ठितवेदाध्ययनेन गायत्रीजपेन वा ।
+> ब्रह्मणो लोकः सत्यलोकः ब्रह्मैव वा लोकः ।
+> वाङ्मनसातीतार्थब्रह्मरूपा भव ।
+
+The commentator connects the prayer to Vedic study or Gāyatrī japa, and gives two distinct construals of brahmaloka: Brahmā's Satyaloka, or Brahman experienced by the knowledgeable, beyond speech and mind. The imperative व्रजत is second-person plural (Sāyaṇa explains honorific plural), addressing the praised principle after bestowing the listed blessings; it does not say “I travel to Brahmaloka.” The adjacent 19.72 begins यस्मात्कोशादुदभराम वेदम् and concerns the Veda, not a flight sequence. This is direct Vedic occurrence of the term and a commentarial link to japa, but not proof that a physical traveller has traversed a boundary. [AV 19.71 grammar and text](https://vedapath.app/en/atharvaveda/kanda-19/8/71/1)
+
+**Ṛgveda 1.22.20–21 and 1.154.5–6:** the seeing of Viṣṇu's supreme step and the luminous supreme padam are related devotional/vision motifs. They neither name Brahmā's Satyaloka in these verses nor describe an ordinary spacecraft. [Ṛgveda m. 1, Sanskrit](https://sanskritdocuments.org/doc_veda/r01.pdf)
+
+> तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।
+> दिवीव चक्षुराततम् ॥ १.२२.२० ॥
+
+**Śukla Yajurveda / Īśā 15–18 and Bṛhadāraṇyaka 5.15.1:** the luminous covering, prayer to Pūṣan, dissolution of bodily constituents, recollection and Agni's good path belong together. The final prayer, also RV 1.189.1, is a request for guidance, not an instruction for propulsion. Śaṅkara reads the worshipper at life's end and distinguishes the luminous path from the return-bearing dark path.
+
+> ॐ क्रतो स्मर कृतं स्मर ।
+
+[Śaṅkara's original Sanskrit on Bṛhadāraṇyaka 5.15](https://dhih.org/upanishad-bhashya/brihadaranyaka/5-15/)
+
+## B. Praśna Upaniṣad 5.1–7 — Oṃ, meditation and the destination
+
+Satyakāma's question (5.1) asks what world is conquered by meditating on Oṃ until departure (प्रायणान्तम्). 5.2 distinguishes para and apara Brahman. 5.3 associates one mātrā with the human realm, tapas, brahmacarya and śraddhā; 5.4 describes the two-mātrā aspirant attaining the lunar realm and returning. 5.5 describes the three-mātrā contemplative, the sun, purification and Brahmaloka. 5.6 cautions against the three mātrās employed separately (मृत्युमत्यः); 5.7 distinguishes the three domains and the highest, fearless, immortal goal. These are contextual qualifications, not a count of arbitrary syllable repetitions or a travel speed.
+
+**Praśna 5.5 — primary Sanskrit:**
+
+> यः पुनरेतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषमभिध्यायीत स तेजसि सूर्ये सम्पन्नः ।
+> यथा पादोदरस्त्वचा विनिर्मुच्यत एवं ह वै स पाप्मना विनिर्मुक्तः स सामभिरुन्नीयते ब्रह्मलोकं स एतस्माज्जीवघनात् परात्परं पुरिशयं पुरुषमीक्षते ।
+
+[Praśna Sanskrit verse](https://upanishads.org.in/u/prashna/p/5.5) · [Whole question, Sanskrit Śaṅkara bhāṣya](https://dhih.org/upanishad-bhashya/prashna/5/)
+
+**Śaṅkara — exact identification and distinction:**
+
+> ब्रह्मलोकं हिरण्यगर्भस्य ब्रह्मणो लोकं सत्याख्यम् ।
+> हिरण्यगर्भात्परात्परं परमात्माख्यं पुरुषमीक्षते ।
+
+At 5.2 he describes Oṃ as a contemplative support; the practitioner invests it with devotional conception (भक्त्यावेशितब्रह्मभावे). At 5.5 he calls Hiraṇyagarbha the aggregate of embodied jīvas and distinguishes the Puruṣa beyond him. The comparison is a serpent shedding skin and purification from sin, not a specified material vehicle. The text distinguishes the two attainable senses of Brahman rather than reducing Oṃ to acoustical propulsion.
+
+## C. Sāmaveda — lifelong discipline, solar gate and different kinds of access
+
+**Chāndogya 5.10.1–2:** this vidyā and forest worship with faith/austerity lead via the luminous stages, in contrast with the merit-bearing, returning ancestral path in 5.10.3–8.
+
+> तत्पुरुषोऽमानवः स एनान्ब्रह्म गमयत्येष देवयानः पन्था इति ॥ ५.१०.२ ॥
+
+[Original Sanskrit chapter](https://sanskritdocuments.org/doc_upanishhat/chhaandogya.html?lang=sa)
+
+**Chāndogya 8.6.1–6:** the description of heart nāḍīs and solar rays in 8.6.1–2 precedes sleep in 8.6.3, bodily decline in 8.6.4, and departure in 8.6.5; the following verse describes the upward nāḍī. The gate is accessible to the knowledgeable.
+
+> अथ यत्रैतद् अस्माच् छरीराद् उत्क्रामति ।
+> स ओम् इति वा होद् वा मीयते ।
+> एतद् वै खलु लोकद्वारं विदुषां प्रपदनं निरोधोऽविदुषाम् ॥ ८.६.५ ॥
+
+[8.6.5 original Sanskrit](https://upanishads.org.in/u/chhandogya/p/8.6.5)
+
+> शतं चैका च हृदयस्य नाड्यस् तासां मूर्धानम् अभिनिःसृतैका ।
+> तयोर्ध्वम् आयन्न् अमृतत्वम् एति विष्वङ्ङ् अन्या उत्क्रमणे भवन्ति ॥ ८.६.६ ॥
+
+[8.6.6 original Sanskrit](https://upanishads.org.in/u/chhandogya/p/8.6.6)
+
+Śaṅkara on 8.6.5 calls the sun the gate of Brahmaloka and denies that the mind comparison fixes a numerical time (क्षिप्रं गच्छतीत्यर्थो न तु तावतैव कालेनेति विवक्षितम्). Thus the cosmological ordering can be studied independently of a metric travel equation. [Original Chāndogya bhāṣya](https://sa.wikisource.org/wiki/छान्दोग्योपनिषद्भाष्यम्)
+
+**Chāndogya 8.15.1:** the concluding teaching emphasizes Vedic study, household dharma, self-study, sensory restraint, non-injury and lifelong conduct (यावदायुषम्), followed by Brahmaloka and non-return. It does not require an exceptional temporary visit in the gross body.
+
+> स खल्वेवं वर्तयन्यावदायुषं ब्रह्मलोकमभिसंपद्यते न च पुनरावर्तते न च पुनरावर्तते ।
+
+Madhva's commentary places the senses in the supreme Lord and explicitly maintains non-return: तस्मात् सर्वेन्द्रियाणीशे निधाय पुरुषोत्तमे । ... नावर्तते पुनस्तस्मात् । This is not an interchangeable claim that all uses of Brahmaloka mean a finite created planet. [8.15.1 with Madhva Sanskrit commentary](https://heritage.iitk.ac.in/CHU/8.15.1/read)
+
+## D. Atharvaveda Muṇḍaka — passage versus realization
+
+**1.2.10–12:** 1.2.10 distinguishes return after finite merit, 1.2.11 the tranquil renunciant with tapas and śraddhā passing through the solar doorway, and 1.2.12 directs examination of karma-produced worlds and approach to a teacher for knowledge of the imperishable.
+
+> तपःश्रद्धे ये ह्युपवसन्त्यरण्ये शान्ता विद्वांसो भैक्ष्यचर्यां चरन्तः ।
+> सूर्यद्वारेण ते विरजाः प्रयान्ति यत्रामृतः स पुरुषो ह्यव्ययात्मा ॥ १.२.११ ॥
+
+[Muṇḍaka 1.2.11 primary Sanskrit](https://www.wisdomlib.org/hinduism/book/mundaka-upanishad-shankara-bhashya/d/doc145095.html) · [Śaṅkara, entire 1.2](https://dhih.org/upanishad-bhashya/mundaka/1-2/)
+
+Śaṅkara understands the first-born Hiraṇyagarbha in the Satyaloka-type domain here. But in Muṇḍaka 3.2.6–9 the issue is final liberation: Vedānta knowledge, renunciation, dissolution of the constituent powers, and knowing Brahman. 3.2.6 reads:
+
+> वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः ।
+> ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे ॥ ३.२.६ ॥
+
+[3.2.6 text](https://upanishads.org.in/u/mundaka/p/3.2.6)
+
+**Śaṅkara 3.2.6 — decisive non-spatial distinction:**
+
+> ब्रह्मैव लोको ब्रह्मलोकः ।
+> न देशान्तरं गन्तव्यमपेक्षन्ते ।
+
+He explains the plural by the plurality of aspirants, not a plurality of spatial destinations. He denies any need to reach another place in this final liberation reading. [Original Sanskrit bhāṣya, 3.2](https://m.codito.in/mundakabhashya/3/2/) · [Independent Sanskrit edition](https://sa.wikisource.org/wiki/मुण्डकोपनिषद्भाष्यम्)
+
+This discriminates two independently text-supported meanings: conditioned, locatable Brahmaloka and the non-spatial realization of Brahman.
+
+## E. What continues? Sūkṣma śarīra / liṅga — not the gross physical body
+
+**Bṛhadāraṇyaka 4.4.1–6:** surrounding passages describe convergence of sense functions, departure with prāṇa and knowledge, illustrations of continuity (the caterpillar and goldsmith), and the distinction between desire-bound transmigration and the desireless knower. 4.4.2 explicitly says:
+
+> तं विद्याकर्मणी समन्वारभेते पूर्वप्रज्ञा च ।
+
+Knowledge, karma and prior awareness accompany the departing self. Śaṅkara on this locus uses the expression विज्ञानमयो लिङ्गोपाधिः and distinguishes different exit routes according to knowledge/karma. In particular:
+
+> मूर्ध्नो वा ब्रह्मलोकप्राप्तिनिमित्तं चेत् ।
+
+This is directly relevant to the Brahmaloka aspirant. In 4.4.6 the desireless knower is distinguished by न तस्य प्राणा उत्क्रामन्ति (with recension differences); he is not required to undertake a spatial migration. [Bṛhadāraṇyaka 4.4 with Sanskrit bhāṣya](https://dhih.org/upanishad-bhashya/brihadaranyaka/4-4/)
+
+**Bhagavadgītā 15.7–11:** 15.7 names the mind and sixfold sense complex, 15.8 the carrying analogy, and 15.9–11 perception of the embodied self, known by disciplined vision. 15.8:
+
+> शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः ।
+> गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् ॥
+
+[IIT Kanpur text, including Madhva Sanskrit commentary](https://heritage.iitk.ac.in/SBG/15.8/read) · [Śaṅkara and Rāmānuja original Gītā 15](https://sa.wikisource.org/wiki/भगवद्गीता/पुरुषोत्तमयोगः)
+
+The wind carries fragrance as an analogy of continuity; it is not evidence that the physical senses or living gross body are transported by air.
+
+**Bhāgavata 4.29.59–61:** Nārada addresses how a past act can yield results when the acting body has ceased, followed by the dream illustration. 4.29.60 explicitly uses liṅga and mind:
+
+> येनैवारभते कर्म तेनैवामुत्र तत्पुमान् ।
+> भुङ्क्ते ह्यव्यवधानेन लिङ्गेन मनसा स्वयम् ॥ ६० ॥
+
+**Śrīdhara Svāmī, Bhāvārthadīpikā:**
+
+> स्थूलदेहनाशेऽपि मनःप्रधानस्य लिङ्गदेहस्यानाशान्नोक्तदोषप्रसङ्ग इत्यर्थः ।
+
+The continuity resides in the mind-dominant liṅgadeha despite loss of the gross body. This is a classical response to an objection about karmic continuity, not a proof of consciousness existing independently of the brain. [Mūla and Śrīdhara at 4.29.59–60](https://avg-sanskrit.org/2015/01/08/परोक्षम्-nns/) · [Independent text and commentary catalogue](https://indike.org/pramana/in.purana.bhagavata*stiehl.4.29.60)
+
+**Bhāgavata 11.22.37–41:** the mind is shaped by karma and goes between worlds together with the sensory faculties. The self is distinguished from this complex. The next verses distinguish forgetting the prior embodiment and presumptive identification with a new one.
+
+> मनः कर्ममयं नॄणामिन्द्रियैः पञ्चभिर्युतम् ।
+> लोकाल्लोकं प्रयात्यन्य आत्मा तदनुवर्तते ॥ ३७ ॥
+
+[Original Sanskrit](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1253178.html)
+
+## F. Bhāgavata 2.2 — differentiate two liberation routes and the upper cosmography
+
+Read the whole chapter, not merely verses 24–26. 2.2.8–13 describes contemplative worship of the Puruṣa in the heart and absorption. 14–21 describes one yogic departure culminating in the higher goal; 22 begins a conditional alternative for the one seeking Pārameṣṭhya or other domains, explicitly retaining mind and senses. 23 says action alone does not secure the path of those endowed with knowledge, tapas, yoga and samādhi. 24–25 details the luminous way to Vaiśvānara, Śiśumāra and the kalpa-lived domain; 26 refers to cosmic dissolution and Pārameṣṭhya, 27 to its absence of ordinary misery, 28–31 to subsequent transcendence.
+
+> यदि प्रयास्यन् नृप पारमेष्ठ्यं वैहायसानामुत यद् विहारम् ।
+> अष्टाधिपत्यं गुणसन्निवाये सहैव गच्छेन्मनसेन्द्रियैश्च ॥ २.२.२२ ॥
+
+[Original verse and Śrīdhara, 2.2.22](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/22)
+
+**Śrīdhara, 2.2.22:** सद्योमुक्तिमुक्त्वा क्रममुक्तिप्रकारमाह — having described immediate release, he describes progressive release. The later passage retains the mind and senses after deha-tyāga for enjoyment in the corresponding domain.
+
+> न कर्मभिस्तां गतिमाप्नुवन्ति विद्यातपोयोगसमाधिभाजाम् ॥ २.२.२३ (उत्तरार्धः) ॥
+
+The full Sanskrit 23–26 remains in §6. Crucial expressions: सुषुम्णया ब्रह्मपथेन शोचिषा (24), अणीयसा विरजेनात्मना (25), and सिद्धेश्वरजुष्टधिष्ण्यम् (26). The last compound is a region/seat occupied by perfected beings; some translators construe dhiṣṇya as a celestial conveyance, but the Sanskrit does not prescribe a technical aircraft as the necessary means of the yogī's whole route. No ordinary gross-body chariot is stated in this sequence. [Bhāgavata 2.2, complete Sanskrit chapter](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2) · [2.2.26 Sanskrit](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/26)
+
+**Bhāgavata 3.32.1–15 — Kapila gives the strongest explicit cross-reference to śruti.** Verses 1–4 describe desired karmic fruits, lunar ascent and return; 5–6 define the other class as detached, tranquil and pure, 7 the solar gate, 8 their residence up to Brahmā's two-parārdha dissolution, 9–10 the dissolution/onward phase, and 12–15 distinguish those who return following enjoyment of pārameṣṭhya authority.
+
+> निवृत्तिधर्मनिरता निर्ममा निरहङ्कृताः ।
+> स्वधर्माप्तेन सत्त्वेन परिशुद्धेन चेतसा ॥ ६ ॥
+> सूर्यद्वारेण ते यान्ति पुरुषं विश्वतोमुखम् ।
+> परावरेशं प्रकृतिमस्योत्पत्त्यन्तभावनम् ॥ ७ ॥
+> द्विपरार्धावसाने यः प्रलयो ब्रह्मणस्तु ते ।
+> तावदध्यासते लोकं परस्य परचिन्तकाः ॥ ८ ॥
+
+[Complete chapter 3.32](https://vislesaka.sastranidhi.org/puranatilakam/canto/3/chapter/32) · [3.32.7 root Sanskrit](https://vedabase.io/en/library/sb/3/32/7/)
+
+**Śrīdhara's original commentary at 3.32.7 explicitly cites Muṇḍaka 1.2.11:**
+
+> तथा च श्रुतिः—सूर्यद्वारेण ते विरजाः प्रयान्ति यत्रामृतः पुरुषो ह्यव्ययात्मा इति ।
+
+[Bhāvārthadīpikā at 3.32.7](https://vislesaka.sastranidhi.org/puranatilakam/canto/3/chapter/32/verse/7)
+
+This is a direct classical intertextual link between Upaniṣadic attainment and Purāṇic cosmology, stronger than resembling each other's gateways. 3.32.10 further describes yogins with controlled mind/prāṇa, dispassion and no ego attaining the ancient immortal Puruṣa along with the former ruler; 3.32.32 connects jñānayoga and devotion in its stated goal. Do not conflate these qualified seekers with every occupant of any upper loka.
+
+## G. Japa and bhakti — explicit access, not mere inference
+
+**Kūrma 1.42.4–10 (received 1.44.4–10):** the preceding verses specify Satyaloka as Brahmaloka above the Prajāpati realm; Brahmā sits with yogins; verse 6 names the qualified entrants, and verse 7 the onward gateway. Verse 10 distinguishes Viṣṇuloka reached by those surrendered to Janārdana.
+
+> विशन्ति यतयः शान्ता नैष्ठिका ब्रह्मचारिणः ।
+> योगिनस्तापसाः सिद्धा जापकाः परमेष्ठिनम् ॥ ६ ॥
+
+[Critical-numbered Sanskrit witness](https://vmlt.in/books/kurmapurana/kupur-1-42) · [Received 1.44 chapter](https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/चतुश्चत्वारिंशत्तमोऽध्यायः)
+
+The word जापकाः directly names reciters among the entrants; no particular count or automatic guarantee appears in this verse. The Bhaviṣya 2.1.3.6–7 parallel preserves जापकाः and the gateway, but the preceding bhūrloka variant must remain; do not silently harmonize it. [Bhaviṣya 2.1.3.6](https://www.wisdomlib.org/hinduism/book/bhavishya-purana-sanskrit/d/doc1264001.html)
+
+**Bhagavadgītā 8.5–16, 20–26:** sustained remembrance shapes the final state (8.5–7); the contemplation of highest Puruṣa with bhakti and yoga occurs in 8.8–10; 8.13 joins Oṃ utterance and remembrance; 8.14 says the Lord is accessible to the constant yogin; 8.16 distinguishes finite Brahmā's world from non-return to the Lord. 8.22 emphasizes exclusive devotion.
+
+> ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।
+> यः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥ ८.१३ ॥
+
+[Original chapter and Śaṅkara, Rāmānuja, other Sanskrit commentators](https://sa.wikisource.org/wiki/भगवद्गीता/अक्षरब्रह्मयोगः)
+
+**Śaṅkara 8.13:** तदर्थभूतं माम् ईश्वरम् अनुस्मरन् अनुचिन्तयन् — vocal utterance with contemplation of its referent; departure does not destroy the self. **Rāmānuja 8.13:** मद्वाचकं व्याहरन् वाच्यं माम् अनुस्मरन् — meditation upon the Lord signified by Oṃ; he explains the supreme goal as the self freed from prakṛti, not ordinary motion to a planet.
+
+**Madhusūdana Sarasvatī, Gūḍhārthadīpikā 8.13 — explicit japa + Brahmaloka + onward attainment:**
+
+> तेन प्रणवं जपंस्तदभिधेयभूतं च मां चिन्तयन् ।
+> स याति देवयानमार्गेण ब्रह्मलोकं गत्वा तद्भोगान्ते परमां प्रकृष्टां गतिं मद्रूपाम् ।
+
+The source has intervening words about the upward nāḍī and relinquishing the body; the two excerpts above deliberately retain their order without implying a continuous quotation. Madhusūdana explicitly invokes Patañjali's प्रणव and तज्जपस्तदर्थभावनम्, i.e. recitation together with contemplation of its meaning. Śrīdhara's Gītā commentary in the same edition likewise says अर्चिरादिमार्गेण and identifies the highest attainment as the Lord's goal. [Sanskrit printed Gūḍhārthadīpikā and Śrīdhara, 8.13](https://sa.wikisource.org/wiki/श्रीमद्भगवद्गीता_(गूढार्थदीपिकासमेता))
+
+**Gītā 10.25** (additional japa witness, not itself a promise of Satyaloka): यज्ञानां जपयज्ञोऽस्मि । Śaṅkara identifies the single syllable as Oṃ; Rāmānuja calls japa an excellent sacrifice. [Original Sanskrit commentaries](https://sa.wikisource.org/wiki/भगवद्गीता/विभूतियोगः)
+
+**Śvetāśvatara 6.18–23:** refuge in the divine source of knowledge, liberation, and the closing assertion that the meaning of the teaching becomes manifest to the devoted pupil. The final mantra concerns disclosure of understanding, not a stated journey specifically to Satyaloka.
+
+> यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ ।
+> तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥ ६.२३ ॥
+
+[Original text](https://heritage.iitk.ac.in/SVU/6.1.23)
+
+**Viṣṇu Purāṇa 6.7.31–35:** Keśidhvaja's yoga discourse defines yoga as union of the directed mind with Brahman, distinguishes beginning from accomplished samādhi, and specifically allows release in the same lifetime after perfected samādhi. Do not replace this with a compulsory physical trip to Brahmā's abode.
+
+> तस्य ब्रह्मणि संयोगो योग इत्यभिधीयते ॥ ६.७.३१ (अर्धः) ॥
+> विनिष्पन्नसमाधिस्तु मुक्तिं तत्रैव जन्मनि । (६.७.३५, पूर्वार्धः)
+
+[Original Sanskrit chapter](https://www.sanskritsahitya.org/vishnupuranam/6.7)
+
+## H. Separate the three kinds of attainment — a theological model, not a spacecraft hypothesis
+
+| Class | Condition in text | What moves or is realized | Endpoint / return |
+|---|---|---|---|
+| Qualified saguṇa upāsaka | Oṃ with meditation, knowledge, pure conduct | Subtle continuity and the Devayāna guides | Hiraṇyagarbha/Satyaloka in Śaṅkara's Praśna and Brahmasūtra reading; qualified onward release |
+| Bhakti / supreme Puruṣa | Exclusive devotion and remembrance | The self attains the Lord; interpretation of liberated self differs by school | Paramā gati, no return (Gītā 8.16, 22) |
+| Brahmavid, non-spatial interpretation | Vedānta knowledge, renunciation and desirelessness | No spatial relocation required in Śaṅkara Muṇḍaka 3.2.6 | Brahman realized, not a coordinate |
+| Ordinary karmic transmigration | Finite merit/desire | Mind/indriyas/karma (liṅga) | Other realm/new body, possible return |
+| Exceptional visit | Divine permission and/or support | Explicit embodied visitor if stated by witness | Narrative destination and return, not mokṣa |
+
+Brahmasūtra 4.2–4.3 and the source-specific commentary variants in §6 remain relevant to the first two rows. Śaṅkara's distinction between spatially locatable kārya-brahman and non-spatial ultimate Brahman, Rāmānuja's differently qualified destination, and Madhva's onward Janārdana model are kept distinct. No yojana value is assigned to the non-spatial goal.
+
+The model for the first row, conditional on the scriptural and commentarial reading, is: lifelong qualification → contemplative object and memory → eventual departure from gross embodiment → liṅga/prāṇa and dependence on conductors → luminous Devayāna → Brahmaloka/Satyaloka → onward liberation where the tradition specifies. Bhāgavata 2.2 offers a specific cosmographic sequence and Bhāgavata 3.32 a qualified solar-gate/dissolution sequence. They are not interchangeable with every form of japa, nor is the subtle body an experimentally established object.
+
+## I. Arjuna is a different category — retain both journeys independently
+
+**Indraloka, Mahābhārata CE 3.43.14–19 and 3.164.31–43:** Mātali invites Arjuna to board Indra's chariot and says he will return after obtaining celestial weapons. The first-person account explicitly gives सशरीरो दिवं व्रज (go bodily to heaven). Tapas is a qualification for exceptional access, but the chariot remains a vehicle and Arjuna's body is explicitly present. At 3.161.17–21 the returning chariot and reunion are narrated; the years of heavenly residence are not travel time.
+
+> आरोह त्वं मया सार्धं लब्धास्त्रः पुनरेष्यसि ॥ ३.४३.१४ (उत्तरार्धः) ॥
+
+[CE 3.43](https://ambuda.org/texts/mahabharatam/3.43) · [CE 3.164](https://ambuda.org/texts/mahabharatam/3.164)
+
+**Kṛṣṇa–Arjuna rescue, Harivaṃśa CE 102–104:** original 102.22–23 explicitly has a chariot and says Arjuna replaces Dāruka as charioteer. Arjuna's subsequent question about the long route/time is a retrospective narrative question, not a spiritual instruction. The Ś1 yogaśakti addition concerns Kṛṣṇa's extraordinary rapid travel; it is not a generic doctrine of japa transport. Bhāgavata 10.89.47 independently names passage beyond Lokāloka, followed by darkness and Kṛṣṇa's support; they return with the children. The texts do not call this a general journey to Brahmā's Satyaloka, and the CE and apparatus remain separated. [GRETIL HV CE and apparatus](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [Bhāgavata 10.89.47](https://vedabase.io/en/library/sb/10/89/47/)
+
+**Kakudmī, Bhāgavata 9.3.29–35:** a joint visit in the narrative with a reported return and elapsed terrestrial yugas; the cited Sanskrit does not specify a vehicle or a meditative procedure. Neither Arjuna's ratha nor the regular postmortem route may be imputed to him. [Original 9.3.29](https://vedabase.io/en/library/sb/9/3/29/)
+
+The earlier “chain” of shared threshold motifs is therefore withdrawn as a connected route claim. Gāyantikā, the Pārikṣita opening and the solar gate are independent loci. The comparison remains a comparison, not a demonstrated bridge. See [original Arjuna narrative](index.html#journey) and [the separated gateway evidence](index.html#boundary-travel-chain).
+
+## J. Commentary coverage and residual uncertainty
+
+Original Sanskrit traced in this revision: Sāyaṇa (AV 19.71), Śaṅkara (Praśna 5, Bṛhadāraṇyaka 4.4 and 5.15, Chāndogya 8.6, Muṇḍaka 1.2/3.2, Gītā 8/10/15), Rāmānuja (Gītā 8.13/10.25 and the inherited Śrībhāṣya locus), Madhva (Chāndogya 8.15, Gītā 15.8 and inherited Aṇubhāṣya), Madhusūdana Sarasvatī (Gītā 8.13), Śrīdhara Svāmī (Gītā 8.13 and Bhāgavata 2.2.22, 3.32.7, 4.29.59–60). The inherited Nīlakaṇṭha, Raghūttama, Viṣṇucitta, Viśvanātha and other independent cosmography witnesses are not overwritten.
+
+The [17-entry commentary catalogue at Bhāgavata 4.29.60](https://indike.org/pramana/in.purana.bhagavata*stiehl.4.29.60) was screened: 16 Sanskrit work links opened, one Marathi text excluded from the original-Sanskrit audit. Most links resolve to parent works or partially digitised unrelated passages rather than a verse-aligned comment. Register: Śrīdhara (two digital editions; relevant locus independently obtained above), Madhva, Vīrarāghava, Vijayadhvaja, Vallabha, Jīva, Prabodhānanda, Viśvanātha, Giridhara, Vaṃśīdhara, Sanātana, Vyāsatattvajña (Skandha VII only in the indexed work), Śukadeva, Gaṅgāsahāya, Vāmanapaṇḍita. The index is not evidence that each work comments on 4.29.60. No new verse-specific reading is assigned to them from parent links alone. Other surviving Upaniṣad and Purāṇa commentaries, including unaligned manuscript witnesses, remain an open textual collation rather than a claim of exhaustive coverage.
+
+**Final interpretation:** the sources explicitly establish meditation, japa, devotion, knowledge and subtle-body continuity within their respective doctrinal contexts. Kūrma directly includes jāpakas among Brahmaloka entrants; Sāyaṇa supplies two interpretations of Brahmaloka; Madhusūdana explicitly joins praṇava-japa to the Devayāna; Śrīdhara explicitly joins the Bhāgavata to Muṇḍaka's solar gate. No observed black hole, galaxy centre, wormhole or physical mechanism follows from any of those identifications. Brahmaloka's independent cosmological coordinates are retained as source-specific textual models, not necessary or sufficient conditions for attainment.
 
 ---
 
