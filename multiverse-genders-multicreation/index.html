@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#213c34">
+<meta name="description" content="Explore worlds within worlds, gender transformation and the return of epic stories in the Yoga Vāsiṣṭha. Compare 89 verses with the Mokṣopāya and shorter recension.">
+<title>Worlds and lives in the Yoga Vāsiṣṭha | Research Papers</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#213c34;--muted:#54675d;--paper:#f8f6ef;--light:#fffdf7;--line:#d7decd;--rail:#edf0e7;--copper:#875724;--gold:#bc945c;--shadow:0 2px 9px #263a3110;--serif:Georgia,"Noto Serif",serif;--pad:clamp(20px,3vw,44px)}
+body{margin:0;background:var(--paper);color:var(--green);font:16px/1.63 system-ui,-apple-system,"Segoe UI",sans-serif}
+[hidden]{display:none!important}
+a{color:#23654e;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:var(--copper)}
+button,input,select{font:inherit;color:inherit;border:1px solid #bac8bb;border-radius:7px;background:var(--light);padding:8px 12px;max-width:100%}
+button,select,summary{cursor:pointer}button{font-weight:620}button:hover{background:#e5ece0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:fixed;top:-8rem;left:1rem;z-index:50;background:white;padding:8px}.skip:focus{top:1rem}
+h1,h2,h3,.metric,.logo b{font-family:var(--serif);font-weight:400;line-height:1.18;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,3.45vw,3.9rem);margin:.2em 0 .45em;text-wrap:balance}
+h2{font-size:clamp(1.6rem,2.1vw,2rem);margin:1.35em 0 .5em}h3{font-size:1.5rem;margin:0 0 .5em}
+p{margin:.5em 0 1em;max-width:84ch}ul{padding-left:1.3em}li{margin-bottom:1em}
+small,.caption,footer{font-size:.82rem;color:var(--muted)}
+.eyebrow{font-size:.74rem;font-weight:750;letter-spacing:.14em;color:var(--copper);text-transform:uppercase}
+.shell{display:grid;grid-template-columns:278px minmax(0,1fr);min-height:100vh}
+.rail{height:100dvh;position:sticky;top:0;overflow:auto;overscroll-behavior:contain;background:var(--rail);border-right:1px solid var(--line);padding:19px 15px;z-index:20}
+.logo{color:var(--green);display:flex;align-items:center;gap:12px;text-decoration:none;margin-bottom:18px}
+.monogram{display:grid;place-items:center;width:49px;height:49px;background:var(--green);color:#f7e1ae;border-radius:12px;font:28px "Noto Serif Devanagari",serif}
+.logo b{font-size:1.32rem}.logo small,.logo b{display:block}
+#search{width:100%;font-size:.92rem;margin:6px 0 9px}
+#mobile{display:none}
+.group{margin:3px 0}.group>button{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;font-size:.88rem;border:0;padding:8px;background:none;font-weight:700}
+.group>button:after{content:"▾";font-size:.8rem}.group>button[aria-expanded=false]:after{content:"▸"}
+.links{border-left:1px solid #bdcbbd;margin-left:7px;padding:0 0 5px 7px}
+.links a{font-size:.89rem;line-height:1.35;text-decoration:none;color:#324f45;display:block;padding:8px 9px;border-radius:7px}
+.links a:hover{background:#dfe7d7}.links a[aria-current=page]{background:var(--green);color:#fff}
+footer{border-top:1px solid #cdd6c7;margin-top:14px;padding:15px 6px;line-height:1.85;font-size:.78rem}
+.content{min-width:0}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px var(--pad);background:#faf8f3fa;border-bottom:1px solid var(--line);font-size:.85rem}
+#crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.actions{display:flex;gap:7px;flex:none}.actions button,#mobile{font-size:.8rem;padding:5px 10px}.actions svg{vertical-align:-2px;margin-right:.2em}
+.track{position:absolute;bottom:-1px;left:0;right:0}#progress{background:var(--gold);height:3px;width:0}
+#reading{outline:0;max-width:1440px;margin:auto;padding:var(--pad);overflow-wrap:anywhere}
+.page{scroll-margin-top:90px}.page+.page{margin-top:3em}
+.ready .page{margin-top:0}main:focus{outline:0}
+.hero{position:relative;overflow:hidden;border-radius:16px;border-top:5px solid var(--gold);background:#213c34;color:#fffcf3;padding:clamp(24px,3.8vw,50px);box-shadow:var(--shadow)}
+.hero .eyebrow{color:#e9ce99}.hero h1{font-size:clamp(2.45rem,4.2vw,4.4rem);line-height:1.1;margin:.28em 0}
+.intro{width:73%;position:relative}
+.hero p{color:#e3ece3;max-width:60ch;line-height:1.6}
+.hero .meta{color:#d3dfd4;font-size:.83rem;margin:1.2em 0 0}
+.ornament{position:absolute;right:1.7%;top:50%;transform:translateY(-50%);width:29%;max-height:90%;color:#e8c486}
+.callout{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid #d3dec9;background:#e7eddf;border-radius:10px;padding:17px 21px;margin:19px 0}
+.callout p{margin:.2em 0 0}.callout a{flex-shrink:0;font-weight:650}
+.grid,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.card,.panel,.verse,.table{background:var(--light);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.card,.panel,.verse{padding:clamp(18px,2vw,26px)}
+.panel h2{font-size:1.48rem;margin:0 0 .4em}.panel p,.callout p{font-size:.95rem}.panel :last-child,.verse :last-child{margin-bottom:0}
+.card{display:block;text-decoration:none;position:relative;color:var(--green)}
+.card:after{content:'→';position:absolute;right:14px;top:10px;color:#587561}.card:hover{border-color:#668875}
+.metric{font-size:2.15rem;display:block;color:#315743}.card small{display:block;line-height:1.4;margin-top:6px}
+.lead{font-size:1.08em;color:var(--muted);max-width:76ch}
+.refs{display:flex;gap:.4em 1.4em;flex-wrap:wrap;font-size:.9rem;margin:.7em 0 1em}
+.verse{margin:1.2em 0;border-left:4px solid var(--gold)}
+blockquote{margin:.65em 0 .3em;font:1.42rem/1.8 "Noto Serif Devanagari","Mangal",serif;color:#274c40}
+.verse p{margin:.45em 0;font-size:.99rem}
+.note{border-left:3px solid var(--gold);padding:13px 18px;background:#f4eddf;margin:20px 0}
+.table{overflow:hidden;margin:1em 0 1.5em}table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.55}
+td,th{text-align:left;vertical-align:top;padding:14px 16px}th{background:#e8eee3;font-size:.85rem;letter-spacing:.02em}td{border-top:1px solid #e1e4d9}
+tr:nth-child(even) td{background:#faf9f2}tr:hover td{background:#f2f5ea}tr:target{outline:2px solid #ac834b;outline-offset:-2px}tr:target td{background:#fff1d7!important}
+.chapters td:first-child,.chapters td:nth-child(2){width:14%;font-weight:580}
+.counts td:first-child{width:15%;font:1.2rem var(--serif);color:#82501e}
+.filters{display:none}.ready .filters{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:1.5em 0 .8em}
+.filters input{flex:1 1 185px;min-width:0}.filters output{font-size:.87rem;color:var(--muted)}
+.filters button,.filters select,.filters input{font-size:.92rem}
+.pager{padding-top:20px;margin-top:32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:.91rem}
+.pager a:last-child{text-align:right}
+.text{padding:0;background:none;color:#286750;border:none;text-decoration:underline}
+#notice:not(:empty){z-index:40;position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:10px 16px;color:white;background:var(--green);border-radius:8px;box-shadow:var(--shadow)}
+@media(min-width:901px){.compact{grid-template-columns:0 1fr}.compact .rail{visibility:hidden;padding:0;border:0}}
+@media(max-width:1100px){.intro{width:76%}.ornament{width:25%}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.callout{flex-wrap:wrap;gap:8px}}
+@media(max-width:900px){
+.shell{display:block}.rail{height:auto;max-height:85dvh;border-right:0;padding:10px var(--pad);position:sticky;border-bottom:1px solid var(--line)}
+.brandrow{display:flex;align-items:center;justify-content:space-between}.logo{margin:0}.logo b{font-size:1.2rem}.logo small{font-size:.72rem}.monogram{width:40px;height:40px;font-size:23px}
+.ready #mobile{display:block}.ready .rail:not(.open) nav,#toggle{display:none}nav{margin-top:12px}
+.top{top:62px;padding-block:8px}.actions button{padding:5px 9px}
+.page{scroll-margin-top:120px}.hero .intro{width:73%}.ornament{width:28%}}
+@media(max-width:670px){
+:root{--pad:16px}.grid{grid-template-columns:1fr}.cards{gap:10px}.hero .intro{width:auto}
+.hero h1{font-size:clamp(2rem,8vw,2.75rem)}.hero{padding:23px 20px}.hero .eyebrow{max-width:68%;font-size:.68rem}
+.ornament{width:61px;top:30px;right:15px}.hero p{font-size:.95rem}.hero .meta{font-size:.76rem}
+.callout{padding:16px}.card{padding:16px}.card small{font-size:.8rem}.top{font-size:.78rem}blockquote{font-size:1.2rem}
+.table{background:none;box-shadow:none;border:0;border-radius:0}table,tbody,tr,td{display:block}
+thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+tr{border:1px solid var(--line);border-radius:10px;background:var(--light);padding:15px;margin-bottom:10px}
+td,td:first-child,.chapters td:nth-child(2),.chapters td:first-child,.counts td:first-child{width:auto;border:0;padding:0}
+td:before{content:attr(data-label) " ";display:block;font:650 .74rem/1.65 system-ui;color:var(--muted);letter-spacing:.025em}
+td+td{margin-top:9px}tr:nth-child(even) td,tr:hover td{background:none}
+.chapters td:nth-child(-n+2){display:inline-block;vertical-align:top;width:48%;margin:0}.chapters td:last-child:before{display:none}
+.pager{font-size:.83rem}.links a{padding:10px}}
+@media print{
+.rail,.top,.pager,.filters,#notice,.skip,.ornament{display:none!important}.shell{display:block}body{background:white;font-size:11pt;color:#111}
+#reading{padding:0}.hero,.panel,.card,.verse,.callout,.table{box-shadow:none;color:#111;background:white}
+.hero *{color:#111!important}.panel,.verse,.card,tr{break-inside:avoid}a{color:inherit}
+h1,h2,h3{break-after:avoid}.table{overflow:visible}.cards{grid-template-columns:repeat(4,1fr)}}
+tr[id]{scroll-margin-top:85px}
+@media(max-width:900px){tr[id]{scroll-margin-top:130px}}
+@media(max-width:670px){.ornament{top:36px}.hero .eyebrow{min-height:34px}tr:target{background:#fff1d7}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#reading">Skip to the study</a>
+<div class="shell" id="shell">
+<aside class="rail" aria-label="Study navigation">
+  <div class="brandrow">
+    <a class="logo" href="#overview"><span class="monogram" lang="sa">यो</span><span><b>Yoga Vāsiṣṭha</b><small>Research atlas</small></span></a>
+    <button id="mobile" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  </div>
+  <nav id="nav">
+    <label for="search" class="caption">Find a topic</label>
+    <input id="search" type="search" placeholder="e.g. Vyāsa, gender, 2.3" autocomplete="off">
+    <div class="group"><button aria-expanded="true" aria-controls="group-0">Start here</button><div class="links" id="group-0">
+<a href="#overview" data-keywords="introduction multiverse">Overview</a>
+<a href="#counts" data-keywords="counts numbers episodes kalpas incarnation creation Vyāsa Bāṇa Rāma Kṛṣṇa">What recurs?</a>
+<a href="#sanskrit" data-keywords="Devanagari stritva स्त्रीत्वं वर्तमानाश्च पुंसः 2.3.5 6.1.22.49 Arjuna">Sanskrit passages</a>
+</div></div>
+<div class="group"><button aria-expanded="true" aria-controls="group-3">Worlds and identities</button><div class="links" id="group-3">
+<a href="#worlds" data-keywords="multiverse kalpa brahmanda consciousness nested creation Yaśodā Krishna Markandeya Kākabhuśuṇḍi">Multiple worlds</a>
+<a href="#gender" data-keywords="transgender gender fluidity transition Śikhaṇḍin Shikhandi Arjuna Brihannala Bṛhannaḍā Sthūṇa स्त्रीत्वं">Gender and embodiment</a>
+<a href="#devi" data-keywords="multiverse genders gender transformation Brahmā Viṣṇu Śiva Devī Bhāgavata Narada goddess">The mirror of Devī</a>
+<a href="#war" data-keywords="Mahabharata Arjuna Bhārata Vyāsa army days 18 divisions battles 11 7">The Kurukṣetra war</a>
+</div></div>
+<div class="group"><button aria-expanded="true" aria-controls="group-7">Text comparison</button><div class="links" id="group-7">
+<a href="#chapter-2-3" data-keywords="Vasiṣṭha worlds 36 verses Śuka liberation brahma chapter Sanskrit">2.3 · Rāma and Vyāsa</a>
+<a href="#chapter-6-1-22" data-keywords="creations meru astronomy 53 verses Bhusunda 6.23 manvantara Sanskrit">6.1.22 · Bhuśuṇḍa</a>
+<a href="#editions" data-keywords="Ramayana Valmiki Laghu Mokṣopāya editions variants 12th 6.1.164">Readings and commentary</a>
+<a href="#sources" data-keywords="bibliography GRETIL Sanskrit evidence original texts editions methodology download markdown">Sources and method</a>
+</div></div>
+    <p id="empty" role="status" hidden>No matching topic. <button class="text" id="reset">Clear search</button></p>
+    <footer>30 Dec 2026 · Textual study<br>
+    <a href="https://jayakumarpommala.github.io/ResearchPapers/#overview">ResearchPapers</a> · <a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/multiverse-genders-multicreation/research/multiverse-genders-multicreation">Source branch</a></footer>
+  </nav>
+</aside>
+<div class="content">
+ <header class="top">
+  <div id="crumb">Start here / Overview</div>
+  <div class="actions">
+   <button id="toggle" aria-expanded="true" aria-controls="nav"><svg aria-hidden="true" width="15" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="14" height="12" rx="1.7"/><path d="M6 1v12"/></svg> Sidebar</button>
+   <button id="copy">Copy link</button>
+   <button id="print">Print</button>
+  </div>
+  <div class="track" aria-hidden="true"><div id="progress"></div></div>
+ </header>
+ <main id="reading" tabindex="-1">
+ <section class="page" id="overview">
+<div class="hero">
+ <svg class="ornament" aria-hidden="true" viewBox="-160 -160 320 320" fill="none" stroke="currentColor"><circle r="148" stroke-width="0.7" stroke-dasharray="2 6"/><circle r="138" stroke-width="0.6" stroke-dasharray=""/><circle r="132" stroke-width="1" stroke-dasharray=""/><circle r="112" stroke-width="0.55" stroke-dasharray=""/><circle r="88" stroke-width="0.7" stroke-dasharray="1 4"/><circle r="79" stroke-width="0.85" stroke-dasharray=""/><circle r="28" stroke-width="0.7" stroke-dasharray=""/><circle r="22" stroke-width="1" stroke-dasharray=""/><path transform="rotate(0)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(15)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(30)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(45)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(60)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(75)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(90)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(105)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(120)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(135)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(150)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(165)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(180)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(195)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(210)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(225)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(240)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(255)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(270)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(285)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(300)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(315)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(330)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><path transform="rotate(345)" stroke-width=".72" d="M-14 -111Q-5 -116 0 -130Q5 -116 14 -111M0 -122v12"/><g transform="rotate(0)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(30)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(60)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(90)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(120)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(150)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(180)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(210)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(240)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(270)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(300)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(330)"><path d="M0 -28Q-37 -54 0 -103Q37 -54 0 -28ZM0 -31Q-24 -56 0 -92Q24 -56 0 -31Z" stroke-width="1.15"/><path d="M0 -33V-87" stroke-width=".6"/><circle cy="-101" r="2.5" fill="currentColor"/></g><g transform="rotate(0)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(45)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(90)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(135)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(180)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(225)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(270)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><g transform="rotate(315)"><path d="M0 -129L3 -139L12 -141L3 -143L0 -154L-3 -143L-12 -141L-3 -139Z" fill="currentColor"/><path d="M-2 -8L0 -20L2 -8" fill="currentColor"/></g><circle r="7" fill="currentColor"/></svg>
+ <div class="intro">
+ <div class="eyebrow">Yoga Vāsiṣṭha · Sanskrit texts</div>
+ <h1>Worlds within worlds</h1>
+ <p>What changes when a world returns? Rāma asks how many worlds exist now. Bhuśuṇḍa remembers familiar people in different bodies and epic stories told again.</p>
+ <p class="meta">89 verses &nbsp; · &nbsp; Two chapters &nbsp; · &nbsp; Three Sanskrit texts</p>
+ </div>
+</div>
+<div class="callout"><div><div class="eyebrow">Gender and creation</div>
+<p>Three gods encounter their counterparts. Then the Goddess gives all three female forms and shows them a world containing themselves.</p></div><a href="#devi">Read the Devī Bhāgavata →</a></div>
+<div class="cards">
+<a class="card" href="#chapter-2-3"><span class="metric">36</span><small>Verses on worlds and Vyāsa</small></a>
+<a class="card" href="#chapter-6-1-22"><span class="metric">53</span><small>Verses in Bhuśuṇḍa’s account</small></a>
+<a class="card" href="#war"><span class="metric">7th</span><small>Composition of the Bhārata</small></a>
+<a class="card" href="#editions"><span class="metric">12th</span><small>Rāmāyaṇa of knowledge</small></a>
+</div>
+<div class="grid">
+<article class="panel"><h2>How many worlds exist now?</h2><p>Rāma distinguishes worlds that exist together from creations that follow one another. Vasiṣṭha answers with the image of layers in a plantain stem.</p><a href="#worlds">Explore the worlds →</a></article>
+<article class="panel"><h2>Who changes form?</h2><p>Compare Bhuśuṇḍa’s memory of men attaining womanhood with Śikhaṇḍin’s exchange and Arjuna’s life in Virāṭa’s court.</p><a href="#gender">Compare the accounts →</a></article>
+</div>
+<div class="panel"><h2>Did the war recur seven times?</h2>
+<p>The Sanskrit counts the composition of the Bhārata. A separate passage about Arjuna counts the armies. Read the two side by side.</p><a href="#war">Examine the war passages →</a></div>
+<div class="pager"><span></span><a href="#counts">What recurs? →</a></div></section>
+<section class="page" id="counts"><div class="eyebrow">Evidence register</div><h1>What does each number count?</h1><p class="lead">The same number can refer to a person, a creation, a text or a battle. Select a category or follow a verse reference to its chapter guide.</p><div class="filters"><input type="search" placeholder="Search Vyāsa, Earth, 6.1.22…" aria-label="Search this table"><select aria-label="Select a category"><option value="">All categories</option><option>Events</option><option>People</option><option>Texts</option><option>Worlds</option></select><button>Reset</button><output aria-live="polite"></output></div><div class="table counts"><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>What the speaker counts</th>
+<th>YV passage</th>
+</tr>
+</thead>
+<tbody>
+<tr data-kind="People">
+<td data-label="Count">32nd</td>
+<td data-label="What the speaker counts">Vyāsa as remembered by Vasiṣṭha</td>
+<td data-label="YV passage"><a href="#yv-2-3-21">2.3.21</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">10th</td>
+<td data-label="What the speaker counts">Appearance attributed to this Vyāsa</td>
+<td data-label="YV passage"><a href="#yv-2-3-25">2.3.26</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">8</td>
+<td data-label="What the speaker counts">Further appearances foreseen for Vyāsa</td>
+<td data-label="YV passage"><a href="#yv-2-3-29">2.3.29</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">8</td>
+<td data-label="What the speaker counts">Births of Vasiṣṭha recalled by Bhuśuṇḍa</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-8">6.1.22.8</a></td>
+</tr>
+<tr data-kind="Worlds">
+<td data-label="Count">3</td>
+<td data-label="What the speaker counts">Creations resembling the present one</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-10">6.1.22.10</a></td>
+</tr>
+<tr data-kind="Worlds">
+<td data-label="Count">10</td>
+<td data-label="What the speaker counts">Creations with matching characteristics</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-10">6.1.22.11</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">5</td>
+<td data-label="What the speaker counts">Recoveries of Earth by Kūrma in this reading</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-12">6.1.22.12</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">12th</td>
+<td data-label="What the speaker counts">Churning of the ocean of nectar</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-12">6.1.22.13</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">3</td>
+<td data-label="What the speaker counts">Times Hiraṇyākṣa took Earth down</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-12">6.1.22.14</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">6th</td>
+<td data-label="What the speaker counts">Destruction of the Kṣatriyas by Reṇukā’s son</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-15">6.1.22.15</a></td>
+</tr>
+<tr data-kind="Worlds">
+<td data-label="Count">100</td>
+<td data-label="What the speaker counts">Kali ages remembered</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-15">6.1.22.16</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">100</td>
+<td data-label="What the speaker counts">Buddha states of Hari</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-15">6.1.22.16</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">30</td>
+<td data-label="What the speaker counts">Disturbances of Tripura</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-17">6.1.22.17</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">2</td>
+<td data-label="What the speaker counts">Destructions of Dakṣa’s sacrifice</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-17">6.1.22.17</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">10</td>
+<td data-label="What the speaker counts">Blows against Śakra in YV, Śukra in MU</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-17">6.1.22.17</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">8</td>
+<td data-label="What the speaker counts">Battles of Hari and Śarva concerning Bāṇa</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-17">6.1.22.18</a></td>
+</tr>
+<tr data-kind="Texts">
+<td data-label="Count">12th</td>
+<td data-label="What the speaker counts">Composition of the Rāmāyaṇa of knowledge</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-22">6.1.22.22–25</a></td>
+</tr>
+<tr data-kind="Texts">
+<td data-label="Count">7th</td>
+<td data-label="What the speaker counts">Composition of the Bhārata after its loss</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-26">6.1.22.26–27</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">11th</td>
+<td data-label="What the speaker counts">Predicted birth of Viṣṇu as Rāma</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-30">6.1.22.30</a></td>
+</tr>
+<tr data-kind="Events">
+<td data-label="Count">3</td>
+<td data-label="What the speaker counts">Slayings of Hiraṇyakaśipu by Narasiṃha</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-30">6.1.22.31</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">16th</td>
+<td data-label="What the speaker counts">Predicted birth in Vasudeva’s house</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-30">6.1.22.32</a></td>
+</tr>
+<tr data-kind="People">
+<td data-label="Count">Hundreds</td>
+<td data-label="What the speaker counts">Instances of men attaining womanhood</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-48b">6.1.22.49</a></td>
+</tr>
+<tr data-kind="Worlds">
+<td data-label="Count">10</td>
+<td data-label="What the speaker counts">Creations with airy beings and no earthly form</td>
+<td data-label="YV passage"><a href="#yv-6-1-22-52">6.1.22.52</a></td>
+</tr>
+</tbody>
+</table></div>
+<p class="note">Each count follows the Yoga Vāsiṣṭha reading. The groups can overlap, and the two speakers describe different spans of time.</p><div class="pager"><a href="#overview">← Overview</a><a href="#sanskrit">Sanskrit passages →</a></div></section>
+<section class="page" id="sanskrit"><div class="eyebrow">Passage reader</div><h1>Four Sanskrit passages</h1><p class="lead">Each excerpt is a half-verse from the Yoga Vāsiṣṭha. The links open the source text and the corresponding chapter in the Mokṣopāya. The English readings are interpretive.</p><article class="verse"><div class="eyebrow">YV 2.3.5 · MU 2.3.5</div><blockquote lang="sa">वर्तमानाश्च याः सन्ति त्रैलोक्यगणकोटयः ।</blockquote><p>Vasiṣṭha speaks of countless groups of three-world systems that exist in the present.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_२_(मुमुक्षुव्यवहारप्रकरणम्)/सर्गः_०३">Yoga Vāsiṣṭha 2.3 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">Mokṣopāya 2.3 ↗︎</a></div></article><article class="verse"><div class="eyebrow">YV 6.1.22.49a · MU 6.23.48b</div><blockquote lang="sa">स्त्रीत्वं च शतशो यातान्पुंसश्चैव स्मराम्यहम् ।</blockquote><p>“I remember men attaining womanhood hundreds of times.” The speaker is Bhuśuṇḍa.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div></article><article class="verse"><div class="eyebrow">YV 6.1.22.27 · MU 6.23.27</div><blockquote lang="sa">एतत्तु सप्तमं वारं क्रियते विस्मृतिं गतम् ।</blockquote><p>“This, having been forgotten, is being composed for the seventh time.” The preceding verse identifies the work as the Bhārata.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div></article><article class="verse"><div class="eyebrow">YV 6.1.52.31 · MU 6.56.33</div><blockquote lang="sa">अष्टादशात्राक्षौहिण्यो घटिष्यन्त्यत्र भीषणाः ।</blockquote><p>Eighteen formidable army divisions will assemble here.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०५२">Yoga Vāsiṣṭha 6.1.52 ↗︎</a><a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/advaita/moksop_u.htm">Mokṣopāya 6.56 ↗︎</a></div></article><div class="pager"><a href="#counts">← What recurs?</a><a href="#worlds">Multiple worlds →</a></div></section>
+<section class="page" id="worlds"><div class="eyebrow">Creation and consciousness</div><h1>How many worlds exist now?</h1><p class="lead">Rāma accepts that creations have come and gone. His question in verse 7 is more specific. How can there be many worlds at this very moment?</p><article class="verse"><div class="eyebrow">YV 2.3.5 · MU 2.3.5</div><blockquote lang="sa">वर्तमानाश्च याः सन्ति त्रैलोक्यगणकोटयः ।</blockquote><p>Vasiṣṭha speaks of countless groups of three-world systems that exist in the present.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_२_(मुमुक्षुव्यवहारप्रकरणम्)/सर्गः_०३">Yoga Vāsiṣṭha 2.3 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">Mokṣopāya 2.3 ↗︎</a></div></article><h2>Worlds inside people</h2>
+<p>Vasiṣṭha describes a being who dies and experiences a new world inwardly, in the very place where death occurred. Within that world are other people who experience further worlds of their own. The image is of a plantain stem, one layer enclosing another.</p>
+<p>The passage explains plurality through experience and consciousness. A modern reader might call this a multiverse, though the text offers no physical model for one.</p><p><strong>Which creations coexist?</strong> The temporal expression समकालान् in YV 6.1.22.11 can suggest contemporaneity. MU links time with the stability of what is described. Both versions also stress likeness. For plurality in the present, YV and MU 2.3.5–10 are clearer. Neither passage gives a physical model or a count of ten as the total number of existing worlds.</p>
+<h2>Seeing oneself inside a world</h2><ul>
+<li><a href="https://ambuda.org/texts/mahabharatam/3.186">Vana Parvan 3.186.83–114</a> gives a close parallel to Yaśodā. Mārkaṇḍeya travels within a child, encounters familiar rivers, mountains and deities, and emerges from the child’s mouth. He can move through what Yaśodā sees.</li>
+</ul>
+<ul>
+<li><a href="https://vedabase.io/en/library/sb/10/8/37-39/">Bhāgavata Purāṇa 10.8.37–39</a> describes Yaśodā seeing the cosmos, Vraja and herself in the mouth of her son. <a href="https://vedabase.io/en/library/sb/10/14/11/">10.14.11</a> makes the plurality explicit when Brahmā compares innumerable cosmic eggs to particles of dust.</li>
+<li>In <a href="https://vedabase.io/en/library/sb/10/69/">Bhāgavata Purāṇa 10.69</a>, Nārada visits Kṛṣṇa in multiple palaces in Dvārakā. A clear account of many Brahmās summoned together occurs in <a href="https://vedabase.io/en/library/cc/madhya/21/">Caitanya-caritāmṛta, Madhya 21.60–71</a>. One should cite the specific account intended.</li>
+<li>In Tulsīdās’s <a href="https://www.sriramwallpapers.com/ramcharit-manas/uttar-kand/kakbhushundi">Rāmcaritmānas, Uttarakāṇḍa 80b–82a</a>, Kākabhuśuṇḍi tells Garuḍa what he saw inside Rāma. Ayodhyā, the river, the royal family and even the observer have counterparts. The narrator emphasizes that Rāma appeared unchanged to him. This Awadhi passage has its own narrative setting.</li>
+</ul>
+<div class="pager"><a href="#sanskrit">← Sanskrit passages</a><a href="#gender">Gender and embodiment →</a></div></section>
+<section class="page" id="gender"><div class="eyebrow">Body and identity</div><h1>What does it mean to change form?</h1><p class="lead">Bhuśuṇḍa remembers a son becoming a father, a friend becoming an enemy and men attaining womanhood. The verse leaves the circumstances of these changes open.</p><article class="verse"><div class="eyebrow">YV 6.1.22.49a · MU 6.23.48b</div><blockquote lang="sa">स्त्रीत्वं च शतशो यातान्पुंसश्चैव स्मराम्यहम् ।</blockquote><p>“I remember men attaining womanhood hundreds of times.” The speaker is Bhuśuṇḍa.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div></article><p class="note">The Sanskrit describes repeated instances. It leaves open how many people were involved, whether a change occurred in one life or across lives, and how each person understood it.</p><h2>Two accounts from the Mahābhārata</h2><ul>
+<li><a href="https://ambuda.org/texts/mahabharatam/4.2">Virāṭa Parvan 4.2.22–24</a> and <a href="https://ambuda.org/texts/mahabharatam/4.10">4.10.8–11</a> describe Arjuna’s presentation as Bṛhannaḍā, often called Bṛhannalā. When seeking a position teaching music and dance, Arjuna uses both “son” and “daughter” in self-description. The context is the Pāṇḍavas’ concealment.</li>
+<li><a href="https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-05-%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-192">Udyoga Parvan 5.192.1–6 and 45–50</a> tells both sides of Śikhaṇḍin’s exchange with the yakṣa Sthūṇa. The yakṣa agrees to take on female characteristics. Kubera prolongs the arrangement until Śikhaṇḍin’s death. This chapter number follows the linked vulgate text.</li>
+</ul>
+<p>These passages allow different questions about embodiment, social roles and identity. The Sanskrit does not tell us which present-day identity terms the characters would use for themselves.</p>
+<p>The distinction matters when relating these accounts to transgender experience today. The exchange changes two bodies. The court scene records how Arjuna describes a social role.</p><div class="refs"><a href="#editions">Compare the shorter text →</a><a href="#devi">The three gods and the Goddess →</a></div><div class="pager"><a href="#worlds">← Multiple worlds</a><a href="#devi">The mirror of Devī →</a></div></section>
+<section class="page" id="devi"><div class="eyebrow">Devī Bhāgavata · Book 3</div><h1>The three gods see themselves</h1><p class="lead">In the story Brahmā tells Nārada, a question about other worlds becomes a question about who the observer is.</p><div class="panel"><p>In the <em>Devī Bhāgavata</em>, Brahmā tells Nārada that he, Viṣṇu and Śiva encountered counterparts of themselves on their journey. On seeing another Brahmā, the narrator wonders who he himself is. At the Goddess’s threshold, she gives all three female forms. In a toenail that acts like a mirror they see a whole cosmos, including themselves, their abodes and Brahmā’s lotus. Later the Goddess says that at cosmic dissolution the distinctions of female, male and klība do not apply to her. The first scene concerns counterparts, the second a world containing its observers, the third how the Goddess describes herself.</p>
+<p>Read <a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A9">3.3.15–29</a>, <a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%AA">3.4.6–9 and 14–22</a> and <a href="https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A6%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%AC">3.6.4–7</a>. The word <em>klība</em> is left in Sanskrit here because a modern identity label would add an interpretation to this theological passage.</p>
+</div><h2>Three moments in the narrative</h2><article class="verse"><div class="eyebrow">3.3.15–29</div><h3>Another Brahmā</h3><p>Brahmā, Śiva and Viṣṇu are still travelling together when they see a second four-faced creator. At Kailāsa and Vaikuṇṭha they see counterparts of Śiva and Viṣṇu too.</p><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०३">Read the Sanskrit ↗︎</a></article><article class="verse"><div class="eyebrow">3.4.6–9</div><h3>A world in a reflection</h3><p>After the Goddess changes their forms, the gods see themselves inside a cosmos reflected in her toenail. Like Yaśodā seeing herself in Kṛṣṇa’s mouth, each observer is also part of the scene.</p><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०४">Read the Sanskrit ↗︎</a></article><article class="verse"><div class="eyebrow">3.6.4–7</div><h3>When creation dissolves</h3><p>The Goddess places distinctions of gender within creation. The passage shifts from an account of changing forms to the conditions under which such distinctions arise.</p><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०६">Read the Sanskrit ↗︎</a></article><div class="pager"><a href="#gender">← Gender and embodiment</a><a href="#war">The Kurukṣetra war →</a></div></section>
+<section class="page" id="war"><div class="eyebrow">Mahābhārata · Arjuna</div><h1>Did the war recur seven times?</h1><p class="lead">The passage counts seven compositions of the Bhārata. It leaves the number of Kurukṣetra wars open.</p><article class="verse"><div class="eyebrow">YV 6.1.22.27 · MU 6.23.27</div><blockquote lang="sa">एतत्तु सप्तमं वारं क्रियते विस्मृतिं गतम् ।</blockquote><p>“This, having been forgotten, is being composed for the seventh time.” The preceding verse identifies the work as the Bhārata.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div></article><p>The most useful comparison lies nine verses apart. When Bhuśuṇḍa counts conflicts in YV 6.1.22.18 he uses <strong>अष्टौ संग्रामान्</strong>, “eight battles,” and identifies Bāṇa. At 26–27 the subject is <strong>भारतम्</strong>, a work previously made by Vyāsa, and the verb <strong>क्रियते</strong> means “is being made.” The literary setting of verses 19–25 and the reference to forgetting explain why “is being composed” fits here.</p>
+<article class="verse"><div class="eyebrow">YV 6.1.52.31 · MU 6.56.33</div><blockquote lang="sa">अष्टादशात्राक्षौहिण्यो घटिष्यन्त्यत्र भीषणाः ।</blockquote><p>Eighteen formidable army divisions will assemble here.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०५२">Yoga Vāsiṣṭha 6.1.52 ↗︎</a><a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/advaita/moksop_u.htm">Mokṣopāya 6.56 ↗︎</a></div></article><div class="table war"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Direct passage</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Question">Does the Yoga Vāsiṣṭha tell the story of Arjuna’s war?</td>
+<td data-label="Direct passage"><a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%AB%E0%A5%A8">YV 6.1.52.8–10, 17–35</a> and MU 6.56</td>
+<td data-label="Finding">Yes. Rāma asks when Arjuna will live. Vasiṣṭha describes Yama’s periodic penance, the burden on Earth, the coming of Vāsudeva and Arjuna, and the rivalry of Yudhiṣṭhira and Duryodhana.</td>
+</tr>
+<tr>
+<td data-label="Question">What is the military number?</td>
+<td data-label="Direct passage">YV 6.1.52.31 and MU 6.56.33</td>
+<td data-label="Finding">Eighteen akṣauhiṇīs will come together. The number modifies army divisions.</td>
+</tr>
+<tr>
+<td data-label="Question">Does Arjuna fight?</td>
+<td data-label="Direct passage"><a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%AB%E0%A5%AE">YV 6.1.58.14–17</a> and MU 6.62.14–17</td>
+<td data-label="Finding">After hearing Hari, Arjuna regains his resolve and will fight. The future tense belongs to the conversation with Rāma.</td>
+</tr>
+<tr>
+<td data-label="Question">Where is the distribution of forces?</td>
+<td data-label="Direct passage"><a href="https://ambuda.org/texts/mahabharatam/5.19">Mahābhārata 5.19.13 and 27</a> and <a href="https://ambuda.org/texts/mahabharatam/6.19">6.19.1</a></td>
+<td data-label="Finding">Seven on the Pāṇḍava side and eleven on Duryodhana’s side.</td>
+</tr>
+<tr>
+<td data-label="Question">Where is the duration?</td>
+<td data-label="Direct passage"><a href="https://ambuda.org/texts/mahabharatam/15.16">Mahābhārata 15.16.3</a></td>
+<td data-label="Finding">The same verse mentions eighteen divisions and their destruction over eighteen days. It uses separate expressions for divisions and time.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Arjuna episode gives one narrated confrontation. The account of Yama’s recurring austerities allows different ways of relieving Earth’s burden. It supplies no rule that the same armies must fight each time. These are related literary accounts. They do not independently establish the historicity, date or number of Kurukṣetra wars.</p>
+<div class="pager"><a href="#devi">← The mirror of Devī</a><a href="#chapter-2-3">2.3 · Rāma and Vyāsa →</a></div></section>
+<section class="page" id="chapter-2-3"><div class="eyebrow">Verse guide · 36 verses</div><h1>Vasiṣṭha answers Rāma</h1><p class="lead">Compare Yoga Vāsiṣṭha (YV) 2.3 with Mokṣopāya (MU) 2.3. The numbers diverge after verse 10.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_२_(मुमुक्षुव्यवहारप्रकरणम्)/सर्गः_०३">Yoga Vāsiṣṭha 2.3 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">Mokṣopāya 2.3 ↗︎</a></div><p>Rāma wants to know how Śuka could have attained final liberation while his father Vyāsa remains present. Vasiṣṭha replies by questioning what it means to encounter the same person twice.</p>
+<div class="filters"><input type="search" placeholder="Search verses or names" aria-label="Search this table"><button>Reset</button><output aria-live="polite"></output></div><div class="table chapters"><table>
+<thead>
+<tr>
+<th>YV verses</th>
+<th>MU verses</th>
+<th>What the passage says</th>
+</tr>
+</thead>
+<tbody>
+<tr id="yv-2-3-1">
+<td data-label="YV verses">1–3</td>
+<td data-label="MU verses">1–3</td>
+<td data-label="What the passage says">Vasiṣṭha introduces an instruction attributed to Brahmā. Rāma interrupts with the question about Śuka and Vyāsa.</td>
+</tr>
+<tr id="yv-2-3-4">
+<td data-label="YV verses">4–7</td>
+<td data-label="MU verses">4–7</td>
+<td data-label="What the passage says">Past creations have arisen and dissolved. Present groups of three-world systems also exceed counting. Future creations are compared with waves. Rāma asks specifically about the present ones.</td>
+</tr>
+<tr id="yv-2-3-8">
+<td data-label="YV verses">8–10</td>
+<td data-label="MU verses">8–10</td>
+<td data-label="What the passage says">At death a being experiences a world inwardly, in that very place, through a mind-body. Many beings experience distinct worlds.</td>
+</tr>
+<tr id="yv-2-3-11">
+<td data-label="YV verses">11–14</td>
+<td data-label="MU verses">11–13</td>
+<td data-label="What the passage says">Images of dream, vision and trees apparently moving when a boat moves illustrate how a world comes to feel solid and familiar. YV has an additional series of comparisons in verse 11.</td>
+</tr>
+<tr id="yv-2-3-15">
+<td data-label="YV verses">15–18</td>
+<td data-label="MU verses">14–17</td>
+<td data-label="What the passage says">Birth and death appear again within that world. Other people within it have worlds within them, like the layers of a plantain stem. The explanation invokes ignorance and appearance even in the absence of gross elements.</td>
+</tr>
+<tr id="yv-2-3-19">
+<td data-label="YV verses">19–20</td>
+<td data-label="MU verses">18–19</td>
+<td data-label="What the passage says">Creations recur like waves. Some correspond closely in lineage, sequence and mental qualities, others partly, and others differ sharply.</td>
+</tr>
+<tr id="yv-2-3-21">
+<td data-label="YV verses">21–22</td>
+<td data-label="MU verses">20–21</td>
+<td data-label="What the passage says">Vasiṣṭha remembers the sage before him as the 32nd Vyāsa. He groups twelve by family, appearance and conduct, ten by appearance, and distinguishes the rest by lineage. The mental description of the twelve differs between texts.</td>
+</tr>
+<tr id="yv-2-3-23">
+<td data-label="YV verses">23–24</td>
+<td data-label="MU verses">22–23</td>
+<td data-label="What the passage says">Further Vyāsas, Vālmīkis and other named sages will appear. Groups arise together or separately.</td>
+</tr>
+<tr id="yv-2-3-25">
+<td data-label="YV verses">25–26</td>
+<td data-label="MU verses">24–25</td>
+<td data-label="What the passage says">A difficult expression joins Brahmā, seventy-two and Tretā. The next verse identifies this sage’s appearance as the tenth. There is no stated rule for deriving the tenth from the thirty-second.</td>
+</tr>
+<tr id="yv-2-3-27">
+<td data-label="YV verses">27–28</td>
+<td data-label="MU verses">26</td>
+<td data-label="What the passage says">The speaker and his companions recur with Vyāsa and Vālmīki, sometimes alike in disposition despite different forms. MU condenses this passage.</td>
+</tr>
+<tr id="yv-2-3-29">
+<td data-label="YV verses">29</td>
+<td data-label="MU verses">27</td>
+<td data-label="What the passage says">Eight further appearances are envisaged for Vyāsa. The second half says he will compose the Bhārata again. It gives no separate total for future compositions.</td>
+</tr>
+<tr id="yv-2-3-30">
+<td data-label="YV verses">30–31</td>
+<td data-label="MU verses">28–29</td>
+<td data-label="What the passage says">After dividing the Veda, extending the lineage and attaining the status of Brahmā, Vyāsa will reach bodiless liberation. He is already liberated while living. This resolves Rāma’s question.</td>
+</tr>
+<tr id="yv-2-3-32">
+<td data-label="YV verses">32–36</td>
+<td data-label="MU verses">30–34</td>
+<td data-label="What the passage says">Relationships, abilities and circumstances may recur across creations, sometimes after long intervals. Seeds and waves evoke repetition with variation. The chapter closes with the knower at peace.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Three details that affect interpretation</h2>
+<ul>
+<li><strong>The present tense matters.</strong> YV 2.3.5 uses वर्तमानाश्च याः सन्ति त्रैलोक्यगणकोटयः. Rāma’s follow-up in verse 7 makes the distinction between present plurality and successive creation explicit. The ensuing explanation concerns worlds as experienced in consciousness.</li>
+<li><strong>The two Vyāsa counts have different wording.</strong> MU 2.3.20 clearly reads “this sage Vyāsa” with the ordinal thirty-second. YV 2.3.26 and MU 2.3.25 count a tenth appearance. Neither text says the tenth appearance belongs to the group of ten similar figures in the preceding classification. YV 2.3.22 reads अल्पधियः where MU 2.3.21 has अन्यधियः, changing a comment on limited understanding into one about different minds.</li>
+<li><strong>The number eight belongs to the first clause.</strong> At YV 2.3.29, वाराष्टकं पुनः modifies what is yet to be for Vyāsa. The following clause predicts another Bhārata. Adding these eight to Bhuśuṇḍa’s seven would mix two speakers, two perspectives and two different counts.</li>
+</ul>
+<div class="pager"><a href="#war">← The Kurukṣetra war</a><a href="#chapter-6-1-22">6.1.22 · Bhuśuṇḍa →</a></div></section>
+<section class="page" id="chapter-6-1-22"><div class="eyebrow">Verse guide · 53 verses</div><h1>Bhuśuṇḍa remembers other creations</h1><p class="lead">Yoga Vāsiṣṭha (YV) 6.1.22 corresponds to Mokṣopāya (MU) 6.23. LY identifies the shorter Laghu-Yogavāsiṣṭha.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a><a href="https://sa.wikisource.org/wiki/लघुयोगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणम्)/सर्गः_१">Laghu-Yogavāsiṣṭha 6.1 ↗︎</a></div><p>Bhuśuṇḍa addresses Vasiṣṭha. In MU the parallel is chapter 23. In the online YV text two verse numbers appear out of sequence between 20 and 25. The table follows the sequence of the verses and identifies half-verses by a and b. It records what the narrator remembers or predicts, without treating his numbers as elapsed years.</p>
+<div class="filters"><input type="search" placeholder="Search verses or names" aria-label="Search this table"><button>Reset</button><output aria-live="polite"></output></div><div class="table chapters"><table>
+<thead>
+<tr>
+<th>YV verses</th>
+<th>MU verses</th>
+<th>What the passage says</th>
+</tr>
+</thead>
+<tbody>
+<tr id="yv-6-1-22-1">
+<td data-label="YV verses">1–7</td>
+<td data-label="MU verses">1–7</td>
+<td data-label="What the passage says">A catalogue of sages, gods, goddesses, mountains, rulers and poets sets the scale of the speaker’s memory. Recent events are a small part of it.</td>
+</tr>
+<tr id="yv-6-1-22-8">
+<td data-label="YV verses">8–9</td>
+<td data-label="MU verses">8–9</td>
+<td data-label="What the passage says">He remembers eight births of Vasiṣṭha, with different origins. Wind is among the origins in YV. MU and LY 156–157 omit it.</td>
+</tr>
+<tr id="yv-6-1-22-10">
+<td data-label="YV verses">10–11</td>
+<td data-label="MU verses">10–11</td>
+<td data-label="What the passage says">He recalls three creations like the present one and ten with matching traits. The temporal wording differs. The text leaves the overlap of these groups open.</td>
+</tr>
+<tr id="yv-6-1-22-12">
+<td data-label="YV verses">12–14</td>
+<td data-label="MU verses">12–14</td>
+<td data-label="What the passage says">YV counts five restorations of Earth by the tortoise, a twelfth ocean churning and three descents of Earth through Hiraṇyākṣa. MU 12 changes the first scene to gods raised from the ocean, compared to tortoises. LY 158 and its gloss agree with YV on Kūrma.</td>
+</tr>
+<tr id="yv-6-1-22-15">
+<td data-label="YV verses">15–16</td>
+<td data-label="MU verses">15–16</td>
+<td data-label="What the passage says">The son of Reṇukā destroys the Kṣatriyas for a sixth time. The next verse pairs a hundred Kali ages with a hundred Buddha states of Hari. MU has the clearer reference to a Śākya ruler.</td>
+</tr>
+<tr id="yv-6-1-22-17">
+<td data-label="YV verses">17–18</td>
+<td data-label="MU verses">17–18</td>
+<td data-label="What the passage says">Thirty disturbances of Tripura, two destructions of Dakṣa’s sacrifice and ten blows against Śakra in YV, Śukra in MU. Then eight battles between Hari and Śarva concerning Bāṇa.</td>
+</tr>
+<tr id="yv-6-1-22-19">
+<td data-label="YV verses">19–21</td>
+<td data-label="MU verses">19–21</td>
+<td data-label="What the passage says">Vedic practice and recitation vary. Purāṇas have multiple readings. Some accounts recur from age to age and others are different. This introduces the two literary counts.</td>
+</tr>
+<tr id="yv-6-1-22-22">
+<td data-label="YV verses">22–25</td>
+<td data-label="MU verses">22–25</td>
+<td data-label="What the passage says">A Rāmāyaṇa described as a work of knowledge measuring a lakh of granthas offers Rāma as a model for conduct. It is composed for the twelfth time after being forgotten.</td>
+</tr>
+<tr id="yv-6-1-22-26">
+<td data-label="YV verses">26–27</td>
+<td data-label="MU verses">26–27</td>
+<td data-label="What the passage says">The earlier Bhārata made by Vyāsa has been forgotten. Bhuśuṇḍa speaks of a seventh composition. YV and LY 166–167 explicitly allow the author called Vyāsa to be the same being or another. MU phrases the author clause differently.</td>
+</tr>
+<tr id="yv-6-1-22-28">
+<td data-label="YV verses">28–29</td>
+<td data-label="MU verses">28–29</td>
+<td data-label="What the passage says">Both narrative traditions and the things one sees may recur with different arrangements.</td>
+</tr>
+<tr id="yv-6-1-22-30">
+<td data-label="YV verses">30–32</td>
+<td data-label="MU verses">30–32</td>
+<td data-label="What the passage says">An eleventh birth of Viṣṇu as Rāma is predicted, three slayings of Hiraṇyakaśipu by Narasiṃha are remembered and a sixteenth birth in Vasudeva’s house is predicted. MU reverses the last two items. The sixteenth-birth line names the household.</td>
+</tr>
+<tr id="yv-6-1-22-33">
+<td data-label="YV verses">33–36</td>
+<td data-label="MU verses">33–36</td>
+<td data-label="What the passage says">Perceived worlds emerge and subside in consciousness like bubbles and waves. Their arrangements and the actions of their inhabitants may match in whole or in part, or differ.</td>
+</tr>
+<tr id="yv-6-1-22-37">
+<td data-label="YV verses">37–38</td>
+<td data-label="MU verses">37–38</td>
+<td data-label="What the passage says">Changes from one manvantara to another alter the speaker’s circle of friends, relatives, attendants and associates.</td>
+</tr>
+<tr id="yv-6-1-22-39">
+<td data-label="YV verses">39–43</td>
+<td data-label="MU verses">39–43</td>
+<td data-label="What the passage says">Mountain homes, a tree, a branch and a nest make the idea of recurring configurations personal. MU rearranges some of these details.</td>
+</tr>
+<tr id="yv-6-1-22-44">
+<td data-label="YV verses">44–47a</td>
+<td data-label="MU verses">44–46</td>
+<td data-label="What the passage says">North and the mountain have differed in position. The account links orientation to Meru and movements of the Sun and other lights among the stars. It gives no angles or dates for an astronomical reconstruction.</td>
+</tr>
+<tr id="yv-6-1-22-47b">
+<td data-label="YV verses">47b–48a</td>
+<td data-label="MU verses">47</td>
+<td data-label="What the passage says">The narrator questions whether the appearing world can be classified simply as existent or nonexistent.</td>
+</tr>
+<tr id="yv-6-1-22-48b">
+<td data-label="YV verses">48b–49a</td>
+<td data-label="MU verses">48</td>
+<td data-label="What the passage says">A son becomes a father and a friend becomes an enemy. Bhuśuṇḍa remembers men attaining womanhood again and again.</td>
+</tr>
+<tr id="yv-6-1-22-49b">
+<td data-label="YV verses">49b–50a</td>
+<td data-label="MU verses">49</td>
+<td data-label="What the passage says">The usual conduct of Kṛta and Kali can exchange places. Tretā and Dvāpara are paired as well. LY 174 preserves this age reversal.</td>
+</tr>
+<tr id="yv-6-1-22-50b">
+<td data-label="YV verses">50b–51a</td>
+<td data-label="MU verses">50</td>
+<td data-label="What the passage says">In some creations people follow their own conventions without knowledge of the Vedas and their meaning.</td>
+</tr>
+<tr id="yv-6-1-22-51b">
+<td data-label="YV verses">51b–52a</td>
+<td data-label="MU verses">51</td>
+<td data-label="What the passage says">YV recalls an empty world at the close of a thousand four-age cycles. MU has a different construction with two thousands of four-age cycles. The readings do not supply a single agreed duration.</td>
+</tr>
+<tr id="yv-6-1-22-52">
+<td data-label="YV verses">52, last two lines</td>
+<td data-label="MU verses">No corresponding lines here</td>
+<td data-label="What the passage says">YV describes ten mentally constructed creations with airy beings and no earthly form. Their identity with the group of ten in verse 11 is unstated.</td>
+</tr>
+<tr id="yv-6-1-22-53">
+<td data-label="YV verses">53</td>
+<td data-label="MU verses">52</td>
+<td data-label="What the passage says">The closing verse gathers different places, configurations, kinds of action and beings across Brahmā’s days.</td>
+</tr>
+</tbody>
+</table></div>
+<a href="#editions">Read the shorter version and commentary →</a><div class="pager"><a href="#chapter-2-3">← 2.3 · Rāma and Vyāsa</a><a href="#editions">Readings and commentary →</a></div></section>
+<section class="page" id="editions"><div class="eyebrow">Text and commentary</div><h1>The shorter account</h1><p class="lead">The Laghu-Yogavāsiṣṭha preserves some of the numerical claims and leaves others out. Its commentary also explains which Rāmāyaṇa the speaker has in mind.</p><div class="refs"><a href="https://sa.wikisource.org/wiki/लघुयोगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणम्)/सर्गः_१">Laghu-Yogavāsiṣṭha 6.1 ↗︎</a><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२">Yoga Vāsiṣṭha 6.1.22 ↗︎</a><a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">Mokṣopāya 6.23 ↗︎</a></div><article class="verse"><p><strong>A Rāmāyaṇa of knowledge.</strong> LY 6.1.164–165 preserves the twelfth composition. Its accompanying Sanskrit commentary identifies this Rāmāyaṇa as an exposition of the means to liberation and distinguishes it from the familiar epic about the killing of Rāvaṇa. This is the commentator’s interpretation. The base verse itself calls the work a ज्ञानशास्त्र. A count of twelve military campaigns or twelve surviving manuscripts would go beyond either passage.</p>
+</article><article class="verse"><p><strong>A remembered change of form.</strong> The first half of YV 6.1.22.49 matches the second half of MU 6.23.48. The line containing स्त्रीत्वं च शतशो conveys repeated attainment of womanhood. The plural “men” leaves room for many instances across different individuals. The line gives no personal names, cause, choice, lifetime or account of self-identification. LY 6.1.172–175 moves from the directions to the reversal of conduct in the ages, then back to Vasiṣṭha. The corresponding line on womanhood is absent from that short passage.</p>
+</article><article class="verse"><p><strong>Which creations coexist?</strong> The temporal expression समकालान् in YV 6.1.22.11 can suggest contemporaneity. MU links time with the stability of what is described. Both versions also stress likeness. For plurality in the present, YV and MU 2.3.5–10 are clearer. Neither passage gives a physical model or a count of ten as the total number of existing worlds.</p>
+</article><h2>Why the numbering shifts</h2><p>Both long versions discuss the same episodes. Where one version condenses a description or adds an image, later verses can differ in number. For instance, the line on womanhood begins verse 49 in one text and ends verse 48 in the other.</p><div class="pager"><a href="#chapter-6-1-22">← 6.1.22 · Bhuśuṇḍa</a><a href="#sources">Sources and method →</a></div></section>
+<section class="page" id="sources"><div class="eyebrow">Research notes</div><h1>Sources and method</h1><p class="lead">The guide compares 89 verses in two chapters by grouping related lines together. It uses digital editions and transcriptions. This comparison cannot establish a date for any event.</p><div class="panel"><ul>
+<li><strong>YV</strong> · <a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A8_(%E0%A4%AE%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%81%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A9">Mumukṣuvyavahāra 2.3</a> and <a href="https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A6%E0%A5%A8%E0%A5%A8">Nirvāṇa, first half 6.1.22</a>. Sanskrit Wikisource. The “1” after book 6 marks the first half of Nirvāṇa.</li>
+<li><strong>MU</strong> · <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/advaita/moksop_u.htm">GRETIL electronic text of the critical Mokṣopāya</a>, edited under Walter Slaje’s direction. The relevant editions are Krause-Stinner (2011) for book 2 and Krause-Stinner and Stephan (2018) for book 6, part 1. Search the page for MU_2,3.5, MU_6,23.48, MU_6,56.33 or MU_6,62.16. Separate chapter views are available for <a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc841763.html">2.3</a> and <a href="https://www.wisdomlib.org/hinduism/book/moksopaya-sanskrit/d/doc855728.html">6.23</a>. These views display the same work.</li>
+<li><strong>LY</strong> · <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_(%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D)/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83_%E0%A5%A7">Laghu-Yogavāsiṣṭha 6.1.154–175 with Sanskrit commentary</a>. The bracketed verse numbers distinguish the base verses from their glosses. Observations about omissions apply to this parallel passage only.</li>
+<li><strong>Mahābhārata</strong> · Chapter numbers follow the linked Sanskrit editions. The Śikhaṇḍin reference follows Wikisource. The other Mahābhārata references follow Ambuda. Chapter numbering varies by edition.</li>
+</ul>
+</div><h2>Other passages cited</h2><ul><li><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०५२">YV 6.1.52.8–10, 17–35</a></li><li><a href="https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०५८">YV 6.1.58.14–17</a></li><li><a href="https://ambuda.org/texts/mahabharatam/5.19">Mahābhārata 5.19.13 and 27</a></li><li><a href="https://ambuda.org/texts/mahabharatam/6.19">6.19.1</a></li><li><a href="https://ambuda.org/texts/mahabharatam/15.16">Mahābhārata 15.16.3</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०३">3.3.15–29</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०४">3.4.6–9 and 14–22</a></li><li><a href="https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०६">3.6.4–7</a></li><li><a href="https://ambuda.org/texts/mahabharatam/3.186">Vana Parvan 3.186.83–114</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.2">Virāṭa Parvan 4.2.22–24</a></li><li><a href="https://ambuda.org/texts/mahabharatam/4.10">4.10.8–11</a></li><li><a href="https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-192">Udyoga Parvan 5.192.1–6 and 45–50</a></li><li><a href="https://vedabase.io/en/library/sb/10/8/37-39/">Bhāgavata Purāṇa 10.8.37–39</a></li><li><a href="https://vedabase.io/en/library/sb/10/14/11/">10.14.11</a></li><li><a href="https://vedabase.io/en/library/sb/10/69/">Bhāgavata Purāṇa 10.69</a></li><li><a href="https://vedabase.io/en/library/cc/madhya/21/">Caitanya-caritāmṛta, Madhya 21.60–71</a></li><li><a href="https://www.sriramwallpapers.com/ramcharit-manas/uttar-kand/kakbhushundi">Rāmcaritmānas, Uttarakāṇḍa 80b–82a</a></li></ul><div class="refs"><a href="https://github.com/JayaKumarPommala/ResearchPapers/blob/multiverse-genders-multicreation/research/multiverse-genders-multicreation/study.md">Read the full Markdown study ↗︎</a><a href="https://github.com/JayaKumarPommala/ResearchPapers/tree/multiverse-genders-multicreation/research/multiverse-genders-multicreation">Browse the source files ↗︎</a></div><div class="pager"><a href="#editions">← Readings and commentary</a><a href="#overview">Overview →</a></div></section>
+ </main>
+</div>
+</div>
+<div id="notice" role="status"></div>
+<script>
+(() => {
+  const el = id => document.getElementById(id)
+  const all = (sel,root = document) => [...root.querySelectorAll(sel)]
+  const pages = all('.page')
+  const links = all('.links a')
+  const rail = document.querySelector('.rail')
+  const search = el('search')
+  const normalize = value => value.toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g,'').replace(/[०-९]/g,d=>d.charCodeAt(0)-2406)
+      .replace(/sh/g,'s').replace(/\s+/g,' ').trim()
+  const setPanel = (btn,open) => {
+    btn.setAttribute('aria-expanded', String(open))
+    el(btn.getAttribute('aria-controls')).hidden = !open
+  }
+  all('.group button').forEach(btn=>btn.onclick=()=>setPanel(btn,btn.getAttribute('aria-expanded')!=='true'))
+  const topics = links.map((a,i) => normalize([a.textContent,a.dataset.keywords,pages[i].querySelector('h1').textContent].join(' ')))
+  function findTopics(){
+    const words = normalize(search.value).split(' ')
+    links.forEach((a,i)=>a.hidden = !words.every(w=>topics[i].includes(w)))
+    all('.group').forEach(g=>{
+      g.hidden=!g.querySelector('a:not([hidden])')
+      if(!g.hidden) setPanel(g.querySelector('button'),true)
+    })
+    el('empty').hidden = links.some(a=>!a.hidden)
+  }
+  search.oninput = findTopics
+  search.onkeydown = e=>{
+    if(e.key==='Enter') links.find(a=>!a.hidden)?.click()
+    if(e.key==='Escape'){ search.value='';findTopics() }
+  }
+  el('reset').onclick=()=>{search.value='';findTopics();search.focus()}
+  function menu(open){
+    rail.classList.toggle('open',open)
+    el('mobile').setAttribute('aria-expanded',String(open))
+    if(!open) rail.scrollTop=0
+  }
+  el('mobile').onclick = () => menu(!rail.classList.contains('open'))
+  el('toggle').onclick = () => {
+    const compact = el('shell').classList.toggle('compact')
+    el('toggle').setAttribute('aria-expanded',String(!compact))
+  }
+  document.addEventListener('keydown', e=>{
+    if(e.key==='Escape' && rail.classList.contains('open')){menu(false);el('mobile').focus()}
+  })
+  const reset = {}
+  all('.filters').forEach(box=>{
+    const page = box.closest('.page')
+    const rows = all('tbody tr',page)
+    const query = box.querySelector('input')
+    const type = box.querySelector('select')
+    const data = rows.map(tr=>normalize(tr.textContent))
+    function filter(){
+      let shown=0
+      let words=normalize(query.value).split(' ')
+      rows.forEach((row,i)=>{
+        row.hidden = !words.every(w=>data[i].includes(w)) || !!(type && type.value && row.dataset.kind!==type.value)
+        if(!row.hidden) shown++
+      })
+      box.querySelector('output').textContent = shown ? shown+' of '+rows.length+' rows' : 'No matches. Try another term.'
+    }
+    query.oninput=filter
+    if(type)type.onchange=filter
+    reset[page.id]=()=>{query.value=''; if(type)type.value='';filter()}
+    box.querySelector('button').onclick=()=>{reset[page.id]();query.focus()}
+    filter()
+  })
+  let current
+  function progress(){
+    const max = document.documentElement.scrollHeight-innerHeight
+    el('progress').style.width = (max>0 ? Math.min(100,Math.max(0,100*scrollY/max)):100)+'%'
+  }
+  function route(focus=true){
+    const hash=location.hash.slice(1)
+    const target=el(hash)
+    const page=target?.closest('.page')||pages[0]
+    const i=pages.indexOf(page)
+    if(search.value){search.value='';findTopics()}
+    menu(false)
+    pages.forEach(p=>p.hidden=(p!==page))
+    links.forEach(a=>a.removeAttribute('aria-current'))
+    const a=links[i]
+    a.setAttribute('aria-current','page')
+    const btn=a.closest('.group').querySelector('button')
+    setPanel(btn,true)
+    el('crumb').textContent=btn.textContent+' / '+a.textContent
+    document.title=a.textContent+' · Yoga Vāsiṣṭha | Research Papers'
+    if(target && target!==page && target.closest('.page')){
+      reset[page.id]?.()
+      target.scrollIntoView({block:'center'})
+    }else window.scrollTo(0,0)
+    if(focus)el('reading').focus({preventScroll:true})
+    if(matchMedia('(min-width:901px)').matches && (a.getBoundingClientRect().bottom>innerHeight||a.getBoundingClientRect().top<0)){
+      rail.scrollTop+=a.getBoundingClientRect().top-innerHeight/2
+    }
+    current=target?.closest('.page') ? target.id : page.id
+    progress()
+  }
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]')
+    if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+    if(a.classList.contains('skip')){e.preventDefault();menu(false);el('reading').focus();return}
+    if(a.hash===location.hash){e.preventDefault();route()}
+  })
+  window.addEventListener('hashchange',()=>route())
+  window.addEventListener('scroll',progress,{passive:true})
+  window.addEventListener('resize',progress)
+  let clear
+  el('copy').onclick = async ()=>{
+    const address = (location.protocol==='file:'?'https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/':location.href.split('#')[0])+'#'+current
+    try{
+      await navigator.clipboard.writeText(address)
+      el('notice').textContent='Section link copied'
+      clearTimeout(clear)
+      clear=setTimeout(()=>el('notice').textContent='',1900)
+    }catch{window.prompt('Copy this section link',address)}
+  }
+  el('print').onclick=()=>window.print()
+  document.body.classList.add('ready')
+  if(!location.hash)try{history.replaceState(null,'','#overview')}catch{}
+  route(false)
+})()
+
+</script>
+</body></html>
