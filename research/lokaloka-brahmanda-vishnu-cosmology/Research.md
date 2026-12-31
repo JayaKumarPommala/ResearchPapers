@@ -10,6 +10,8 @@ The strongest explicit connection is Brahmāṇḍa Purāṇa 1.3.31: Lokāloka 
 
 This research preserves the original Sanskrit citations, separates classical commentary from primary passages, registers variant dimensions and directions, and tests physical analogies without changing the working metrological constant of 14.6 km per yojana. The present register records the evidence identified in this thread; it is not a completed critical collation of all manuscripts or all eighteen Mahāpurāṇas.
 
+**Consolidated update (31 December 2026):** the source register now includes complete central Purāṇic passages, a Mahābhārata-first Brahmaloka reconstruction, original Vedic Saṃhitā/Brāhmaṇa/Āraṇyaka/Upaniṣad passages and classical Sanskrit commentaries, and an integrated scientific test of the three independent travel records. The strongest new classical interpretation is Śaṅkara's cosmic-shell opening (अण्डकपालयोर्विवरम्); it remains a commentary-based cosmographical statement rather than proof of a traversable wormhole.
+
 ## Evidence policy
 
 - **Direct:** located passage in an accessible Sanskrit textual witness.
@@ -73,7 +75,7 @@ Brahmāṇḍa Purāṇa 1.3.31 describes the Sun, Moon, celestial bodies, wind 
 
 Thus Lokāloka cannot automatically mean the outermost boundary of all creation: the statement places it inside the Brahmāṇḍa. The region beyond Lokāloka and the shell remain distinguishable.
 
-Bhāgavata 3.26.52 describes progressively tenfold elemental coverings; 3.11.40 refers to numerous cosmic eggs. [3.26.52](https://vedabase.io/en/library/sb/3/26/52/) · [3.11](https://vedasaar.com/bhagavata/3/11). The external water covering and the internal Garbhodaka must not be conflated just because both are described as water.
+Bhāgavata 3.26.52 describes progressively tenfold elemental coverings; 3.11.40 gives the fifty-crore extent of the egg; 3.11.41 refers to numerous cosmic eggs. [3.26.52](https://vedabase.io/en/library/sb/3/26/52/) · [3.11](https://vedasaar.com/bhagavata/3/11). The external water covering and the internal Garbhodaka must not be conflated just because both are described as water.
 
 ## Mahāvirāṭ and Kṣudravirāṭ
 
@@ -930,9 +932,854 @@ Rūpa Laghu-bhāgavatāmṛta 1.2.34 identifies the milk-ocean Viṣṇu as an e
 
 ---
 
+# Core Sanskrit verse collection
+
+The principal cosmographic passages that were previously cited in abbreviated form are reproduced here as complete numbered verses or prose units. This collection supplements the existing witness and commentary registers; it is not a replacement for the manuscripts or a claim to reproduce every verse in every Purāṇa. The texts below are the ancient Sanskrit, not the modern translations or purports. Visarga typography and verse separators are normalized where necessary.
+
+## 1. Kāraṇodaka, multiple eggs and their duration
+
+**Brahma-saṃhitā 5.48 (Devanāgarī transliteration of the linked Sanskrit witness)**
+
+> यस्यैकनिःश्वसितकालमथावलम्ब्य
+> जीवन्ति लोमविलजा जगदण्डनाथाः ।
+> विष्णुर्महान् स इह यस्य कलाविशेषो
+> गोविन्दमादिपुरुषं तमहं भजामि ॥ ४८ ॥
+
+[Source 5.48](https://vedabase.io/en/library/bs/5/48/)
+
+**Bhāgavata 3.11.40**
+
+> विकारैः सहितो युक्तैर्विशेषादिभिरावृतः ।
+> आण्डकोशो बहिरयं पञ्चाशत्कोटिविस्तृतः ॥ ४० ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/11/40/)
+
+**Bhāgavata 3.11.41**
+
+> दशोत्तराधिकैर्यत्र प्रविष्टः परमाणुवत् ।
+> लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशयः ॥ ४१ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/11/41/)
+
+**Bhāgavata 10.14.11**
+
+> क्वाहं तमोमहदहंखचराग्निवार्भू-
+> संवेष्टिताण्डघटसप्तवितस्तिकायः ।
+> क्वेदृग्विधाविगणिताण्डपराणुचर्या-
+> वाताध्वरोमविवरस्य च ते महित्वम् ॥ ११ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/10/14/11/)
+
+Verse 3.11.40 gives the egg's fifty-crore extent; the following verse explicitly refers to innumerable groups of eggs. The imagery of Mahāviṣṇu's breath and pores does not establish an observed material transport mechanism.
+
+## 2. Garbhodakaśāyī — the waters and the lotus, Bhāgavata 3.8.10–16
+
+**Bhāgavata 3.8.10**
+
+> उदाप्लुतं विश्वमिदं तदासीद्
+> यन्निद्रयामीलितदृङ् न्यमीलयत् ।
+> अहीन्द्रतल्पेऽधिशयान एकः
+> कृतक्षणः स्वात्मरतौ निरीहः ॥ १० ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/10/)
+
+**Bhāgavata 3.8.11**
+
+> सोऽन्तःशरीरेऽर्पितभूतसूक्ष्मः
+> कालात्मिकां शक्तिमुदीरयाणः ।
+> उवास तस्मिन् सलिले पदे स्वे
+> यथानलो दारुणि रुद्धवीर्यः ॥ ११ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/11/)
+
+**Bhāgavata 3.8.12**
+
+> चतुर्युगानां च सहस्रमप्सु
+> स्वपन् स्वयोदीरितया स्वशक्त्या ।
+> कालाख्ययासादितकर्मतन्त्रो
+> लोकानपीतान्ददृशे स्वदेहे ॥ १२ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/12/)
+
+**Bhāgavata 3.8.13**
+
+> तस्यार्थसूक्ष्माभिनिविष्टदृष्टे-
+> रन्तर्गतोऽर्थो रजसा तनीयान् ।
+> गुणेन कालानुगतेन विद्धः
+> सूष्यंस्तदाभिद्यत नाभिदेशात् ॥ १३ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/13/)
+
+**Bhāgavata 3.8.14**
+
+> स पद्मकोशः सहसोदतिष्ठत्
+> कालेन कर्मप्रतिबोधनेन ।
+> स्वरोचिषा तत्सलिलं विशालं
+> विद्योतयन्नर्क इवात्मयोनिः ॥ १४ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/14/)
+
+**Bhāgavata 3.8.15**
+
+> तल्लोकपद्मं स उ एव विष्णुः
+> प्रावीविशत्सर्वगुणावभासम् ।
+> तस्मिन् स्वयं वेदमयो विधाता
+> स्वयम्भुवं यं स्म वदन्ति सोऽभूत् ॥ १५ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/15/)
+
+**Bhāgavata 3.8.16**
+
+> तस्यां स चाम्भोरुहकर्णिकाया-
+> मवस्थितो लोकमपश्यमानः ।
+> परिक्रमन् व्योम्नि विवृत्तनेत्र-
+> श्चत्वारि लेभेऽनुदिशं मुखानि ॥ १६ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/8/16/)
+
+The passage speaks of the worlds inundated, the Lord resting upon the serpent, the thousand caturyugas, the lotus emerging at the navel and the self-born creator. The name Garbhodakaśāyī belongs to the theological identification reviewed above.
+
+## 3. Kṣīrodaka and the all-being witness
+
+**Bhāgavata 10.1.19**
+
+> ब्रह्मा तदुपधार्याथ सह देवैस्तया सह । जगाम सत्रिनयनस्तीरं क्षीरपयोनिधेः ॥ १९ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/10/1/19/)
+
+**Bhāgavata 10.1.20**
+
+> तत्र गत्वा जगन्नाथं देवदेवं वृषाकपिम् । पुरुषं पुरुषसूक्तेन उपतस्थे समाहितः ॥ २० ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/10/1/20/)
+
+**Bhāgavata 10.1.21**
+
+> गिरं समाधौ गगने समीरितांनिशम्य वेधास्त्रिदशानुवाच ह । गां पौरुषीं मे शृणुतामराः पुन-र्विधीयतामाशु तथैव मा चिरम् ॥ २१ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/10/1/21/)
+
+**Bhāgavata 10.14.14**
+
+> नारायणस्त्वं न हि सर्वदेहिना-
+> मात्मास्यधीशाखिललोकसाक्षी ।
+> नारायणोऽङ्गं नरभूजलायना-
+> त्तच्चापि सत्यं न तवैव माया ॥ १४ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/10/14/14/)
+
+Brahmā and the devas reach the shore of the milk ocean and address the Puruṣa; Brahmā hears the response in samādhi. This is not a black-hole approach trajectory. Bhāgavata 10.14.14 gives the Nārāyaṇa / inner self / universal witness association in its own context.
+
+## 4. Brahmāṇḍa's containment and coverings
+
+**Brahmāṇḍa Purāṇa, Pūrvabhāga, Prakriyāpāda 1.3.29–34**
+
+> यस्मिन्नंड इमे लोकाः सप्त वै संप्रतिष्ठिताः ।
+> पृथिवी सप्तभिर्द्वीपैः समुद्रैः सह सप्तभिः ॥ २९ ॥
+> पर्वतैः सुमहद्भिश्च नदीभिश्च सहस्रशः ।
+> अन्तःस्थस्य त्विमे लोका अंतर्विश्वमिदं जगत् ॥ ३० ॥
+> चन्द्रादित्यौ सनक्षत्रौ संग्रहः सह वायुना ।
+> लोकालोकं च यत् किंचिदंडे तस्मिन्प्रतिष्ठितम् ॥ ३१ ॥
+> आपो दशगुणे नैव तेजसा बाह्यतो वृताः ।
+> तेजो दशगुणेनैव बाह्यतो वायुना वृतम् ॥ ३२ ॥
+> वायुर्दशगुणेनैव बाह्यतो नभसा वृतः ।
+> आकाशमावृतं सर्वं बहिर्भूतादिना तथा ॥ ३३ ॥
+> भूतादिर्महता चैव प्रधानेनावृतो महान् ।
+> एभिरावरणैरंडं सप्तभिः प्राकृतैर्वृतम् ॥ ३४ ॥
+
+[Devanāgarī witness](https://www.sanskritam.world/puranas/brahmandpuranam/1/1/3) · [Parallel Sanskrit witness](https://indike.org/pramana/in.purana.brahmanda.1.3) · [Scan, pp. 52–53](https://media.vedpuran.com/vedpuran.com/Downloads/PDF/Puran/Brahamand.pdf#page=38)
+
+The witnesses vary in minor readings, including सनक्षत्रौ / सनक्षतौ, प्रतिष्ठितम् / प्रतिष्टितम्, and the wording of the water covering. The displayed text preserves the principal reading and uses the alternate digital witness for Sanskrit orthography. Lokāloka is expressly included among entities inside the egg.
+
+**Bhāgavata 3.26.52**
+
+> एतदण्डं विशेषाख्यं क्रमवृद्धैर्दशोत्तरैः ।
+> तोयादिभिः परिवृतं प्रधानेनावृतैर्बहिः ।
+> यत्र लोकवितानोऽयं रूपं भगवतो हरेः ॥ ५२ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/3/26/52/)
+
+## 5. Lokāloka, Aloka and the enclosing egg — Bhāgavata 5.20.34–43
+
+**Bhāgavata 5.20.34**
+
+> ऋषिरुवाच
+> ततः परस्ताल्लोकालोकनामाचलो लोकालोकयोरन्तराले परित उपक्षिप्तः ॥ ३४ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/34/)
+
+**Bhāgavata 5.20.35**
+
+> यावन्मानसोत्तरमेर्वोरन्तरं तावती भूमिः काञ्चन्यन्याऽऽदर्शतलोपमा यस्यां प्रहितः पदार्थो न
+> कथञ्चित्पुनः
+> प्रत्युपलभ्यते तस्मात्सर्वसत्त्वपरिहृतासीत् ॥ ३५ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/35/)
+
+**Bhāgavata 5.20.36**
+
+> लोकालोक इति समाख्या यदनेनाचलेन लोकालोकस्यान्तर्वर्तिनावस्थाप्यते ॥ ३६ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/36/)
+
+**Bhāgavata 5.20.37**
+
+> स लोकत्रयान्ते परित ईश्वरेण विहितो यस्मात्सूर्यादीनां ध्रुवापवर्गाणां ज्योतिर्गणानां गभस्तयोऽर्वाचीनांस्त्रींल्लोकानावितन्वाना न कदाचित्पराचीना भवितुमुत्सहन्ते तावदुन्नहनायामः ॥ ३७ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/37/)
+
+**Bhāgavata 5.20.38**
+
+> एतावाँल्लोकविन्यासो मानलक्षणसंस्थाभिर्विचिन्तितः कविभिः स तु पञ्चाशत्कोटिगणितस्य भूगोलस्य तुरीयभागोऽयं लोकालोकाचलः ॥ ३८ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/38/)
+
+**Bhāgavata 5.20.39**
+
+> तदुपरिष्टाच्चतसृष्वाशास्वात्मयोनिनाखिलजगद्गुरुणाधिनिवेशिता ये द्विरदपतय ऋषभः पुष्करचूडो वामनोऽपराजित इति सकललोकस्थितिहेतवः ॥ ३९ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/39/)
+
+**Bhāgavata 5.20.40**
+
+> तेषां स्वविभूतीनां लोकपालानां च विविधवीर्योपबृंहणाय भगवान् परममहापुरुषो महाविभूतिपतिरन्तर्याम्यात्मनो विशुद्धसत्त्वं धर्मज्ञानवैराग्यैश्वर्याद्यष्टमहासिद्ध्युपलक्षणं विष्वक्सेनादिभिः स्वपार्षदप्रवरैः परिवारितो निजवरायुधोपशोभितैर्निजभुजदण्डैः सन्धारय-माणस्तस्मिन् गिरिवरे समन्तात्सकललोकस्वस्तय आस्ते ॥ ४० ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/40/)
+
+**Bhāgavata 5.20.41**
+
+> आकल्पमेवं वेषं गत एष भगवानात्मयोगमायया विरचितविविधलोकयात्रागोपीयायेत्यर्थः ॥ ४१ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/41/)
+
+**Bhāgavata 5.20.42**
+
+> योऽन्तर्विस्तार एतेन ह्यलोकपरिमाणं च व्याख्यातं यद्बहिर्लोकालोकाचलात् । ततः परस्ताद्योगेश्वरगतिं विशुद्धामुदाहरन्ति ॥ ४२ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/42/)
+
+**Bhāgavata 5.20.43**
+
+> अण्डमध्यगतः सूर्यो द्यावाभूम्योर्यदन्तरम् ।
+> सूर्याण्डगोलयोर्मध्ये कोट्यः स्युः पञ्चविंशतिः ॥ ४३ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/20/43/)
+
+The source states the boundary of Sun-to-Dhruva illumination, the quarter measure, the guardians and the Lord's presence, the external darkness and the yogeśvara destination. The mathematical interpretations in the separate commentaries and 3D models must not be combined into a single dimension. The Lord on the mountain in verse 40 is not explicitly named Kṣīrodakaśāyī in that verse.
+
+## 6. Dhruva, the support of the lights — Bhāgavata 5.23.1–3
+
+**Bhāgavata 5.23.1**
+
+> श्रीशुक उवाच
+> अथ तस्मात्परतस्त्रयोदशलक्षयोजनान्तरतो यत्तद्विष्णोः परमं पदमभिवदन्ति यत्र ह महाभागवतो ध्रुव औत्तानपादिरग्निनेन्द्रेण प्रजापतिना कश्यपेन धर्मेण च समकालयुग्भिः सबहुमानं दक्षिणतः क्रियमाण इदानीमपि कल्पजीविनामाजीव्य उपास्ते तस्येहानुभाव उपवर्णितः ॥ १ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/23/1/)
+
+**Bhāgavata 5.23.2**
+
+> स हि सर्वेषां ज्योतिर्गणानां ग्रहनक्षत्रादीनामनिमिषेणाव्यक्तरंहसा भगवता कालेन भ्राम्यमाणानां स्थाणुरिवावष्टम्भ ईश्वरेण विहितः शश्वदवभासते ॥ २ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/23/2/)
+
+**Bhāgavata 5.23.3**
+
+> यथा मेढीस्तम्भ आक्रमणपशवः संयोजितास्त्रिभिस्त्रिभिः सवनैर्यथास्थानं मण्डलानि चरन्त्येवं भगणा ग्रहादय एतस्मिन्नन्तर्बहिर्योगेन कालचक्र आयोजिता ध्रुवमेवावलम्ब्य वायुनोदीर्यमाणा आकल्पान्तं परिचङ्क्रमन्ति नभसि यथा मेघाः श्येनादयो वायुवशाः कर्मसारथयः परिवर्तन्ते एवं ज्योतिर्गणाः प्रकृतिपुरुषसंयोगानुगृहीताः कर्मनिर्मितगतयो भुवि न पतन्ति ॥ ३ ॥
+
+[Sanskrit source](https://vedabase.io/en/library/sb/5/23/3/)
+
+Dhruva's support, the force of time and vāyu, and the tethered-animal comparison motivate an axial/celestial analysis. They do not by themselves furnish a galactic coordinate transformation.
+
+**Reading guide:** the original three-Puruṣa formulation, Śvetadvīpa directional witnesses, Devī Bhāgavata and Brahmavaivarta passages, Arjuna's travel Sanskrit, Kakudmī's verses, and commentarial dimensional passages remain in their original sections. Additional complete Vedic and Mahābhārata source passages follow separately.
+
+---
+
+# Mahābhārata-first Brahmaloka reconstruction
+
+This audit starts with the eighteen-parvan epic, without presupposing a Purāṇic radius, a galactic centre, or any one Viṣṇu form. The Harivaṃśa is treated as a supplementary witness, and the Bhāgavata as a separate telling. Textual location, narrative destination, and modern physical coordinates are three distinct questions.
+
+## 1. Ādi Parva: Nārada's direct association of Kṛṣṇa and Arjuna with Brahmaloka
+
+**Critical Edition 1.1.117**
+
+> यदाश्रौषं नरनारायणौ तौ कृष्णार्जुनौ वदतो नारदस्य ।
+> अहं द्रष्टा ब्रह्मलोके सदेति तदा नाशंसे विजयाय संजय ॥ ११७ ॥
+
+Dhṛtarāṣṭra recounts Nārada's testimony: he sees the two, Nara and Nārāyaṇa identified with Kṛṣṇa and Arjuna, in Brahmaloka. It is Nārada who reports seeing them, not Dhṛtarāṣṭra. The passage is not itself an itinerary or a statement that the child-rescue journey ended there.
+
+**Received reading (1.1.174, numbering varies):** अहं द्रष्टा ब्रह्मलोके च सम्यक्. The CE reads सदेति; the received text reads च सम्यक्. Nīlakaṇṭha explicitly supplies वदतो नारदस्य मुखादिति शेषः, indicating that the testimony comes from Nārada's mouth.
+
+[Critical Edition chapter 1.1](https://ambuda.org/texts/mahabharatam/1.1) · [Received text and Nīlakaṇṭha](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/01_Adiparva/01_anukramaNikAparva/001_anukramaNikAparva/)
+
+## 2. First geographical anchor: Mahāmeru
+
+**Vana Parva CE 3.160.12–23 — complete consecutive verses**
+
+> उदीचीं दीपयन्नेष दिशं तिष्ठति कीर्तिमान् ।
+> महामेरुर्महाभाग शिवो ब्रह्मविदां गतिः ॥ १२ ॥
+> यस्मिन्ब्रह्मसदश्चैव तिष्ठते च प्रजापतिः ।
+> भूतात्मा विसृजन्सर्वं यत्किंचिज्जङ्गमागमम् ॥ १३ ॥
+> यानाहुर्ब्रह्मणः पुत्रान्मानसान्दक्षसप्तमान् ।
+> तेषामपि महामेरुः स्थानं शिवमनामयम् ॥ १४ ॥
+> अत्रैव प्रतितिष्ठन्ति पुनरत्रोदयन्ति च ।
+> सप्त देवर्षयस्तात वसिष्ठप्रमुखाः सदा ॥ १५ ॥
+> देशं विरजसं पश्य मेरोः शिखरमुत्तमम् ।
+> यत्रात्मतृप्तैरध्यास्ते देवैः सह पितामहः ॥ १६ ॥
+> यमाहुः सर्वभूतानां प्रकृतेः प्रकृतिं ध्रुवम् ।
+> अनादिनिधनं देवं प्रभुं नारायणं परम् ॥ १७ ॥
+> ब्रह्मणः सदनात्तस्य परं स्थानं प्रकाशते ।
+> देवाश्च यत्नात्पश्यन्ति दिव्यं तेजोमयं शिवम् ॥ १८ ॥
+> अत्यर्कानलदीप्तं तत्स्थानं विष्णोर्महात्मनः ।
+> स्वयैव प्रभया राजन्दुष्प्रेक्ष्यं देवदानवैः ॥ १९ ॥
+> तद्वै ज्योतींषि सर्वाणि प्राप्य भासन्ति नोऽपि च ।
+> स्वयं विभुरदीनात्मा तत्र ह्यभिविराजते ॥ २० ॥
+> यतयस्तत्र गच्छन्ति भक्त्या नारायणं हरिम् ।
+> परेण तपसा युक्ता भाविताः कर्मभिः शुभैः ॥ २१ ॥
+> योगसिद्धा महात्मानस्तमोमोहविवर्जिताः ।
+> तत्र गत्वा पुनर्नेमं लोकमायान्ति भारत ॥ २२ ॥
+> स्थानमेतन्महाभाग ध्रुवमक्षयमव्ययम् ।
+> ईश्वरस्य सदा ह्येतत्प्रणमात्र युधिष्ठिर ॥ २३ ॥
+
+[Original Sanskrit, CE 3.160](https://ambuda.org/texts/mahabharatam/3.160)
+
+Dhaumya's directional description explicitly places Mahāmeru in the north, Brahmā's assembly and Prajāpati upon it, and Pitāmaha at the summit. Beyond/superior to Brahmā's residence is the luminous abode of Viṣṇu. Paraṃ sthānam supplies a relative ordering, not a measured altitude. Dhruvam in 3.160.17 and 23 is an adjective indicating constancy; it does not locate the astronomical pole star. The nonreturn of the yogins in 3.160.22 is a theological claim about that abode, not automatically equivalent to an event horizon.
+
+The southern received reading (Vana 3.164.19, Kumbhakonam numbering) adds प्राच्यां नारायणस्थानं मेरावतिविराजते — Nārāyaṇa's place shines in the eastern direction on Meru. The CE passage does not give that eastern coordinate. Preserve the directional variant as its own witness, not as a mandatory coordinate in both models.
+
+**Ādi Parva CE 1.15.9–10:** gods ascend Meru and convene for the nectar deliberation; 1.15.11 begins तत्र नारायणो देवो ब्रह्माणमिदमब्रवीत् (there Nārāyaṇa addressed Brahmā). This confirms association without identifying any of the three named waters or fixing a particular travel episode.
+
+> तस्य पृष्ठमुपारुह्य बहुरत्नाचितं शुभम् ।
+> अनन्तकल्पमुद्विद्धं सुराः सर्वे महौजसः ॥ ९ ॥
+> ते मन्त्रयितुमारब्धास्तत्रासीना दिवौकसः ।
+> अमृतार्थे समागम्य तपोनियमसंस्थिताः ॥ १० ॥
+
+[Ādi Parva 1.15](https://ambuda.org/texts/mahabharatam/1.15)
+
+## 3. Independent route: Yayāti
+
+**Ādi Parva CE 1.82.2**
+
+> देवलोकाद्ब्रह्मलोकं संचरन्पुण्यकृद्वशी ।
+> अवसत्पृथिवीपालो दीर्घकालमिति श्रुतिः ॥ २ ॥
+
+[Ādi 1.82](https://ambuda.org/texts/mahabharatam/1.82)
+
+The ablative देवलोकात् supports passage from Devaloka to Brahmaloka. Received editions may read देवलोकं ब्रह्मलोकं, two accusatives, rather than a directed departure. Retain this as a real syntactic variant.
+
+**Ādi Parva CE 1.84.13–16**
+
+> राजाहमासमिह सार्वभौमस्ततो लोकान्महतो अजयं वै ।
+> तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १३ ॥
+> ततः पुरीं पुरुहूतस्य रम्यां सहस्रद्वारां शतयोजनायताम् ।
+> अध्यावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १४ ॥
+> ततो दिव्यमजरं प्राप्य लोकं प्रजापतेर्लोकपतेर्दुरापम् ।
+> तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १५ ॥
+> देवस्य देवस्य निवेशने च विजित्य लोकानवसं यथेष्टम् ।
+> संपूज्यमानस्त्रिदशैः समस्तैस्तुल्यप्रभावद्युतिरीश्वराणाम् ॥ १६ ॥
+
+[Ādi Parva 1.84](https://ambuda.org/texts/mahabharatam/1.84)
+
+Indra's city has a thousand entrances and is 100 yojanas in extent; a thousand years of residence is recorded, then Prajāpati's world and a further superior abode. Do not equate देवस्य देवस्य in verse 16 with a named deity without an independent gloss. These are residence durations, not transit durations. Compare the Kauṣītaki Devayāna ordering, without asserting numerical distances between the worlds.
+
+## 4. Brahmā's assembly: Nārada's vehicle or guide
+
+**Sabha Parva CE 2.11.5–13**
+
+> भगवन्द्रष्टुमिच्छामि पितामहसभामहम् ।
+> येन सा तपसा शक्या कर्मणा वापि गोपते ॥ ५ ॥
+> औषधैर्वा तथा युक्तैरुत वा मायया यया ।
+> तन्ममाचक्ष्व भगवन्पश्येयं तां सभां कथम् ॥ ६ ॥
+> ततः स भगवान्सूर्यो मामुपादाय वीर्यवान् ।
+> अगच्छत्तां सभां ब्राह्मीं विपापां विगतक्लमाम् ॥ ७ ॥
+> एवंरूपेति सा शक्या न निर्देष्टुं जनाधिप ।
+> क्षणेन हि बिभर्त्यन्यदनिर्देश्यं वपुस्तथा ॥ ८ ॥
+> न वेद परिमाणं वा संस्थानं वापि भारत ।
+> न च रूपं मया तादृग्दृष्टपूर्वं कदाचन ॥ ९ ॥
+> सुसुखा सा सभा राजन्न शीता न च घर्मदा ।
+> न क्षुत्पिपासे न ग्लानिं प्राप्य तां प्राप्नुवन्त्युत ॥ १० ॥
+> नानारूपैरिव कृता सुविचित्रैः सुभास्वरैः ।
+> स्तम्भैर्न च धृता सा तु शाश्वती न च सा क्षरा ॥ ११ ॥
+> अति चन्द्रं च सूर्यं च शिखिनं च स्वयंप्रभा ।
+> दीप्यते नाकपृष्ठस्था भासयन्तीव भास्करम् ॥ १२ ॥
+> तस्यां स भगवानास्ते विदधद्देवमायया ।
+> स्वयमेकोऽनिशं राजँल्लोकाँल्लोकपितामहः ॥ १३ ॥
+
+[Sabha Parva 2.11](https://ambuda.org/texts/mahabharatam/2.11)
+
+Nārada asks whether tapas, karma, herbs or māyā permit entry, and the Sun takes him there. No mechanical vehicle, velocity, or duration is given. The assembly is self-luminous and its size and form are explicitly not known to Nārada. Time units personified in 2.11.27 onward do not constitute a numerical clock conversion. The description of an assembly not supported by pillars differs from the gem-pillared palace of Bhāgavata 10.89.52; ornamentation and structural support are not the same, so this is a comparison, not a proof of identity or nonidentity.
+
+## 5. The northern gateway and the exclusive travellers
+
+**Udyoga Parva CE 5.109.12–19**
+
+> अत्र ते ऋषयः सप्त देवी चारुन्धती तथा ।
+> अत्र तिष्ठति वै स्वातिरत्रास्या उदयः स्मृतः ॥ १२ ॥
+> अत्र यज्ञं समारुह्य ध्रुवं स्थाता पितामहः ।
+> ज्योतींषि चन्द्रसूर्यौ च परिवर्तन्ति नित्यशः ॥ १३ ॥
+> अत्र गायन्तिकाद्वारं रक्षन्ति द्विजसत्तमाः ।
+> धामा नाम महात्मानो मुनयः सत्यवादिनः ॥ १४ ॥
+> न तेषां ज्ञायते सूतिर्नाकृतिर्न तपश्चितम् ।
+> परिवर्तसहस्राणि कामभोग्यानि गालव ॥ १५ ॥
+> यथा यथा प्रविशति तस्मात्परतरं नरः ।
+> तथा तथा द्विजश्रेष्ठ प्रविलीयति गालव ॥ १६ ॥
+> न तत्केनचिदन्येन गतपूर्वं द्विजर्षभ ।
+> ऋते नारायणं देवं नरं वा जिष्णुमव्ययम् ॥ १७ ॥
+> अत्र कैलासमित्युक्तं स्थानमैलविलस्य तत् ।
+> अत्र विद्युत्प्रभा नाम जज्ञिरेऽप्सरसो दश ॥ १८ ॥
+> अत्र विष्णुपदं नाम क्रमता विष्णुना कृतम् ।
+> त्रिलोकविक्रमे ब्रह्मन्नुत्तरां दिशमाश्रितम् ॥ १९ ॥
+
+[CE Udyoga 5.109](https://ambuda.org/texts/mahabharatam/5.109) · [Received 5.111 and Nīlakaṇṭha commentary](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/05_udyogaparva/06_bhagavadyAnaparva/111_gAlavacharite/)
+
+The northern direction contains a guarded entrance named Gāyantikā and a difficult further region accessible to Nara and Nārāyaṇa. The received reading instead has गङ्गामहाद्वारम्. Nīlakaṇṭha notes गायन्तिका बिलविशेषः (a particular cavity) and glosses the peril as तस्मात् हिमस्थानात् and प्रविलीयति हिमेन नश्यति (perishing because of snow). This is a classical interpretation of an icy northern region; it is not a spacetime or gravitational model. Dhruvaṃ sthātā is constant residence, not an explicit pole-star coordinate. No connection identifying this gate with the Harivaṃśa's specific mountain opening is made by either text.
+
+**Udyoga 5.48.8, 18–20**
+
+> नरनारायणावेतौ लोकाल्लोकं समास्थितौ ।
+> ऊर्जितौ स्वेन तपसा महासत्त्वपराक्रमौ ॥ ८ ॥
+> एवमेतौ महावीर्यौ तौ पश्यत समागतौ ।
+> वासुदेवार्जुनौ वीरौ समवेतौ महारथौ ॥ १८ ॥
+> नरनारायणौ देवौ पूर्वदेवाविति श्रुतिः ।
+> अजेयौ मानुषे लोके सेन्द्रैरपि सुरासुरैः ॥ १९ ॥
+> एष नारायणः कृष्णः फल्गुनस्तु नरः स्मृतः ।
+> नारायणो नरश्चैव सत्त्वमेकं द्विधाकृतम् ॥ २० ॥
+
+[Original Sanskrit 5.48](https://ambuda.org/texts/mahabharatam/5.48)
+
+In this narrative Nara–Nārāyaṇa pass the assembled gods and Brahmā, who tells the gods that they proceed from world to world, empowered by their own tapas. The epic then identifies them with Vāsudeva–Arjuna. This reinforces access to multiple realms, but does not supply a route distance or say that every passage is the same gateway.
+
+## 6. Meru dimensions and Dhruva controls
+
+**Bhīṣma Parva CE 6.7.8–10, 14, 17, 19**
+
+> ततः परं माल्यवतः पर्वतो गन्धमादनः ।
+> परिमण्डलस्तयोर्मध्ये मेरुः कनकपर्वतः ॥ ८ ॥
+> आदित्यतरुणाभासो विधूम इव पावकः ।
+> योजनानां सहस्राणि षोडशाधः किल स्मृतः ॥ ९ ॥
+> उच्चैश्च चतुराशीतिर्योजनानां महीपते ।
+> ऊर्ध्वमन्तश्च तिर्यक्च लोकानावृत्य तिष्ठति ॥ १० ॥
+> तमादित्योऽनुपर्येति सततं ज्योतिषां पतिः ।
+> चन्द्रमाश्च सनक्षत्रो वायुश्चैव प्रदक्षिणम् ॥ १४ ॥
+> तत्र ब्रह्मा च रुद्रश्च शक्रश्चापि सुरेश्वरः ।
+> समेत्य विविधैर्यज्ञैर्यजन्तेऽनेकदक्षिणैः ॥ १७ ॥
+> सप्तर्षयो महात्मानः कश्यपश्च प्रजापतिः ।
+> तत्र गच्छन्ति भद्रं ते सदा पर्वणि पर्वणि ॥ १९ ॥
+
+[Bhīṣma 6.7](https://ambuda.org/texts/mahabharatam/6.7)
+
+Meru is between Mālyavat and Gandhamādana. The conventional thousands reading (supplying sahasrāṇi from verse 9 for the 84 in verse 10) gives 16,000 yojanas beneath the reference surface and 84,000 above, total 100,000. With the frozen 14.6 km/yojana: 233,600 km below; 1,226,400 km above; 1,460,000 km total. In a local idealized axis model with basal reference plane z=0, summit B=(0,0,84,000) yojanas. This is not a unique 3D physical coordinate or Earth–Brahmaloka distance. The origin and axial summit representation are conventions, and the word “thousand” in verse 10 is supplied from its context. The Sun, Moon, stars and wind circumambulate Meru in the epic's frame; this does not identify Meru with Sgr A*.
+
+Bhīṣma 6.7.44 also describes Gaṅgā as departing from Brahmaloka and dividing sevenfold (ब्रह्मलोकादपक्रान्ता सप्तधा प्रतिपद्यते). This adds a water-route motif, not a measured physical flow between astronomical bodies.
+
+## 7. Other epic travel controls
+
+- Ādi CE 1.111.5–10: Pāṇḍu follows ascending, northward sages from Śataśṛṅga until they warn of inaccessible snowy regions; the received 1.120.7 explicitly names the Brahmaloka gathering, a line not present in the CE. [CE 1.111](https://ambuda.org/texts/mahabharatam/1.111). This is not the chariot rescue.
+- Arjuna's Indraloka ascent (CE 3.43) starts from Mandara, goes upward, passes celestial lights, and reaches Amarāvatī. Mātali's divine horse-drawn ratha is explicitly the transport; the previous Journey section retains the Sanskrit and separate descriptions. The size/distance analogy in 3.43.30 (दीपवद्विप्रकृष्टत्वादणूनि सुमहान्त्यपि) concerns large objects appearing small due to distance, not identification of specific modern stars. [CE 3.43](https://ambuda.org/texts/mahabharatam/3.43).
+- Droṇa CE 7.57: Kṛṣṇa and Arjuna travel to Śiva in a **dream** (स्वप्ने), Kṛṣṇa holding Arjuna by his right arm (केशवेन गृहीतः स दक्षिणे विभुना भुजे). This is an independent journey with a different means of access, not a measured physical vehicle. [CE 7.57](https://ambuda.org/texts/mahabharatam/7.57).
+- Śānti CE 12.330.68: Kṛṣṇa speaks of travelling in many forms through Earth, Brahmaloka and eternal Goloka; this does not give a dated journey or a route to the children. [CE 12.330](https://ambuda.org/texts/mahabharatam/12.330).
+
+> एवं बहुविधै रूपैश्चरामीह वसुंधराम् ।
+> ब्रह्मलोकं च कौन्तेय गोलोकं च सनातनम् ।
+> मया त्वं रक्षितो युद्धे महान्तं प्राप्तवाञ्जयम् ॥ ६८ ॥
+
+## 8. Route comparison: where does the rescue actually go?
+
+| Witness | Route or position | Vehicle/means | Limit of identification |
+|---|---|---|---|
+| Vana 3.160 | Northern Meru → Brahmā's summit; higher Viṣṇu abode | Not a travel itinerary | Textual anchor only |
+| Ādi 1.1 | Nārada sees Nara–Nārāyaṇa in Brahmaloka | None stated | Separate from rescue |
+| Sabha 2.11 | Sun takes Nārada to Brahmā's assembly | Sun as guide | No dimensions or rate |
+| Harivaṃśa CE 102–104 | North from Dvārakā → ocean → Uttarakuru/Gandhamādana → mountains including Meru/Kailāsa manifest → opening → dense darkness → radiance | Kṛṣṇa's chariot, Arjuna drives; sea immobilized; Cakra opens path; Kṛṣṇa enters alone | Does not state a stop at Brahmā's summit |
+| Harivaṃśa *1128 | Explicit Lokāloka crossing in D1/D2/D5 insertion | As above | Variant, not CE main text |
+| Bhāgavata 10.89 | West → seven dvīpas, oceans, mountains → Lokāloka → darkness → light → water/palace | Kṛṣṇa's chariot, four horses; Sudarśana; both approach the Puruṣa | Independent version; does not name the ocean as Kāraṇodaka in root verses |
+| Udyoga 5.109 | Northern guarded Gāyantikā gateway | Access unique to Nara–Nārāyaṇa in that description | Same gateway as rescue remains a hypothesis |
+
+The Harivaṃśa identifies the radiance as supreme Brahman (परमं ब्रह्म) and Kṛṣṇa's own eternal radiance (मत्तेजस्तत्सनातनम्), not explicitly the abode of the creator Brahmā. Its 104.6–7 separates shortened distance and short elapsed time, and Ś1 insertion *1135 attributes passage to yogaśakti. Existing Journey, Yogaśakti and Spacetime sections retain the complete route and variants. [Harivaṃśa CE with apparatus](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [Bhāgavata 10.89](https://vedabase.io/en/library/sb/10/89/).
+
+**Result:** Meru's summit is the strongest epic anchor for Brahmā's residence; Brahmaloka is associated with Nara–Nārāyaṇa, and the higher abode is distinguished from Brahmā. Neither the claimed horizon crossing nor absolute coordinates follow. Keep the Vedic shell-opening evidence, Purāṇic Lokāloka dimensions, northern Gāyantikā, and the rescue route as separate constraints.
+
+---
+
+# Vedic foundations: cosmic gateways, Brahmaloka, light and time
+
+Scope: selected primary Saṃhitā, Brāhmaṇa, Āraṇyaka and Upaniṣad passages in all four Vedic traditions, and separately identified later Sanskrit commentaries. The Vedic texts do not state the three named ocean-reclining Viṣṇu forms as a formal triad. Do not back-project later Purāṇic terminology or a physical spacetime solution into an earlier source. This is a targeted evidence register, not a negative finding for every unsearched śākhā.
+
+## 1. Śukla Yajurveda: thirty-two divine-chariot journeys and a narrow opening
+
+**Bṛhadāraṇyaka Upaniṣad 3.3.2 (Kāṇva-associated text; complete passage in the cited witness)**
+
+> स होवाच उवाच वै सः । अगच्छन् वै ते तद्यत्राश्वमेधयाजिनो गच्छन्तीति । क्व न्वश्वमेधयाजिनो गच्छन्तीति । द्वात्रिंशतं वै देवरथाह्न्यान्ययं लोकः । तं समन्तं पृथिवी द्विस्तावत्पर्येति । तां समन्तं पृथिवीं द्विस्तावत्समुद्रः पर्येति । तद्यावती क्षुरस्य धारा यावद्वा मक्षिकायाः पत्त्रं तावानन्तरेणाकाशः । तानैन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत् । तान् वायुरात्मनि धित्वा तत्रागमयद्यत्राश्वमेधयाजिनोऽभवन्निति । एवमिव वै स वायुमेव प्रशशंस । तस्माद्वायुरेव व्यष्टिर्वायुः समष्टिरप पुनर्मृत्युं जयति य एवं वेद । ततो ह भुज्युर्लाह्यायनिरुपरराम ॥ २ ॥
+
+[Primary Bṛhadāraṇyaka 3.3.2, Sanskrit](https://upanishads.org.in/u/brihadaranyaka/p/3.3.2) · [IIT Kanpur witness, includes इन्द्रः rather than ऐन्द्रः](https://heritage.iitk.ac.in/BRU/3.3.2)
+
+Yājñavalkya answers Bhujyu's question about the Pārikṣitas and the destination of Aśvamedha performers. The loka has an extent of 32 divine-chariot journeys; earth encompasses it to twice its extent, and ocean similarly encompasses earth. The intervening ākāśa is compared to a razor's edge or a fly's wing. Indra as Suparṇa transfers the travellers to Vāyu, who conveys them to their destination. Vāyu is praised as individual and aggregate; knowledge is associated with overcoming repeated death. This is a cosmological and ritual-soteriological narrative, not a report of a measured vehicle trajectory.
+
+**Śatapatha Brāhmaṇa 14.6.3.2 (Mādhyandina parallel):** same sequence with devarathāhnūyāni (देवरथाह्नूयानि); the destination is expressed as यत्र पारिक्षिता अभवन्, and the ending includes सर्वमायुरेति. These are parallel recensional witnesses to the same underlying passage, not independent observations. [Sanskrit witness in IAST](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-sanskrit/d/doc1058707.html).
+
+| Primary expression | What follows | What does not follow |
+|---|---|---|
+| द्वात्रिंशतं वै देवरथाह्न्यानि | A distance defined by a divine chariot's travel | Speed of light, conventional spacecraft, or 32 physical light-days |
+| द्विस्तावत् | Twice the preceding spatial measure | Unique diameter/radius/area convention without a geometry model |
+| क्षुरस्य धारा / मक्षिकायाः पत्त्रम् | Very narrow intervening opening | An absolute throat radius in metres |
+| अन्तरेणाकाशः | Intervening space | Curvature, negative energy or nontrivial topology |
+| इन्द्रः सुपर्णो भूत्वा / वायवे प्रायच्छत् | A change in the agent of transit | A mechanical design or fuel specification |
+
+## 2. Śaṅkarācārya's Sanskrit Bhāṣya: Lokāloka, Aloka and cosmic egg shells
+
+Commentary on Bṛhadāraṇyaka 3.3.2, distinct from the root prose. Selected verbatim loci:
+
+> देव आदित्यः तस्य रथो देवरथः
+> लोकालोकगिरिणा परिक्षिप्तः
+> एतावान् लोकः, अतः परम् अलोकः
+> यं घनोदमाचक्षते पौराणिकाः
+
+> अण्डकपालयोर्विवरपरिमाणम्
+> येन विवरेण मार्गेण
+> आकाशः छिद्रम्
+
+[Sanskrit Bhāṣya, RKMVU Śrīśāṅkaragranthāvali](https://cs.rkmvu.ac.in/~tamal/shankara/read.html?c=3-3&w=brihadaranyakabhashya-vartika) · [IIT Kanpur, full Sanskrit Bhāṣya and translation](https://heritage.iitk.ac.in/BRU/section/655/read?script=or) · [Scanned edition transcription, pp. 701–710](https://thevyasa.in/granth/brihadaranyak-upanishad-with-shankar-bhashya-gita-press-gora/p-701-710/)
+
+Śaṅkara interprets a divine chariot as the Sun's chariot; one devarathāhnya is the distance covered by that chariot in one day, and the world is thirty-two such measures. Lokāloka surrounds the inhabited/illuminated loka; Aloka lies beyond; the outer ocean is identified with the Purāṇic ghanoda. He interprets the narrow opening as a passage between the two shells of the cosmic egg, allowing the Aśvamedha performers to go out. In his interpretation Indra gives them to Vāyu because the prior embodied means cannot proceed there (मूर्तत्वान्नास्त्यात्मनो गतिस्तत्रेति). This is a commentary linking Vedic ritual cosmography with a Purāṇic vocabulary and does not introduce a literal black-hole event horizon.
+
+If L denotes the distance travelled by the Sun's chariot in one day under Śaṅkara's reading, the successive relative extents are 32 L, 64 L, 128 L; whether these are radial, diametral, additive shell widths, or extents of enclosing regions must be independently justified. The source does not identify L with c × day. No unit conversion or scale fit is imposed.
+
+## 3. Raghūttama Tīrtha: independent Dvaita commentary variant
+
+Raghūttama Tīrtha's Ṭippaṇī on the same locus reads the thirty-two devarathāhnya units differently. The commentary discusses ahar in the sense of muhūrta or illumination, not the ordinary day; 32, 30 and 28 muhūrtas are treated as alternative subdivisions of the same 60-ghaṭikā day. For the 32-unit interpretation, 2 ghaṭikās minus one eighth of a ghaṭikā = 1.875 ghaṭikās; assuming 24 minutes/ghaṭikā, 45 minutes × 32 = 24 hours. This is a unit division, not a gravitational clock ratio.
+
+> मुहूर्तप्रकाशरूपार्थद्वयं विवक्षितम् ।
+> पक्षत्रयेऽपि दिवसस्य षष्टिघटिकात्मकत्वं न विहन्यत इति भावः ।
+
+The surrounding commentary relates solar chariot and wheel revolutions, the Manasottara mountain, the illuminated region, Meru, Lokāloka and the dark beyond. It discusses a solar-chariot path on the order of seven crore yojanas, distinguishes the wheel's circumference (citing Bhāgavata 5.21, 95.1 million yojanas), and obtains the 50-crore-yojana Brahmāṇḍa interior only with additional commentarial allocation, rather than from the root 32 alone. It separately cites a 50-lakh-yojana Lokāloka extent from the Mahābhārata-tātparya-nirṇaya. Its metrological chain is 24 aṅgulas/hasta, 4 hastas/daṇḍa, 1,000 daṇḍas/krośa, 4 krośas/yojana, stated for the Kṛta-yuga human measure; do not substitute it for the frozen modern working 14.6 km/yojana without an independent reconciliation.
+
+> सर्वतो दिक्षु सुषिरमस्ति ।
+
+The commentary describes openings (suṣira) in the directions and links the passage to crossing beyond the outer water. [Original Raghūttama Ṭippaṇī, Bṛhadāraṇyaka chapter 3, find द्वात्रिंशतं](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani).
+
+| Question | Śaṅkara | Raghūttama |
+|---|---|---|
+| 32 units | Solar-chariot day-distances | Muhūrta/illumination interpretation |
+| Lokāloka | Encloses loka; outside is Aloka | Boundary of sunlit extent; independent Purāṇic arithmetic |
+| Passage | Vivara between the cosmic egg shells | Suṣira beyond outer water/directional openings |
+| Physical inference | None established | None established |
+
+Do not average these geometries or force the numbers to match a galactic radius. This newly identified commentary is especially relevant to the independent Bhakakṣā/Sūryakakṣā and yojana-folding studies; neither 60× scaling nor a light-speed interpretation has been introduced here.
+
+## 4. Sāmaveda: rapid access to Brahmaloka through a world-gate
+
+**Chāndogya Upaniṣad 8.6.5, full prose**
+
+> अथ यत्रैतदस्माच्छरीरादुत्क्रामति । अथैतैरेव रश्मिभिरूर्ध्वमाक्रमते । स ओमिति वा होद्वा मीयते । स यावत्क्षिप्येन्मनस्तावदादित्यं गच्छति । एतद्वै खलु लोकद्वारं विदुषां प्रपदनं निरोधोऽविदुषाम् ॥ ५ ॥
+
+[Primary Sanskrit](https://upanishads.org.in/u/chhandogya/p/8.6.5) · [IIT Kanpur](https://heritage.iitk.ac.in/CHU/8.6.5)
+
+On departure from the body the knowing person ascends by the rays, reaches the Sun with rapidity likened to mental movement, and encounters a gate (lokadvāra) that admits the knowledgeable and prevents others. This is a postmortem spiritual itinerary. The Sun is described as a means of access, not necessarily the ultimate destination.
+
+Śaṅkara's original Sanskrit gloss:
+
+> क्षिप्रं गच्छतीत्यर्थो न तु तावतैव कालेनेति विवक्षितम् ।
+> ब्रह्मलोकस्य द्वारं य आदित्यः
+
+The comparison means rapid motion, not an exact duration identical to a mental act. Indeed he explicitly names the Sun as the gateway to Brahmaloka. [Original Chāndogya Bhāṣya 8.6.5](https://sa.wikisource.org/wiki/छान्दोग्योपनिषद्भाष्यम्).
+
+**Chāndogya 5.10.1–2 / 4.15 parallel:** the Devayāna route includes flame/light, day, bright fortnight, northern six months, year, Sun, Moon, lightning and an amānava person who conveys the travellers to Brahman. These are successive entities/stages, not a sum of transit durations.
+
+> मासेभ्यः संवत्सरं संवत्सरादादित्यमादित्याच्चन्द्रमसं चन्द्रमसो विद्युतम् । तत्पुरुषोऽमानवः स एनान्ब्रह्म गमयति । एष देवयानः पन्था इति ॥ २ ॥
+
+[Chāndogya 5.10.2](https://upanishads.org.in/u/chhandogya/p/5.10.2)
+
+## 5. Multiple apertures in the Yajurvedic itinerary
+
+**Bṛhadāraṇyaka 5.10.1, full prose**
+
+> यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति । तस्मै स तत्र विजिहीते यथा रथचक्रस्य खम् । तेन स ऊर्ध्व आक्रमते । स आदित्यमागच्छति । तस्मै स तत्र विजिहीते यथा लम्बरस्य खम् । तेन स ऊर्ध्व आक्रमते । स चन्द्रमसमागच्छति । तस्मै स तत्र विजिहीते यथा दुन्दुभेः खम् । तेन स ऊर्ध्व आक्रमते । स लोकमागच्छत्यशोकमहिमम् । तस्मिन् वसति शाश्वतीः समाः ॥ १ ॥
+
+[Original Sanskrit](https://heritage.iitk.ac.in/BRU/5.10.1) · [Text with translated Śaṅkara commentary](https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc122197.html)
+
+| Stage | Aperture comparison | Destination or action |
+|---|---|---|
+| Vāyu | रथचक्रस्य खम् — hub opening of a chariot wheel | Ascend through it |
+| Āditya | लम्बरस्य खम् — opening of a musical instrument | Ascend through it |
+| Candra | दुन्दुभेः खम् — drum opening | Ascend through it |
+| Final | अशोकमहिमम् | World free of grief/cold; enduring residence |
+
+These apertures are described through similes, not machine components or a measured sequence of wormhole mouths. The postmortem context distinguishes it from a bodily return narrative.
+
+## 6. Ṛgveda tradition: Kauṣītaki Upaniṣad route and gatekeepers
+
+**Kauṣītaki 1.2, opening sentences (relevant passage, long subsequent rebirth dialogue not reproduced here)**
+
+> स होवाच ये वै के चास्माल्लोकात्प्रयन्ति चन्द्रमसमेव ते सर्वे गच्छन्ति । तेषां प्राणैः पूर्वपक्ष आप्यायते । अथापरपक्षे न प्रजनयति । एतद्वै स्वर्गस्य लोकस्य द्वारं यश्चन्द्रमाः ।
+
+The Moon is called the doorway to the heavenly world; responses to the Moon govern passage or return through rain and rebirth. In this witness the Moon is the gate; in Chāndogya 8.6.5 the Sun is the Brahmaloka gate. Neither is a uniquely fixed terrestrial portal. [Kauṣītaki 1.2](https://www.vrii.cc/upanishad/kaushitaki/1.2)
+
+**Kauṣītaki 1.3, complete passage in the cited witness (orthography and sandhi follow witness)**
+
+> स एतं देवयानं पन्थानमासाद्याग्निलोकमागच्छति स वायुलोकं स वरुणलोकं स आदित्यलोकं स इन्द्रलोकं स प्रजापतिलोकं स ब्रह्मलोकं तस्य ह वा एतस्य ब्रह्मलोकस्यारोहृदो मुहूर्तोऽन्वेष्टिहा विरजा नदील्यो वृक्षः सालज्यं संस्थानमपराजितमायतनमिन्द्रप्रजापती द्वारगोपौ ।
+> विभुप्रमितं विचक्षणाऽऽसन्द्यमितौजाः पर्यङ्कः प्रिया च मानसी प्रतिरूपा च चाक्षुषी पुष्पाण्यावयतौ वै च जगान्यम्बाश्चाम्बावयवीश्चाप्सरसः ।
+> अम्बया नद्यस्तमित्थंविदागच्छति तं ब्रह्मा हाभिधावत मम यशसा विजरां वा अयं नदीं प्रापन्न वा अयं जरयिष्यतीति ॥
+
+[Original Sanskrit 1.3](https://www.vrii.cc/upanishad/kaushitaki/1.3) · [Alternate witness and translation](https://readthevedas.com/vedas/upanishads/kaushitaki/1/)
+
+The Devayāna order is Agni → Vāyu → Varuṇa → Āditya → Indra → Prajāpati → Brahmā. Brahmaloka has lake Āra, river Virajā, tree Ilya, city Sālajya, Aparājita residence, Indra/Prajāpati as gatekeepers, hall Vibhupramita, throne Vicakṣaṇā, couch Amitaujas and celestial attendants. Spelling differs by edition: Yeṣṭihā/Anveṣṭihā, Ilya/Tilya, Sālajya/Sāyujya, Virajā/Vijarā. No radial or Cartesian coordinates are supplied. The hierarchy resembles Yayāti's route through Indra and Prajāpati but represents an independent spiritual account.
+
+**Kauṣītaki 1.4, full selected witness**
+
+> तं पञ्चशतान्यप्सरसां प्रतिधावन्ति शतं चूर्णहस्ताः शतं फलहस्ताः शतमाञ्जनहस्ताः शतं माल्याहस्ताः ब्रह्मालङ्कारेणालङ्कुर्वन्ति स ब्रह्मालङ्कारेणालङ्कृतो ब्रह्म विद्वान् ब्रह्मैवाभिप्रैति स आगच्छत्यारं हृदं तन्मनसात्येति तमित्वा सम्प्रतिविदो मज्जन्ति स आगच्छति मुहूर्तान्येष्टिहांस्तेऽस्मादपद्रवन्ति स आगच्छति विरजां नदीं तां मनसैवात्येति ।
+> तत्सुकृतदुष्कृते धूनुते तस्य प्रिया ज्ञातयः सुकृतमुपयन्त्यप्रिया दुष्कृतं तद्यथा रथेन धावयन्रथचक्रे पर्यवेक्षत एवमहोरात्रे पर्यवेक्षत एवं सुकृतदुष्कृते सर्वाणि च द्वन्द्वानि स एष विसुकृतो विदुष्कृतो ब्रह्म विद्वान्ब्रह्मैवाभिप्रैति ॥
+
+[Original Sanskrit 1.4](https://www.vrii.cc/upanishad/kaushitaki/1.4) · [Alternate Sanskrit and translation](https://dhih.org/kaushitaki-upanishad/1/4/)
+
+The knower crosses Āra and Virajā mentally (मनसैव), sheds the consequences of actions, and looks upon day and night like a charioteer viewing the wheels. The chariot is a simile here. The passage connects the river, time, and transcendence of paired opposites, not a measured time-dilation ratio.
+
+## 7. Nested worlds in Yājñavalkya's dialogue with Gārgī
+
+Bṛhadāraṇyaka 3.6.1 asks in what each realm is woven, using ओतं च प्रोतं च (warp and woof). The full ladder of answers is:
+
+| Sequence | Sanskrit locus |
+|---|---|
+| Waters | आपः |
+| Air | वायौ |
+| Sky worlds | अन्तरिक्षलोकेषु |
+| Gandharva worlds | गन्धर्वलोकेषु |
+| Solar worlds | आदित्यलोकेषु |
+| Lunar worlds | चन्द्रलोकेषु |
+| Stellar worlds | नक्षत्रलोकेषु |
+| Deva worlds | देवलोकेषु |
+| Indra worlds | इन्द्रलोकेषु |
+| Prajāpati worlds | प्रजापतिलोकेषु |
+| Brahma worlds | ब्रह्मलोकेषु |
+
+The last question, कस्मिन्नु खलु ब्रह्मलोका ओताश्च प्रोताश्चेति, is not answered with another spatial location. Yājñavalkya tells Gārgī not to pursue the question further in that exchange. The plural locatives are retained. The metaphor concerns dependence or containment; it does not prove a set of separate physical universes, a measured ordering of orbital radii or additional spatial dimensions. [Bṛhadāraṇyaka 3.6.1, complete primary dialogue](https://upanishads.org.in/u/brihadaranyaka/p/3.6.1).
+
+## 8. Sāmaveda: separation of worlds and limits of day/night
+
+**Chāndogya 8.4.1–3 (complete relevant prose)**
+
+> अथ य आत्मा स सेतुर्विधृतिरेषां लोकानामसंभेदाय नैतं सेतुमहोरात्रे तरतो न जरा न मृत्युर्न शोको न सुकृतं न दुष्कृतं सर्वे पाप्मानोऽतो निवर्तन्तेऽपहतपाप्मा ह्येष ब्रह्मलोकः ॥ १ ॥
+> तस्माद्वा एतं सेतुं तीर्त्वान्धः सन्ननन्धो भवति विद्धः सन्नविद्धो भवत्युपतापी सन्ननुपतापी भवति । तस्माद्वा एतं सेतुं तीर्त्वापि नक्तमहरेवाभिनिष्पद्यते सकृद्विभातो ह्येवैष ब्रह्मलोकः ॥ २ ॥
+> तद्य एवैतं ब्रह्मलोकं ब्रह्मचर्येणानुविन्दन्ति तेषामेवैष ब्रह्मलोकस्तेषां सर्वेषु लोकेषु कामचारो भवति ॥ ३ ॥
+
+[Primary 8.4](https://m.codito.in/chandogya/8/4/) · [IIT Kanpur 8.4.1](https://heritage.iitk.ac.in/CHU/8.4.1) · [Original Śaṅkarabhāṣya 8.4](https://sa.wikisource.org/wiki/छान्दोग्योपनिषद्भाष्यम्)
+
+| Sanskrit expression | Meaning |
+|---|---|
+| सेतु / विधृति | Bridge or barrier maintaining separation |
+| लोकानामसंभेदाय | So that the worlds do not intermingle |
+| नैतं सेतुमहोरात्रे तरतः | Day and night do not reach/pass the barrier |
+| न जरा न मृत्युः | No ageing or death |
+| सकृद्विभातः | Always luminous |
+| कामचारः | Freedom of movement in the worlds for those who attain |
+
+Śaṅkara explains that the Self is like a bridge, and day/night and other effects cannot reach or transcend their cause (अहोरात्रादि च सर्वं सतः कार्यम्). He identifies Brahmaloka here with Brahman (ब्रह्मैव लोको ब्रह्मलोक उक्तः). This is not necessarily the finite creator-Brahmā residence of the epic or Kakudmī story. The no-ageing and boundary language motivates a comparative inquiry, but should not be treated as physical clocks recording different proper times.
+
+## 9. Saṃhitā and Āraṇyaka: darkness and the supreme luminous Puruṣa
+
+**Ṛgveda 10.129.2–3 (Nāsadīya Sūkta)**
+
+> न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः ।
+> आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास ॥ २ ॥
+> तम आसीत्तमसा गूळ्हमग्रेऽप्रकेतं सलिलं सर्वमा इदम् ।
+> तुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकम् ॥ ३ ॥
+
+[RV 10.129.3](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840081.html) · [Full sūkta](https://vedshala.org/rigveda/10/129/3)
+
+No recognizable day/night division is described at the beginning; darkness is hidden by darkness, and the undifferentiated whole is called salila. Sāyaṇa interprets tapas in terms of contemplation of what is to be created. This is cosmogony, not a narrative about light being captured by a compact object.
+
+**Vājasaneyi Saṃhitā (Śukla Yajurveda) 31.18**
+
+> वेदाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात् ।
+> तमेव विदित्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय ॥ १८ ॥
+
+[Original Vājasaneyi 31.18](https://vedshala.org/hi/vajasaneyi-samhita/31/18) · [Uvaṭa and Mahīdhara Sanskrit](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/sarva-prastutiH/31/)
+
+**Taittirīya Āraṇyaka 3.13.1 (parallel Puruṣa statement in its own reading)**
+
+> वेदाहमेतं पुरुषं महान्तम् । आदित्यवर्णं तमसः परस्तात् ।
+> तमेवं विद्वानमृत इह भवति । नान्यः पन्था विद्यतेऽयनाय ।
+
+[TA 3.13.1, original context](https://vedshala.org/hi/taittiriya-aranyaka/3/13/1)
+
+| Commentator | Sanskrit commentary locus | Interpretation |
+|---|---|---|
+| Uvaṭa | देशकालाद्यवच्छेदरहितम्; स्वप्रकाशम् | Puruṣa unrestricted by space and time, self-luminous; tamas is ignorance/differentiated perception |
+| Mahīdhara | तमःशब्देनाविद्योच्यते | Darkness signifies ignorance; knowledge of the inner solar Puruṣa is liberation |
+| Bhaṭṭabhāskara | तमश्शीलं विकारजातं तमः | The Puruṣa transcends the domain of modification |
+| Sāyaṇa (Kāṇva note) | अज्ञानान्धकाराद् उपरि | Above the darkness of ignorance |
+
+The darkness-to-radiance sequence resembles the Harivaṃśa's Brahmin-child rescue imagery, including its variant ādityavarṇaṃ vimalaṃ tamaḥpāre pratiṣṭhitam (*1133). This is a significant linguistic parallel; the commentators' primary interpretations are liberation and metaphysics, not astrophysical horizons.
+
+**Muṇḍaka Upaniṣad 2.2.10 (Atharvaveda); parallel Kaṭha 2.2.15 and Śvetāśvatara 6.14**
+
+> न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।
+> तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥ १० ॥
+
+[Muṇḍaka 2.2.10](https://heritage.iitk.ac.in/MNU/2.2.10) · [Śvetāśvatara Sanskrit parallel](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/svetu_au.htm)
+
+The text presents ultimate luminosity, not absolute optical darkness or a measured luminosity beyond an event horizon.
+
+## 10. Ṛgveda: Viṣṇu's supreme stage
+
+**Ṛgveda 1.22.17–21 (Viṣṇu cluster; non-accented Devanagari)**
+
+> इदं विष्णुर्वि चक्रमे त्रेधा नि दधे पदम् । समूळ्हमस्य पांसुरे ॥ १७ ॥
+> त्रीणि पदा वि चक्रमे विष्णुर्गोपा अदाभ्यः । अतो धर्माणि धारयन् ॥ १८ ॥
+> विष्णोः कर्माणि पश्यत यतो व्रतानि पस्पशे । इन्द्रस्य युज्यः सखा ॥ १९ ॥
+> तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्षुराततम् ॥ २० ॥
+> तद्विप्रासो विपन्यवो जागृवांसः समिन्धते । विष्णोर्यत्परमं पदम् ॥ २१ ॥
+
+[RV 1.22, Saṃhitā with padapāṭha](https://vmlt.in/rigveda/01/022) · [Sāyaṇa Bhāṣya](https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.२२) · [RV 1.22.20 and same mantra in Sāmaveda 2.328.4](https://vedshala.org/rigveda/1/22/20)
+
+Sāyaṇa interprets Viṣṇu's supreme padam as an exalted heavenly place (स्वर्गस्थानम्), contemplated by learned persons; he compares it to unobstructed vision in the sky. The three steps are not the formal later triad of Kāraṇodakaśāyī, Garbhodakaśāyī and Kṣīrodakaśāyī.
+
+**Ṛgveda 1.154.5**
+
+> तदस्य प्रियमभि पाथो अश्यां नरो यत्र देवयवो मदन्ति ।
+> उरुक्रमस्य स हि बन्धुरित्था विष्णोः पदे परमे मध्व उत्सः ॥ ५ ॥
+
+[RV 1.154.5](https://vedshala.org/rigveda/1/154/5)
+
+The highest station contains a spring of sweetness. Madhva utsaḥ is not a literal statement of a named causal, womb or milk ocean.
+
+## 11. Measured time, non-time and cosmic time
+
+**Maitrāyaṇīya Upaniṣad 6.15 (Kṛṣṇa Yajurveda)**
+
+> द्वे वाव ब्रह्मणो रूपे कालश्चाकालश्च । अथ यः प्रागादित्यात्सोऽकालोऽकलः । अथ य आदित्याद्यः स कालः सकलः । सकलस्य वा एतद्रूपं यत्संवत्सरः । संवत्सरात्खल्वेवेमाः प्रजाः प्रजायन्ते संवत्सरेणेह वै जाता विवर्धन्ते संवत्सरे प्रत्यस्तं यन्ति । तस्मात्संवत्सरो वै प्रजापतिः कालोऽन्नं ब्रह्मनीडमात्मा चेत्येवं ह्याह ।
+> कालः पचति भूतानि सर्वाण्येव महात्मनि । यस्मिंस्तु पच्यते कालो यस्तं वेद स वेदवित् ॥
+
+[Primary passage 6.15 (orthographical variants appear in digital witnesses)](https://www.ebharatisampat.in/read_chapter.php?bookid=NDMzNzg2MzU4NTk0MjE0) · [Rāmatīrtha Sanskrit commentary, IAST](https://indike.org/pramana/in.veda.upanisad.mukhya.maitri%21ramatirtha.6.15)
+
+Brahman is described in two forms, time (kāla) and non-time (akāla). Time with subdivisions begins with the Sun; the year represents divided time. Rāmatīrtha explains the pre-solar form as without parts (kalārahita) and solar time as with subdivisions (kalābhiḥ sahita). The commentary connects this with Bṛhadāraṇyaka 3.8.9, which places the units of time under Akṣara:
+
+> एतस्य वा अक्षरस्य प्रशासने गार्गि निमेषा मुहूर्ता अहोरात्राण्यर्धमासा मासा ऋतवः संवत्सरा इति विधृतास्तिष्ठन्ति ।
+
+[Root passage 3.8.9](https://heritage.iitk.ac.in/BRU/3.8.9)
+
+This is an ontological/calendar distinction, not the time-coordinate transformation of general relativity.
+
+**Atharvaveda Śaunaka 19.53.1–3, 19.54.1**
+
+> कालो अश्वो वहति सप्तरश्मिः सहस्राक्षो अजरो भूरिरेताः ।
+> तमा रोहन्ति कवयो विपश्चितस्तस्य चक्रा भुवनानि विश्वा ॥ १ ॥
+> सप्त चक्रान्वहति काल एष सप्तास्य नाभीरमृतं न्वक्षः ।
+> स इमा विश्वा भुवनान्यञ्जत्कालः स ईयते प्रथमो नु देवः ॥ २ ॥
+> पूर्णः कुम्भोऽधि काल आहितस्तं वै पश्यामो बहुधा नु सन्तम् ।
+> स इमा विश्वा भुवनानि प्रत्यङ्कालं तमाहुः परमे व्योमन् ॥ ३ ॥
+
+> कालादापः समभवन्कालाद्ब्रह्म तपो दिशः ।
+> कालेनोदेति सूर्यः काले नि विशते पुनः ॥ १ ॥
+
+[AV 19.53 complete hymn](https://www.poorvam.com/pore/corpus/atharvaveda/chapter/19.53) · [AV 19.54, Vedic Heritage Portal](https://vedicheritage.gov.in/hi/samhitas/atharvaveda-samhitas/shaunaka-samhita/kanda-19-sukta-054/)
+
+Kāla is figured as a horse whose wheels are all worlds, and as the condition of cosmic generation and solar rising/setting. These metaphors connect worlds and time without giving a clock-rate factor. No explicit Vedic Saṃhitā equation 1 Brahmā-second = 100,000 terrestrial years has been established in this targeted search. The later Manu 1.67–73 divine and creator day/year measures, Bhagavad-gītā 8.17, and Purāṇic Kakudmī episode are separate evidence layers.
+
+## 12. The results across the Vedic traditions
+
+| Vedic tradition | Direct source and text | Evidentiary limit |
+|---|---|---|
+| Ṛgveda | 1.22, 1.154, 10.129; Kauṣītaki 1.2–4 | Highest station, creation imagery, Devayāna, gatekeepers, mental crossings |
+| Śukla Yajurveda | VS 31.18; Śatapatha 14.6.3.2; Bṛhadāraṇyaka 3.3.2, 3.6.1, 3.8.9, 5.10.1 | Cosmic boundaries, transport agents, layered worlds, luminous Puruṣa; postmortem context |
+| Kṛṣṇa Yajurveda | TA 3.13.1; Maitrāyaṇīya 6.15; Kaṭha 2.2.15; Śvetāśvatara 6.14 | Beyond darkness, time/non-time, self-luminosity; no relativistic clock equation |
+| Sāmaveda | Chāndogya 5.10.2, 8.4, 8.6.5; RV mantra parallel | Gate/access, separation of worlds, rapid passage, day/night transcendence |
+| Atharvaveda | AV 19.53–54; Muṇḍaka 2.2.10 | Time/world imagery and supreme light; no metric geometry |
+
+**Outcome:** the strongest newly verified classical cosmographical lead is अण्डकपालयोर्विवरम्, an opening between cosmic egg shells in Śaṅkara's interpretation. The root Brāhmaṇa/Upaniṣad gives a very narrow intervening space and change of transit agent. The epic offers a guarded northern entrance and a different chariot route. Chāndogya and Maitrāyaṇīya offer conceptual time/atemporality distinctions. These are distinct evidence layers. No text explicitly names an experimentally verified wormhole, singularity, black hole, or accessible extra dimension.
+
+---
+
+# Modern science and cross-text synthesis
+
+This section compares physical models against the textual constraints. A match in imagery is not a match in geometry, causal structure or measured quantities. Arjuna and Kakudmī are treated as independent observations within their respective narratives, rather than two measurements of the same hypothetical object.
+
+## 1. The three travel records must remain independent
+
+| Record | Transport and route | Source's time evidence | What is not established |
+|---|---|---|---|
+| Arjuna to Indraloka | Indra's chariot and Mātali; bodily journey through luminous celestial regions | Extended residence followed by return; the epic describes years spent obtaining weapons | An absolute physical altitude, a measured clock-rate ratio or black hole |
+| Kṛṣṇa and Arjuna, child rescue | Named chariot, exceptional horses, Sudarśana, darkness, light and water; Harivaṃśa northward and Bhāgavata westward routes differ | Harivaṃśa expressly questions reduced distance and very short journey; a later insertion invokes yogaśakti | Actual distance, synchronized elapsed times, rescaled yojana or destination coordinates |
+| Kakudmī and Revatī | Travel to Brahmaloka, audience with Brahmā after musical performance and return | Bhāgavata 9.3.30 states that 27 caturyugas have passed; Viṣṇu Purāṇa 4.1 likewise describes elapsed yugas | Their elapsed travel/proper time, physical speed, radius, mass of destination, or vehicle |
+
+The key independent Vedic parallels are Bṛhadāraṇyaka 3.3.2 (a narrow separating space and transport by Vāyu), Śaṅkara's cosmic-shell opening, Chāndogya 8.4 and 8.6 (a boundary and passage), and Maitrāyaṇīya 6.15 (time and non-time). None is an additional observation of the same journey.
+
+## 2. Ordinary black holes versus the narrative
+
+A black hole is a region bounded by an event horizon: in the classical spacetime description, no future-directed causal signal originating inside that horizon reaches distant exterior observers. Darkness outside can have many causes. A black hole may be surrounded by luminous accretion matter, and the shadow is not identical to the event horizon. The ability to go back out by the same route is therefore inconsistent with an ordinary event-horizon crossing, unless the assumed spacetime or mechanism is replaced.
+
+Sagittarius A* is a supermassive black hole at the Milky Way's dynamical centre; the centre is a region of the galaxy, not synonymous with its event horizon. Neither the Vedic and epic terms nor the Purāṇic dimensions identify that object. Lokāloka as an illumination boundary, Brahmāṇḍa as a containing egg, Brahmaloka as a realm, and Śvetadvīpa as an abode are separate textual entities. The third Puruṣa's all-being presence cannot be reduced to a single astronomical point.
+
+The idealized maximal extensions of some mathematical black-hole solutions include other regions of spacetime. This is not a demonstration that a real rotating astrophysical black hole has a safe, traversable route or permits return to our original exterior. In particular, a classical Einstein–Rosen bridge is not a traversable wormhole.
+
+[NASA: anatomy of a black hole](https://science.nasa.gov/universe/black-holes/anatomy/) · [NASA: the black hole at the centre of the Milky Way](https://science.nasa.gov/image-article/apod-2012-november-2-the-black-hole-in-the-milky-way/).
+
+## 3. Hypothetical traversable shortcut
+
+A geometrical shortcut would allow a traveller to follow a locally causal route whose length or travel time is smaller than the conventional exterior path. This is the closest structural analogy to the Harivaṃśa's separate questions of distance reduction and rapid return, and to the Vedic narrow-opening description. It remains an analogy: none of the Sanskrit passages supplies a spacetime metric, throat dimensions, stress-energy tensor, stability condition, or empirical measurement.
+
+The Morris–Thorne class of traversable wormholes illustrates the distinction. Classical examples require special stress-energy and generally violate the null energy condition under standard general-relativistic assumptions. No naturally occurring traversable wormhole has been observationally confirmed. A 2022 quantum-computer experiment simulated related quantum information dynamics; it did not create a physical wormhole in spacetime.
+
+[Morris and Thorne, 1988, research paper](https://pages.jh.edu/rrynasi1/spacetime/eprints/Morris%2BThorne1988WormholesInSpacetime%2BTheirUseForInterstellarTravel.pdf) · [Einstein Online: wormhole](https://www.einstein-online.info/en/explandict/Wormhole/) · [Caltech: 2022 quantum simulation](https://www.caltech.edu/about/news/physicists-observe-wormhole-dynamics-using-a-quantum-computer).
+
+## 4. Quantitative clock and distance tests
+
+For a conventional one-way distance D, a round trip along that exterior route requires at least 2D/c in the exterior inertial-frame approximation. Locally moving at less than c does not remove this exterior time constraint. If a destination is assumed to be at 27,000 light years (a deliberately illustrative Galactic-scale distance), and the same exterior observer reports a 12-hour round trip, then:
+
+- Conventional round-trip distance = 54,000 light years.
+- Minimum exterior elapsed time at light speed = 54,000 years.
+- Illustrative effective speed over the exterior distance = 54,000 / (12/8766) = 39,447,000 c.
+
+This is a conditional test of an assumed identification, not a Sanskrit measurement of twelve hours or a derived distance to Brahmaloka. A short traveller's proper time alone does not imply a short terrestrial time. A path shortcut, clock-rate difference and altered means of access are distinct model parameters.
+
+For Kakudmī, the conventional Purāṇic mahāyuga duration gives 27 × 4,320,000 = 116,640,000 terrestrial years. The separate 54-mahāyuga proposal is 233,280,000 years; it is a research hypothesis concerning a full revolution, not the duration stated in Bhāgavata 9.3.30. Under the project's explicitly stipulated Brahmā-clock convention of 1 Brahmā-second = 100,000 terrestrial years, 27 mahāyugas correspond to 1,166.4 Brahmā-seconds, or 19.44 Brahmā-minutes. The episode does not give that observed duration. The stipulated conversion is a metrological convention; the text supplies neither the visitor's wrist-clock duration nor time spent in transit.
+
+For a physical clock, the relevant comparison is between proper times along specified worldlines. In a stationary Schwarzschild exterior, an ideal clock held at radius r has dτ/dt = √(1 − rₛ/r), with rₛ = 2GM/c². For two measured intervals, a hypothetical ratio R = Δt/Δτ would give r/rₛ = 1/(1 − 1/R²) strictly under this model. A near-horizon stationary clock would also require enormous acceleration; a freely falling traveller must be treated using a different trajectory. The clock relation does not permit escape from inside an event horizon. Without a measured local interval and an independently constrained mass and worldline, no Kakudmī radius can be solved.
+
+Gravitational time dilation itself is experimentally verified, including atomic-clock comparisons on millimetre scales; that does not establish that Brahmaloka is in a gravitational well.
+
+[NIST/JILA: experimental gravitational redshift](https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale).
+
+## 5. Higher dimensions and alternative access
+
+Ordinary relativistic physics uses four-dimensional spacetime (three spatial dimensions plus time). Models with extra spatial dimensions include compactification and brane constructions; their dimensions are mathematical degrees of freedom, not automatically habitable realms connected by gateways. Different theories use different dimension counts and mechanisms. No Vedic or epic loka is identified with a measured extra dimension by these theories.
+
+Higher-dimensional transit, warp geometries and nontrivial spacetime topology can be explored as speculative models, but none supplies an observed transport technology for these narratives.
+
+[CERN: extra dimensions, gravitons and microscopic black-hole hypotheses](https://home.cern/science/physics/extra-dimensions-gravitons-and-tiny-black-holes).
+
+## 6. Integrated spatial constraints without inventing coordinates
+
+| Textual feature | Position supported by source | Modern candidate or analogy | Decision |
+|---|---|---|---|
+| Kāraṇodakaśāyī | Causal level of multiple eggs in the later three-Puruṣa synthesis | Multiverse or cosmological background | Conceptual only; no metric or radius |
+| Garbhodakaśāyī | Inside each Brahmāṇḍa; lotus relationship to Brahmā | Cosmological interior or origin | No demonstrated galactic or gravitational identity |
+| Kṣīrodakaśāyī | Śvetadvīpa / milk-ocean tradition and all-being presence | Galactic centre, black hole | Rejected as a demonstrated identification |
+| Meru | Direct epic anchor of Brahmā's summit and higher abode; separate Purāṇic geometry | Axis or geometric reference frame | Do not identify with observed Galactic axis without transformation |
+| Dhruva | Celestial-motion framework and polar anchor in sources | A celestial pole, rotation reference | Not a proven galactic pole |
+| Lokāloka | Illumination boundary inside cosmic egg | Optical boundary or causal boundary | Illumination limit does not imply an event horizon |
+| Brahmāṇḍa | Contains Lokāloka; covered by layers in particular traditions | Cosmological domain; cosmic horizon | Spatial containment is direct in selected texts; physical identity unproven |
+| Brahmaloka | Brahmā's abode associated with Meru; destination of Kakudmī; Nara–Nārāyaṇa seen there | Region with clock-rate differences | Distinguish from Brahman, eternal Viṣṇu abode and galaxy centre |
+| Gāyantikā / shell-opening / darkness crossings | Distinct epic, Vedic-commentary and rescue motifs | Restricted access, shortcut, nontrivial topology | Interesting comparative hypothesis; not established as same gateway |
+
+## 7. Conditions for further reconstruction
+
+1. Keep separate the epic horizontal direction, Meru's summit height, Purāṇic radial rings and celestial vertical hierarchy. A common origin does not establish a common Euclidean coordinate system.
+2. Retain independent source dimensions, commentarial interpretations and the frozen 14.6 km/yojana experiment. Do not obtain a match by inserting the 60-fold factor or by changing units solely to fit a galaxy.
+3. For Arjuna, locate and compare the Harivaṃśa critical apparatus, northern and southern witnesses; confirm the semantics of distance reduction versus shortened duration. Identify which vehicle, horses or power each witness actually names.
+4. For Kakudmī, seek a physically interpretable local-clock reading independently of the Arjuna route. Preserve 27 versus the proposed 54 mahāyugas.
+5. For Vedic transit, distinguish postmortem or ritual access from bodily epic journeys. Verify commentator wording and variant readings in independent editions.
+6. A physical identification must independently predict a measured distance, direction, mass, travel time or observable signal. A visual or verbal similarity alone is insufficient.
+
+**Consolidated conclusion:** the strongest common textual motif is restricted passage across distinct cosmic regions, not an established astronomical black hole. The evidence for extraordinary travel and unequal elapsed time belongs to different texts and remains non-metric. A traversable-shortcut analogy is structurally interesting for Arjuna; a clock-rate analogy is structurally interesting for Kakudmī; neither is a confirmed physical explanation.
+
+---
+
 # Findings and unresolved questions
 
 ## Findings retained
+
+- The Mahābhārata independently places Brahmā's assembly at Meru and distinguishes the higher luminous Viṣṇu abode; the Ādi Parva associates Nara–Nārāyaṇa with Brahmaloka, without locating the child-rescue destination there.
+- The Vedic narrow opening, Śaṅkara's shell interpretation, epic Gāyantikā and rescue passage are distinct source constraints, not a single proven gateway.
+- Arjuna's journey and Kakudmī's time disparity support separate hypothetical tests of path length and clock rates. Their original texts do not establish an observationally measured relativistic solution.
 
 - The conditional Viṣṇudharmottara 1.6 reconstruction now gives niyuta = 100,000 and a zero-residual outer extent of 31,500,000 yojanas; separate commentary models remain distinct.
 - A standalone Sātvata Tantra Sanskrit witness and direct Sanskrit passages in Nārada, Varāha, Vāmana and Kūrma are now located; uncertain original readings remain distinguished.
