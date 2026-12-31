@@ -231,17 +231,167 @@ The potter's-wheel analogy and differing orbital rates are legitimate research l
 
 ---
 
-# Crossing Lokāloka: Kṛṣṇa and Arjuna
+# Arjuna’s journeys: vehicles, travel support and cosmographic positions
 
-Bhāgavata 10.89.46–61 narrates a westward journey across the seven dvīpas and oceans, followed by Lokāloka, darkness overcome by the Sudarśana, overwhelming light, water and the palace of the great Puruṣa reclining on Ananta. The return follows the route by which the travellers arrived.
+## Results and source separation
 
-[Original Sanskrit chapter](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.10.89)
+Two independent narratives must be distinguished: the ascent to Indra in the Mahābhārata Vanaparvan and the rescue of a brāhmaṇa's children in Bhāgavata 10.89, with an independent Harivaṃśa version. The second also contains Arjuna's preliminary journey by vidyā. They are not one continuous route. The source ledger below separates the primary texts, Critical Edition (CE) apparatus, received versions, commentary and model coordinates.
 
-The sequence is especially useful because it distinguishes the named illumination boundary, the darkness beyond it, and the subsequent water/palace. It is a narrative topology rather than measured 3D coordinates.
+## A. Indraloka: Indra's chariot and bodily ascent
 
-Śrīdhara's gloss on the darkness includes प्रकृति-परिणाम-रूपम् and नालोकाभाव-मात्रम्: a form of transformation of prakṛti, not merely absence of illumination. Vaṃśīdhara's and Jīva's readings of the transition provide further context. [Sanskrit commentary collection](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/). The complete commentary passage and exact numbering should be checked against another edition before treating the interpretation as final.
+### Primary Sanskrit — Mahābhārata CE 3.43, 3.164 and return
 
-The return journey does not provide a physical event-horizon model; a classical black-hole event horizon does not permit an outward causal trajectory once crossed. Nor does the narrative establish that the Puruṣa's palace is a galaxy centre, or uniquely resolve its identification with one of the three named Viṣṇu forms in every tradition.
+[Vanaparvan, BORI CE Sanskrit at GRETIL](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_03_u.htm) · [Received version, 3.42](https://indike.org/pramana/in.lit.mahabharata.vyasa%2Avulgate.3.42)
+
+**3.43.7 — propulsion and vehicle description**
+
+> दश वाजिसहस्राणि हरीणां वातरंहसाम् ।
+> वहन्ति यं नेत्रमुषं दिव्यं मायामयं रथम् ॥
+
+Ten thousand horses (harīṇām), with wind-like speed, carry the dazzling divine, māyā-made/extraordinary ratha. The vehicle is Indra's (3.43.11); its Vaijayanta is a dhvaja (banner, 3.43.8), not a named engine or the Vaijayanta mountain. Mātali is the driver. In 3.43.2–3 the vehicle is bright, seems to part clouds and sounds thunder-like: the markers of comparison matter. 3.43.14–19 expressly conditions its sight, contact and boarding upon tapas and Indra's invitation. Mātali controls the horses with raśmi (reins in the horse-driving context).
+
+**3.43.20–38 — staging and route.** Arjuna bathes in Gaṅgā, bids farewell to Mandara, boards, and proceeds upward (ūrdhvam). He passes beyond ordinary human visual range, sees thousands of vimānas and self-luminous sites; objects resembling stars are described as large yet small-looking at a distance (viprakṛṣṭatvāt). He sees Airāvata at a gate, takes the Siddhamārga, passes certain royal lokas, and reaches Amarāvatī. He is not said to pass Dhruva, Lokāloka, the cosmic egg or its covering. No absolute altitude, elapsed flight time, measured acceleration or numerical speed is stated.
+
+**3.164.31–43 — Arjuna's first-person account.** The CE repeats that the horses are yoking Indra's divine māyāmaya ratha, Mātali accompanying him. The instruction includes **सशरीरो दिवं व्रज** (saśarīro divaṃ vraja: go to heaven with your body). The reported departure mountain is Śaiśira; do not silently identify it with Mandara in 3.43. The horses are **मनोमारुतरंहसः** (manomārutaraṃhasaḥ, swift as thought/wind). Mātali, knowledgeable about horses, remarks on Arjuna's steadiness on the fast-moving chariot, in comparison with Indra's initial wavering. This is a narrative stability observation, not evidence for inertial compensation or a technical drive. Arjuna sees Amarāvatī (3.164.42–43) without solar illumination, heat/cold, fatigue or aging.
+
+**Return:** CE 3.161.17–21 describes the brilliant Indra-ratha conveyed by Mātali to reunite Arjuna with his family at Gandhamādana; 3.171.9 reports five years in heaven; 3.155.3–6 reports four years elapsed and the fifth approaching. These are years of absence/stay, not flight duration or a calibrated relativistic clock.
+
+### Commentary — keep separate from the epic
+
+The Southern recension commentary at 3.169.33 (parallel to CE 3.164) explicitly glosses **मायामयमिवात्यद्भुतम्**: as if māyā-made, exceedingly wondrous. It does not identify fuel, a physical propulsion principle or a metric. The digital page labels this simply ṭīkā rather than a named author; no attribution to Nīlakaṇṭha is made. Its 3.169.11 gloss identifies devayāna as vimāna; that does not make all celestial conveyances the same type.
+
+[Southern recension and ṭīkā, 3.169](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/10_nivAtakavachayuddhaparva/169_arjunena_svasya_astrashixAvarNanam/) · [Nīlakaṇṭha's Mahābhārata commentary catalogue](https://indike.org/pramana/in.lit.mahabharata.vyasa%21nilakantha) (specific 3.42 gloss not retrievable in this pass; do not infer it from the catalogue).
+
+## B. Rescue journey: independent vidyā, then Kṛṣṇa's chariot
+
+### Bhāgavata 10.89.42–61 — western route, both approach the Puruṣa
+
+[Original Sanskrit chapter, word-split edition](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.10.89) · [Verse-by-verse Sanskrit](https://vedasaar.com/bhagavata/10/89)
+
+| Verse (standard numbering) | Sanskrit evidence / event | Travel inference |
+|---|---|---|
+| 42–44 | विद्यामास्थाय फाल्गुनः; Saṃyamanī (Yama), Indra's city, Agni, Nairṛti, Soma, Vāyu, Varuṇa, Rasātala, nāka-pṛṣṭha and other abodes | Arjuna travels independently using vidyā, but fails to find the children; no named vehicle or distance. |
+| 46 | दिव्यं स्वरथमास्थाय प्रतीचीं दिशमाविशत् | Kṛṣṇa boards his own divine chariot and goes west from the departure region; no named driver in these verses. |
+| 47 | Seven dvīpas with waters, seven sets of mountains, Lokāloka, then great darkness | Explicit crossing of Lokāloka; not an explicit crossing of aṇḍakaṭāha. |
+| 48 | शैब्यः सुग्रीवो मेघपुष्पो बलाहकः; तमसि भ्रष्टगतयः | Four named horses lose their course in darkness; propulsion alone is insufficient. |
+| 49–50 | सहस्रादित्यसङ्काशं स्वचक्रं प्राहिणोत्पुरः; मनोजवं ... सुदर्शनम् | Kṛṣṇa sends his own discus ahead; thousand-Sun likeness is a brightness simile, thought-speed describes Sudarśana, not the chariot. The discus cleaves the dense darkness. |
+| 51 | द्वारेण चक्रानुपथेन | Passage/gateway following the discus; Arjuna shuts both eyes at the overwhelming radiance beyond darkness. |
+| 52–57 | सलिलम्; wind-driven great waves; luminous palace, Ananta, the great Puruṣa (Puruṣottamottama) | Water is a separate stage after light; powerful wind stirs the water, not asserted to be a means of propulsion. Both Kṛṣṇa and Arjuna pay homage. |
+| 58–61 | Children restored; यथागतम् | Both return along the route by which they came; no distance, exact time or shell layer crossing is measured. |
+
+**Key Sanskrit (10.89.50):**
+
+> तमः सुघोरं गहनं कृतं महद्
+> विदारयद्भूरितरेण रोचिषा ।
+> मनोजवं निर्विविशे सुदर्शनं
+> गुणच्युतो रामशरो यथा चमूः ॥
+
+The simile is an arrow penetrating an army. The grammatical subject of the action is Sudarśana. It does not establish a spacecraft, lightspeed, a wormhole, a metric tensor or a particle interaction.
+
+### Harivaṃśa CE 102–104 — northern route, Arjuna himself drives
+
+[Critical text with clearly marked star passages (GRETIL)](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conpu.htm) · [CE 102](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.102) · [CE 103](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103) · [CE 104](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.104)
+
+**102.21–23:** Kṛṣṇa orders Dāruka to yoke Sugrīva, Śaibya, Meghapuṣpa and Balāhaka. He puts the brāhmaṇa aboard, has Dāruka dismount, and appoints Arjuna driver:
+
+> आरोप्य ब्राह्मणं कृष्णस्त्ववरोप्य च दारुकम् ।
+> मामुवाच ततः शौरिः सारथ्यं क्रियतामिति ॥
+> ततः समास्थाय रथं कृष्णोऽहं ब्राह्मणः स च ।
+> प्रयाताः स्म दिशं सौम्यां उदीचीं कौरवर्षभ ॥
+
+Kṛṣṇa, Arjuna and the brāhmaṇa travel north (udīcī), not west. Arjuna is an active operator, not simply a passenger. Driver capability and enabling conditions must be accounted for separately.
+
+**103.3–19:** The ocean is asked for a rathapanthā (chariot path). The ocean offers to dry a way; Kṛṣṇa instead requests that the water be stilled. The chariot proceeds on the stilled water as on the ground (103.11–12). They traverse the ocean, Uttarakuru and Gandhamādana (103.13). Seven mountains appear (Jayanta, Vaijayanta, Nīla, Rajata, Mahāmeru, Kailāsa, Indrakūṭa; 103.14–15). Kṛṣṇa asks them for a passage, and they provide one, allowing the chariot to go unhindered (103.17–19).
+
+> जलं स्तम्भय साधो त्वं ततो यास्याम्यहं रथी ।
+> विवरं गच्छतो मेऽद्य रथमार्गः प्रदीयताम् ।
+
+These are two quoted clauses (103.11 and 103.17), not consecutive verses.
+
+**Received-text variant 103.19*1128:** Seven dvīpas, oceans and Lokāloka are explicitly crossed in this apparatus addition (received Viṣṇuparvan 2.113.20). GRETIL marks both lines with a star; they are NOT in the constituted CE main text, although reproduced inline by some digital editions. Bhāgavata 10.89.47 independently includes the explicit wall-crossing. Therefore HV main text alone proves mountains, darkness and radiance, not the name Lokāloka.
+
+**103.20–23 — resistance and passage opening:**
+
+> ततः कदाचिद् दुःखेन रथमूहुस्तुरंगमाः ।
+> पङ्कभूतं हि तिमिरं स्पर्शाद्विज्ञायतेऽनघ ॥
+
+The horses struggle; the darkness, mud-like, is perceptible by touch. In 103.21 it is mountain-like and the horses remain at a standstill. Kṛṣṇa cleaves it using his cakra, revealing sky and an excellent ratha path (103.22). The vehicle cannot simply overcome every obstruction; path-enabling support is distinct from horse propulsion.
+
+**103.24–31:** They see radiance pervading the worlds in a Puruṣa-form. Kṛṣṇa alone enters it; Arjuna and the brāhmaṇa remain on the chariot (103.25: रथ एव स्थितश्चाहं स च ब्राह्मणसत्तमः). Kṛṣṇa re-emerges after a muhūrta with four children (103.26); they return along the same route (103.29) and reach Dvārakā **असम्प्राप्तेऽर्धदिवसे** (103.30: before half the day has passed). Muhūrta and kṣaṇa may be idiomatic in this context. The clock origin, route length and operational speed are not measured.
+
+**104.4–7 — Arjuna asks directly about the travel support.**
+
+> कथं समुद्रः स्तब्धोदः कृतस्ते कमलेक्षण ।
+> पर्वतानां च विवरं कृतं ते कथमच्युत ॥
+> यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
+> कथं चाल्पेन कालेन कृतं नस्तद्गतागतम् ।
+
+The first two lines comprise verse 4; the third is the second half of verse 6, and the fourth the first half of verse 7. Arjuna asks how the ocean was stilled, the mountains opened, the long route shortened and the outward-and-return journey accomplished in little time. The questions are in the CE constituted text, not merely later additions.
+
+**104.9–14:** Kṛṣṇa identifies the radiance with his eternal tejas, the higher manifest/unmanifest prakṛti, and identifies himself with the stilled ocean and the stilled water's agent (12), the seven mountains, dense darkness and its cutter (13), and time (14). The received *1135 passage after 104.13 explicitly adds:
+
+> योगशक्त्या गतश्चाहं क्षिप्रमागतवांस्ततः ।
+
+By yoga power he went and quickly returned. This is a star/apparatus passage rather than a constituted CE verse. It is a theological account of the enabling power, not a quantitative theory of spacetime contraction. Neither the CE nor the received version supplies a speed equation.
+
+### Sanskrit commentaries — the physics and destination must not be presumed
+
+| Commentator | Original-language finding | Interpretation and source limits |
+|---|---|---|
+| Śrīdhara Svāmin, Bhāvārthadīpikā on BhP 10.89.50 (51 in alternate edition) | कृतमिति प्रकृतिपरिणामरूपं नालोकाभावमात्रम् | Transformed prakṛti, not merely absence of light. Independently verified in the Viśleṣaka edition and alternate-numbered collection. Not a measured dark-matter identification. |
+| Vaṃśīdhara, Bhāvārthadīpikā-prakāśa | आलोकाभावमात्रं तम इत्येवं वदन्तः ... कृतमित्युक्त्या परास्ताः | Challenges the view that this darkness is only absence of illumination. The argument concerns the ontology of tamas, not density or mass. |
+| Jīva Gosvāmin, Laghu-vaiṣṇava-toṣaṇī | साक्षाद्वैकुण्ठादागतानामप्यश्वानां ... चक्रादिनैव तदादिप्रतिकारः; पङ्कभूतं हि तिमिरं स्पर्शाद्विज्ञायतेऽनघ | Even horses from Vaikuṇṭha lose course; discus is remedy as part of the narrative līlā. Explicitly cites the Harivaṃśa tactile-darkness passage. Source numbering 47/51, standard 46/50. |
+| Viśvanātha Cakravartin, Sārārthadarśinī | वैकुण्ठीयानामश्वानां गुणातीतानामपि ... तमसि भ्रष्टगतित्वम् | Transcendent horses becoming disoriented is explained as human-like divine līlā and wonder; not a mechanical limit derived from equations. |
+| Nīlakaṇṭha Caturdhara, Harivaṃśa Bhāratabhāvadīpa | विवरं गूढस्थानम् (digital 192.16); तं प्रसिद्धमीश्वरम् (192.23 note on 25) | Passage glossed as a hidden place; the one entered, as the well-known Lord. This is the received Viṣṇuparvan 113 commentary, separate from the CE. |
+| Nīlakaṇṭha, same work | श्वेतद्वीपपतेरपि कृष्ण आश्चर्यभूत इत्युच्यत (digital 189.77, introductory note to received chapter 111) | Frames the episode with Kṛṣṇa's superiority even to the lord of Śvetadvīpa. Important theological interpretation, not a spatial proof that the destination is the VDP milk-ocean island or a third Puruṣa. |
+| Nīlakaṇṭha, digital 193.8–9 | तादृशानामनेकेषामीश्वराणामाश्रयोऽहम्; सा महत्तत्त्वाख्या प्रकृतिः परा | Kṛṣṇa as support of many such īśvaras; the light/prakṛti is treated through causal metaphysics and discriminating consciousness/matter. The OCR contains gaps; no modern physical mechanism supplied. |
+
+[Bhāgavata multi-commentary Sanskrit, alternate verse numbering](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=newa) · [Śrīdhara, standard verse 50](https://vislesaka.sastranidhi.org/puranatilakam/canto/10/chapter/89/verse/50) · [Nīlakaṇṭha introductory Śvetadvīpa note](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.189) · [Nīlakaṇṭha 192](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.192) · [Nīlakaṇṭha 193](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.193)
+
+## C. Position reconstruction: separate horizontal, vertical and narrative coordinates
+
+Use a Meru-centred illustrative coordinate frame r = √(x²+y²), x east, y north, z upward. An epic departure direction is local to the departure location (not automatically from the Meru origin). Distances are yojanas, M = million yojanas. These are regional bounds or conditional model values only.
+
+| Witness/model | Indraloka / Amarāvatī | Dhruva relation | Lokāloka / Brahmāṇḍa relation |
+|---|---|---|---|
+| Viṣṇudharmottara 1.6.9–11, conditional ring reconstruction above | East of Meru on Mānasottara's summit: मेरोस्तु पूर्वदिग्भागे मानसोत्तरमूर्धनि. Illustrative r = 15.75 M, θ = east; mountain height above its base = 0.05 M; absolute z not fixed. | No unique Dhruva coordinate from these city verses. | Inside inner wall at 25.390 M, outside wall starts 25.400 M; outer-water shore 31.500 M. Neither shore-shell identity nor common datum imposed. |
+| Liṅga 1.48.2–9 and Devī Bhāgavata 8.7.6–11 | Indra's Amarāvatī is east on Meru (Liṅga 1.48.9: अमरावती पूर्वभागे); in Devī Bhāgavata, among directional cities around Brahmā's town atop Meru. Meru-summit model, not the 15.75 M Mānasottara radius. Liṅga 1.48.2–6 gives 84,000 above ground, 16,000 below and 32,000 summit width; if circular, the summit's radial bound is 16,000, not a measured city-centre radius. | No measured city-to-Dhruva separation; Devī Bhāgavata 8.7.12–21 independently orders the descent of Gaṅgā from the egg's upper opening → Viṣṇupada/Dhruva → Moon → Brahmā's abode. This is a relative route constraint for the Meru model, not Arjuna's route. | Interior cosmographic city; not a shell-crossing. |
+| Bhāgavata 5.16.28–29 and 5.20.30 / 5.21.7 | Eight directional cities around Brahmapurī at Meru; Devadhānī elsewhere on Mānasottara. Do not equate the two sites without commentary. | Dhruva is a celestial support (5.23.1–3), not a stated waypoint. | Lokāloka limits illumination; it is not the egg's shell. |
+| Viṣṇu Purāṇa 2.7.5–10, 17–21 (vertical hierarchy) | Svarloka spans Sun to Dhruva: 14 niyuta = 1.4 M in this text; Sun 0.1 M above earth, Dhruva 1.5 M above earth. Locating Indraloka in Svarloka is a conditional zone, not a unique altitude. | Svarloka terminates at Dhruva; the epic gives no crossing of it. | Fourteen worlds together constitute the egg; the egg's coverings described separately (2.7.21–24). |
+| Mahābhārata ascent | Mandara/Śaiśira → upward → luminous celestial sites → Airāvata gate → Amarāvatī. No r, θ, z, distance or flight duration supplied. | Not named on the route. | No explicit traversal of Lokāloka or shell. |
+| Harivaṃśa CE 103 | North locally → ocean → Uttarakuru → Gandhamādana → seven mountains including Mahāmeru → tactile darkness → radiance. | No named transit. | Lokāloka only explicit in star passage *1128, not CE core; no shell named. Arjuna remains aboard outside radiance. |
+| Bhāgavata 10.89 | West locally → seven dvīpas/oceans → Lokāloka → dark region → light → water and palace. | No named transit. | Explicit crossing of Lokāloka, therefore beyond the illumination boundary; no shell crossing expressly described. |
+
+[Sanskrit VDP 1.6](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_००६) · [Liṅga 1.48](https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_४८) · [Devī Bhāgavata 8.7](https://lalbaug.dharmasthan.in/books/devi-bhagavata-purana/skandha-8/adhyaya-7) · [Bhāgavata 5.16](https://vedabase.io/en/library/sb/5/16/) · [Viṣṇu 2.7](https://anadidhara.com/scriptures/vishnu-purana/2.7)
+
+The Gaṅgā sequence is an especially useful independent control: Devī Bhāgavata 8.7.12 explicitly names the upper egg aperture (अण्डोर्ध्वभागरन्ध्रस्य), 8.7.15–16 Viṣṇupada and Dhruva (औत्तानपादिर्यत्रास्ते ध्रुवः), and 8.7.20 the Moon and Brahmā's abode (चन्द्रमण्डलमाप्लाव्य पतन्ती ब्रह्मसद्यनि). It shows how a named shell aperture differs from Lokāloka; no corresponding aperture term appears on Arjuna's epic ascent or Bhāgavata 10.89 rescue journey.
+
+### Numerical bounds without blending witnesses
+
+For a radial projection of the explicit Bhāgavata route (or HV received variant), the condition is r(after wall) ≥ R(outside wall) where R = the selected model's wall radius. Candidate R values: conditional VDP 25.400 M; Viśvanātha's Bhāgavata 166.100 M; Gaṅgāsahāya's boundary convention 125 M; Śrīdhara's Viṣṇu first-width model 126.760 M; Viṣṇucitta's 126.750 M. They are NOT interchangeable radius/diameter readings. The VDP wall is 9.65 M beyond its Mānasottara midpoint, but this difference is not Arjuna's travelled distance; the ascent is a separate episode. The 6.1 M VDP dark annulus is a conditional model region, not the measured traversal length in Bhāgavata or Harivaṃśa.
+
+The condition r ≥ R(wall) is necessary under that radial projection, not sufficient for crossing the egg's shell; a shell crossing additionally requires its own boundary condition. Bhāgavata 10.89 does not name the aṇḍakaṭāha; the waters after radiance cannot simply be renamed Kāraṇodaka or Garbhodaka, or the palace the Kṣīrodaka abode, on root text alone. Nīlakaṇṭha's Śvetadvīpa-related interpretation is valuable but not a Euclidean coordinate. A unique 3D point, metric and trajectory therefore cannot be solved. Preserve the different east-Mānasottara, east-Meru-summit and vertical-Svarga candidates independently.
+
+## D. Travel-mechanism comparison, clock and astrophysical tests
+
+| Feature | Indra ascent (MBh) | Rescue (BhP) | Rescue (HV CE + marked variants) |
+|---|---|---|---|
+| Owner, vehicle | Indra's divine māyāmaya ratha | Kṛṣṇa's own divine ratha | Kṛṣṇa's ratha |
+| Horses | 10,000, wind-like speed; thought/wind description in retelling | Four named | Same four |
+| Driver | Mātali, horse expert, reins | Unspecified in root passage | Dāruka prepares team; Arjuna replaces him at reins |
+| Passenger status | Arjuna bodily, saśarīra | Kṛṣṇa and Arjuna | Kṛṣṇa, Arjuna, brāhmaṇa |
+| Access or support | Invitation, tapas, driver, horses | Vidyā separately, cakra opens route after lost course | Stilled ocean, mountain passage, stopped horses, cakra clears resistance; Kṛṣṇa as enabling power |
+| Direction | Up | West | North |
+| Explicit wall crossing | No | Yes | *1128 received/apparatus only |
+| Final stage | Amarāvatī; no shell named | Both encounter reclining Puruṣa after light/water | Only Kṛṣṇa enters radiance, Arjuna waits aboard |
+| Children and elapsed time | Not applicable; five years of absence/stay | Ten children; return same route, no duration | Four children; return before half day; muhūrta for Kṛṣṇa's entry, no distance |
+| Explanation | Extraordinary divine vehicle, horse-driving | Kṛṣṇa's discus; divine līlā in commentary | Long route shortened (CE 104.6–7); yoga power (*1135), explicitly variant |
+
+**What the Sanskrit supports:** distinguish vehicle, driver, qualification to board, active motion, failure/obstruction, path clearing, route shortening, destination and return. The most distinctive feature is not a claim of high speed but changing the accessibility of the route. The expression dīrgham adhvānaṃ saṃkṣiptam (long route shortened) makes apparent effective-path contraction a legitimate textual research question. It does not select any particular physical mechanism.
+
+**What it does not support:** neither a numerical v nor an observed modern spatial point. A travel speed needs length along the actual path and a defined elapsed time in a specified frame. Even the half-day statement in HV supplies no such length or synchronized clock. Using BhP's measured ring model with HV's time would blend divergent directions, variants and narrative outcomes; do not compute a purported measured speed, derive a time-dilation factor, infer a wormhole, or equate tamas with dark matter. A return after crossing an actual classical black-hole event horizon would contradict the one-way causal character of that horizon, so the explicit return is evidence against a simple event-horizon equation, not evidence for one. None of these passages establishes that Kṣīrodakaśāyī is Sagittarius A*, that Garbhodakaśāyī is a galaxy centre, or that the third Puruṣa is a unique astronomical point.
+
+**Status:** core passages, variant status, driver, path support and the above original Sanskrit commentarial readings verified. Absolute coordinates, physical mechanism, full manuscript collation of the journey variants, all commentary editions and the identity of the post-Lokāloka water remain open.
 
 ---
 
