@@ -1,4 +1,4 @@
-"""Recheck the indexed scope and all short Sanskrit readings from local source files."""
+"""Recheck the indexed scope and the full Sanskrit edition and all excerpts from local source files."""
 import argparse
 import bz2
 from collections import Counter
@@ -29,6 +29,48 @@ C=r'कल्पेकल्प|कल्पांतर|कल्पान्�
 rx=[r'brahmāṇḍ|aṇḍakoṭ|lokān *any|anyāṃl *lok|anyān *lok|aparāṃ|saptarṣīn *apar|trīṃl *lokān|indram *any|anyam *indr|koṭi.{0,9}aṇḍ',r'strī(tv|bh|rūp|liṅg|veṣ|kṛt)|striyaṃ *kṛ|puṃstv|puṃbhāv|puruṣatv|puruṣabhūt|liṅgā.*puruṣ|napuṃsak|klībatv|nārītv|mohinī|ardhanār|strī *bhav|kimpuruṣī|kiṃpuruṣī',r'pratisarg|sarge *sarge|pūrvasarg|sargāntar|kalpe *kalpe|kalpādau|kalpānt|pūrvakalp|kalpakṣay|sṛj.*puna|puna.*sṛj|salilam *evā|saptamaṃ *janma|yuge *yuge|asṛjac *ca *jagat']
 
 
+from full_text import readings, compact as letters
+from collections import defaultdict
+from corpus import WORKS
+
+def stored_units():
+    lookup = defaultdict(list)
+    for work in WORKS:
+        for key, name, tags, extra, runs in readings(work):
+            for run in runs:
+                source = work if work in EPICS else run['url'].split('oldid=')[1]
+                for line in run['verses']:
+                    n = int(line.split(' ॥ ')[-1][:-2])
+                    ref = run['ref'].rsplit('.', 1)[0]+'.'+str(n)
+                    lookup[source].append((key, ref, line.rsplit(' ॥ ', 1)[0]))
+    return lookup
+
+full = stored_units()
+
+def check_purana(source, text):
+    if source not in full:
+        return 0
+    flat = letters(re.sub(r'\([^()\n]*\)', '', text))
+    for key, ref, q in full[source]:
+        assert letters(q) in flat, (source, key, ref, q)
+    return len(full[source])
+
+def check_epics(lines):
+    checked = 0
+    for work, data in lines.items():
+        grouped = defaultdict(list)
+        for lineid, txt in data.items():
+            grouped[re.sub(r'[a-z]+$', '', lineid)].append(txt)
+        for key, ref, q in full[work]:
+            orig = ''.join(grouped[ref]).replace('ü','u')
+            actual = transliterate(q, DEVANAGARI, IAST)
+            trim = lambda s: re.sub(r"[\s;|।॥'\-–.,!?]",'',s)
+            assert trim(orig)==trim(actual), (ref, orig, actual)
+            checked += 1
+    assert checked == 1136
+    return checked
+
+
 def snapshot(path, sha):
     with path.open('rb') as f:
         actual = file_digest(f, 'sha256').hexdigest()
@@ -43,6 +85,7 @@ def compact(text):
 def puranas(path):
     snapshot(path, 'c73e87be59e49072ff81bc9280e5fae4c3ebebb0fd1a3e3ac94c677503fdb23b')
     indexed = Counter()
+    verified_units = 0
     checked = set()
     by_rev = {}
     for row in ROWS:
@@ -62,6 +105,7 @@ def puranas(path):
                 flat = norm(text)
                 if len(re.findall('[ऀ-ॿ]', flat)) >= 350:
                     indexed[work] += 1
+                    verified_units += check_purana(rev.findtext('{*}id'), text)
                     for t, pattern in zip('MGC', (M,G,C)):
                         if re.search(pattern, flat):
                             indexed[work+t] += 1
@@ -72,6 +116,8 @@ def puranas(path):
             page.clear()
             while page.getprevious() is not None:
                 del page.getparent()[0]
+    assert verified_units == sum(len(v) for k,v in full.items() if k not in EPICS) == 4979
+    print(verified_units, 'full Purāṇic units checked against their revisions')
     for code, (name, count) in {**PURANAS, **EXTRA}.items():
         assert indexed[code] == count, name
         print(name, count, 'pages. Candidate pages M/G/C', *(indexed[code+t] for t in 'MGC'))
@@ -96,6 +142,7 @@ def epics(maha, rama):
         if ref.startswith('R_'):
             key = identifier(ref)+re.search(r'[a-z]+$', ref)[0]
             lines['rm'][key] = lines['rm'].get(key, '')+''.join(item.itertext())
+    print(check_epics(lines), 'full epic units checked against all their numbered lines')
     for code, data in lines.items():
         assert len({k.split('.')[0] for k in data}) == EPICS[code][1]
         chapters = {k.rsplit('.',1)[0] for k in data}

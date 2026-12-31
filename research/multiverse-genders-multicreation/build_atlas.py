@@ -4,6 +4,7 @@ from html import escape
 import re
 from markdown_it import MarkdownIt
 from corpus import publish
+from full_text import edition
 
 ROOT = Path(__file__).resolve().parent
 SLUG = "multiverse-genders-multicreation"
@@ -147,7 +148,7 @@ overview = """
   <span class="go">Follow the cycles →</span>
  </a>
 </div>
-<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>60 readings, including Vāyu and Devī Bhāgavata for comparison</small></div><a href="#corpus">Search the passages →</a></div>
+<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>3,851 numbered units in the main readings · 2,264 in the concordance</small></div><a href="#fulltext">Read full Sanskrit →</a><a href="#corpus">Browse findings →</a></div>
 <div class="callout"><div><div class="eyebrow">Where the three themes meet</div>
 <p>The Goddess gives Brahmā, Viṣṇu and Śiva female forms. In the mirror of her toenail they recognize an entire world, including themselves.</p></div><a href="#devi">The mirror of Devī →</a></div>
 <div class="grid">
@@ -157,7 +158,15 @@ overview = """
 """
 page('Start here','overview','Overview','home study', '', '', '', overview)
 
+def document_link(name, label):
+    base=SOURCE.replace("/tree/","/blob/")
+    return f'<a href="{base}/{name}">{label} ↗︎</a>'
+
+full_lead, full_body = edition(document_link)
+page('Start here','fulltext','Full Sanskrit','Devanagari verse reader मूलपाठ full Sanskrit',
+     'Source readings','Full Sanskrit with context',full_lead,full_body)
 survey_intro, survey_html = publish(render)
+survey_html = '<div class="refs"><a href="#fulltext">Browse all full Sanskrit readings →</a></div>'+survey_html
 page('Start here','corpus','Sanskrit register','18 Puranas corpus register Arjuni Triśaṅku Somaśarman evidence 60','Primary texts',
      'Sanskrit passages by text',survey_intro,survey_html)
 page('Start here','commentaries','Commentaries','gloss Sayana Sankara Shankara Bhasya', 'Interpretation',
@@ -176,8 +185,10 @@ def topic(group,slug,label,name,keywords,extra=''):
     summary,detail=topics.pop(name)
     body=render(detail).replace('<h3>','<h2>').replace('</h3>','</h2>')
     body=body.replace('href="verse-guide.md"','href="#chapter-2-3"')
+    body=body.replace('href="sanskrit/README.md"','href="#fulltext"').replace('href="edition-notes.md"', 'href="'+SOURCE.replace("/tree/","/blob/")+'/edition-notes.md"')
     body=body.replace('href="'+LIVE+'#','href="#').replace('href="passages.md#','href="#')
     body=body.replace('href="passages.md"', 'href="#corpus"').replace('href="commentaries.md"', 'href="#commentaries"')
+    body=re.sub(r'href="sanskrit/\w+[.]md#read-','href="#read-',body)
     if slug in ('gender', 'worlds', 'creations'):
         body+='<div class="refs"><a href="#corpus">Search the Sanskrit register →</a><a href="#commentaries">Read commentary notes →</a></div>'
     page(group,slug,label,keywords,group,name,summary,body+extra)
@@ -213,7 +224,7 @@ page('Multiple creations','war','The Kurukṣetra war','Mahabharata Arjuna Bhār
      'Epic narratives','Did the war recur seven times?',
      'The Mahābhārata counts armies and days. A later account describes the seventh composition of the Bhārata. These passages leave the number of Kurukṣetra wars open.',
      '<div class="grid"><article class="panel"><h2>Seven and eleven</h2><p>Seven divisions join the Pāṇḍavas and eleven join Duryodhana.</p>'+link('Mahābhārata 5.19.13, 27','Mahābhārata 5.19')+'</article><article class="panel"><h2>Eighteen days</h2><p>A single verse gives the number of divisions and the duration of the battle.</p>'+link('Mahābhārata 15.16.3','Mahābhārata 15')+'</article></div>'+
-     '<h2>Comparing the retelling</h2><p>In the Yoga Vāsiṣṭha (YV) and the corresponding Mokṣopāya (MU) passage, Bhuśuṇḍa remembers a lost composition.</p>'+
+     '<div class="refs"><a href="#read-mb-war">Read the full Sanskrit on the armies and days →</a></div><h2>Comparing the retelling</h2><p>In the Yoga Vāsiṣṭha (YV) and the corresponding Mokṣopāya (MU) passage, Bhuśuṇḍa remembers a lost composition.</p>'+
      telling+render(war.split('| Question')[0])+army+wrap_table(render('| Question'+war.split('| Question')[1]),'war'))
 
 reading='Across traditions'
@@ -222,7 +233,7 @@ topic(reading,'devi','The mirror of Devī','The mirror of Devī',
 reader=[
     ('Devī Bhāgavata 9.3.17','प्रत्येकं प्रतिब्रह्माण्डं ब्रह्मविष्णुशिवादयः ॥',
      'In each cosmic egg there are Brahmā, Viṣṇu, Śiva and the other deities.','Devī Bhāgavata 9.3'),
-    ('Bhāgavata Purāṇa 3.11.41','लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशय: ॥',
+    ('Bhāgavata Purāṇa 3.11.41 · 3.11.40 in the full reader','लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशय: ॥',
      'Within it one can discern further clusters of cosmic eggs in their millions.','Bhāgavata Purāṇa 3.11'),
     ('Mahābhārata 13.12.45','स्त्रीत्वमेव वृणे शक्र प्रसन्ने त्वयि वासव ॥',
      'Bhaṅgāśvana answers Indra, “Since you are pleased with me, I choose womanhood.”','Mahābhārata 13.12'),
@@ -243,7 +254,7 @@ def excerpts(items):
 page(reading,'sanskrit','Sanskrit passages','original Devanagari Sanskrit स्त्रीत्वं सर्ग कल्प Ṛgveda Upaniṣad Mahabharata BG',
      'Passage reader','Sanskrit passages by theme',
      'Read the excerpts in Devanāgarī alongside short English readings. Each link opens the verse or its surrounding chapter.',
-     '<h2>Many universes</h2>'+excerpts(reader[:2])+
+     '<div class="refs"><a href="#fulltext">Read the complete Sanskrit passages and surrounding verses →</a></div><h2>Many universes</h2>'+excerpts(reader[:2])+
      '<h2>Gender and form</h2>'+excerpts(reader[2:5])+
      '<h2>Creation and return</h2>'+excerpts(reader[5:])+
      '<h2>Further readings from the Yoga Vāsiṣṭha</h2><p>YV identifies the Yoga Vāsiṣṭha and MU the parallel passage in the Mokṣopāya.</p>'+plurality+change+telling+army)
@@ -273,13 +284,11 @@ def source_list():
         groups.append(f'<section class="panel"><h3>{category}</h3><ul>{anchors}</ul></section>')
     return '<div class="grid">' + ''.join(groups)+'</div>'
 
-def document_link(name, label):
-    base=SOURCE.replace("/tree/","/blob/")
-    return f'<a href="{base}/{name}">{label} ↗︎</a>'
+
 
 topic(reading,'sources','Sources and method','Sources and method',
       'bibliography evidence text links methods download markdown',
-      '<div class="refs">'+document_link('study.md','Main study')+document_link('passages.md','Sanskrit register')+document_link('commentaries.md','Commentaries')+document_link('verse-guide.md','Supplementary verse guide')+
+      '<div class="refs">'+document_link('sanskrit/README.md','Full Sanskrit by text')+document_link('study.md','Main study')+document_link('passages.md','Sanskrit register')+document_link('commentaries.md','Commentaries')+document_link('verse-guide.md','Supplementary verse guide')+
       f'<a href="{SOURCE}">Source branch ↗︎</a></div><h2>Browse the sources</h2>'+source_list()+
       '<h2>Verse guide editions</h2>'+render(bibliography))
 assert not topics

@@ -151,3 +151,40 @@ tr[id]{scroll-margin-top:85px}
 @media(max-width:600px){.ready .survey-box{grid-template-columns:minmax(0,1fr)}.record .refs a:last-child{margin-left:0}.record h3{font-size:1.35rem}}
 @media print{.ready .survey-box,.record .refs a:last-child{display:none}.work>h2{break-after:avoid}.record{break-inside:avoid}}
 .record .compare{font-size:.9rem;margin-top:.9rem;padding-top:.65rem;border-top:1px solid var(--line);color:var(--muted)}
+
+.edition-note{font-size:.97rem;max-width:85ch;margin:.65em 0 1em}
+.edition-controls{display:none}
+.ready .edition-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:12px;align-items:end;background:#e7eddf;border-radius:12px;border:1px solid var(--line);padding:16px}
+.edition-controls label{font-size:.82rem;font-weight:650}
+.edition-controls input,.edition-controls select,.edition-controls button{display:block;width:100%;font-size:.9rem;min-height:42px;margin-top:4px;font-weight:400}
+.edition-controls .lookup{grid-column:span 2}
+.edition-actions,.volume-heading,.source-bar,.edition-jumps{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.edition-actions{grid-column:1/-1;font-size:.88rem;gap:8px}
+.edition-actions output{margin-right:auto;color:var(--muted)}
+.edition-actions button{min-height:32px;padding:3px 8px;width:auto;margin:0}
+.volume-heading{margin:2em 0 .6em;justify-content:space-between}
+.volume-heading h2{margin:0}
+.edition-jumps,.volume-heading a,.source-bar{font-size:.9rem}
+.edition-jumps span{color:var(--muted)}
+.reading-set{background:var(--light);border:1px solid var(--line);border-radius:9px;margin:.65em 0;scroll-margin-top:125px}
+.reading-set>summary{position:relative;list-style:none;padding:14px 45px 14px 20px}
+.reading-set>summary::-webkit-details-marker{display:none}
+.reading-set summary:after{position:absolute;top:calc(50% - 18px);right:16px;content:'+';font:1.75rem var(--serif);color:var(--copper)}
+.reading-set[open] summary:after{content:'−'}
+.reading-set[open]{border-color:var(--gold)}
+.reading-set[open] summary{background:#faf2e4;border-radius:9px 9px 0 0}
+.reading-set summary:hover{background:#f3f3e5;border-radius:9px}
+.run-tag,.run-name,.run-ref{display:block}
+.run-tag{font-size:.76rem;letter-spacing:.08em;font-weight:650;text-transform:uppercase;color:var(--copper)}
+.run-name{font:1.32rem/1.35 var(--serif);margin:.15em 0}
+.run-ref{font-size:.86rem;color:var(--muted)}
+.reading-set>.refs,.verse-run{padding:0 clamp(14px,2vw,25px)}
+.source-bar{margin:1rem 0 .25em;border-bottom:1px solid var(--line);padding-bottom:.55em;justify-content:space-between}
+.verse-run p[lang=sa]{max-width:53ch;font:1.27rem/1.9 "Noto Serif Devanagari","Mangal",serif;color:var(--green);margin:0;padding:.7em .3em;border-bottom:1px solid #d7decd8c;white-space:pre-line;break-inside:avoid}
+.verse-run .verse-match{background:#fff1c8;box-shadow:inset 3px 0 var(--gold)}
+.copy-note{color:var(--muted);font-size:.875rem;margin:.5em 0}
+.record .full-link{display:inline-block;font-size:.94rem;font-weight:650;text-decoration:none;background:#e3ece3;border-radius:6px;padding:7px 12px;margin-top:.45em}
+.record .full-link:hover{background:#d9e4d6}
+@media(max-width:650px){.ready .edition-controls{grid-template-columns:minmax(0,1fr);gap:6px}.edition-controls .lookup{grid-column:auto}.edition-actions output{width:100%}.reading-set>summary{padding:12px 34px 12px 14px}.run-name{font-size:1.15rem}.verse-run p[lang=sa]{font-size:1.12rem}}
+@media print{.ready .edition-controls,.reading-set>.refs,.edition-jumps,.volume-heading a,.reading-set:not([open]){display:none}.reading-set[open]{border:0}.reading-set>summary{break-after:avoid}.verse-run p[lang=sa]{max-width:none;font-size:12pt}.reading-set[open] summary:after{display:none}}
+.verse-run .endno{white-space:nowrap;color:var(--copper)}

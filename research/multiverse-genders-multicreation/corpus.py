@@ -71,6 +71,7 @@ def passage(row):
     head = row['title']
     q, reading = row['sanskrit'], row['reading']
     md = f"### {head}\n\n**{loc}** · {topic}\n\n> {q}\n\n{reading}\n\n{urls} · [Open entry]({LIVE}#{anchor})\n"
+    md += f"\n[Complete Sanskrit with context](sanskrit/{row['work']}.md#read-{row['id']}) · [Read on the website]({LIVE}#read-{row['id']})\n"
     together = []
     for ids in PARALLELS:
         if row['id'] in ids:
@@ -92,6 +93,7 @@ def passage(row):
 <h3><a href="#{anchor}">{escape(head)}</a></h3>
 <div class="locator">{label(row['work'])} · {loc}</div>
 <blockquote lang="sa">{escape(q)}</blockquote>
+<a class="full-link" href="#read-{row['id']}">Full Sanskrit with context →</a>
 <p>{escape(reading)}</p>{compare}
 <div class="refs">{urls}<a href="#corpus">Back to filters ↑</a></div></article>"""
     return md,html
@@ -103,7 +105,7 @@ def publish(render):
     intro = (f'{len(ROWS)} selected passages across the eighteen Purāṇas, both Sanskrit epics and two further comparisons. '
              'The labels distinguish an event in the story from an image, a possibility or a statement about time.')
     md = ['# Sanskrit evidence by text', intro, summary,
-          f'[Search these passages]({LIVE}#corpus) · [Main study](study.md) · [Commentaries](commentaries.md)',
+          f'[Complete Devanāgarī readings](sanskrit/README.md) · [Search these passages]({LIVE}#corpus) · [Main study](study.md) · [Commentaries](commentaries.md)',
           '## How the texts were checked', method, '## Index',
           '| Text | Material searched | Multiverse | Gender and form | Multiple creations |',
           '| --- | --- | --- | --- | --- |']

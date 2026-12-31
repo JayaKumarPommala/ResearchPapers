@@ -107,6 +107,69 @@
   reset.corpus=()=>{work.value=theme.value=phrase.value='';choosePassages()}
   el('clear-passages').onclick=()=>{reset.corpus();phrase.focus()}
   choosePassages()
+  const book = el('book-select')
+  const collection = el('set-select')
+  const themeChoice = el('theme-select')
+  const queryVerse = el('verse-search')
+  // Keep word boundaries in the source, but allow quotations without spaces.
+  const verseNorm = text => normalize(text).replace(/[\s।॥\u200c\u200d]/g,'')
+  const volumesFull = all('.volume').map(volume=>({
+    volume,
+    groups: all('.reading-set',volume).map(set=>{
+      const heading=normalize(volume.querySelector('h2').textContent+' '+set.querySelector('summary').textContent)
+      return {set, heading, terms:null}
+    })
+  }))
+  function indexLines(entry){
+    if(!entry.terms){
+      entry.terms=all('.verse-run',entry.set).flatMap(run=>{
+        const ref=run.querySelector('strong').textContent
+        const chapter=ref.includes('.') ? ref.slice(0,ref.lastIndexOf('.')+1) : ''
+        return all('p[lang=sa]',run).map(p=>{
+          const n=p.textContent.match(/([०-९]+) ॥$/)[1]
+          return {p,q:verseNorm(p.textContent),ref:normalize(chapter+n)}
+        })
+      })
+    }
+    return entry.terms
+  }
+  function filterEdition(){
+    const text=normalize(queryVerse.value)
+    const term=verseNorm(text)
+    let visible=0, units=0
+    all('.verse-match').forEach(e=>e.classList.remove('verse-match'))
+    volumesFull.forEach(({volume,groups})=>{
+      let found=false
+      groups.forEach(entry=>{
+        const {set,heading}=entry
+        const ok=(!book.value || volume.dataset.code===book.value) &&
+          (!collection.value || collection.value===set.dataset.part) &&
+          (!themeChoice.value || set.dataset.themes.includes(themeChoice.value))
+        let match=ok && (!text || heading.includes(text))
+        if(ok && term){
+          for(const line of indexLines(entry)){
+            if(line.q.includes(term) || line.ref===text){
+              match=true
+              line.p.classList.add('verse-match')
+            }
+          }
+        }
+        set.hidden=!match
+        if(match){found=true; visible++;units+=Number(set.dataset.size)}
+      })
+      volume.hidden=!found
+    })
+    el('verse-count').textContent=visible ? visible+' reading'+(visible===1?'':'s')+' · '+units.toLocaleString('en-US')+' units with context' : 'No match. Try a shorter term or clear the filters.'
+  }
+  queryVerse.oninput=book.onchange=collection.onchange=themeChoice.onchange=filterEdition
+  reset.fulltext=()=>{
+    queryVerse.value=book.value=collection.value=themeChoice.value=''
+    filterEdition()
+  }
+  el('reset-verse').onclick=()=>{reset.fulltext();queryVerse.focus()}
+  el('expand-verse').onclick=()=>all('.reading-set:not([hidden])').forEach(set=>set.open=true)
+  el('fold-verse').onclick=()=>all('.reading-set[open]').forEach(set=>set.open=false)
+  filterEdition()
   let current
   function progress(){
     const max = document.documentElement.scrollHeight-innerHeight
@@ -128,8 +191,14 @@
     el('crumb').textContent=btn.textContent+' / '+a.textContent
     document.title=(i===0 ? '' : a.textContent+' · ')+'Multiverse, Gender and Multiple Creations | Research Papers'
     if(target && target!==page && target.closest('.page')){
-      reset[page.id]?.()
-      target.scrollIntoView({block:'center'})
+      if(target.matches('.reading-set')){
+        if(target.hidden || target.closest('.volume').hidden)reset.fulltext()
+        target.open=true
+        target.scrollIntoView({block:'start'})
+      }else{
+        reset[page.id]?.()
+        target.scrollIntoView({block:'center'})
+      }
     }else window.scrollTo(0,0)
     if(focus)el('reading').focus({preventScroll:true})
     if(matchMedia('(min-width:901px)').matches && (a.getBoundingClientRect().bottom>innerHeight||a.getBoundingClientRect().top<0)){

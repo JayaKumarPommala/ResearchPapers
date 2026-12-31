@@ -2,7 +2,7 @@
 
 What can change from one world to the next? In the Devī Bhāgavata, Brahmā meets another Brahmā. Later, in a female form, he sees himself inside the world he is observing. Other stories explore these questions through a mother and child, a king’s choice and the return of the cosmos after a period of rest.
 
-[Read the 60 Sanskrit entries by text](passages.md) · [Read the commentaries separately](commentaries.md)
+[Full Sanskrit by text](sanskrit/README.md) · [60 interpretations and their sources](passages.md) · [Read the commentaries separately](commentaries.md)
 
 ## Many universes
 
@@ -14,6 +14,8 @@ The Devī Bhāgavata describes a *brahmāṇḍa* as extending from Pātāla to 
 
 [Devī Bhāgavata 9.3.5–18, 51–61](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०३>)
 
+**Full Sanskrit** · [Devī Bhāgavata 9.3.1–62](sanskrit/db.md#read-db-eggs)
+
 ### When a text counts cosmic eggs
 
 Śiva Purāṇa, Vāyavīya Uttara 30.74, begins with the worlds inside one egg and then moves to crores of eggs. The noun changes from *bhuvanāni* to *brahmāṇḍakoṭayaḥ*. A list of realms alone would miss the change in scale.
@@ -22,11 +24,15 @@ A second distinction appears within Bhaviṣya Purāṇa, Pratisarga IV, chapter
 
 [Śiva 30.74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-2) · [Bhaviṣya 25.174–175](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2) · [The paired Kūrma and Liṅga passages](passages.md#work-ku)
 
+**Full Sanskrit** · [Śiva Vāyavīya Uttara 30.68–79](sanskrit/sh.md#read-sh-2) · [Bhaviṣya Pratisarga IV 25.44–55 ff.](sanskrit/fv.md#read-fv-1) · [Bhaviṣya Pratisarga IV 25.165–183](sanskrit/fv.md#read-fv-2) · [Bhaviṣya Pratisarga IV 25.204–220](sanskrit/fv.md#read-fv-3)
+
 ### Brahmā measures himself
 
 In his prayer to Kṛṣṇa, Brahmā measures his own body in spans of his hand. He pictures himself inside an egg surrounded by the elements. From another perspective, whole eggs pass like dust through the pores of Kṛṣṇa’s body. Elsewhere the Bhāgavata describes clusters of these eggs.
 
 [Bhāgavata Purāṇa 10.14.11](<https://vedabase.io/en/library/sb/10/14/11/>) · [Bhāgavata Purāṇa 3.11.41](<https://vedabase.io/en/library/sb/3/11/41/>)
+
+**Full Sanskrit** · [Bhāgavata 10.14.1–24](sanskrit/bh.md#read-bh-brahma) · [Bhāgavata 3.11.17–41](sanskrit/bh.md#read-bh-size)
 
 ### When several Brahmās meet
 
@@ -40,21 +46,27 @@ Nārada visits one palace after another in Dvārakā and finds Kṛṣṇa engag
 
 [Bhāgavata Purāṇa 10.69](<https://vedabase.io/en/library/sb/10/69/>)
 
+**Full Sanskrit** · [Bhāgavata 10.69.1–45](sanskrit/bh.md#read-bh-house)
+
 ## Worlds within worlds
 
 Yaśodā sees her own village inside her child. Mārkaṇḍeya walks through a world inside a child. Kākabhuśuṇḍi sees many versions of the same city. What happens when an observer finds a place inside the vision?
 
 ### Yaśodā sees herself
 
-Asked to open his mouth after the other boys report that he ate earth, Kṛṣṇa reveals mountains, oceans, stars and living beings. Yaśodā recognizes Vraja and herself among them. The woman looking into her son’s mouth is also part of the world she sees there.
+In Bhāgavata 10.7.35–37, a yawn reveals the cosmos to Yaśodā. In 10.8 the boys report that Kṛṣṇa has eaten earth. She asks him to open his mouth and sees mountains, oceans, stars and living beings. This time she recognizes Vraja and herself among them. The mother looking into her son’s mouth is also part of the world she sees there.
 
 [Bhāgavata Purāṇa 10.8.37–39](<https://vedabase.io/en/library/sb/10/8/37-39/>)
+
+**Full Sanskrit** · [Bhāgavata 10.7.30–37](sanskrit/bh.md#read-bh-earlier) · [Bhāgavata 10.8.30–48](sanskrit/bh.md#read-bh-yasoda)
 
 ### Mārkaṇḍeya travels through the vision
 
 During the great flood a child receives the wandering sage. Inside the child, Mārkaṇḍeya recognizes the Gaṅgā and Yamunā, mountains, cities and gods. He eventually emerges through the child’s mouth. The familiar geography gives the sage a way to recognize a world he thought had disappeared.
 
 [Mahābhārata 3.186.83–114](<https://ambuda.org/texts/mahabharatam/3.186>)
+
+**Full Sanskrit** · [Mahābhārata 3.186.64–129 ff.](sanskrit/mb.md#read-mb-mark) · [Bhāgavata 12.9.1–34](sanskrit/bh.md#read-bh-mark)
 
 ### Different Ayodhyās, the same Rāma
 
@@ -78,11 +90,15 @@ Kakudmī takes his daughter Revatī to Brahmaloka to ask about a suitable husban
 
 [Bhāgavata Purāṇa 9.3.29–34](<https://vedabase.io/en/library/sb/9/3/>) · [The count at 9.3.32](<https://vedabase.io/en/library/sb/9/3/32/>)
 
+**Full Sanskrit** · [Bhāgavata 9.3.25–36](sanskrit/bh.md#read-bh-kakudmi)
+
 ### One moment for Brahmā, a year for the cowherds
 
 Brahmā returns after what he experiences as a moment. A year has passed by human reckoning. The story gives both durations for a single absence. Applying that ratio to every journey in the Purāṇas would require a further assumption.
 
 [Bhāgavata Purāṇa 10.13.40](<https://vedabase.io/en/library/sb/10/13/40/>)
+
+**Full Sanskrit** · [Bhāgavata 10.13.1–64](sanskrit/bh.md#read-bh-calves)
 
 ### Kṛṣṇa and Arjuna cross Lokāloka
 
@@ -97,6 +113,8 @@ The comparison of speeds applies to the disc. These verses give no elapsed time 
 
 [Bhāgavata Purāṇa 10.89.45–62](<https://vedabase.io/en/library/sb/10/89/>)
 
+**Full Sanskrit** · [Bhāgavata 10.89.20–65](sanskrit/bh.md#read-bh-ocean)
+
 ## Gender, embodiment and choice
 
 A body can change by accident, agreement or divine intervention. A character may also speak about how they wish to live. Bhaṅgāśvana’s story gives us both the moment of change and the later choice.
@@ -109,17 +127,25 @@ The first change comes as a surprise. The later answer is in Bhaṅgāśvana’s
 
 [Mahābhārata 13.12.9, 22 and 44–49](<https://ambuda.org/texts/mahabharatam/13.12>)
 
+**Full Sanskrit** · [Mahābhārata 13.12.1–49](sanskrit/mb.md#read-mb-bhanga)
+
 ### Śikhaṇḍin and the yakṣa Sthūṇa
+
+For the earlier promise to Ambā, see Mahābhārata 5.188. The chapter divisions then differ between editions. In the GRETIL text, 5.192 sets up the meeting and 5.193 gives the exchange. The linked vulgate groups the story differently.
 
 Śikhaṇḍin and Sthūṇa agree to exchange their sex characteristics for a limited period. Kubera then extends the exchange until Śikhaṇḍin dies. The episode asks us to follow two lives and to notice who controls the duration of a change.
 
 [Mahābhārata, Udyoga Parvan 5.192.1–6, 45–50](<https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-192>)
+
+**Full Sanskrit** · [Mahābhārata 5.188.1–18](sanskrit/mb.md#read-mb-amba) · [Mahābhārata 5.191.1–20 ff.](sanskrit/mb.md#read-mb-shik) · [Mahābhārata 6.65.25–31 ff.](sanskrit/mb.md#read-mb-bhisma)
 
 ### Arjuna in Virāṭa’s court
 
 During the Pāṇḍavas’ concealment, Arjuna takes the name Bṛhannaḍā, also known as Bṛhannalā, and offers to teach music and dance. In the audience with Virāṭa, Arjuna uses the words for both son and daughter. The scene tells us how Arjuna presents this role at court.
 
 [Mahābhārata 4.2.22–24](<https://ambuda.org/texts/mahabharatam/4.2>) · [Mahābhārata 4.10.8–11](<https://ambuda.org/texts/mahabharatam/4.10>)
+
+**Full Sanskrit** · [Mahābhārata 4.2.16–27 ff.](sanskrit/mb.md#read-mb-arjuna)
 
 ### When the text calls Arjuna Arjunī
 
@@ -129,11 +155,15 @@ The Nārada Purāṇa also connects water, a sage’s female form and a change o
 
 [Padma, Pātāla 74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-3) · [Nārada, Uttara 80](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-2)
 
+**Full Sanskrit** · [Padma Pātāla 74.1–204](sanskrit/pa.md#read-pa-3) · [Padma Pātāla 75.1–55](sanskrit/pa.md#read-pa-narada) · [Nārada Uttara 80.1–45](sanskrit/na.md#read-na-2)
+
 ### Ilā and Sudyumna
 
 In the Bhāgavata account, Ilā becomes Sudyumna following Vasiṣṭha’s prayer. Entering a sacred forest brings a further transformation. Ilā and Budha become the parents of Purūravas. Śiva later grants Sudyumna a life alternating between male and female forms by the month.
 
 [Bhāgavata Purāṇa 9.1.16–40](<https://vedabase.io/en/library/sb/9/1/>) · [The monthly alternation at 9.1.38–39](<https://vedabase.io/en/library/sb/9/1/38-39/>)
+
+**Full Sanskrit** · [Bhāgavata 9.1.1–42](sanskrit/bh.md#read-bh-ila) · [Mārkaṇḍeya 108.1–18](sanskrit/ma.md#read-ma-1) · [Matsya 11.37–66 ff.](sanskrit/mt.md#read-mt-ila)
 
 ### Who changes with Ila?
 
@@ -141,17 +171,23 @@ The Uttarakāṇḍa of the Rāmāyaṇa follows the king’s companions as well
 
 [Rāmāyaṇa 7.78–81](passages.md#work-rm) · [Mārkaṇḍeya 108](passages.md#work-ma)
 
+**Full Sanskrit** · [Vālmīki Rāmāyaṇa 7.78.1–20](sanskrit/rm.md#read-rm-3) · [Vālmīki Rāmāyaṇa 7.78.21–29](sanskrit/rm.md#read-rm-4) · [Vālmīki Rāmāyaṇa 7.79.1–24](sanskrit/rm.md#read-rm-5) · [Vālmīki Rāmāyaṇa 7.80.1–25 ff.](sanskrit/rm.md#read-rm-6)
+
 ### Nārada remembers another life
 
 Nārada bathes in a lake, takes a female form and loses the memory of being a sage. As Saubhāgyasundarī, Nārada lives through marriage, parenthood and bereavement. Another immersion restores the earlier form and recognition of Viṣṇu on the bank. Memory gives this story its central question. Who can recognize both lives as their own?
 
 [Devī Bhāgavata 6.28.43–47](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२८>) · [Devī Bhāgavata 6.29.12–17, 61–65](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०६/अध्यायः_२९>)
 
+**Full Sanskrit** · [Devī Bhāgavata 6.27.42–56 ff.](sanskrit/db.md#read-db-narada) · [Varāha 125.1–189](sanskrit/va.md#read-va-1)
+
 ### Yuvanāśva carries a child
 
 Thirsty during the night, the king drinks consecrated water meant for the ritual’s intended recipients. Māndhātā is born from his side. The account continues to call Yuvanāśva the child’s father. Pregnancy, parental role and gender identity are separate questions here.
 
 [Bhāgavata Purāṇa 9.6.25–34](<https://vedabase.io/en/library/sb/9/6/>)
+
+**Full Sanskrit** · [Mahābhārata 3.126.1–43](sanskrit/mb.md#read-mb-king) · [Bhāgavata 9.6.21–39](sanskrit/bh.md#read-bh-king)
 
 ## Divine forms and the self
 
@@ -169,11 +205,15 @@ In the Śiva Purāṇa, Brahmā struggles to bring about reproduction. Śiva app
 
 [Śiva Purāṇa, Śatarudra Saṃhitā 3.1–22](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_३_(शतरुद्रसंहिता)/अध्यायः_०३>)
 
+**Full Sanskrit** · [Śiva Śatarudra 3.1–31](sanskrit/sh.md#read-sh-half) · [Kūrma Pūrva 11.1–12](sanskrit/ku.md#read-ku-pair)
+
 ### Viṣṇu as Mohinī
 
 After the churning of the ocean, the asuras dispute possession of the nectar. Viṣṇu assumes the form of Mohinī, wins their confidence and distributes the nectar to the devas. The story gives a divine form a particular purpose in a struggle over immortality.
 
 [Bhāgavata Purāṇa 8.9](<https://vedabase.io/en/library/sb/8/9/>)
+
+**Full Sanskrit** · [Mahābhārata 1.16.32–40 ff.](sanskrit/mb.md#read-mb-3) · [Bhāgavata 8.8.35–47 ff.](sanskrit/bh.md#read-bh-mohini) · [Bhāgavata 8.12.1–47](sanskrit/bh.md#read-bh-hara)
 
 ## Aravān and the Koovagam festival
 
@@ -184,6 +224,8 @@ A Sanskrit battle narrative and a Tamil festival tell different parts of the sto
 The Bhīṣma Parvan introduces Irāvān as the son of Arjuna and the daughter of a nāga king. He identifies himself to his father and later appears as a warrior. This passage establishes the character and his parentage.
 
 [Mahābhārata 6.86.6–11, 27–37](<https://ambuda.org/texts/mahabharatam/6.86>)
+
+**Full Sanskrit** · [Mahābhārata 6.86.1–42](sanskrit/mb.md#read-mb-iravan)
 
 ### Aravān in a Tamil ritual tradition
 
@@ -213,11 +255,21 @@ In the Mahābhārata, Brahmā calls the lotus his seventh birth. The previous si
 
 [Rāmāyaṇa 1.59](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1) · [Mahābhārata 12.335](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7) · [Agni 20](passages.md#work-ag) · [Matsya 145](passages.md#work-mt)
 
+**Full Sanskrit** · [Vālmīki Rāmāyaṇa 1.59.1–33](sanskrit/rm.md#read-rm-1) · [Mahābhārata 12.335.30–48](sanskrit/mb.md#read-mb-7) · [Mahābhārata 12.336.8–51](sanskrit/mb.md#read-mb-seven)
+
+### The list in the next chapter
+
+Mahābhārata 12.335.36–40 gives a short first-person account of Brahmā’s births. Chapter 12.336 takes the list up again while tracing the transmission of a teaching. The two passages support the same reading of the number seven. Neither passage counts Kurukṣetra wars.
+
+[The sequence in Sanskrit](sanskrit/mb.md#read-mb-seven)
+
 ### Sarga and visarga
 
 The Bhāgavata distinguishes the emergence of basic elements, sensory capacities and mental faculties (*sarga*) from the further work of ordering and differentiating creation (*visarga*). Its account of kinds of creation moves through categories such as plants, animals and human beings. These are distinctions within the process of creation.
 
 [Bhāgavata Purāṇa 2.10.3](<https://vedabase.io/en/library/sb/2/10/3/>) · [Bhāgavata Purāṇa 3.10.14–28](<https://vedabase.io/en/library/sb/3/10/>)
+
+**Full Sanskrit** · [Bhāgavata 2.10.1–12](sanskrit/bh.md#read-bh-sarga) · [Bhāgavata 3.10.1–29](sanskrit/bh.md#read-bh-kinds) · [Viṣṇu 1.5.1–30](sanskrit/vi.md#read-vi-nine)
 
 ### A thousand cycles in a day
 
@@ -225,11 +277,15 @@ The Bhāgavata calls a day of Brahmā a *kalpa*. It counts a thousand cycles of 
 
 [Bhāgavata Purāṇa 12.4.2–6](<https://vedabase.io/en/library/sb/12/4/>)
 
+**Full Sanskrit** · [Bhāgavata 12.4.1–43](sanskrit/bh.md#read-bh-night) · [Mahābhārata 6.30.14–23](sanskrit/mb.md#read-mb-8)
+
 ### Creation returns
 
 In the Bhagavad Gītā, Kṛṣṇa tells Arjuna that beings return to his nature at a kalpa’s close. He brings them forth again at its beginning. The next verse repeats the idea through *punaḥ punaḥ*, “again and again.” The passage leaves open how closely one cycle resembles another.
 
 [Bhagavad Gītā 9.7](<https://vedabase.io/en/library/bg/9/7/>) · [Bhagavad Gītā 9.8](<https://vedabase.io/en/library/bg/9/8/>)
+
+**Full Sanskrit** · [Mahābhārata 6.31.4–12](sanskrit/mb.md#read-mb-gita) · [Mahābhārata 12.224.17–70](sanskrit/mb.md#read-mb-recur)
 
 ## What returns with a new creation?
 
@@ -265,17 +321,25 @@ Brahmā travels with Viṣṇu and Śiva to a realm where another four-faced Bra
 
 [Devī Bhāgavata 3.3.15–29](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०३>)
 
+**Full Sanskrit** · [Devī Bhāgavata 3.3.1–67](sanskrit/db.md#read-db-mirror)
+
 ### A reflection that includes its observers
+
+A second account deserves comparison. In Skanda, Ambikā 171.100–108, Brahmā and the gods enter the grove where Pārvatī practises austerities. They become women, ask how to recover their earlier state, and receive instructions from Śiva. The narrative turns to the Mothers and their role in battle. In the Devī Bhāgavata the transformed gods instead confront their own place within creation.
 
 When the three reach the Goddess, she smiles and gives them female forms. In the mirror of a toenail, they see a complete world. Brahmā recognizes the lotus of his birth, the gods’ abodes and the travellers themselves. Yaśodā’s vision in Kṛṣṇa’s mouth shares the detail of the observer inside the scene.
 
 [Devī Bhāgavata 3.4.6–9, 14–22](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०४>) · [Bhāgavata Purāṇa 10.8.37–39](<https://vedabase.io/en/library/sb/10/8/37-39/>)
+
+**Full Sanskrit** · [Devī Bhāgavata 3.4.1–29](sanskrit/db.md#read-db-forms) · [Skanda Ambikā 171.97–137](sanskrit/sk.md#read-sk-mothers)
 
 ### What happens at dissolution?
 
 The Goddess says that at dissolution none of the three categories she names, female, male or *klība*, applies to her. She places these distinctions within creation. The Sanskrit term *klība* has context-dependent meanings, so this reading leaves it untranslated.
 
 [Devī Bhāgavata 3.6.4–7](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०३/अध्यायः_०६>)
+
+**Full Sanskrit** · [Devī Bhāgavata 3.6.1–16](sanskrit/db.md#read-db-return) · [Brahmavaivarta Prakṛti 7.72–85](sanskrit/bv.md#read-bv-1)
 
 ## Sources and method
 
@@ -292,6 +356,8 @@ This study compares accounts in Vedic hymns, the Upaniṣads, the Mahābhārata,
 The text links identify the edition and passage behind each account. Sanskrit excerpts use Devanāgarī. The English explanations summarize the argument in context. The Rāmcaritmānas is in Awadhi and the Caitanya-caritāmṛta is a Bengali devotional work. Verse numbers can vary between editions, especially for the Mahābhārata.
 
 ### Coverage of the Sanskrit search
+
+The [full-text edition](sanskrit/README.md) presents 3,851 numbered Sanskrit units in 130 main readings. An additional concordance preserves 2,264 units for checking parallels in context. The [edition notes](edition-notes.md) explain how the readings were selected and how damaged numbering is displayed.
 
 The [passage register](passages.md) covers all eighteen titles in the Bhāgavata list, the Sanskrit Mahābhārata and Rāmāyaṇa, with Vāyu and Devī Bhāgavata as two further comparisons. The index covers available digital texts. Entries report selected passages checked in context. A missing theme in a title remains an open question. The [commentary notes](commentaries.md) distinguish later explanations from the words of the base text.
 

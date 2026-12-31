@@ -4,15 +4,15 @@
 
 22 multiverse · 21 gender and form · 17 multiple creations
 
-[Search these passages](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#corpus) · [Main study](study.md) · [Commentaries](commentaries.md)
+[Complete Devanāgarī readings](sanskrit/README.md) · [Search these passages](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#corpus) · [Main study](study.md) · [Commentaries](commentaries.md)
 
 ## How the texts were checked
 
 The [list in Bhāgavata Purāṇa 12.13.4–9](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_१२/अध्यायः_१३>) sets the eighteen titles for this survey. Vāyu and Devī Bhāgavata appear separately for comparison. The two epics include the Mahābhārata’s eighteen parvans and the Rāmāyaṇa’s seven kāṇḍas, including Uttara.
 
-**What each entry means.** The Devanāgarī gives a short excerpt. The reference covers the surrounding argument or story. The English reading is an editorial summary. A single entry may draw on several verses. The theme marks the principal question, so totals count entries and include borderline cases. A hypothetical power to make worlds differs from a report of existing cosmic eggs. A divine form, alternate embodiment and a social role each require their own interpretation. A modern transgender identity cannot be assigned from a single Sanskrit expression.
+**What each entry means.** The register shows a short excerpt and links to the full Sanskrit with its surrounding text. The reference covers the surrounding argument or story. The English reading is an editorial summary. A single entry may draw on several verses. The theme marks the principal question, so totals count entries and include borderline cases. A hypothetical power to make worlds differs from a report of existing cosmic eggs. A divine form, alternate embodiment and a social role each require their own interpretation. A modern transgender identity cannot be assigned from a single Sanskrit expression.
 
-**Purāṇas.** The [1 December 2026 Sanskrit Wikisource snapshot](<https://dumps.wikimedia.org/sawikisource/20261201/>) yielded 6,511 eligible pages for the eighteen titles and 442 for the two comparisons. The index includes non-redirect article subpages with at least 350 Devanāgarī characters after basic cleanup. One page can hold several chapters. Some contain variant texts or annotations. Short fragments, differently titled material and missing chapters may escape this search. The source revision next to each excerpt identifies the reading used.
+**Purāṇas.** The [1 December 2026 Sanskrit Wikisource snapshot](<https://dumps.wikimedia.org/sawikisource/20261201/>) yielded 6,511 eligible pages for the eighteen titles and 442 for the two comparisons. The index includes non-redirect article subpages with at least 350 Devanāgarī characters after basic cleanup. One page can hold several chapters. Some contain variant texts or annotations. Short fragments, differently titled material and missing chapters may escape this search. The source revision next to each excerpt identifies the reading used. See the full reader for extended passages and supplementary concordance matches.
 
 **Epics.** The [GRETIL Mahābhārata](<https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh1-18u.zip>) yielded 1,995 distinct book-and-chapter keys from the main numbered lines. The search excludes starred and appendix material and the Harivaṃśa. Ambuda links open the corresponding chapter for reading. The [GRETIL Rāmāyaṇa](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml>) yielded 606 such keys. Both electronic texts draw on work by Muneo Tokunaga and John Smith. Their Sanskrit is in Roman transliteration. The excerpts here render it in Devanāgarī, with word spacing sometimes joined. Numbering can differ across recensions.
 
@@ -61,6 +61,8 @@ The king’s change in the forest leads to a request for restoration by ablution
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्मपुराणम्/अध्यायः_१०८>) · [Revision 46389](<https://sa.wikisource.org/w/index.php?oldid=46389>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-br-1)
 
+[Complete Sanskrit with context](sanskrit/br.md#read-br-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-br-1)
+
 Compare with [Mārkaṇḍeya 108.6–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-1) · [Vālmīki Rāmāyaṇa 7.81.12–24](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-6)
 
 <a id="work-pa"></a>
@@ -79,6 +81,8 @@ Mahāviṣṇu lies on the waters of dissolution. Two hundred cosmic eggs appear
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_१०५>) · [Revision 372224](<https://sa.wikisource.org/w/index.php?oldid=372224>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-1)
 
+[Complete Sanskrit with context](sanskrit/pa.md#read-pa-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-pa-1)
+
 Compare with [Brahmāṇḍa Madhyabhāga 42.34](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ba-1)
 
 ### Rāma by the Sarayū
@@ -91,6 +95,8 @@ A depiction of Rāma at Ayodhyā places the gods beginning with Brahmā and cror
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०२८>) · [Revision 335925](<https://sa.wikisource.org/w/index.php?oldid=335925>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-2)
 
+[Complete Sanskrit with context](sanskrit/pa.md#read-pa-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-pa-2)
+
 ### Arjuna becomes Arjunī
 
 **Pātāla 74.29, 72–73, 145, 193–195** · Gender and form · Transformation
@@ -100,6 +106,8 @@ A depiction of Rāma at Ayodhyā places the gods beginning with Brahmā and cror
 Arjuna identifies himself early in the chapter. After entering the water he sees a female body and loses awareness of his former one. Verse 145 calls the figure Arjunī. The closing bath restores Arjuna. At Virāṭa’s court the epic centres on Bṛhannalā’s public role during concealment.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०७४>) · [Revision 336098](<https://sa.wikisource.org/w/index.php?oldid=336098>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-3)
+
+[Complete Sanskrit with context](sanskrit/pa.md#read-pa-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-pa-3)
 
 Compare with [Nārada Uttara 80.22–33](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-2) · [Varāha 125.54–58](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-1)
 
@@ -112,6 +120,8 @@ Compare with [Nārada Uttara 80.22–33](https://jayakumarpommala.github.io/Rese
 The text describes the appearance and dissolution of divine groups in each kalpa. Read विलीयंते alongside प्रलीयन्ते in Matsya 6. The verbal parallel warrants comparison without assuming independent traditions.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_०६>) · [Revision 334425](<https://sa.wikisource.org/w/index.php?oldid=334425>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-4)
+
+[Complete Sanskrit with context](sanskrit/pa.md#read-pa-4) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-pa-4)
 
 Compare with [Matsya 6.6–7](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mt-2)
 
@@ -131,6 +141,8 @@ After describing a cosmic egg and its enclosures, the account broadens to great 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/विष्णुपुराणम्/द्वितीयांशः/अध्यायः_७>) · [Revision 332974](<https://sa.wikisource.org/w/index.php?oldid=332974>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-1)
 
+[Complete Sanskrit with context](sanskrit/vi.md#read-vi-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vi-1)
+
 Compare with [Śiva Vāyavīya, Uttara 30.73–74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-2)
 
 ### Sudyumna’s share of the kingdom
@@ -142,6 +154,8 @@ Compare with [Śiva Vāyavīya, Uttara 30.73–74](https://jayakumarpommala.gith
 The genealogy gives Sudyumna’s earlier female state as the reason he receives no royal share. It then records a grant of Pratiṣṭhāna on Vasiṣṭha’s advice. These details show how this account connects bodily history with inheritance.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/विष्णुपुराणम्/चतुर्थांशः/अध्यायः_१>) · [Revision 417950](<https://sa.wikisource.org/w/index.php?oldid=417950>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-2)
+
+[Complete Sanskrit with context](sanskrit/vi.md#read-vi-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vi-2)
 
 Compare with [Mārkaṇḍeya 108.6–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-1) · [Liṅga Pūrva 65.19–20](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-li-2)
 
@@ -155,6 +169,8 @@ The passage describes a division into female and male aspects, followed by furth
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/विष्णुपुराणम्/प्रथमांशः/अध्यायः_७>) · [Revision 330473](<https://sa.wikisource.org/w/index.php?oldid=330473>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-3)
 
+[Complete Sanskrit with context](sanskrit/vi.md#read-vi-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vi-3)
+
 Compare with [Brahmavaivarta Prakṛti 2.29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-2) · [Garuḍa Brahma (Mokṣa) 3.15–16](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ga-1)
 
 ### A night equal to the day
@@ -166,6 +182,8 @@ Compare with [Brahmavaivarta Prakṛti 2.29](https://jayakumarpommala.github.io/
 The night lasts as long as the day. At its end the creator creates again. The word पुनः makes recurrence explicit.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/विष्णुपुराणम्/प्रथमांशः/अध्यायः_३>) · [Revision 203260](<https://sa.wikisource.org/w/index.php?oldid=203260>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-4)
+
+[Complete Sanskrit with context](sanskrit/vi.md#read-vi-4) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vi-4)
 
 Compare with [Mahābhārata 6.30.17–19](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-8) · [Mārkaṇḍeya 48.45](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-2)
 
@@ -185,6 +203,8 @@ The line distinguishes uncountable cosmic eggs from their coverings. Counting la
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_७_(वायवीयसंहिता)/उत्तर_भागः/अध्यायः_०२>) · [Revision 74508](<https://sa.wikisource.org/w/index.php?oldid=74508>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-1)
 
+[Complete Sanskrit with context](sanskrit/sh.md#read-sh-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-sh-1)
+
 Compare with [Bhāgavata 6.16.37](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-2)
 
 ### Inside an egg and beyond it
@@ -196,6 +216,8 @@ Compare with [Bhāgavata 6.16.37](https://jayakumarpommala.github.io/ResearchPap
 The passage changes the unit of description mid-line. First come the worlds inside an egg, then crores of cosmic eggs. The second half continues beyond the egg and mentions worlds together with their rulers.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_७_(वायवीयसंहिता)/उत्तर_भागः/अध्यायः_३०>) · [Revision 74537](<https://sa.wikisource.org/w/index.php?oldid=74537>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-2)
+
+[Complete Sanskrit with context](sanskrit/sh.md#read-sh-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-sh-2)
 
 Compare with [Viṣṇu 2.7.26–28](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-1)
 
@@ -215,6 +237,8 @@ Citraketu’s praise of Ananta distinguishes the seven coverings of the cosmic e
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_६/अध्यायः_१६>) · [Revision 106462](<https://sa.wikisource.org/w/index.php?oldid=106462>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-2)
 
+[Complete Sanskrit with context](sanskrit/bh.md#read-bh-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bh-2)
+
 Compare with [Śiva Vāyavīya, Uttara 2.41–42](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-1)
 
 ### A condition of entry into Ilāvṛta
@@ -227,6 +251,8 @@ The description of Ilāvṛta singles out Bhava as its sole male inhabitant. It 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_५/अध्यायः_१७>) · [Revision 361328](<https://sa.wikisource.org/w/index.php?oldid=361328>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-3)
 
+[Complete Sanskrit with context](sanskrit/bh.md#read-bh-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bh-3)
+
 Compare with [Vālmīki Rāmāyaṇa 7.78.11–16](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-3)
 
 ### Creation in every kalpa
@@ -238,6 +264,8 @@ Compare with [Vālmīki Rāmāyaṇa 7.78.11–16](https://jayakumarpommala.gith
 The repeated locative कल्पे कल्पे distributes the act of creating over successive kalpas. The subject is the same primordial person throughout.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/श्रीमद्भागवतपुराणम्/स्कन्धः_२/अध्यायः_६>) · [Revision 200169](<https://sa.wikisource.org/w/index.php?oldid=200169>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-1)
+
+[Complete Sanskrit with context](sanskrit/bh.md#read-bh-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bh-1)
 
 Compare with [Vāmana 2.21–23](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vm-2) · [Varāha 2.11–12](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-2)
 
@@ -257,6 +285,8 @@ A list of names calls the deity the progenitor of crores of cosmic eggs. The com
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_८२>) · [Revision 48218](<https://sa.wikisource.org/w/index.php?oldid=48218>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-1)
 
+[Complete Sanskrit with context](sanskrit/na.md#read-na-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-na-1)
+
 Compare with [Brahmavaivarta Śrīkṛṣṇajanma 69.83–84](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-3)
 
 ### An image compressed into one compound
@@ -268,6 +298,8 @@ Compare with [Brahmavaivarta Śrīkṛṣṇajanma 69.83–84](https://jayakumar
 The prayer to the primordial person brings together countless eggs and body hair in the compound असंख्याताण्डरोमाणम्. It gives less spatial detail than the account in Bhaviṣya.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_११>) · [Revision 368471](<https://sa.wikisource.org/w/index.php?oldid=368471>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-4)
+
+[Complete Sanskrit with context](sanskrit/na.md#read-na-4) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-na-4)
 
 Compare with [Brahmāṇḍa Madhyabhāga 43.9](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ba-2) · [Bhaviṣya Pratisarga IV, 25.210–214](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-3)
 
@@ -281,6 +313,8 @@ The sage sees his own form as a woman. Verse 26 calls the figure नारदी
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_८०>) · [Revision 316006](<https://sa.wikisource.org/w/index.php?oldid=316006>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-2)
 
+[Complete Sanskrit with context](sanskrit/na.md#read-na-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-na-2)
+
 Compare with [Padma Pātāla 74.29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-3) · [Varāha 125.54–58](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-1)
 
 ### The Narmadā across kalpas
@@ -292,6 +326,8 @@ Compare with [Padma Pātāla 74.29](https://jayakumarpommala.github.io/ResearchP
 A synopsis mentions a different name for the river in each kalpa. The short notice supports variation between cycles. It does not give the river a parallel double.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१०४>) · [Revision 48288](<https://sa.wikisource.org/w/index.php?oldid=48288>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-3)
+
+[Complete Sanskrit with context](sanskrit/na.md#read-na-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-na-3)
 
 <a id="work-ma"></a>
 
@@ -309,6 +345,8 @@ Manu’s daughter Ilā becomes Sudyumna. A hunt brings another change, followed 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायाः_१०६-११०>) · [Revision 130432](<https://sa.wikisource.org/w/index.php?oldid=130432>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-1)
 
+[Complete Sanskrit with context](sanskrit/ma.md#read-ma-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ma-1)
+
 Compare with [Viṣṇu 4.1.15–16](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-2) · [Liṅga Pūrva 65.19–20](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-li-2) · [Brahma 108.23–29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-br-1) · [Vālmīki Rāmāyaṇa 7.81.12–24](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-6)
 
 ### Waking at the close of night
@@ -320,6 +358,8 @@ Compare with [Viṣṇu 4.1.15–16](https://jayakumarpommala.github.io/Research
 The account connects the recurrence of creations in each kalpa with Brahmā’s awakening. This gives a temporal setting to a list of kinds of creation.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०४६-०५०>) · [Revision 403535](<https://sa.wikisource.org/w/index.php?oldid=403535>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-2)
+
+[Complete Sanskrit with context](sanskrit/ma.md#read-ma-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ma-2)
 
 Compare with [Mahābhārata 6.30.17–19](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-8) · [Viṣṇu 1.3.25](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-4)
 
@@ -339,6 +379,8 @@ At the distribution of nectar the text describes Viṣṇu as bearing a female f
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_३>) · [Revision 137998](<https://sa.wikisource.org/w/index.php?oldid=137998>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ag-1)
 
+[Complete Sanskrit with context](sanskrit/ag.md#read-ag-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ag-1)
+
 Compare with [Mahābhārata 1.16.39–1.17.9](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-3)
 
 ### Nine sargas
@@ -350,6 +392,8 @@ Compare with [Mahābhārata 1.16.39–1.17.9](https://jayakumarpommala.github.io
 The enumeration identifies nine creations proceeding from Brahmā. The enumeration classifies the products or stages of creation. Nine here counts kinds of sarga, with no assertion of nine complete universes.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_२०>) · [Revision 272994](<https://sa.wikisource.org/w/index.php?oldid=272994>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ag-2)
+
+[Complete Sanskrit with context](sanskrit/ag.md#read-ag-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ag-2)
 
 Compare with [Mahābhārata 12.335.36–40](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7) · [Matsya 145.1](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mt-1)
 
@@ -369,6 +413,8 @@ Verse 174 places crores of cosmic eggs in hair follicles. Verse 175 uses पृ�
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५>) · [Revision 138006](<https://sa.wikisource.org/w/index.php?oldid=138006>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2)
 
+[Complete Sanskrit with context](sanskrit/fv.md#read-fv-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-fv-2)
+
 Compare with [Bhaviṣya Pratisarga IV, 25.45–47](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-1) · [Bhaviṣya Pratisarga IV, 25.210–214](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-3)
 
 ### A second image in the same chapter
@@ -381,6 +427,8 @@ Verse 213 explicitly locates cosmic eggs by the crore in Viṣṇu’s hair foll
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५>) · [Revision 138006](<https://sa.wikisource.org/w/index.php?oldid=138006>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-3)
 
+[Complete Sanskrit with context](sanskrit/fv.md#read-fv-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-fv-3)
+
 Compare with [Bhaviṣya Pratisarga IV, 25.45–47](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-1) · [Bhaviṣya Pratisarga IV, 25.173–176](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2) · [Brahmāṇḍa Madhyabhāga 43.9](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ba-2) · [Nārada Pūrva 11.49](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-4)
 
 ### Eighteen great kalpas
@@ -392,6 +440,8 @@ Compare with [Bhaviṣya Pratisarga IV, 25.45–47](https://jayakumarpommala.git
 In this passage Kalki places eighteen great kalpas in the body of Prakṛti and begins naming them. The counted units are periods of creation. This list alone cannot establish eighteen coexisting universes.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/भविष्यपुराणम्_/पर्व_३_(प्रतिसर्गपर्व)/खण्डः_४/अध्यायः_२५>) · [Revision 138006](<https://sa.wikisource.org/w/index.php?oldid=138006>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-1)
+
+[Complete Sanskrit with context](sanskrit/fv.md#read-fv-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-fv-1)
 
 Compare with [Bhaviṣya Pratisarga IV, 25.173–176](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2) · [Bhaviṣya Pratisarga IV, 25.210–214](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-3)
 
@@ -411,6 +461,8 @@ The passage describes the destruction of all the cosmic eggs while distinguishin
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_२_(प्रकृतिखण्डः)/अध्यायः_०७>) · [Revision 400064](<https://sa.wikisource.org/w/index.php?oldid=400064>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-1)
 
+[Complete Sanskrit with context](sanskrit/bv.md#read-bv-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bv-1)
+
 Compare with [Devī Bhāgavata 9.8.75–76](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-db-1)
 
 ### A rule across all the eggs
@@ -423,6 +475,8 @@ The speaker describes a rule established in all cosmic eggs, according to which 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_४_(श्रीकृष्णजन्मखण्डः)/अध्यायः_०६९>) · [Revision 122399](<https://sa.wikisource.org/w/index.php?oldid=122399>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-3)
 
+[Complete Sanskrit with context](sanskrit/bv.md#read-bv-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bv-3)
+
 Compare with [Nārada Pūrva 82.61](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-1)
 
 ### A left and a right side
@@ -434,6 +488,8 @@ Compare with [Nārada Pūrva 82.61](https://jayakumarpommala.github.io/ResearchP
 An act of division associates the female form with the left and the male with the right. Body imagery gives the creation narrative a spatial order.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्मवैवर्तपुराणम्/खण्डः_२_(प्रकृतिखण्डः)/अध्यायः_०२>) · [Revision 400061](<https://sa.wikisource.org/w/index.php?oldid=400061>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-2)
+
+[Complete Sanskrit with context](sanskrit/bv.md#read-bv-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-bv-2)
 
 Compare with [Viṣṇu 1.7.12–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-3) · [Garuḍa Brahma (Mokṣa) 3.15–16](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ga-1)
 
@@ -453,6 +509,8 @@ Verse 45 puts the plural brahmāṇḍāni in the present, before the account tu
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः_१०>) · [Revision 45874](<https://sa.wikisource.org/w/index.php?oldid=45874>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-li-1)
 
+[Complete Sanskrit with context](sanskrit/li.md#read-li-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-li-1)
+
 Compare with [Kūrma Uttara 6.43–45](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ku-1)
 
 ### Ilā in a list of descendants
@@ -464,6 +522,8 @@ Compare with [Kūrma Uttara 6.43–45](https://jayakumarpommala.github.io/Resear
 The genealogy singles out Ilā as the eldest and records the acquisition of a male state. The nearby name Sudyumna connects this short notice with the longer stories of Manu’s child.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः_६५>) · [Revision 45878](<https://sa.wikisource.org/w/index.php?oldid=45878>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-li-2)
+
+[Complete Sanskrit with context](sanskrit/li.md#read-li-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-li-2)
 
 Compare with [Viṣṇu 4.1.15–16](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-2) · [Mārkaṇḍeya 108.6–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-1)
 
@@ -483,6 +543,8 @@ Somaśarman experiences birth as a daughter in a Niṣāda household. At the end
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/वराहपुराणम्/अध्यायः_१२५>) · [Revision 127286](<https://sa.wikisource.org/w/index.php?oldid=127286>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-1)
 
+[Complete Sanskrit with context](sanskrit/va.md#read-va-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-va-1)
+
 Compare with [Padma Pātāla 74.29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-3) · [Nārada Uttara 80.22–33](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-2)
 
 ### The return to the waters
@@ -494,6 +556,8 @@ Compare with [Padma Pātāla 74.29](https://jayakumarpommala.github.io/ResearchP
 The divine speaker describes a return in each kalpa and the birth of the four-faced creator from the navel lotus during sleep. The image joins repeated time to the origin of Brahmā.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/वराहपुराणम्/अध्यायः_००२>) · [Revision 125835](<https://sa.wikisource.org/w/index.php?oldid=125835>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-2)
+
+[Complete Sanskrit with context](sanskrit/va.md#read-va-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-va-2)
 
 Compare with [Vāmana 2.21–23](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vm-2) · [Bhāgavata 2.6.38](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-1)
 
@@ -513,6 +577,8 @@ Brahmā tells a king that time reckons even the cosmic eggs and Brahmā himself.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)/कौमारिकाखण्डः/अध्यायः_०७>) · [Revision 313952](<https://sa.wikisource.org/w/index.php?oldid=313952>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sk-1)
 
+[Complete Sanskrit with context](sanskrit/sk.md#read-sk-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-sk-1)
+
 ### An image of immeasurable scale
 
 **Māheśvara, Aruṇācala Māhātmya II, 13.2** · Multiverse · Cosmic eggs
@@ -523,6 +589,8 @@ The speaker asks how one could measure that to which crores of such cosmic eggs 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)/अरुणाचलमाहात्म्यम्_२/अध्यायः_१३>) · [Revision 400012](<https://sa.wikisource.org/w/index.php?oldid=400012>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sk-2)
 
+[Complete Sanskrit with context](sanskrit/sk.md#read-sk-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-sk-2)
+
 ### A maiden’s form at the banyan
 
 **Avantī, Revā 67.74–76** · Gender and form · Divine form
@@ -532,6 +600,8 @@ The speaker asks how one could measure that to which crores of such cosmic eggs 
 After describing a great banyan the account says Kṛṣṇa made a maiden’s form there. Seven other maidens appear in the following verse. The wording alone leaves open how the form was produced.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_५_(अवन्तीखण्डः)/रेवा_खण्डम्/अध्यायः_०६७>) · [Revision 66517](<https://sa.wikisource.org/w/index.php?oldid=66517>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sk-3)
+
+[Complete Sanskrit with context](sanskrit/sk.md#read-sk-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-sk-3)
 
 <a id="work-vm"></a>
 
@@ -549,6 +619,8 @@ A catalogue locates Ardhanārīśvara at a southern mountain. It attests the nam
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/वामनपुराणम्/नवतितमोऽध्यायः>) · [Revision 401016](<https://sa.wikisource.org/w/index.php?oldid=401016>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vm-1)
 
+[Complete Sanskrit with context](sanskrit/vm.md#read-vm-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vm-1)
+
 ### The night ends
 
 **2.21–23** · Multiple creations · Recreation
@@ -558,6 +630,8 @@ A catalogue locates Ardhanārīśvara at a southern mountain. It attests the nam
 The passage relates divine forms to cosmic functions. At the end of night the deity assumes a form associated with rajas and creates the worlds.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/वामनपुराणम्/द्वितीयोऽध्यायः>) · [Revision 48673](<https://sa.wikisource.org/w/index.php?oldid=48673>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vm-2)
+
+[Complete Sanskrit with context](sanskrit/vm.md#read-vm-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vm-2)
 
 Compare with [Varāha 2.11–12](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-va-2) · [Bhāgavata 2.6.38](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-1)
 
@@ -577,6 +651,8 @@ The speaker surveys present cosmic eggs, looks back at countless past ones and t
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/कूर्मपुराणम्-उत्तरभागः/षष्ठोऽध्यायः>) · [Revision 46831](<https://sa.wikisource.org/w/index.php?oldid=46831>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ku-1)
 
+[Complete Sanskrit with context](sanskrit/ku.md#read-ku-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ku-1)
+
 Compare with [Liṅga Uttara 10.44–47](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-li-1)
 
 <a id="work-mt"></a>
@@ -595,6 +671,8 @@ Each kalpa contains fourteen manvantaras. They are intervals within the kalpa. A
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_१४५>) · [Revision 369411](<https://sa.wikisource.org/w/index.php?oldid=369411>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mt-1)
 
+[Complete Sanskrit with context](sanskrit/mt.md#read-mt-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mt-1)
+
 Compare with [Mahābhārata 12.335.36–40](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7) · [Agni 20.1–6](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ag-2)
 
 ### Even the gods recur
@@ -606,6 +684,8 @@ Compare with [Mahābhārata 12.335.36–40](https://jayakumarpommala.github.io/R
 The groups of gods described here come into being and dissolve in each kalpa. The wording is close to Padma, Sṛṣṭi 6.39, which uses a different verb for dissolution.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_६>) · [Revision 343497](<https://sa.wikisource.org/w/index.php?oldid=343497>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mt-2)
+
+[Complete Sanskrit with context](sanskrit/mt.md#read-mt-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mt-2)
 
 Compare with [Padma Sṛṣṭi 6.39](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-4)
 
@@ -625,6 +705,8 @@ The speaker distinguishes one female and one male form and asks the listener to 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः_३>) · [Revision 51991](<https://sa.wikisource.org/w/index.php?oldid=51991>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ga-1)
 
+[Complete Sanskrit with context](sanskrit/ga.md#read-ga-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ga-1)
+
 Compare with [Viṣṇu 1.7.12–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-3) · [Brahmavaivarta Prakṛti 2.29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-2)
 
 ### Loss and generation
@@ -636,6 +718,8 @@ Compare with [Viṣṇu 1.7.12–15](https://jayakumarpommala.github.io/Research
 The opening connects the decline and generation of creatures with successive kalpas. The unit of change here is the population of beings.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_१०७>) · [Revision 403018](<https://sa.wikisource.org/w/index.php?oldid=403018>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ga-2)
+
+[Complete Sanskrit with context](sanskrit/ga.md#read-ga-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ga-2)
 
 <a id="work-ba"></a>
 
@@ -653,6 +737,8 @@ The verse explains the name through the cosmic eggs contained in him. Its first 
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_४२>) · [Revision 270662](<https://sa.wikisource.org/w/index.php?oldid=270662>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ba-1)
 
+[Complete Sanskrit with context](sanskrit/ba.md#read-ba-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ba-1)
+
 Compare with [Padma Pātāla 105.183–185](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-1)
 
 ### Cosmic eggs among the hairs
@@ -664,6 +750,8 @@ Compare with [Padma Pātāla 105.183–185](https://jayakumarpommala.github.io/R
 In a prayer to the Mother, the verse describes the cosmic eggs shining among the hairs of the one whose mother she is. Compare the preceding chapter’s explanation of Lambodara and the hair follicles in Bhaviṣya.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_४३>) · [Revision 48626](<https://sa.wikisource.org/w/index.php?oldid=48626>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ba-2)
+
+[Complete Sanskrit with context](sanskrit/ba.md#read-ba-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-ba-2)
 
 Compare with [Bhaviṣya Pratisarga IV, 25.210–214](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-3) · [Nārada Pūrva 11.49](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-4)
 
@@ -683,6 +771,8 @@ She says he could create another three worlds by his own power if he wished. The
 
 [Ambuda · 1.97](<https://ambuda.org/texts/mahabharatam/1.97>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-1)
 
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-1)
+
 Compare with [Vālmīki Rāmāyaṇa 1.59.20–32](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1) · [Mahābhārata 13.54.25–28](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-2)
 
 ### Cyavana’s power
@@ -694,6 +784,8 @@ Compare with [Vālmīki Rāmāyaṇa 1.59.20–32](https://jayakumarpommala.gith
 In praise of the sage’s austerity the speaker imagines Cyavana creating other worlds at will. This second conditional helps distinguish a power attributed to someone from worlds actually encountered.
 
 [Ambuda · 13.54](<https://ambuda.org/texts/mahabharatam/13.54>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-2)
+
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-2)
 
 Compare with [Vālmīki Rāmāyaṇa 1.59.20–32](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1) · [Mahābhārata 1.97.19–21](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-1)
 
@@ -707,6 +799,8 @@ The epic gives the change two endpoints. Nārāyaṇa approaches the Dānavas in
 
 [Ambuda · 1.16](<https://ambuda.org/texts/mahabharatam/1.16>) · [Return · 1.17](<https://ambuda.org/texts/mahabharatam/1.17>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-3)
 
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-3)
+
 Compare with [Agni 3.12–14](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ag-1)
 
 ### After Duryodhana falls
@@ -719,6 +813,8 @@ A report of reversed bodily signs appears beside rivers running backward. The wo
 
 [Ambuda · 9.57](<https://ambuda.org/texts/mahabharatam/9.57>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-4)
 
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-4) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-4)
+
 ### The forms of Death
 
 **12.250.27–31** · Gender and form · Divine form
@@ -728,6 +824,8 @@ A report of reversed bodily signs appears beside rivers running backward. The wo
 Brahmā describes how personified Death will take forms corresponding to men, women and a third group. The line uses तृतीयेषु and नपुंसकम्. Neither word establishes a present-day identity for an individual.
 
 [Ambuda · 12.250](<https://ambuda.org/texts/mahabharatam/12.250>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-5)
+
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-5) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-5)
 
 ### Bali and the succession of Indras
 
@@ -739,6 +837,8 @@ Bali reminds Śakra that many holders of power have passed away with time. The p
 
 [Ambuda · 12.220](<https://ambuda.org/texts/mahabharatam/12.220>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-6)
 
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-6) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-6)
+
 ### Brahmā’s seven births
 
 **12.335.36–40** · Multiple creations · Repeated creation
@@ -748,6 +848,8 @@ Bali reminds Śakra that many holders of power have passed away with time. The p
 Brahmā enumerates birth through mind, sight, speech, hearing and the nose, followed by the egg and the lotus. Verse 40 connects his relationship to the deity with creation after creation. Seven counts Brahmā’s births here.
 
 [Ambuda · 12.335](<https://ambuda.org/texts/mahabharatam/12.335>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7)
+
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-7) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-7)
 
 Compare with [Agni 20.1–6](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ag-2) · [Matsya 145.1](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mt-1)
 
@@ -760,6 +862,8 @@ Compare with [Agni 20.1–6](https://jayakumarpommala.github.io/ResearchPapers/m
 In Bhagavad Gītā 8.19 Kṛṣṇa speaks of the same multitude of beings dissolving at night and emerging when day returns. The preceding verses place the cycle on Brahmā’s timescale.
 
 [Ambuda · 6.30](<https://ambuda.org/texts/mahabharatam/6.30>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-8)
+
+[Complete Sanskrit with context](sanskrit/mb.md#read-mb-8) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-mb-8)
 
 Compare with [Viṣṇu 1.3.25](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vi-4) · [Mārkaṇḍeya 48.45](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-2)
 
@@ -779,6 +883,8 @@ Viśvāmitra creates another group of seven sages and a new array of stars in th
 
 [GRETIL · 1.59.21ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_1.059.021>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1)
 
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-1)
+
 Compare with [Mahābhārata 1.97.19–21](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-1) · [Mahābhārata 13.54.25–28](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-2)
 
 ### Śiva changes before Ila arrives
@@ -790,6 +896,8 @@ Compare with [Mahābhārata 1.97.19–21](https://jayakumarpommala.github.io/Res
 Śiva takes a female form to please the Goddess. The change extends to the beings in the forest. King Ila, son of Kardama, enters with his companions and finds the change applies to them as well.
 
 [GRETIL · 7.78.12ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.078.012>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-3)
+
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-3) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-3)
 
 Compare with [Bhāgavata 5.17.15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bh-3)
 
@@ -803,6 +911,8 @@ The king requests alternating months. The Goddess specifies that memory of the o
 
 [GRETIL · 7.78.28ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.078.028>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-4)
 
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-4) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-4)
+
 Compare with [Vālmīki Rāmāyaṇa 7.79.21–24](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-5)
 
 ### What happens to the retinue
@@ -814,6 +924,8 @@ Compare with [Vālmīki Rāmāyaṇa 7.79.21–24](https://jayakumarpommala.gith
 Budha addresses the transformed companions and assigns them a place on the mountain. The text uses the designation kiṃpuruṣī for them. The narrative gives these companions a different future from the king’s.
 
 [GRETIL · 7.79.24ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.079.024>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-5)
+
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-5) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-5)
 
 Compare with [Vālmīki Rāmāyaṇa 7.78.26–29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-4)
 
@@ -827,6 +939,8 @@ In the sacrificial conclusion, Rudra restores the king’s male state. The story
 
 [GRETIL · 7.81.19ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_7.081.019>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-6)
 
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-6) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-6)
+
 Compare with [Brahma 108.23–29](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-br-1) · [Mārkaṇḍeya 108.6–15](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-ma-1)
 
 ### Earth raised from the waters
@@ -838,6 +952,8 @@ Compare with [Brahma 108.23–29](https://jayakumarpommala.github.io/ResearchPap
 In Vasiṣṭha’s account, the immediately preceding subject is Brahmā. He assumes a boar form, raises Earth and creates the world with his sons. This passage describes one creation and supplies no count of earlier ones.
 
 [GRETIL · 2.102.3ab](<https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm#R_2.102.003>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-2)
+
+[Complete Sanskrit with context](sanskrit/rm.md#read-rm-2) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-rm-2)
 
 <a id="work-vy"></a>
 
@@ -855,6 +971,8 @@ The hymn attributes both the coming into being and the ceasing of crores of cosm
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_४२>) · [Revision 402855](<https://sa.wikisource.org/w/index.php?oldid=402855>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-vy-1)
 
+[Complete Sanskrit with context](sanskrit/vy.md#read-vy-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-vy-1)
+
 <a id="work-db"></a>
 
 ## Devī Bhāgavata Purāṇa
@@ -870,5 +988,7 @@ Additional comparison · 329 indexed pages
 The account of the loss of the cosmic eggs closely resembles Brahmavaivarta, Prakṛti 7. The following line turns to the return of creation, using the interval of an eye-blink as its measure.
 
 [Sanskrit chapter](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०८>) · [Revision 75063](<https://sa.wikisource.org/w/index.php?oldid=75063>) · [Open entry](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-db-1)
+
+[Complete Sanskrit with context](sanskrit/db.md#read-db-1) · [Read on the website](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#read-db-1)
 
 Compare with [Brahmavaivarta Prakṛti 7.79](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-bv-1)
