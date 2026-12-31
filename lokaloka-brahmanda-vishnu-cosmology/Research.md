@@ -308,7 +308,7 @@ Kṛṣṇa, Arjuna and the brāhmaṇa travel north (udīcī), not west. Arjuna
 
 These are two quoted clauses (103.11 and 103.17), not consecutive verses.
 
-**Received-text variant 103.19*1128:** Seven dvīpas, oceans and Lokāloka are explicitly crossed in this apparatus addition (received Viṣṇuparvan 2.113.20). GRETIL marks both lines with a star; they are NOT in the constituted CE main text, although reproduced inline by some digital editions. Bhāgavata 10.89.47 independently includes the explicit wall-crossing. Therefore HV main text alone proves mountains, darkness and radiance, not the name Lokāloka.
+**Received-text variant 103.19*1128:** Seven dvīpas, oceans and Lokāloka are explicitly crossed in this D1/D2/D5 apparatus addition (received Viṣṇuparvan 2.113.20). GRETIL marks both lines with a star; they are NOT in the constituted CE main text, although reproduced inline by some digital editions. Bhāgavata 10.89.47 independently includes the explicit wall-crossing. Therefore HV main text alone proves mountains, darkness and radiance, not the name Lokāloka.
 
 **103.20–23 — resistance and passage opening:**
 
@@ -317,7 +317,7 @@ These are two quoted clauses (103.11 and 103.17), not consecutive verses.
 
 The horses struggle; the darkness, mud-like, is perceptible by touch. In 103.21 it is mountain-like and the horses remain at a standstill. Kṛṣṇa cleaves it using his cakra, revealing sky and an excellent ratha path (103.22). The vehicle cannot simply overcome every obstruction; path-enabling support is distinct from horse propulsion.
 
-**103.24–31:** They see radiance pervading the worlds in a Puruṣa-form. Kṛṣṇa alone enters it; Arjuna and the brāhmaṇa remain on the chariot (103.25: रथ एव स्थितश्चाहं स च ब्राह्मणसत्तमः). Kṛṣṇa re-emerges after a muhūrta with four children (103.26); they return along the same route (103.29) and reach Dvārakā **असम्प्राप्तेऽर्धदिवसे** (103.30: before half the day has passed). Muhūrta and kṣaṇa may be idiomatic in this context. The clock origin, route length and operational speed are not measured.
+**103.24–31:** They see radiance pervading the worlds in a Puruṣa-form. Kṛṣṇa alone enters it; Arjuna and the brāhmaṇa remain on the chariot (103.25: रथ एव स्थितश्चाहं स च ब्राह्मणसत्तमः). Kṛṣṇa re-emerges after a muhūrta with four children (103.26); they return along the same route (103.29) and reach Dvārakā **असम्प्राप्तेऽर्धदिवसे** (103.30: before the half-day point (not a measured elapsed duration)). Muhūrta and kṣaṇa may be idiomatic in this context. The clock origin, route length and operational speed are not measured.
 
 **104.4–7 — Arjuna asks directly about the travel support.**
 
@@ -326,13 +326,13 @@ The horses struggle; the darkness, mud-like, is perceptible by touch. In 103.21 
 > यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
 > कथं चाल्पेन कालेन कृतं नस्तद्गतागतम् ।
 
-The first two lines comprise verse 4; the third is the second half of verse 6, and the fourth the first half of verse 7. Arjuna asks how the ocean was stilled, the mountains opened, the long route shortened and the outward-and-return journey accomplished in little time. The questions are in the CE constituted text, not merely later additions.
+The first two lines comprise verse 4; the third is the second half of verse 6, and the fourth the first half of verse 7. Arjuna asks how the ocean was stilled, the mountains opened, the long route shortened and the outward-and-return journey accomplished in little time. The questions are in the CE constituted text, and the Southern substitution *1132 and checked vulgate independently preserve the shortening question.
 
-**104.9–14:** Kṛṣṇa identifies the radiance with his eternal tejas, the higher manifest/unmanifest prakṛti, and identifies himself with the stilled ocean and the stilled water's agent (12), the seven mountains, dense darkness and its cutter (13), and time (14). The received *1135 passage after 104.13 explicitly adds:
+**104.9–14:** Kṛṣṇa identifies the radiance with his eternal tejas, the higher manifest/unmanifest prakṛti, and identifies himself with the stilled ocean and the stilled water's agent (12), the seven mountains, dense darkness and its cutter (13), and time (14). The apparatus preserves in Ś1 alone (*1135 after 104.13), not in the checked vulgate:
 
 > योगशक्त्या गतश्चाहं क्षिप्रमागतवांस्ततः ।
 
-By yoga power he went and quickly returned. This is a star/apparatus passage rather than a constituted CE verse. It is a theological account of the enabling power, not a quantitative theory of spacetime contraction. Neither the CE nor the received version supplies a speed equation.
+By yoga power he went and quickly returned. This is an isolated Ś1 Śāradā reading rather than a constituted CE verse or a line of the checked vulgate; its chronology is undetermined. It is a theological account of the enabling power, not a quantitative theory of spacetime contraction. Neither the CE nor the received version supplies a speed equation.
 
 ### Sanskrit commentaries — the physics and destination must not be presumed
 
@@ -382,10 +382,10 @@ The condition r ≥ R(wall) is necessary under that radial projection, not suffi
 | Passenger status | Arjuna bodily, saśarīra | Kṛṣṇa and Arjuna | Kṛṣṇa, Arjuna, brāhmaṇa |
 | Access or support | Invitation, tapas, driver, horses | Vidyā separately, cakra opens route after lost course | Stilled ocean, mountain passage, stopped horses, cakra clears resistance; Kṛṣṇa as enabling power |
 | Direction | Up | West | North |
-| Explicit wall crossing | No | Yes | *1128 received/apparatus only |
+| Explicit wall crossing | No | Yes | *1128 (D1/D2/D5), checked vulgate; not CE core |
 | Final stage | Amarāvatī; no shell named | Both encounter reclining Puruṣa after light/water | Only Kṛṣṇa enters radiance, Arjuna waits aboard |
-| Children and elapsed time | Not applicable; five years of absence/stay | Ten children; return same route, no duration | Four children; return before half day; muhūrta for Kṛṣṇa's entry, no distance |
-| Explanation | Extraordinary divine vehicle, horse-driving | Kṛṣṇa's discus; divine līlā in commentary | Long route shortened (CE 104.6–7); yoga power (*1135), explicitly variant |
+| Children and elapsed time | Not applicable; five years of absence/stay | Ten children; return same route, no duration | Four children; arrival before the half-day point; muhūrta for Kṛṣṇa's entry, no distance or departure clock |
+| Explanation | Extraordinary divine vehicle, horse-driving | Kṛṣṇa's discus; divine līlā in commentary | Long route shortened (CE 104.6–7); yoga power (*1135), isolated Ś1 reading |
 
 **What the Sanskrit supports:** distinguish vehicle, driver, qualification to board, active motion, failure/obstruction, path clearing, route shortening, destination and return. The most distinctive feature is not a claim of high speed but changing the accessibility of the route. The expression dīrgham adhvānaṃ saṃkṣiptam (long route shortened) makes apparent effective-path contraction a legitimate textual research question. It does not select any particular physical mechanism.
 
@@ -394,6 +394,126 @@ The condition r ≥ R(wall) is necessary under that radial projection, not suffi
 **Status:** core passages, variant status, driver, path support and the above original Sanskrit commentarial readings verified. Absolute coordinates, physical mechanism, full manuscript collation of the journey variants, all commentary editions and the identity of the post-Lokāloka water remain open.
 
 ---
+
+# Yogaśakti and shortened travel: manuscript and mechanism audit
+
+## 1. The two questions: path and elapsed time
+
+The Harivaṃśa CE 104.6cd–7 distinguishes shortening a long route from completing the outward and return trip in little time. Here are the relevant lines (Devanāgarī transliterated from GRETIL, with apparatus numbers retained):
+
+> यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
+> कथं चाल्पेन कालेन कृतं नस्तद्गतागतम् ।
+> एतत्सर्वं यथावृत्तमाचक्ष्व मम केशव ॥
+
+Arjuna asks how the long journey was shortened, how their going and coming was completed in a short time, and asks for a full account. The root text does not say whether the distance, the impediments, or the time required for the journey changed.
+
+The Southern witnesses T2, T4, G1, G3–5 and M replace 104.6cd with *1132:
+
+> योऽयं दीर्घो महामार्गः संक्षिप्तः केन हेतुना ।
+
+By what cause was this long great route shortened? Here महामार्गः and संक्षिप्तः agree in the masculine nominative singular. The Southern form makes the object of the shortening unambiguous, but does not define a physical metric. Compare संक्षिप्त (sam + √kṣip, past passive participle): shortened, compressed, contracted, abridged; अध्वन्: path, journey; अल्पेन कालेन: in a short time; गतागतम्: going and coming. The checked vulgate (Viṣṇuparvan 2.114.6–7) independently preserves both questions, with कृतम् omitted in verse 7.
+
+[Critical edition with witness sigla, 104.6–7 and *1132](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [Vulgate 2.114](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Avulgate.2.114)
+
+## 2. The precise Yogaśakti witness — not a universally received verse
+
+The apparatus says Ś1 ins. after 104.13, *1135:1–2:
+
+> यच्च तं दीर्घमध्वानं कृतं चापि गतागतम् ।
+> योगशक्त्या गतश्चाहं क्षिप्रमागतवांस्ततः ॥
+
+The second line means “By yoga power I went and from there I returned quickly.” योगशक्त्या is feminine instrumental singular; गतः and आगतवान् refer to the first-person अहम्, Kṛṣṇa; क्षिप्रम् means quickly. This directly supplies a cause of going and swift return in this witness. It does not expressly define a distance-compression operation, give a speed, or attribute the whole action to Arjuna or the horses.
+
+Ś1 is the undated Śāradā manuscript used by Vaidya, a significant shorter witness. Its isolated reading nevertheless was not selected for the constituted CE. Nor does the checked vulgate 2.114.13–14 include it. “Apparatus reading” is a textual status, not proof of a late composition date. Do not describe it as a received-text passage or confidently date it. A single manuscript reading cannot by itself establish the archetype.
+
+The apparatus explicitly names D1, D2 and D5, not Ś1, for the Lokāloka crossing *1128 after 103.19. The checked vulgate 2.113.20 includes the crossing; BhP 10.89.47 independently does too. The preliminary rescue by Vaiṣṇavī vidyā is likewise in a marked insertion *1127 after 102.20a (K1 marginal second hand, D1/D2/D5, Bombay/Poona and G printed editions), and independently in BhP 10.89.42; it is not in the core HV text. Do not synthesize these different witnesses into a single manuscript or combine a numerical Lokāloka radius from a separate cosmography with Ś1's yoga clause to derive a historical velocity.
+
+[CE apparatus *1127, *1128, *1135](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [Simon Brodbeck, 2019, discussion of Ś1 and Vaidya's edition](https://orca.cardiff.ac.uk/id/eprint/118624/61/Brodbeck%20corrected%20Sep19.pdf) · [Vulgate 2.113](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Avulgate.2.113)
+
+## 3. Mechanism reconstructed from the vehicle and the sequence
+
+| Event | Sanskrit evidence | Supported operation |
+|---|---|---|
+| Water, HV 103.11–12 | जलं स्तम्भय; स्तम्भितेन यथा भूमौ | Water is stilled; the chariot proceeds as on land. No literal solidification or material phase transition is specified. |
+| Mountains, HV 103.17–19 | विवरं; रथमार्गः प्रदीयताम्; प्रददुः कामतो मार्गम् | Passage requested and granted; chariot proceeds unhindered (असक्तम्). |
+| Darkness, HV 103.20–22 | पङ्कभूतं हि तिमिरं स्पर्शाद्विज्ञायते; निष्प्रयत्नाः; रथपन्थानमुत्तमम् | Horse propulsion becomes ineffective; Kṛṣṇa opens a passage with the cakra. |
+| Radiance, HV 103.25–26 | रथ एव स्थितश्चाहम्; स मुहूर्तात् | Kṛṣṇa alone enters; Arjuna and the brāhmaṇa wait aboard. Distinguish vehicle transit and Kṛṣṇa's entry. |
+| Return, HV 103.29–30 | यथागता निवृत्ताः स्म; क्षणेन; असम्प्राप्तेऽर्धदिवसे | They return as they came and arrive before the half-day point; no dated departure or measured distance. |
+| Explanation, HV 104.12–14 | अहं स्तम्भयिता जलम्; अहमेव च पाटकः; अहं च कालो भूतानाम् | Kṛṣṇa identifies himself with both the impediments and the enabling agent, and with time. The text supplies theological causation, not a claim that time flowed at a stated altered rate. |
+
+The same chariot and driver persist through the narrated stages. The explicit problem is not merely insufficient propulsion; the route itself is inaccessible under ordinary motion. Kṛṣṇa's commands and discus enable the ratha to continue. Arjuna's wording supports route shortening in the narrative, but the text does not say that the chariot disappears and reappears, that a spacetime metric changes, or that horse speed is multiplied.
+
+The 103.26 muhūrta relates only to Kṛṣṇa's re-emergence from the radiance; if conventionally 48 minutes, that interval is not the round trip duration. क्षणेन evokes brief passage and is not assigned a measured SI value here. असम्प्राप्तेऽर्धदिवसे is a locative absolute, before the half-day point (often understood as midday), not an explicit 6-hour or 12-hour stopwatch measurement. The prior nocturnal events and separate departure do not identify the exact clock origin. There is no comparison of two synchronized clocks.
+
+[HV CE 103–104, apparatus](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm)
+
+## 4. Bhāgavata: three different capabilities, not one mechanism
+
+BhP 10.89.42–43 describes Arjuna's unsuccessful independent vidyā search; 10.89.46 describes the divine chariot, and 10.89.48 says the named horses lose their course in darkness. In 10.89.49 the response is explicit:
+
+> तान्दृष्ट्वा भगवान्कृष्णो महायोगेश्वरेश्वरः ।
+> सहस्रादित्यसङ्काशं स्वचक्रं प्राहिणोत्पुरः ॥
+
+The Lord of the great masters of yoga sends his own discus ahead. In 10.89.50 मनोजवं qualifies सुदर्शनम् (the discus), not रथम् (the chariot) or the horses. It describes swiftness like thought and the ability to penetrate darkness. The narrative does not assign that speed quantitatively to the vehicle, nor give its transit duration. This is an independent textual link between yogic sovereignty and the route-enabling intervention even apart from Ś1's योगशक्त्या.
+
+BhP 11.15.6 lists मनोजवः separately from दूरश्रवणदर्शनम्, कामरूपम् and परकायप्रवेशनम्. BhP 11.15.21, Kṛṣṇa instructing Uddhava, gives the corresponding dhāraṇā:
+
+> मनो मयि सुसंयोज्य देहं तदनुवायुना ।
+> मद्धारणानुभावेन तत्रात्मा यत्र वै मनः ॥
+
+Mind is joined to Kṛṣṇa; body with the vāyu following that mind; through the power of that concentration the self is where the mind is. This specifically involves mind, body and vāyu, unlike mere distant perception. It gives no chariot, quantitative velocity or path-length transformation. The distinction between bodily motion and divine support is central.
+
+BhP 11.15.8 separately lists अग्न्यर्काम्बुविषादीनां प्रतिष्ठम्भः (restraining the effects of fire, sun, water, poisons, etc.); this is thematically relevant to HV's water-stilling, not proof of an identical mechanism. In 11.15.4 ईशिता is defined by शक्तिप्रेरणम्, directing powers; 11.15.15 associates īśitva with Viṣṇu as कालविग्रह; 11.15.27 describes an unimpeded command like Kṛṣṇa's own. These are separate enumerated siddhis, not a single stated formula. 11.15.18 names Śvetadvīpapati in connection with freedom from bodily changes, not manojava or a destination coordinate.
+
+[BhP 10.89.49](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.10.89.49) · [10.89.50](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1252124.html) · [11.15 root text](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.11.15) · [11.15.21](https://indike.org/pramana/in.purana.bhagavata%2Afreund.11.15.21)
+
+## 5. Classical Sanskrit commentary controls
+
+Nīlakaṇṭha's Bhāratabhāvadīpa (digital 192.16) glosses विवरम् as गूढस्थानम्, a hidden place; in 193.9 he glosses higher prakṛti as सा महत्तत्त्वाख्या प्रकृतिः परा (orthography normalized; digital OCR महत्तत्वाख्या), and explains cosmic differentiation as विभजते जगत् चिदंशाज्जडांशं पृथक् करोतीत्यर्थः. He distinguishes conscious and insentient aspects of the cosmos, not a geometric fold. The digital text of 193 is incomplete/OCR-dependent; the checked vulgate does not carry *1135, and I found no direct Nīlakaṇṭha gloss of that isolated reading. The existing commentary ledger on BhP 10.89 remains separate and describes the cakra as remedy for the darkness.
+
+Patañjali, Yogasūtra 3.42 (Āgāśe 1904 numbering; sometimes 3.41):
+
+> कायाकाशयोः सम्बन्धसंयमाल्लघुतूलसमापत्तेश्चाकाशगमनम् ॥
+
+Vyāsa's Yogabhāṣya gives the body-space relation and explains that lightness permits motion on water and then movement in space at will: लघुत्वाच्च जले पादाभ्यां विहरति ... ततो यथेष्टमाकाशगतिरस्य भवति. This is a classical description of bodily movement, not a material-engineering specification of water or gravity.
+
+Yogasūtra 3.48 (Āgāśe numbering):
+
+> ततो मनोजवित्वं विकरणभावः प्रधानजयश्च ॥
+
+Vyāsa: कायस्यानुत्तमो गतिलाभो मनोजवित्वम् (acquiring unsurpassed bodily motion); सर्वप्रकृतिविकारवशित्वं प्रधानजयः (mastery over transformations of prakṛti). These are separately distinguished siddhis. The parallel with passage control is worth testing, but the text does not identify HV's action with a particular Pātañjala exercise, instant transport, or altered metric.
+
+[Nīlakaṇṭha 192](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.192) · [193](https://indike.org/pramana/in.lit.mahabharata.harivamsa%21nilakantha.193) · [Yogabhāṣya 3.42, Āgāśe 1904 edition](https://indike.org/pramana/in.darsana.yoga.yogasutra%21vyasa%2Amaas.3.42) · [Yogabhāṣya 3.48](https://www.wisdomlib.org/hinduism/book/yoga-sutra-with-bhasya-sanskrit/d/doc1216951.html)
+
+## 6. Independent travel controls
+
+| Text | Original Sanskrit anchor | Distinguishing evidence |
+|---|---|---|
+| BhP 3.23.12 | कर्दमो योगमास्थितः । विमानं कामगं ... | Kardama uses yoga to produce an explicitly will-directed vehicle. |
+| BhP 3.23.41 | भ्राजिष्णुना विमानेन कामगेन महीयसा । वैमानिकानत्यशेत चरन् लोकान् यथानिलः ॥ | Travel among lokas in the same vimāna, like the wind, surpassing other vimāna users. This supplies a positive textual example of supported vehicle travel rather than only bodily manojava. |
+| BhP 10.62.20–21 | तत्र सुप्तं सुपर्यङ्के प्राद्युम्निं योगमास्थिता । गृहीत्वा शोणितपुरं सख्यै प्रियमदर्शयत् ॥ | Citralekhā goes through the sky to Dvārakā and returns with the sleeping Aniruddha by yoga; no named vehicle. Passenger transport is a distinct capability. |
+| BhP 1.15.21 | तद्वै धनुस्त इषवः स रथो हयास्ते सोऽहं रथी ... सर्वं क्षणेन तदभूदसदीशरिक्तम् | Arjuna describes the same chariot, horses, bow, arrows and driver becoming ineffective without the Lord after Kṛṣṇa's departure. Independent combat narrative, not a controlled transport trial. It nevertheless distinguishes equipment from divine support. |
+| BhP 9.3.29–32 (standard verse numbering) | आवर्तमाने गान्धर्वे ... क्षणम्; कालोऽभियातस्त्रिणवचतुर्युगविकल्पितः (9.3.32) | Kakudmī's separate waiting-time narrative reports 27 caturyugas passing. It describes differential chronology, not shortening a route; no velocity or travel-time ratio is imported here. |
+
+[3.23.12](https://vedabase.io/en/library/sb/3/23/12/) · [3.23.41](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1242397.html) · [10.62.20](https://vedabase.io/en/library/sb/10/62/20/) · [10.62.21](https://vedabase.io/en/library/sb/10/62/21/) · [1.15.21](https://indike.org/pramana/in.purana.bhagavata.1.15.21) · [9.3](https://vedabase.io/en/library/sb/9/3/)
+
+## 7. Mathematical separation: access, path length, speed and clock
+
+Use a directed graph G with routes as edges and an access state a(e). When a(e) = 0 a road is unavailable to the chariot. The narrated interventions change the availability of edges (water, mountains, darkness) from blocked to accessible. A previously unavailable path can become finite without changing the local geometry of space. A shorter route could also be made available; the necessary before-and-after lengths are not supplied.
+
+A bookkeeping equation, not an ancient formula: T = T_wait + Σ(Lᵢ / vᵢ) + T_clear. The observations do not give Lᵢ, vᵢ, T_clear or even a well-defined total T; only the one interval inside radiance is separately named. Greater speed, a new shorter path, removed delays, or combinations are mathematically underdetermined; a spacetime shortcut or differential clock would require additional independent observations.
+
+| Hypothesis | Status |
+|---|---|
+| Vehicle with independent driver and horses | Explicitly supported in HV; BhP also uses Kṛṣṇa's ratha. |
+| Active modification of route accessibility | Explicitly supported (water, mountains, darkness; BhP darkness). |
+| Shortening of a long route | Explicit question, supported in CE, Southern substitution and checked vulgate; geometric cause not specified. |
+| Yoga as enabling travel and swift return | Explicit Ś1 reading; independent parallels in BhP. Not a universally received HV verse. |
+| Mind-like motion of body/discus; will-directed conveyance | Independently attested, grammatical subjects kept separate. |
+| Physical length contraction, FTL, wormhole, teleportation, time dilation | Not demonstrated; no measured distances, comparative clocks or unique physical equations. |
+| New position for Kṣīrodakaśāyī, Garbhodakaśāyī, Dhruva or an egg boundary | No; no independent coordinate or shell-crossing evidence added. Frozen cosmographic models remain unchanged. |
+
+**Finding:** the most defensible interpretation of the narrative is a system of conveyance, operational driver, obstacles, path-enabling power and unusually short journey. The strongest new evidence is the route-shortening question across manuscript families and the specific, isolated yoga-power answer. This targeted audit does not claim a full manuscript recollation or exhaustive search of every Purāṇa and commentary; those remain open. In particular, no verified complete Sanskrit commentary on BhP 11.15.21 was available in the checked digital commentary catalogues, so the root text and verified Yogabhāṣya and Nīlakaṇṭha readings are kept distinct.
 
 # Dimensions and metrological tests
 
