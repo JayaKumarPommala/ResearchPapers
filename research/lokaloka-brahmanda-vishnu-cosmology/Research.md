@@ -2059,6 +2059,293 @@ See [spacetime shortcuts and unequal clocks](index.html#spacetime) and [modern s
 
 ---
 
+<a id="gateway-mechanism-audit"></a>
+
+# 6. Connected gateways — the Devayāna, guided passage and Brahmaloka as an intermediate gateway
+
+**Evidence update (31 December 2026).** The connection is stronger than resemblance, but only where an explicit source connects the routes. Preserve three distinctions: a guided postmortem/yogic passage, the sacrificial Pārikṣit passage, and exceptional epic travel with return. Do not identify their passengers, portals or endpoints automatically.
+
+## 1. The Vedic road between worlds and its physical-travel limitations
+
+**Chāndogya 8.6.2 (Sāmaveda):**
+
+> तद्यथा महापथ आतत उभौ ग्रामौ गच्छतीमं चामुं चैवमेवैता आदित्यस्य रश्मय उभौ लोकौ गच्छन्तीमं चामुं च । अमुष्मादादित्यात्प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः ॥
+
+As a great road connects two villages, solar rays connect this and the other world; the body’s nāḍīs are linked to those rays. 8.6.5 names the solar gate and 8.6.6 supplies the single upward nāḍī.
+
+> एतद्वै खलु लोकद्वारं विदुषां प्रपदनं निरोधोऽविदुषाम् ॥ ८.६.५ ॥
+
+**Śaṅkara, Chāndogyabhāṣya 8.6.5 (separate commentary):**
+
+> ब्रह्मलोकस्य द्वारं य आदित्यस्तेन द्वारभूतेन ब्रह्मलोक गच्छति विद्वान् ।
+> क्षिप्रं गच्छतीत्यर्थो न तु तावतैव कालेनेति विवक्षितम् ।
+
+The Sun is specifically the gate to Brahmaloka; the mind-speed comparison indicates rapidity, not an exact numerical equality of travel time. Therefore no speed of light, superluminal velocity or photon-powered vehicle may be extracted from this simile alone.
+
+[Chāndogya 8.6.2](https://upanishads.org.in/u/chhandogya/p/8.6.2) · [Śaṅkara's full Chāndogya Bhāṣya](https://sa.wikisource.org/wiki/छान्दोग्योपनिषद्भाष्यम्)
+
+**Bṛhadāraṇyaka 5.10.1 (Śukla Yajurveda):**
+
+> यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति, तस्मै स तत्र विजिहीते यथा रथचक्रस्य खम्, तेन स ऊर्ध्व आक्रमते, स आदित्यमागच्छति, तस्मै स तत्र विजिहीते यथा लम्बरस्य खम्, तेन स ऊर्ध्व आक्रमते, स चन्द्रमसमागच्छति, तस्मै स तत्र विजिहीते यथा दुन्दुभेः खम्, तेन स ऊर्ध्व आक्रमते, स लोकमागच्छत्यशोकमहिमम्, तस्मिन्वसति शाश्वतीः समाः ॥
+
+Vāyu → Āditya → Candra → sorrowless world. Each opens an aperture for this departing person; the wheel, tabor and drum are analogies to apertures, not vehicles specified for the passenger. [IIT Kanpur Sanskrit text](https://heritage.iitk.ac.in/BRU/5.10.1)
+
+**Kauṣītaki 1.3–4 (Ṛgveda tradition):**
+
+> स एतं देवयानं पन्थानमासाद्याग्निलोकमागच्छति स वायुलोकं स वरुणलोकं स आदित्यलोकं स इन्द्रलोकं स प्रजापतिलोकं स ब्रह्मलोकम् ।
+> इन्द्रप्रजापती द्वारगोपौ ।
+> स आगच्छति विरजां नदीं तां मनसैवात्येति तत्सुकृतदुष्कृते धूनुते ।
+
+The itinerary names Agni, Vāyu, Varuṇa, Āditya, Indra, Prajāpati and Brahmaloka. Indra and Prajāpati are gatekeepers; Virajā is crossed by mind, with the shedding of merit and demerit. This is evidence of controlled access and a different mode of passage, not an assertion that a material chariot crosses this river. The Kauṣītaki sequence is explicitly harmonized by Vedānta below, not taken by itself as a metric map. [Original Sanskrit 1.3–4](https://www.upanishadgyanamrit.com/upanishad/kaushitaki)
+
+## 2. Brahmasūtra 4.2–4.3: an explicit ancient cross-text synthesis
+
+| Sūtra (by wording; numbering varies) | Connection established |
+|---|---|
+| रश्म्यनुसारी | The departing knower follows rays; 4.2.17. |
+| अर्चिरादिना तत्प्रथितेः | Devayāna begins with arciḥ; multiple vidyās share the known route (4.3.1). |
+| वायुमब्दादविशेषविशेषाभ्याम् | Vāyu is placed after the year, before the Sun (4.3.2). |
+| तटितोऽधि वरुणः सम्बन्धात् | Varuṇa is placed after lightning (4.3.3). |
+| आतिवाहिकास्तल्लिङ्गात् | Arciḥ and the other stages are conducting agents (4.3.4). |
+| उभयव्यामोहात्तत्सिद्धेः | The need for conductors is related to dependence after departure; separate sūtra in the Śṛṅgeri numbering. |
+| वैद्युतेनैव ततस्तच्छ्रुतेः | From lightning an amānava puruṣa leads the traveller onwards (4.3.5 or 6). |
+| कार्यं बादरिरस्य गत्युपपत्तेः | Bādari's locatable conditioned/created Brahman destination (4.3.6 or 7). |
+| कार्यात्यये तदध्यक्षेण सहातः परमभिधानात् | Progress with the ruler of that realm when it dissolves (4.3.9 or 10). |
+| परं जैमिनिर्मुख्यत्वात् | Jaimini's competing interpretation of the supreme Brahman as the destination (4.3.11 or 12). |
+| अप्रतीकालम्बनान्नयतीति बादरायण उभयधा च दोषात्तत्क्रतुश्च | Bādarāyaṇa distinguishes qualifications of the traveller; not every mode of worship yields the same itinerary. |
+
+**Śaṅkara, 4.3.2 — direct reference to the aperture of Bṛhadāraṇyaka 5.10.1:** the decisive evidence for placing Vāyu before Āditya is the Vāyu-given chariot-wheel-sized opening. He explicitly says the Kauṣītaki list in isolation is not decisive as a sequential ordering.
+
+**Śaṅkara, 4.3.4:** 
+
+> आतिवाहिका एवैते भवितुमर्हन्ति ।
+
+The text contrasts mere landmarks, places of enjoyment and guides, and selects guides (divinities identified with those stations). At the next stage the nonhuman conductor associated with lightning leads onward; Varuṇa and subsequent deities help by non-obstruction or assistance. Thus the travel support is active guidance, not merely passive geography.
+
+**Reconstructed sequence under Śaṅkara's harmonization:** arciḥ/Agni → day → bright fortnight → northward six months → year → Devaloka → Vāyu → Āditya → Candra → lightning → Varuṇa → Indra → Prajāpati → Brahmaloka. This is a directed theological itinerary compiled from Chāndogya 4.15/5.10, Bṛhadāraṇyaka 5.10/6.2 and Kauṣītaki 1.3. It is not a single original verse, a continuous spacecraft flight path, or a claim that each named time unit is an elapsed duration.
+
+**Śaṅkara, कार्यं बादरिः (4.3.6/7):** 
+
+> अस्य हि कार्यब्रह्मणो गन्तव्यत्वमुपपद्यते प्रदेशवत्त्वात् ।
+
+The conditioned Brahman is reachable because it has spatial location. The all-pervading supreme Brahman is not a second material point to which an ordinary journey applies. On कार्यात्यये he states that at the dissolution of kārya-Brahmaloka qualified inhabitants proceed with Hiraṇyagarbha to Viṣṇu's supreme state (क्रममुक्तिः). This is his explicit two-stage model. Śṛṅgeri's edition counts उभयव्यामोहात्तत्सिद्धेः separately; the Wikisource recension merges/omits the separate numbering; identify loci by wording.
+
+**Rāmānuja, Śrībhāṣya 4.3.4, 4.3.14:** the same query is whether stages are markers, enjoyment-grounds or conductors. His conclusion is that the route's agents conduct the qualified worshipper of supreme Brahman or the self understood as Brahman's (free from prakṛti), not merely the worshipper of Hiraṇyagarbha as a created entity. He reads Bādarāyaṇa's conclusion differently from Śaṅkara. Do not replace the Viśiṣṭādvaita destination with the Advaita's merely intermediate kārya-Brahmaloka.
+
+**Madhva, Aṇubhāṣya 4.5 (third pāda):**
+
+> अर्चिरादिपथा वायुं प्राप्य तेन जनार्दनम् ।
+> यान्त्युत्तमा नरोच्चाद्या ब्रह्मलोकात् सहाऽमुना ॥ ५ ॥
+
+Explicit Vāyu support and onward Janārdana destination from Brahmaloka are present. The Tattvamañjarī distinguishes the departing human's arciḥ route from the higher gods' entry route. This supports a relay model, not an equation of Vāyu with a propulsion machine.
+
+[Śaṅkara's Sanskrit Brahmasūtra Bhāṣya, Śṛṅgeri](https://www.advaitasharada.sringeri.net/read/brahmasutra-bhashya/4/) · [Alternate Sanskrit text](https://sa.wikisource.org/wiki/ब्रह्मसूत्रम्/चतुर्थः_अध्यायः/तृतीयः_पादः) · [Rāmānuja, Ātivāhikādhikaraṇa](https://srivaishnavan.com/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D-04-03-04-%E0%A4%86%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%A7/) · [Rāmānuja, Kāryādhikaraṇa](https://srivaishnavan.com/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D-04-03-05-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0/) · [Madhva and Tattvamañjarī, original Sanskrit](https://vishvasa.github.io/mAdhvam/tattvam/madhvaH/aNu-bhAShyam/02_tattvamanjarI/04_chaturtho-dhyAyaH/)
+
+## 3. Kūrma and Bhaviṣya Purāṇas: Brahmaloka is itself a gateway
+
+**Kūrma Purāṇa, Pūrvabhāga 1.42.4–11 (GRETIL; received 1.44.4–11).** Devanāgarī of the GRETIL text; editorial sandhi spacing normalized.
+
+> प्राजापत्यात् सत्यलोकः कोटिषट्केन संयुतः ।
+> अपुनर्मारकास्तत्र ब्रह्मलोकस्तु स स्मृतः ॥ ४ ॥
+> अत्र लोकगुरुर्ब्रह्मा विश्वात्मा विश्वतोमुखः ।
+> आस्ते स योगिभिर्नित्यं पीत्वा योगामृतं परम् ॥ ५ ॥
+> विशन्ति यतयः शान्ता नैष्ठिका ब्रह्मचारिणः ।
+> योगिनस्तापसाः सिद्धा जापकाः परमेष्ठिनम् ॥ ६ ॥
+> द्वारं तद्योगिनामेकं गच्छतां परमं पदम् ।
+> तत्र गत्वा न शोचन्ति स विष्णुः स च शंकरः ॥ ७ ॥
+> सूर्यकोटिप्रतीकाशं पुरं तस्य दुरासदम् ।
+> न मे वर्णयितुं शक्यं ज्वालामालासमाकुलम् ॥ ८ ॥
+> तत्र नारायणस्यापि भवनं ब्रह्मणः पुरे ।
+> शेते तत्र हरिः श्रीमान् मायी मायामयः परः ॥ ९ ॥
+> स विष्णुलोकः कथितः पुनरावृत्तिवर्जितः ।
+> यान्ति तत्र महात्मानो ये प्रपन्ना जनार्दनम् ॥ १० ॥
+> ऊर्ध्वं तद् ब्रह्मसदनात् पुरं ज्योतिर्मयं शुभम् ।
+> वह्निना च परिक्षिप्तं तत्रास्ते भगवान् भवः ॥ ११ ॥
+
+**Bhaviṣya Purāṇa, Madhyamaparvan 2.1.3.7 (alternate printed enumeration 17):**
+
+> द्वारं तु योगिनामेकं गच्छतां परमं पदम् ।
+> तत्र गत्वा न शोचंति स विष्णुः स च शंकरः ॥
+
+2.1.3.9 also places Nārāyaṇa's residence in Brahmā's city. This parallel is close enough to count as a textual parallel, not two statistically independent observations. The Bhaviṣya witness reads bhūrloka at 2.1.3.4 where Kūrma has satyaloka; its immediately succeeding Brahmaloka designation and the hierarchy identify the intended realm, but preserve the variant rather than silently changing it.
+
+**Direct consequence:** Brahmaloka is not necessarily the final endpoint. Kūrma's Brahmaloka houses Brahmā and a Nārāyaṇa residence, and is a gateway onward; a luminous Śiva residence is described above Brahmā's abode. This is not a statement that the Nārāyaṇa here is the extra-cosmic Kāraṇodakaśāyī form. Kūrma and Bhaviṣya do not identify their gateway with Gāyantikā.
+
+[GRETIL Kūrma 1.42](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) · [Received 1.44](https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/चतुश्चत्वारिंशत्तमोऽध्यायः) · [Bhaviṣya Sanskrit chapter 2.1.3](https://www.wisdomlib.org/hinduism/book/bhavishya-purana-sanskrit/d/doc1263995.html)
+
+## 4. Bhāgavata 2.2: a continuous yogic route across the upper celestial regions
+
+**Bhāgavata 2.2.23–26:**
+
+> योगेश्वराणां गतिमाहुरन्तर्बहिस्त्रिलोक्याः पवनान्तरात्मनाम् ।
+> न कर्मभिस्तां गतिमाप्नुवन्ति विद्यातपोयोगसमाधिभाजाम् ॥ २३ ॥
+> वैश्वानरं याति विहायसा गतः सुषुम्णया ब्रह्मपथेन शोचिषा ।
+> विधूतकल्कोऽथ हरेरुदस्तात् प्रयाति चक्रं नृप शैशुमारम् ॥ २४ ॥
+> तद्विश्वनाभिं त्वतिवर्त्य विष्णोरणीयसा विरजेनात्मनैकः ।
+> नमस्कृतं ब्रह्मविदामुपैति कल्पायुषो यद्विबुधा रमन्ते ॥ २५ ॥
+> अथो अनन्तस्य मुखानलेन दन्दह्यमानं स निरीक्ष्य विश्वम् ।
+> निर्याति सिद्धेश्वरजुष्टधिष्ण्यं यद्द्वैपरार्ध्यं तदु पारमेष्ठ्यम् ॥ २६ ॥
+
+The context (2.2.19–22) is yogic departure with mind and senses for those who intend cosmic travel. The route is luminous Suṣumṇā → Vaiśvānara → Śiśumāra → the kalpa-lived region (Maharloka in the traditional interpretation) → Brahmā's realm (Pārameṣṭhya, which endures two parārdhas). The same chapter 2.2.28–31 proceeds through element and subtle principles, culminating in a non-returning Bhagavatī gati.
+
+> एतां गतिं भागवतीं गतो यः स वै पुनर्नेह विषज्जतेऽङ्ग । (2.2.31, excerpt)
+
+The shift from ordinary body to subtle passage is explicit at 2.2.25, अणीयसा विरजेनात्मना. Read together with 5.23.1–3, the Śiśumāra pivot is associated with Dhruva. This is a Purāṇic parallel to the Upaniṣadic Suṣumṇā/Nāḍī and luminous Devayāna, not a source for a modern galactic coordinate. Śrīdhara's commentary on Bhāgavata 5.26.38 explicitly points to 2.2.24 as an earlier description of the subtle Upaniṣadic form.
+
+[Bhāgavata 2.2 Sanskrit](https://srimad-bhagavatam.vidhyamitra.com/2/2/) · [Bhāgavata 2.2.24 Sanskrit](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1241067.html) · [Śrīdhara on 5.26.38](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/26_naraka-varNanaM/)
+
+## 5. Comparison with the epic travel vehicle and support
+
+| Journey | Route or gateway | Vehicle / support | Return |
+|---|---|---|---|
+| Bṛhadāraṇyaka 3.3.2 Pārikṣitas | Narrow aperture; Śaṅkara: cosmic-shell opening beyond the Lokāloka-enclosed realm | Indra as Suparṇa hands them to Vāyu, who carries them within himself | No return narrated; sacrificial destination, not directly named Brahmaloka in mūla |
+| Chāndogya 8.6; BU 5.10; Kauṣītaki 1.3 | Solar gate; apertures; Virajā; Devayāna | Nāḍī, rays, Vāyu and ātivāhika divinities; amānava conductor | Postmortem non-return tradition |
+| Bhāgavata 2.2 | Suṣumṇā, Vaiśvānara, Śiśumāra, higher lokas | Subtle yogic self, not a conventional chariot | Progressive liberation, non-return |
+| Kūrma 1.42 and parallel Bhaviṣya 2.1.3 | Brahmaloka is a gateway to paramaṃ padam | Yoga, ascetic qualification and devotion | Higher Viṣṇuloka non-return |
+| Mahābhārata 5.109 (CE) | Northern Gāyantikā; Nara–Nārāyaṇa only beyond difficult place | Extraordinary eligibility; no vehicle specified for that specific crossing | No complete crossing-and-return account in this passage |
+| Harivaṃśa CE 102–104 | Stilled sea, mountain opening, darkness, radiance | Kṛṣṇa's horse-drawn chariot, Arjuna as driver; cakra clears darkness; Ś1 adds yogaśakti | Return is central to the narrative |
+| Bhāgavata 10.89.47–59 | Seven dvīpas, Lokāloka, dense darkness, radiance, causal waters, palace | Kṛṣṇa and Arjuna on chariot; Sudarśana clears path | Return with children |
+| Kakudmī, Bhāgavata 9.3 | Brahmaloka assembly, then Earth | Travel with Revatī; no speed or craft physics specified in this witness | Return after terrestrial yuga lapse |
+
+**Strongest defensible causal pattern:** eligibility → appropriate support/guide → passage through an otherwise restrictive threshold → realm reached → possible distinct onward stage. The Vedic passages are explicitly harmonized by the Vedānta commentators. The Harivaṃśa's shortening question and Ś1 yogaśakti variant support a comparison to exceptionally enabled travel, but the returned bodily travellers differ from the non-returning Vedic/yogic cases. Nīlakaṇṭha's गायन्तिका बिलविशेषः is a particular cavity, with a snow/perishing gloss, not a gravitational horizon. No classical commentator yet located equates this cavity, the solar gate, the shell aperture, Virajā and the chariot's mountain opening as one point.
+
+**Scope of commentary audit:** original excerpts verified here for Śaṅkara, Rāmānuja, Madhva and Tattvamañjarī, Śrīdhara, Viṣṇucitta and Viśvanātha (next section), as well as the earlier Nīlakaṇṭha and Raghūttama material retained above. The wider complete textual collation of Sureśvara, Ānandagiri, Raṅgarāmānuja, other Vedānta schools and remaining Mahābhārata/Bhāgavata commentaries is not claimed. The TTD Bhāgavata commentary volume was located, but OCR was too unreliable to assign all 2.2.24–31 clauses with confidence. No fabricated readings are supplied.
+
+---
+
+<a id="brahmaloka-position-audit"></a>
+
+# 7. Brahmaloka's reconstructed position — direct coordinate ladder and commentary variants
+
+## 1. Mahābhārata-first ordering retained
+
+Mahābhārata CE 1.1.117:
+
+> यदाश्रौषं नरनारायणौ तौ कृष्णार्जुनौ वदतो नारदस्य ।
+> अहं द्रष्टा ब्रह्मलोके सदेति तदा नाशंसे विजयाय संजय ॥
+
+CE 3.160.16–19 supplies the northern Mahāmeru summit, Pitāmaha's residence and, beyond it, luminous Viṣṇu's abode. In particular:
+
+> ब्रह्मणः सदनात्तस्य परं स्थानं प्रकाशते ।
+
+This is an explicit topological ordering; does not supply a distance from Meru's summit to Satyaloka or prove that the child-rescue palace was Brahmaloka. The Brahmā assembly on Meru in the epic and the upper Satyaloka in Purāṇic numerical cosmography must not be identified as the same geometric point without a text specifying that projection.
+
+[CE Ādi 1.1](https://ambuda.org/texts/mahabharatam/1.1) · [CE Vana 3.160](https://ambuda.org/texts/mahabharatam/3.160)
+
+## 2. Viṣṇu Purāṇa 2.7.12–15, 21–22: Satyaloka inside the Brahmāṇḍa
+
+**Critical text (Pathak edition, GRETIL; transliterated into Devanāgarī):**
+
+> ध्रुवादूर्ध्वं महर्लोको यत्र ते कल्पवासिनः ।
+> एकयोजनकोटी तु महर्लोकोऽभिधीयते ॥ १२ ॥
+> द्वे कोटी तु जनो लोको यत्र ते ब्रह्मणः सुताः ।
+> सनन्दनाद्याः कथिता मैत्रेयामलचेतसः ॥ १३ ॥
+> चतुर्गुणोत्तरे चोर्ध्वं जनलोकात्तपः स्मृतः ।
+> वैराजा यत्र ते देवाः स्थिता दाहविवर्जिताः ॥ १४ ॥
+> षड्गुणेन तपोलोकात्सत्यलोको विराजते ।
+> अपुनर्मारका यत्र ब्रह्मलोको हि स स्मृतः ॥ १५ ॥
+> एते सप्त मया लोका मैत्रेय कथितास्तव ।
+> पातालानि च सप्तैव ब्रह्माण्डस्यैष विस्तरः ॥ २१ ॥
+> एतदण्डकटाहेन तिर्यक्चोर्ध्वमधस्तथा ।
+> कपित्थस्य यथा बीजं सर्वतो वै समावृतम् ॥ २२ ॥
+
+This expressly locates the seven upper and seven lower realms **within** the egg's enclosing shell, above, below and laterally. Satyaloka = Brahmaloka; this finite realm is not by itself beyond Brahmāṇḍa. [Critical Sanskrit text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/vipce_au.htm)
+
+### Original commentaries resolve the multiplier base
+
+**Śrīdhara, Ātmaprakāśa on VP 2.7.14–15:**
+
+> जनलोकाच्चतुर्गुणोत्तरे अष्टकोट्युच्छ्रये आकाशे व्याप्तस्तपोलोकः स्मृतः ।
+> जनलोकापेक्षयैव षड्गुणेन द्वादशकोट्युच्छ्रयेण तपोलोकादनन्तरं सत्यलोकः । न तु तपोलोकापेक्षयेति मन्तव्यम् ।
+> सत्यलोक एव कक्षाभेदेन ब्रह्मधिष्ण्यात् परं वैकुण्ठलोकादि ज्ञेयम् ।
+> एवञ्च भूतलादूर्द्ध्वं पञ्चदशलक्षोत्तरं त्रयोविंशतिकोटयो भवन्ति ।
+
+Thus he uses the Janaloka two-crore measure as the common multiplier base: four × two = eight crore; six × two = twelve crore (not six × eight). He specifically rejects 48 crore because Brahmāṇḍa would lack room. The explicit phrase कक्षाभेदेन distinguishes an internal Vaikuṇṭha region beyond Brahmā's seat within Satyaloka. His total from bhūtala is 23 crore + 15 lakh = **231,500,000 yojanas**.
+
+**Viṣṇucitta, Viṣṇucittīya on VP 2.7.14–15:**
+
+> कोटिद्वयं प्रकृत्योक्तत्वाज्जनलोकादष्टकोट्युत्तरे व्योम्नि तपः ।
+> षड्गुणेनेत्यत्रापि तपसो द्वादशकोट्युच्छ्राये सत्यम् ।
+
+This confirms eight and twelve crore respectively. His further note treats the measures of intervening space and the loka's vertical extent together (not necessarily point-to-point altitude). His 2.7.15 commentary explicitly invokes the Upaniṣadic non-return of Brahmaloka attainments and the departure with Brahmā at the end of his term. This is a direct Purāṇa-commentary-to-Upaniṣad link.
+
+[Śrīdhara and Viṣṇucitta's Sanskrit commentaries side by side](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/shrIdhara-viShNu-chittau/2/07_bhUr-bhuvAdi-saptordhva-lokAnAM_varNa/) · [Wilson–Hall 1865 note on alternate 48-crore reading](https://prajnaquest.fr/downloads/BookofDzyan/Sanskrit%20Hindu%20Texts/vishnu_purana_vol_two_1865_eng.pdf#page=116)
+
+| Region | Increment (yojanas), Śrīdhara / Viṣṇucitta | Cumulative above Dhruva | Cumulative above bhūtala, Śrīdhara |
+|---|---:|---:|---:|
+| Dhruva | — | 0 | 1,500,000 |
+| Maharloka | 10,000,000 | 10,000,000 | 11,500,000 |
+| Janaloka | 20,000,000 | 30,000,000 | 31,500,000 |
+| Tapoloka | 80,000,000 | 110,000,000 | 111,500,000 |
+| Satyaloka / Brahmaloka | 120,000,000 | 230,000,000 | 231,500,000 |
+
+This is the cumulative axial reading explicitly supported by Śrīdhara's total. A recursive 6 × 8 crore reading yields 590,000,000 above Dhruva under the same summation; Hall reports a 48-crore interpretation, but the presently verified original Sanskrit Śrīdhara and Viṣṇucitta reject it. Preserve as a rejected alternative, not a second adopted coordinate.
+
+## 3. Viśvanātha Cakravartī on Bhāgavata 5.23.9 — full positional closure
+
+The commentary gives an independently constructed ladder using the Viṣṇu Purāṇa's upper-loka increments and Bhāgavata's Sun-to-Dhruva scale.
+
+> अत्र सूर्यमण्डलादष्टत्रिंशल्लक्षे ध्रुवः । ध्रुवात्कोटियोजने महर्लोकः, महर्लोकात्कोटिद्वये जनलोकः, जनलोकात्कोट्यष्टके तपोलोकः, तपोलोकाद्द्वादशकोटिषु सत्यलोकः ।
+> एवं सूर्यात्सत्यलोकपर्यन्तमष्टत्रिंशल्लक्षोत्तरत्रयोविंशतिकोट्यः सत्यलोकाद्द्विषष्टिलक्षोत्तरायां कोटौ वैकुण्ठस्थतोऽण्डगोलक इति श्रीविष्णुपुराणे दर्शितया दृशा सूर्यात्पञ्चविंशतौ कोटिषु कटाहः ।
+> एवं सूर्याल्लक्षे भूतलं ... एवं मिलित्वा ऊर्ध्वाधःपञ्चाशत्कोटिप्रमाणमण्डगोलकमिति ॥
+
+Excerpted original commentary, normalized spacing; the compound वैकुण्ठस्थतोऽण्डगोलक is retained as displayed and not silently emended. Separate Vaikuṇṭha position beyond the Brahmā seat is supported independently by Śrīdhara and Kūrma, but the exact Vaikuṇṭha radius within Viśvanātha's sentence requires scan collation. The arithmetic of the Satyaloka-to-shell interval is clear independent of that compound. [Original Viśvanātha on Bhāgavata 5.23.9](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/23_shishumAra-saMsthAnam/)
+
+Set z = 0 at the Sun's axial reference plane in this commentary, positive upwards. This is a reconstructed textual coordinate, not a modern heliocentric Cartesian position. Keep the working conversion fixed at 14.6 km/yojana.
+
+| Node | z (yojanas) | Increment since previous upper node | z (km) |
+|---|---:|---:|---:|
+| Lower egg shell | -250,000,000 | — | -3,650,000,000 |
+| Garbhodaka upper boundary | -200,000 | — | -2,920,000 |
+| Bhūtala | -100,000 | — | -1,460,000 |
+| Sun reference | 0 | — | 0 |
+| Dhruva | 3,800,000 | 3,800,000 | 55,480,000 |
+| Maharloka | 13,800,000 | 10,000,000 | 201,480,000 |
+| Janaloka | 33,800,000 | 20,000,000 | 493,480,000 |
+| Tapoloka | 113,800,000 | 80,000,000 | 1,661,480,000 |
+| Satyaloka / Brahmaloka | 233,800,000 | 120,000,000 | 3,413,480,000 |
+| Upper egg shell | 250,000,000 | 16,200,000 | 3,650,000,000 |
+
+Closure: 3,800,000 + 10,000,000 + 20,000,000 + 80,000,000 + 120,000,000 + 16,200,000 = 250,000,000. Upper + lower extent = 500,000,000. Garbhodaka vertical extent = 249,800,000. Brahmaloka is 93.52% of the Sun-to-upper-shell axial extent; remaining 6.48% is **16.2 million yojanas** = 236,520,000 km under the frozen conversion. Its axial distance above Dhruva is 230,000,000 yojanas = 3,358,000,000 km. The 2.4-million-yojana difference in Dhruva elevation above the Sun relative to the VP 2.7 ladder is a source-model difference, not a rounding error.
+
+## 4. Kūrma and Bhaviṣya alternative upper-loka scales
+
+Kūrma 1.42.1–4 (received 44.1–4) uses one crore for Maharloka, two crore for Janaloka, three crore for Tapoloka (ज(न)लोकात् तपोलोकः कोटित्रयसमन्वितः), six crore for Satyaloka from Prājāpatya. The GRETIL jalokāt transmission is preserved as an uncertain/abridged reading; the parallel Bhaviṣya 2.1.3.3 gives janalokāt explicitly. Under the conditional successive-step interpretation, treating Prājāpatya as the preceding Tapoloka, the total is 12 crore above Dhruva. The terms vistṛta/ātmaka can express extents; the model is not automatically equivalent to Śrīdhara's interval-plus-extent approach. The Bhaviṣya parallel 2.1.3.4 reads bhūrloka (not satyaloka) but calls that region Brahmaloka. An alternate printed OCR has conflicting numeral in that line; do not establish the alternative number from OCR alone.
+
+| Textual model | Dhruva → Brahmaloka (yojanas) | Interpretation |
+|---|---:|---|
+| VP with Śrīdhara, Viṣṇucitta | 230,000,000 | Adopted within this model, common Janaloka base |
+| Bhāgavata with Viśvanātha | 230,000,000 | Explicit, plus its own solar reference |
+| Kūrma/Bhaviṣya | 120,000,000 | Conditional cumulative model; extents and Prājāpatya antecedent not fully resolved |
+| Recursive 6 × 8 crore alternative | 590,000,000 | Rejected by Śrīdhara's room-within-egg test |
+
+## 5. Relative position of Lokāloka, Meru and the three Viṣṇu forms
+
+Viṣṇu Purāṇa 2.8.90 places the northern solar Devayāna north of Nāgavīthī and south of the Seven Sages:
+
+> नागवीथ्युत्तरं यच्च सप्तर्षिभ्यश्च दक्षिणम् ।
+> उत्तरः सवितुः पन्था देवयानस्तु स स्मृतः ॥
+
+2.8.98 identifies the luminous Viṣṇu station with the region in which Dhruva abides above/north of the seers:
+
+> ऊर्ध्वोत्तरमृषिभ्यस्तु ध्रुवो यत्र व्यवस्थितः ।
+> एतद्विष्णुपदं दिव्यं तृतीयं व्योम्नि भास्वरम् ॥
+
+These passages tie the northern celestial route to the Dhruva region, not its identification with a particular modern galaxy. VP 2.8.96 limits the stated fruit of Aśvamedha to the cosmic dissolution of the three worlds in that passage; thus BU 3.3.2's sacrificial travellers cannot simply be identified with absolutely liberated, non-returning yogins. [Critical Sanskrit 2.8](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/vipce_au.htm)
+
+The earlier Lokāloka radial cross-section (Bhāgavata 5.20.34–43) and this axial model are complementary only as abstract coordinate constraints. The quoted Viśvanātha ladder fixes z positions, not x, y, azimuth, portal radius or the trajectory crossing from a radial Lokāloka barrier to the axial Satyaloka. Keep the existing 3D reconstruction free of speculative points.
+
+- Meru: earth-plane/northern sacred axis landmark in its respective model; epic Brahmā's assembly at summit; no identity proof with axial Satyaloka.
+- Dhruva/Śiśumāra: pivot/support of the lights; a named ascent stage below Maharloka; not itself Brahmaloka.
+- Lokāloka: boundary of illuminated loka in its radial description, distinct from the enclosing shell; no compulsory crossing on the axial Devayāna is stated.
+- Garbhodakaśāyī: internal cosmic waters; Viśvanātha's explicit water extent is below the solar reference. The Brahmā lotus and upper realm relation are not proof of a straight geometric stem length.
+- Kṣīrodakaśāyī: earlier Śvetadvīpa/ambient inner presence witnesses remain; no justified equation of this Viṣṇu form with Dhruva, central black hole or the extra-cosmic palace. The term Viṣṇupada is not alone a specific Puruṣa identification.
+- Kāraṇodakaśāyī: outside the individual cosmic egg in the causal-water/many-eggs tradition. Arjuna's rescue ends at the narrative Mahāviṣṇu palace beyond darkness; do not equate this destination with Satyaloka simply because Nārada sees Nara–Nārāyaṇa there in the epic.
+
+**Result:** the location of Brahmaloka *inside* the egg, above Dhruva/Maharloka/Janaloka/Tapoloka, and still below the shell is now fixed within these commentary models. The relation Brahmaloka → further qualified passage is independently explicit. No original Sanskrit or commentary verified here gives a unique Earth-based astronomical distance, exact Gāyantikā-to-shell connection, metric tensor or physical portal geometry. The previous science and independent Kakudmī clocks remain unchanged. A wormhole analogy may describe a connected threshold network, not establish the technology or identity of any astronomical object.
+
+---
+
 # Modern science and cross-text synthesis
 
 This section compares physical models against the textual constraints. A match in imagery is not a match in geometry, causal structure or measured quantities. Arjuna and Kakudmī are treated as independent observations within their respective narratives, rather than two measurements of the same hypothetical object.
