@@ -1,0 +1,78 @@
+"""Validate the static atlas in Chromium. Set CHROMIUM to a custom executable if needed."""
+import os
+import re
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent
+url = (ROOT / 'index.html').as_uri()
+errors = []
+with sync_playwright() as p:
+    browser = p.chromium.launch(executable_path=os.getenv("CHROMIUM"),
+                                args=['--disable-gpu','--no-zygote','--disable-software-rasterizer'])
+    page=browser.new_page()
+    page.set_default_timeout(4000)
+    page.on('pageerror',lambda err:errors.append(str(err)))
+    page.on('request',lambda r:errors.append(r.url) if r.url.startswith('http') else None)
+    page.goto(url)
+    page.wait_for_selector('body.ready')
+    ids=page.locator('[id]').evaluate_all('es => es.map(e=>e.id)')
+    assert len(ids)==len(set(ids))
+    anchors=page.locator('a[href^="#"]').evaluate_all('es=>es.map(e=>e.hash.slice(1))')
+    assert not set(anchors)-set(ids)
+    pages=page.locator('.page').evaluate_all('es=>es.map(e=>e.id)')
+    assert len(pages)==11
+    for key, n in [('chapter-2-3',36),('chapter-6-1-22',53)]:
+        rows=page.locator(f'#{key} tbody tr td:first-child').all_text_contents()
+        coverage=set()
+        for row in rows:
+            vals=list(map(int,re.findall(r'\d+',row)))
+            coverage.update(range(vals[0],vals[-1]+1))
+        assert coverage==set(range(1,n+1))
+    for width in [320,390,768,1024,1440]:
+        page.set_viewport_size({'width':width,'height':820})
+        for name in pages:
+            page.evaluate('s => location.hash=s',name)
+            page.wait_for_selector('#'+name+':visible')
+            assert page.locator('.page:visible').count()==1
+            assert page.locator('.links [aria-current=page]').get_attribute('href')=='#'+name
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'), (width,name)
+            assert page.evaluate('document.querySelector(".page:not([hidden])").getBoundingClientRect().top >= document.querySelector(".top").getBoundingClientRect().bottom-1'),(width,name)
+    page.locator('#search').fill('vyasa')
+    page.locator('#search').press('Enter')
+    page.wait_for_selector('#counts:visible')
+    page.select_option('#counts select','Texts')
+    assert page.locator('#counts tbody tr:visible').count()==2
+    page.fill('#counts input','Bharata')
+    assert page.locator('#counts tbody tr:visible').count()==1
+    page.click('#counts tbody tr:visible a')
+    page.wait_for_selector('#yv-6-1-22-26:target:visible')
+    assert page.locator('tr:target').count()==1
+    assert page.evaluate('document.querySelector("tr:target").getBoundingClientRect().top>50')
+    page.reload()
+    page.wait_for_selector("tr:target")
+    assert page.evaluate('document.querySelector("tr:target").getBoundingClientRect().top>50')
+    page.fill('#chapter-6-1-22 input' ,'nonexistentstring')
+    assert page.locator('#chapter-6-1-22 tbody tr:visible').count()==0
+    page.click('#chapter-6-1-22 .filters button')
+    assert page.locator('#chapter-6-1-22 tbody tr:visible').count()==22
+    page.click('#toggle')
+    assert not page.locator('.rail').is_visible()
+    page.click('#toggle')
+    page.set_viewport_size({'width':390,'height':820})
+    page.click('#mobile')
+    page.fill('#search','gender')
+    page.click('.links a[href="#gender"]')
+    page.wait_for_selector('#gender:visible')
+    assert not page.locator('#nav').is_visible()
+    page.emulate_media(media='print')
+    assert not page.locator('.top').is_visible()
+    assert page.locator('.page:visible').count()==1
+    assert len(page.pdf(format="A4"))>5000
+    assert not errors,errors
+    plain=browser.new_page(java_script_enabled=False)
+    plain.goto(url)
+    assert plain.locator('.page:visible').count()==11
+    assert plain.locator('tbody tr').count()==63
+    browser.close()
+    print(f'Passed 11 sections at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')

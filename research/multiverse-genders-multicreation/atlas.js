@@ -1,0 +1,121 @@
+(() => {
+  const el = id => document.getElementById(id)
+  const all = (sel,root = document) => [...root.querySelectorAll(sel)]
+  const pages = all('.page')
+  const links = all('.links a')
+  const rail = document.querySelector('.rail')
+  const search = el('search')
+  const normalize = value => value.toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g,'').replace(/[०-९]/g,d=>d.charCodeAt(0)-2406)
+      .replace(/sh/g,'s').replace(/\s+/g,' ').trim()
+  const setPanel = (btn,open) => {
+    btn.setAttribute('aria-expanded', String(open))
+    el(btn.getAttribute('aria-controls')).hidden = !open
+  }
+  all('.group button').forEach(btn=>btn.onclick=()=>setPanel(btn,btn.getAttribute('aria-expanded')!=='true'))
+  const topics = links.map((a,i) => normalize([a.textContent,a.dataset.keywords,pages[i].querySelector('h1').textContent].join(' ')))
+  function findTopics(){
+    const words = normalize(search.value).split(' ')
+    links.forEach((a,i)=>a.hidden = !words.every(w=>topics[i].includes(w)))
+    all('.group').forEach(g=>{
+      g.hidden=!g.querySelector('a:not([hidden])')
+      if(!g.hidden) setPanel(g.querySelector('button'),true)
+    })
+    el('empty').hidden = links.some(a=>!a.hidden)
+  }
+  search.oninput = findTopics
+  search.onkeydown = e=>{
+    if(e.key==='Enter') links.find(a=>!a.hidden)?.click()
+    if(e.key==='Escape'){ search.value='';findTopics() }
+  }
+  el('reset').onclick=()=>{search.value='';findTopics();search.focus()}
+  function menu(open){
+    rail.classList.toggle('open',open)
+    el('mobile').setAttribute('aria-expanded',String(open))
+    if(!open) rail.scrollTop=0
+  }
+  el('mobile').onclick = () => menu(!rail.classList.contains('open'))
+  el('toggle').onclick = () => {
+    const compact = el('shell').classList.toggle('compact')
+    el('toggle').setAttribute('aria-expanded',String(!compact))
+  }
+  document.addEventListener('keydown', e=>{
+    if(e.key==='Escape' && rail.classList.contains('open')){menu(false);el('mobile').focus()}
+  })
+  const reset = {}
+  all('.filters').forEach(box=>{
+    const page = box.closest('.page')
+    const rows = all('tbody tr',page)
+    const query = box.querySelector('input')
+    const type = box.querySelector('select')
+    const data = rows.map(tr=>normalize(tr.textContent))
+    function filter(){
+      let shown=0
+      let words=normalize(query.value).split(' ')
+      rows.forEach((row,i)=>{
+        row.hidden = !words.every(w=>data[i].includes(w)) || !!(type && type.value && row.dataset.kind!==type.value)
+        if(!row.hidden) shown++
+      })
+      box.querySelector('output').textContent = shown ? shown+' of '+rows.length+' rows' : 'No matches. Try another term.'
+    }
+    query.oninput=filter
+    if(type)type.onchange=filter
+    reset[page.id]=()=>{query.value=''; if(type)type.value='';filter()}
+    box.querySelector('button').onclick=()=>{reset[page.id]();query.focus()}
+    filter()
+  })
+  let current
+  function progress(){
+    const max = document.documentElement.scrollHeight-innerHeight
+    el('progress').style.width = (max>0 ? Math.min(100,Math.max(0,100*scrollY/max)):100)+'%'
+  }
+  function route(focus=true){
+    const hash=location.hash.slice(1)
+    const target=el(hash)
+    const page=target?.closest('.page')||pages[0]
+    const i=pages.indexOf(page)
+    if(search.value){search.value='';findTopics()}
+    menu(false)
+    pages.forEach(p=>p.hidden=(p!==page))
+    links.forEach(a=>a.removeAttribute('aria-current'))
+    const a=links[i]
+    a.setAttribute('aria-current','page')
+    const btn=a.closest('.group').querySelector('button')
+    setPanel(btn,true)
+    el('crumb').textContent=btn.textContent+' / '+a.textContent
+    document.title=a.textContent+' · Yoga Vāsiṣṭha | Research Papers'
+    if(target && target!==page && target.closest('.page')){
+      reset[page.id]?.()
+      target.scrollIntoView({block:'center'})
+    }else window.scrollTo(0,0)
+    if(focus)el('reading').focus({preventScroll:true})
+    if(matchMedia('(min-width:901px)').matches && (a.getBoundingClientRect().bottom>innerHeight||a.getBoundingClientRect().top<0)){
+      rail.scrollTop+=a.getBoundingClientRect().top-innerHeight/2
+    }
+    current=target?.closest('.page') ? target.id : page.id
+    progress()
+  }
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]')
+    if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+    if(a.classList.contains('skip')){e.preventDefault();menu(false);el('reading').focus();return}
+    if(a.hash===location.hash){e.preventDefault();route()}
+  })
+  window.addEventListener('hashchange',()=>route())
+  window.addEventListener('scroll',progress,{passive:true})
+  window.addEventListener('resize',progress)
+  let clear
+  el('copy').onclick = async ()=>{
+    const address = (location.protocol==='file:'?'@@LIVE@@':location.href.split('#')[0])+'#'+current
+    try{
+      await navigator.clipboard.writeText(address)
+      el('notice').textContent='Section link copied'
+      clearTimeout(clear)
+      clear=setTimeout(()=>el('notice').textContent='',1900)
+    }catch{window.prompt('Copy this section link',address)}
+  }
+  el('print').onclick=()=>window.print()
+  document.body.classList.add('ready')
+  if(!location.hash)try{history.replaceState(null,'','#overview')}catch{}
+  route(false)
+})()

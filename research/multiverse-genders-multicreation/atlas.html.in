@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#213c34">
+<meta name="description" content="Explore worlds within worlds, gender transformation and the return of epic stories in the Yoga Vāsiṣṭha. Compare 89 verses with the Mokṣopāya and shorter recension.">
+<title>Worlds and lives in the Yoga Vāsiṣṭha | Research Papers</title>
+<style>
+@@STYLE@@
+</style>
+</head>
+<body>
+<a class="skip" href="#reading">Skip to the study</a>
+<div class="shell" id="shell">
+<aside class="rail" aria-label="Study navigation">
+  <div class="brandrow">
+    <a class="logo" href="#overview"><span class="monogram" lang="sa">यो</span><span><b>Yoga Vāsiṣṭha</b><small>Research atlas</small></span></a>
+    <button id="mobile" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  </div>
+  <nav id="nav">
+    <label for="search" class="caption">Find a topic</label>
+    <input id="search" type="search" placeholder="e.g. Vyāsa, gender, 2.3" autocomplete="off">
+    @@NAV@@
+    <p id="empty" role="status" hidden>No matching topic. <button class="text" id="reset">Clear search</button></p>
+    <footer>30 Dec 2026 · Textual study<br>
+    <a href="https://jayakumarpommala.github.io/ResearchPapers/#overview">ResearchPapers</a> · <a href="@@SOURCE@@">Source branch</a></footer>
+  </nav>
+</aside>
+<div class="content">
+ <header class="top">
+  <div id="crumb">Start here / Overview</div>
+  <div class="actions">
+   <button id="toggle" aria-expanded="true" aria-controls="nav"><svg aria-hidden="true" width="15" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="14" height="12" rx="1.7"/><path d="M6 1v12"/></svg> Sidebar</button>
+   <button id="copy">Copy link</button>
+   <button id="print">Print</button>
+  </div>
+  <div class="track" aria-hidden="true"><div id="progress"></div></div>
+ </header>
+ <main id="reading" tabindex="-1">
+ @@PAGES@@
+ </main>
+</div>
+</div>
+<div id="notice" role="status"></div>
+<script>
+@@SCRIPT@@
+</script>
+</body></html>
