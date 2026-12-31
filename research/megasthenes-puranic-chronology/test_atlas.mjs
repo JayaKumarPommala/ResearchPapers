@@ -52,7 +52,7 @@ check('R07 river and commentary filters',()=>{ids.get('r07RiverSearch').value='V
 check('Historical Association navigation and sources',()=>{
   assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),9);
   assert.equal(run("pages.find(p=>p.id==='sam-lineage').group"),'Historical Association');
-  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,10);
+  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,9);
   assert.match(html,/PROVISIONAL_GENEALOGICAL_LINK/);
   assert.equal(run('haTexts.length'),82);
   assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),82);
@@ -122,5 +122,19 @@ check('Alternative numbers and parallel copies',()=>{
   assert.match(ids.get('hAbydos').innerHTML,/δεούσαις/);
   assert.match(ids.get('hEgyptAdjacent').innerHTML,/⸮⸢7⸣/);
   assert.ok(run("haGroupsData.every(x=>x.passages.split('|').every(k=>haTexts.some(t=>t.locus===k)))"));
+});
+
+
+check('Reconstructed family tree and direct link',()=>{
+ const tree=ids.get('reconstructed-family-tree');
+ let scrolled=false;
+ tree.scrollIntoView=()=>{scrolled=true};
+ location.hash='#reconstructed-family-tree';run('navigate()');
+ assert.equal(run('active'),'sam-lineage');
+ assert.ok(scrolled);
+ const markup=html.split('id="reconstructed-family-tree"')[1].split('</section>')[0];
+ assert.match(markup,/2\. Reconstructed family tree/);
+ for(const name of ['Pratīpa','Śantanu','Bāhlīka','Somadatta','Bhūriśravas','Unnamed princess','Narīmān','Sām','Zāl','Rostam','Farāmarz'])assert.ok(markup.split('class="bt-sr"')[0].includes(name),name);
+ assert.ok(markup.includes('bt-proposed')&&markup.includes('King of Balkh?'));
 });
 console.log('All static-atlas contract tests passed.');
