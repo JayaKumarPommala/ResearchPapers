@@ -409,6 +409,136 @@ The condition r ≥ R(wall) is necessary under that radial projection, not suffi
 
 ---
 
+# Arjuna travel operations — vehicle, vidyā and accessibility audit
+
+## 1. Indra's chariot: access, motion and optical constraints
+
+Mahābhārata CE 3.43.14–20 separates authorization, eligibility, operating procedure and travel. Indra orders Mātali to transport Arjuna and promises his return. Arjuna says that a person without tapas cannot even see or touch this ratha, let alone mount it (3.43.17), waits for Mātali to board and steady the horses (3.43.18–19), bathes and performs japa (3.43.20). These acts are prerequisites in the narrative, not a demonstrated source of traction. The vehicle is explicitly driven with reins.
+
+> नातप्ततपसा शक्य एष दिव्यो महारथः ।
+> द्रष्टुं वाप्यथ वा स्प्रष्टुमारोढुं कुत एव तु ॥ ३.४३.१७ ॥
+
+> ततोऽर्जुनो हृष्टमना गङ्गायामाप्लुतः शुचिः ।
+> जजाप जप्यं कौन्तेयो विधिवत्कुरुनन्दनः ॥ ३.४३.२० ॥
+
+At 3.43.27–31 Arjuna ascends (ऊर्ध्वम्), proceeds beyond the ordinary terrestrial line of sight and sees the sites appearing as stars from Earth. The text explicitly attributes their apparently small size to remoteness, while treating the inhabitants and their self-luminous abodes within the epic's religious cosmology.
+
+> तारारूपाणि यानीह दृश्यन्ते द्युतिमन्ति वै ।
+> दीपवद्विप्रकृष्टत्वादणूनि सुमहान्त्यपि ॥ ३.४३.३० ॥
+
+Southern Kumbhakonam 3.42.33 has आकाशे विप्रकृष्टत्वात्तनूनि सुमहान्त्यपि, while the Palimaru reading preserves दीपवद् ... अणूनि. The separately printed anonymous ṭīkā gives विप्रकृष्टत्वात् दूरत्वात् and सुमहान्त्यपि तनूनि सूक्ष्माणि दृश्यन्ते; at 3.42.34 it glosses धिष्ण्येषु स्थानेषु. Thus apparent smallness due to distance is a direct commentarial interpretation. It does not identify the stars with modern stellar objects of known diameter. For an ideal circular object, angular diameter θ = 2 arctan(s/2d); no θ or physical size s is supplied, so neither d nor a galactic coordinate can be calculated. This is independent of the 3.164.33 bodily-ascent testimony.
+
+Sources: [CE 3.43](https://ambuda.org/texts/mahabharatam/3.43) · [Southern text and anonymous ṭīkā](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/05_indralokAbhigamanaparva/01_svarvRttAntam/042_arjunasya_svargaprasthAnam/) · [CE 3.164](https://ambuda.org/texts/mahabharatam/3.164)
+
+## 2. New independent control: Mātali's chariot after Indraloka
+
+Do not stop the investigation at Amarāvatī. CE 3.165.10–15 identifies a destination in the ocean's interior (समुद्रकुक्षिमाश्रित्य), and Indra gives Arjuna a luminous horse-yoked chariot with Mātali, explicitly the conveyance formerly used by Indra. CE 3.169.23 also reports ten thousand horses with peacock-like appearance, matching the number given in 3.43.7; this supports a common Indra-chariot class, not a serial number or engineering blueprint.
+
+> ततो मातलिसंयुक्तं मयूरसमरोमभिः ।
+> हयैरुपेतं प्रादान्मे रथं दिव्यं महाप्रभम् ॥ ३.१६५.१२ ॥
+
+CE 3.166.1–7 describes a sea with ships, waves, animals and gems, then crossing it and Mātali descending to the ground. The received Ganguli English rendering of the corresponding chapter 168 differs at the descent; keep CE पृथिवीतले as the surface/ground reading and do not infer a literal undersea cabin. No Purāṇic cosmic-ocean name is given.
+
+> तत्रैव मातलिस्तूर्णं निपत्य पृथिवीतले ।
+> नादयन्रथघोषेण तत्पुरं समुपाद्रवत् ॥ ३.१६६.७ ॥
+
+In CE 3.168.13–16, darkness follows a māyā-produced disturbance: the horses turn away, Mātali falters, his golden whip falls and he cannot see Arjuna. At 3.168.24–28 Arjuna counters the māyā; light returns intermittently and Mātali resumes motion with controlled horses when light is available.
+
+> तमसा संवृते लोके घोरेण परुषेण च ।
+> तुरगा विमुखाश्चासन्प्रास्खलच्चापि मातलिः ॥ ३.१६८.१४ ॥
+
+> सुसंगृहीतैर्हरिभिः प्रकाशे सति मातलिः ।
+> व्यचरत्स्यन्दनाग्र्येण संग्रामे लोमहर्षणे ॥ ३.१६८.२८ ॥
+
+CE 3.169.6–11 describes horses rising into the sky when terrestrial movement becomes blocked, followed by a renewed obstruction at the wheels and horses. At 3.169.19 the horses, chariot, driver and Arjuna are reported unharmed at that stage. This is a bounded narrative observation, not proof of invulnerability or inertia cancellation.
+
+This is a powerful comparison with Bhāgavata 10.89.48–51 and Harivaṃśa 103.20–23: a divine vehicle is not automatically sufficient to traverse darkness. The cause of the darkness is not identical across the accounts; the Nivātakavaca episode specifically invokes māyā. Consequently loss of course and restoration of travel are not unique identifiers of a black hole or cosmic edge.
+
+Sources: [CE 3.165](https://ambuda.org/texts/mahabharatam/3.165) · [CE 3.166](https://ambuda.org/texts/mahabharatam/3.166) · [CE 3.168](https://ambuda.org/texts/mahabharatam/3.168) · [CE 3.169](https://ambuda.org/texts/mahabharatam/3.169)
+
+## 3. Hiraṇyapura — distinguish a moving city from the vehicle
+
+On the return from the Nivātakavaca episode, Arjuna sees Hiraṇyapura (CE 3.170.1–15), explicitly called कामचरं / खचरं पुरम्: a city moving at will/in the sky. Mātali carries him toward it using the divine horse-yoked ratha (3.170.15). Brahmā's boon is stated for the moving city (3.170.6–10, 23) and is not a mechanical description.
+
+> उवाह मां ततः शीघ्रं हिरण्यपुरमन्तिकात् ।
+> रथेन तेन दिव्येन हरियुक्तेन मातलिः ॥ ३.१७०.१५ ॥
+
+> अन्तर्भूमौ निपतितं पुनरूर्ध्वं प्रतिष्ठते ।
+> पुनस्तिर्यक्प्रयात्याशु पुनरप्सु निमज्जति ॥ ३.१७०.२४ ॥
+
+The subject of the second verse is the city, not Mātali's chariot: the city goes into the ground, rises, moves laterally and submerges in water. Amarāvatī is a comparison for its appearance (3.170.25), not its identity. These are qualitatively different movement modes; no orbital period, propulsion force or dimensions are given. CE 3.171.9–10 then records five years of residence at Indra's abode and reunion at Gandhamādana.
+
+Sources: [CE 3.170](https://ambuda.org/texts/mahabharatam/3.170) · [CE 3.171](https://ambuda.org/texts/mahabharatam/3.171)
+
+## 4. Vaiṣṇavī Vidyā — exact witness classification
+
+> एवं शपति विप्रर्षौ विद्यामास्थाय फाल्गुनः ।
+> ययौ संयमनीमाशु यत्रास्ते भगवान्यमः ॥ भा. १०.८९.४२ ॥
+
+> एवं शपति विप्रर्षौ विद्यामास्थाय वैष्णवीम् ।
+> ययौ संयमिनीं वीरो यत्रास्ते भगवान्यमः ॥ हरिवंश *११२७.७–८ ॥
+
+The Bhāgavata root text uses vidyām āsthāya and āśu (rapidly); no mantra syllables, chariot, body-abandonment or measured transit interval is given. The Harivaṃśa explicitly qualifies this vidyā as Vaiṣṇavī in CE apparatus *1127:7–8, after 102.20a. GRETIL lists K1 (marginal, second hand), D1/D2/D5, Bombay and Poona editions, and G(ed.) for the insertion. The received Viṣṇuparvan 2.112.23 also has it; the constituted CE skips that preliminary search. Some online editions inline the star material with 102.20: do not count it as a constituted CE verse. The next directional list reads vāyavyāṃ in the GRETIL apparatus, udīcīṃ in the checked received Wikisource; retain that distinction.
+
+Vidyā is a distinct travel mode, not an established substitute for the chariot in the subsequent route. Arjuna's independent search fails at finding the child, but the root passage does not name every limit of the vidyā or state that it cannot cross Lokāloka. The formula and its operation remain unknown. The catalogue lists many commentators for this verse; verse-specific classical glosses were not independently recovered in this pass and are not invented or inferred from the modern translation.
+
+Sources: [Bhāgavata 10.89.42](https://vedabase.io/en/library/sb/10/89/42/) · [GRETIL CE apparatus *1127](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm) · [Received 2.112](https://sa.wikisource.org/wiki/हरिवंशपुराणम्/पर्व_२_(विष्णुपर्व)/अध्यायः_११२) · [Source and commentary catalogue](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.10.89.42)
+
+## 5. A same-Purāṇa spatial constraint: Saṃyamanī to Aindrī
+
+Bhāgavata 10.89.42–43 explicitly places Saṃyamanī before Aindrī in Arjuna's search. Bhāgavata 5.21.7 separately names Saṃyamanī as Yama's southern city and identifies the eastern Aindrī city as Devadhānī; Nimlocanī (Varuṇa) lies west and Vibhāvarī (Soma) north of Meru, on the Mānasottara circuit. This is a stronger within-text locational comparison than assigning all lokas to modern galaxies.
+
+> तस्मिन्नैन्द्रीं पुरीं पूर्वस्मान्मेरोर्देवधानीं नाम दक्षिणतो याम्यां संयमनीं नाम पश्चाद्वारुणीं निम्लोचनीं नाम उत्तरतः सौम्यां विभावरीं नाम । (५.२१.७, excerpt)
+
+5.21.7 reports a circuit C = 95,100,000 yojanas. The solar route in 5.21.10–11 moves Indra → Yama → Varuṇa → Soma → Indra, with 15 ghaṭikās for the Indra–Yama leg. The text's specified amount is 22,500,000 + 1,250,000 + an additional amount; the traditional arithmetic closure from C/4 yields the additional 25,000 and total 23,775,000 yojanas. This timing belongs to the Sun, not Arjuna.
+
+| Conditional circular projection,Value (yojanas),Meaning |
+| --- |
+| R = C/(2π) | 15,135,635.088 | Effective radius only if circuit is circular; not a replacement of the separately reported ring dimensions |
+| South: Saṃyamanī | (0, −R, z₀) | Yama |
+| East: Devadhānī (Aindrī) | (R, 0, z₀) | Indra |
+| North: Vibhāvarī | (0, R, z₀) | Soma |
+| West: Nimlocanī | (−R, 0, z₀) | Varuṇa |
+| Yama → Indra minor arc | 23,775,000 | Conditional same-circuit distance; opposite traversal to solar leg |
+| Straight chord | 21,405,020.417 | Conditional planar Euclidean chord; not Arjuna's observed trajectory |
+
+Coordinates use x east, y north, z upward; z₀ unknown. Fourfold symmetry, circularity, a common height and city identity between chapters 5 and 10 are explicit assumptions, not stated properties of the vidyā. The geometrical model makes one candidate lower bound possible only if those assumptions hold and the movement remains in ordinary Euclidean space; the text supplies no measured Arjuna transit interval. If āśu is qualitative, no speed or superluminal claim follows. Do not use the Sun's 15 ghaṭikās as Arjuna's time, or combine this with Harivaṃśa's return time.
+
+Sources: [Bhāgavata 5.21.7](https://vedabase.io/en/library/sb/5/21/7/) · [5.21.10](https://vedabase.io/en/library/sb/5/21/10/) · [5.21.11](https://vedabase.io/en/library/sb/5/21/11/) · [10.89.42–44](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.10.89)
+
+## 6. Northern gate and the precise chronology of the short journey
+
+Mahābhārata CE 5.109.4 explicitly names Nārāyaṇa Kṛṣṇa and Jiṣṇu in the northern Badarī setting, 5.109.9 names Mandara, and 5.109.14–19 names the gateway, exceptional travellers, Kailāsa and Viṣṇupada. The Harivaṃśa northern route includes Kailāsa and Mahāmeru, but never calls a passage Gāyantikā. Bhāgavata's departure is west, not north. This gives a candidate correspondence, not an identity.
+
+Nīlakaṇṭha on the received northern-direction chapter (5.111.16–19) distinguishes the reading गङ्गामहाद्वारम् from गायन्तिकाद्वारम् with गायन्तिका बिलविशेषः; he explains प्रविलीयति as हिमेन नश्यति and specifies हिमस्थानात्. This is a positive classical interpretive constraint, not a black-hole horizon interpretation. In 5.109.13 ध्रुवं स्थाता is grammatical constancy, not an explicit stellar coordinate. Thus the northern topological association is established but no exact location relative to the astronomical Dhruva, wall or egg is established. The third person (the brāhmaṇa) travels in the Harivaṃśa account but waits on the chariot when Kṛṣṇa enters the light; this makes the gateway equivalence especially unsafe to impose.
+
+Harivaṃśa CE 102.7–9 dates the child's threatened birth to after midnight (gate 'rdharātrasamaye). There follows Arjuna's unsuccessful protection, return to Dvārakā (102.18–19), the chariot preparation and departure. CE 103.26 gives muhūrta for Kṛṣṇa's emergence from the light and 103.30 says they return before the half-day point, asaṃprāpte 'rdhadivase. This constrains a narrative clock sequence; it is not a departure timestamp or a measured 6- or 12-hour duration. Kṣaṇa in 103.13/30 does not by itself fix a standard numerical duration.
+
+CE 104.6–7 asks about the long path compressed and the short going-and-return. *1132 (Southern witnesses) explicitly asks about the long great road. The isolated Ś1 reading *1135 attributes Kṛṣṇa's going and swift return to yogaśakti. Neither it nor Kṛṣṇa's identification with time and the path obstacles quantifies an elapsed-time ratio. Keep *1127, *1128, *1132 and *1135 distinct; no single manuscript combination is assumed.
+
+Sources: [Mahābhārata 5.109](https://ambuda.org/texts/mahabharatam/5.109) · [Nīlakaṇṭha 5.111](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/05_udyogaparva/06_bhagavadyAnaparva/111_gAlavacharite/) · [Harivaṃśa CE and apparatus](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm)
+
+## 7. Physical comparison: what is testable, and what is not
+
+| Test,Textual constraint,Result |
+| --- |
+| Conventional event horizon | Return along the same path; darkness cleaved | Inconsistent with an actual classical black-hole event horizon crossing |
+| Rapid unimpeded motion | Horse-driven movement and altered obstacles | Compatible at narrative level; physical speed unknown |
+| Traversable shortcut | Long route shortened; outward and return access | Qualitative analogy only; no throat geometry, stress-energy or measured clocks |
+| Special/gravitational time dilation | No paired calibrated traveler/external clocks | Cannot determine a Lorentz factor or gravitational potential; dilation alone does not make distant round trip short in departure-frame time |
+| Opacity/obstruction | Horses lose course; Harivaṃśa tactile darkness; Śrīdhara transformed prakṛti | Narrative and classical ontology, no measured opacity, matter density or spectrum |
+| Vehicle-based mechanism | Indra's chariot and Kṛṣṇa's chariot separately; vidyā unspecified | No fuel, engine, velocity or acceleration data; no spacecraft equivalence |
+
+Morris and Thorne (1988) show that traversable wormhole solutions are mathematical models with demanding throat conditions; no verified wormhole transport exists. NASA distinguishes event-horizon crossing from a returnable trajectory outside it. The useful comparison is accessibility and effective path length, not identifying Śrīdhara's prakṛti with a measured substance or treating the narrative as an experimental demonstration. The next decisive evidence would be a named mantra or classical vidyā gloss, a calibrated departure/return clock, a same-witness measured trajectory, or an explicit identification of the Gāyantikā gate with the journey. None was established in this pass.
+
+Sources: [Morris & Thorne, 1988 (DOI)](https://doi.org/10.1119/1.15620) · [NASA — black hole visualization and returnable outside trajectory](https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/)
+
+## 8. Evidence freeze
+
+Newly verified: 3.43 ritual/boarding and optical terms with the Southern ṭīkā; CE 3.165–171 independent vehicle-operation controls; Vaiṣṇavī vidyā as a specifically marked *1127 witness; same-Purāṇa four-direction spatial and solar-clock comparison; the midnight-to-half-day event ordering. Previously verified Gāyantikā and yogaśakti interpretations retained as separate textual witnesses. No changes to cosmological constants, Brahmaloka attainment chapter or prior independent model coordinates. Exhaustive commentary manuscript collation and physical mechanism remain open.
+
+---
+
 # Yogaśakti and shortened travel: manuscript and mechanism audit
 
 ## 1. The two questions: path and elapsed time
@@ -1854,7 +1984,7 @@ See the independent [Chāndogya 8.4 and Maitrāyaṇīya 6.15 time comparison](i
 
 <a id="boundary-travel-chain"></a>
 
-# 4. Bṛhadāraṇyaka 3.3.2 → Śaṅkara's Brahmāṇḍa opening → Mahābhārata's Gāyantikā gateway → Harivaṃśa's shortened chariot journey
+# 4. Independent gateway witnesses: Bṛhadāraṇyaka, Śaṅkara, Mahābhārata and Harivaṃśa
 
 ## Independent textual witnesses — not a connected route
 
