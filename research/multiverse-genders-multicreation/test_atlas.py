@@ -21,7 +21,7 @@ with sync_playwright() as p:
     anchors=page.locator('a[href^="#"]').evaluate_all('es=>es.map(e=>e.hash.slice(1))')
     assert not set(anchors)-set(ids)
     pages=page.locator('.page').evaluate_all('es=>es.map(e=>e.id)')
-    assert len(pages)==17
+    assert len(pages)==19
     assert "Yoga Vāsiṣṭha" not in page.locator('body').inner_text()
     assert "Multiverse, Gender and Multiple Creations" in page.title()
     assert page.locator('.paths a').evaluate_all("as=>as.map(a=>a.hash)") == ['#worlds','#gender','#creations']
@@ -42,6 +42,37 @@ with sync_playwright() as p:
             vals=list(map(int,re.findall(r'\d+',row)))
             coverage.update(range(vals[0],vals[-1]+1))
         assert coverage==set(range(1,n+1))
+    page.evaluate("location.hash='corpus'")
+    page.wait_for_selector('#corpus:visible')
+    assert page.locator('#corpus .record:visible').count()==60
+    assert page.locator('#corpus .work:visible').count()==22
+    assert page.locator('#corpus .record blockquote[lang=sa]').count()==60
+    assert page.locator('#commentaries blockquote[lang=sa]').count()==3
+    assert not re.search('Sāyaṇa|Śaṅkara|BhGS_',page.locator('#corpus').inner_text())
+    for choice,count in [('M',22),('G',21),('C',17)]:
+        page.select_option('#topic-select',choice)
+        assert page.locator('.record:visible').count()==count
+    page.select_option('#work-select','fv')
+    assert page.locator('.record:visible').count()==1
+    page.select_option('#topic-select','M')
+    assert page.locator('.record:visible').count()==2
+    page.fill('#passage-query','रोमकूपेषु')
+    assert page.locator('.record:visible').count()==2
+    page.fill('#passage-query','unmatched')
+    assert 'No passages match' in page.locator('#matches').inner_text()
+    page.click('#clear-passages')
+    page.fill('#passage-query','Arjuni')
+    assert page.locator('.record:visible').count()==1
+    page.evaluate("location.hash='text-mb-7'")
+    page.wait_for_selector('#text-mb-7:visible:target')
+    assert 'सप्तमं जन्म' in page.locator('#text-mb-7').inner_text()
+    page.click('#text-mb-7 .compare a[href="#text-ag-2"]')
+    page.wait_for_selector('#text-ag-2:target:visible')
+    page.go_back()
+    page.wait_for_selector('#text-mb-7:target:visible')
+    page.reload()
+    page.wait_for_selector('#text-mb-7:visible:target')
+
     for width in [320,390,768,1024,1440]:
         page.set_viewport_size({'width':width,'height':820})
         for name in pages:
@@ -85,7 +116,7 @@ with sync_playwright() as p:
     assert not errors,errors
     plain=browser.new_page(java_script_enabled=False)
     plain.goto(url)
-    assert plain.locator('.page:visible').count()==17
+    assert plain.locator('.page:visible').count()==19
     assert plain.locator('tbody tr').count()==63
     browser.close()
-    print(f'Passed 17 sections at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')
+    print(f'Passed 19 sections, 60 passages across 22 texts at 5 viewport widths, 89 verses, {len(anchors)} links, filters, mobile menu, print and script-free reading.')

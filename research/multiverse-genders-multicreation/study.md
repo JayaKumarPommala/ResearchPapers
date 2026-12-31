@@ -2,6 +2,8 @@
 
 What can change from one world to the next? In the Devī Bhāgavata, Brahmā meets another Brahmā. Later, in a female form, he sees himself inside the world he is observing. Other stories explore these questions through a mother and child, a king’s choice and the return of the cosmos after a period of rest.
 
+[Read the 60 Sanskrit entries by text](passages.md) · [Read the commentaries separately](commentaries.md)
+
 ## Many universes
 
 How can one universe contain many realms, yet be only one of countless universes? Two Purāṇas make that distinction through the image of a cosmic egg.
@@ -11,6 +13,14 @@ How can one universe contain many realms, yet be only one of countless universes
 The Devī Bhāgavata describes a *brahmāṇḍa* as extending from Pātāla to Brahmaloka. Its many realms, seas and islands all belong to one cosmic egg. The text then asks the reader to imagine such an egg in each pore of Mahāviṣṇu, with a Brahmā, Viṣṇu and Śiva in each. The scale changes twice, first from a realm to a universe, then from one universe to a multitude.
 
 [Devī Bhāgavata 9.3.5–18, 51–61](<https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०९/अध्यायः_०३>)
+
+### When a text counts cosmic eggs
+
+Śiva Purāṇa, Vāyavīya Uttara 30.74, begins with the worlds inside one egg and then moves to crores of eggs. The noun changes from *bhuvanāni* to *brahmāṇḍakoṭayaḥ*. A list of realms alone would miss the change in scale.
+
+A second distinction appears within Bhaviṣya Purāṇa, Pratisarga IV, chapter 25. Verse 46 names eighteen great kalpas. Verses 174–175 describe separate cosmic eggs and single out this one. Verse 213 locates cosmic eggs in Viṣṇu’s hair follicles. The first number belongs to an account of time. The later verses describe a multitude existing in relation to a body.
+
+[Śiva 30.74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-sh-2) · [Bhaviṣya 25.174–175](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-fv-2) · [The paired Kūrma and Liṅga passages](passages.md#work-ku)
 
 ### Brahmā measures himself
 
@@ -111,11 +121,25 @@ During the Pāṇḍavas’ concealment, Arjuna takes the name Bṛhannaḍā, a
 
 [Mahābhārata 4.2.22–24](<https://ambuda.org/texts/mahabharatam/4.2>) · [Mahābhārata 4.10.8–11](<https://ambuda.org/texts/mahabharatam/4.10>)
 
+### When the text calls Arjuna Arjunī
+
+A different story in the Padma Purāṇa takes Arjuna to the water. The protagonist sees a female body, the narrative uses the name Arjunī at verse 145, and a later bath restores Arjuna at verse 194. The words *punar arjunatāṃ gataḥ* mark the return. This explicit sequence gives us a reason to read the episode separately from the year of concealment.
+
+The Nārada Purāṇa also connects water, a sage’s female form and a change of name. Its Nāradī episode has a different setting and outcome from the story of Saubhāgyasundarī below.
+
+[Padma, Pātāla 74](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-pa-3) · [Nārada, Uttara 80](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-na-2)
+
 ### Ilā and Sudyumna
 
 In the Bhāgavata account, Ilā becomes Sudyumna following Vasiṣṭha’s prayer. Entering a sacred forest brings a further transformation. Ilā and Budha become the parents of Purūravas. Śiva later grants Sudyumna a life alternating between male and female forms by the month.
 
 [Bhāgavata Purāṇa 9.1.16–40](<https://vedabase.io/en/library/sb/9/1/>) · [The monthly alternation at 9.1.38–39](<https://vedabase.io/en/library/sb/9/1/38-39/>)
+
+### Who changes with Ila?
+
+The Uttarakāṇḍa of the Rāmāyaṇa follows the king’s companions as well as the king. Budha assigns them a life on the mountain. In the king’s case, the Goddess specifies what Ila can remember in each month. Rudra later restores the male state after a sacrifice. The epic calls the king Kardama’s son, while the Mārkaṇḍeya Purāṇa begins with Manu’s daughter. Keeping the family lines separate lets us see what the two accounts share.
+
+[Rāmāyaṇa 7.78–81](passages.md#work-rm) · [Mārkaṇḍeya 108](passages.md#work-ma)
 
 ### Nārada remembers another life
 
@@ -177,9 +201,17 @@ The texts use creation in several senses. A creator can arrange a cosmos as befo
 
 ### The Sun and Moon as before
 
-The Ṛgveda describes the arranger setting out the Sun and Moon *yathāpūrvam*, “as before.” The phrase suggests an earlier pattern. Sāyaṇa’s commentary on the same page interprets that comparison in terms of a previous and a coming kalpa. The word *kalpa* belongs to the commentary’s explanation here.
+The Ṛgveda describes the arranger setting out the Sun and Moon *yathāpūrvam*, “as before.” The phrase suggests an earlier pattern. The hymn leaves the length of the interval unspecified.
 
-[Ṛgveda 10.190.3 and Sāyaṇa’s commentary](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९०>)
+[Ṛgveda 10.190.3](<https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१९०>)
+
+### A new sky and a seventh birth
+
+Viśvāmitra creates a second group of seven sages and an array of southern stars for Triśaṅku. The negotiations that follow distinguish what he has already created from his proposal for another Indra. The resulting sky has new inhabitants, while the passage leaves the number of complete cosmic eggs unstated.
+
+In the Mahābhārata, Brahmā calls the lotus his seventh birth. The previous six include birth from an egg. The number seven belongs to the creator’s own history. Compare Agni Purāṇa 20, where nine *sargas* classify kinds of creation, and Matsya 145, where fourteen *manvantaras* divide each kalpa.
+
+[Rāmāyaṇa 1.59](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-rm-1) · [Mahābhārata 12.335](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#text-mb-7) · [Agni 20](passages.md#work-ag) · [Matsya 145](passages.md#work-mt)
 
 ### Sarga and visarga
 
@@ -217,11 +249,11 @@ Vasiṣṭha describes sages who share a name, family resemblance or disposition
 
 ### A story can disappear and be composed again
 
-Bhuśuṇḍa remembers an earlier Bhārata that people have forgotten. He calls its present composition the seventh. His nearby count of twelve concerns a Rāmāyaṇa that teaches knowledge. The shorter recension’s commentary distinguishes this work from the story of Rāvaṇa’s defeat.
+Bhuśuṇḍa remembers an earlier Bhārata that people have forgotten. He calls its present composition the seventh. His nearby count of twelve concerns a Rāmāyaṇa that teaches knowledge.
 
 The speaker counts compositions here. Deducing a number of wars, surviving manuscripts or incarnations from these figures would require separate evidence.
 
-[Yoga Vāsiṣṭha 6.1.22.19–32](<https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२>) · [Laghu-Yogavāsiṣṭha 6.1.164–169 and commentary](<https://sa.wikisource.org/wiki/लघुयोगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणम्)/सर्गः_१>)
+[Yoga Vāsiṣṭha 6.1.22.19–32](<https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२>) · [Laghu-Yogavāsiṣṭha 6.1.164–169](<https://sa.wikisource.org/wiki/लघुयोगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणम्)/सर्गः_१>)
 
 ## The mirror of Devī
 
@@ -258,6 +290,10 @@ This study compares accounts in Vedic hymns, the Upaniṣads, the Mahābhārata,
 ### Editions and translations
 
 The text links identify the edition and passage behind each account. Sanskrit excerpts use Devanāgarī. The English explanations summarize the argument in context. The Rāmcaritmānas is in Awadhi and the Caitanya-caritāmṛta is a Bengali devotional work. Verse numbers can vary between editions, especially for the Mahābhārata.
+
+### Coverage of the Sanskrit search
+
+The [passage register](passages.md) covers all eighteen titles in the Bhāgavata list, the Sanskrit Mahābhārata and Rāmāyaṇa, with Vāyu and Devī Bhāgavata as two further comparisons. The index covers available digital texts. Entries report selected passages checked in context. A missing theme in a title remains an open question. The [commentary notes](commentaries.md) distinguish later explanations from the words of the base text.
 
 ### A closer textual comparison
 

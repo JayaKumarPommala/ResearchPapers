@@ -123,3 +123,31 @@ tr[id]{scroll-margin-top:85px}
 @media(max-width:670px){.hero .ornament{width:54px;top:36px}.hero .intro{width:100%}.hero h1{font-size:clamp(1.55rem,7.05vw,2.45rem);margin:.45em 0}.hero .eyebrow{min-height:34px;max-width:72%}.hero p{font-size:.9rem}.logo small{font-size:.71rem}}
 @media(max-width:358px){.paths a{display:flex}.paths .symbol{display:none}.hero{padding:20px 16px}.hero h1{font-size:1.38rem}.logo{gap:7px}.logo small{font-size:.66rem}}
 @media print{.paths a{box-shadow:none;break-inside:avoid}.paths{gap:8px}.hero .intro{width:auto}}
+
+.survey-box{display:none}
+.ready .survey-box{display:grid;grid-template-columns:1fr 1.2fr 1.2fr auto;gap:10px;align-items:end;padding:17px 18px 12px;background:#e7eddf;border:1px solid var(--line);border-radius:10px}
+.survey-box label{min-width:0;font-size:.82rem;line-height:1.8;font-weight:650}
+.survey-box :is(select,input,button){display:block;width:100%;font-size:.91rem;line-height:1.3;font-weight:400;margin-top:4px;min-height:43px}
+.survey-box output{grid-column:1/-1;color:var(--muted);font-size:.88rem}
+.method{margin:16px 0;padding:12px 16px;background:var(--light);border:1px solid var(--line);border-radius:8px;font-size:.93rem}
+.method summary{font-weight:650;color:#23654e}
+.work>h2{margin-bottom:0}
+.work{margin-top:2em;scroll-margin-top:125px}
+.record{scroll-margin-top:125px}
+.record:target{outline:2px solid var(--gold)}
+.record .eyebrow{letter-spacing:.09em}
+.record h3{font-size:1.55rem;margin:.3em 0}
+.record h3 a{color:var(--green);text-decoration:none}
+.record h3 a:hover{text-decoration:underline}
+.record .locator{font-size:.9rem;color:var(--muted)}
+.record .refs{margin-top:1em}
+.record .refs a:last-child{margin-left:auto}
+#commentaries blockquote{padding-left:1em;border-left:3px solid var(--gold)}
+#commentaries blockquote p{font:inherit}
+#overview .survey-link{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:16px 20px;margin:16px 0;background:var(--light);border:1px solid var(--line);border-radius:10px}
+.survey-link strong{display:block;font-family:var(--serif);font-size:1.31rem;font-weight:500}
+.survey-link a{font-weight:650}
+@media(max-width:1150px){.ready .survey-box{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.ready .survey-box{grid-template-columns:minmax(0,1fr)}.record .refs a:last-child{margin-left:0}.record h3{font-size:1.35rem}}
+@media print{.ready .survey-box,.record .refs a:last-child{display:none}.work>h2{break-after:avoid}.record{break-inside:avoid}}
+.record .compare{font-size:.9rem;margin-top:.9rem;padding-top:.65rem;border-top:1px solid var(--line);color:var(--muted)}

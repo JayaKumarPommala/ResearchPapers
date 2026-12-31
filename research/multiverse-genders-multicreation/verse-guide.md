@@ -47,7 +47,7 @@ Bhuśuṇḍa addresses Vasiṣṭha. In MU the parallel is chapter 23. In the o
 | 1–7 | 1–7 | A catalogue of sages, gods, goddesses, mountains, rulers and poets sets the scale of the speaker’s memory. Recent events are a small part of it. |
 | 8–9 | 8–9 | He remembers eight births of Vasiṣṭha, with different origins. Wind is among the origins in YV. MU and LY 156–157 omit it. |
 | 10–11 | 10–11 | He recalls three creations like the present one and ten with matching traits. The temporal wording differs. The text leaves the overlap of these groups open. |
-| 12–14 | 12–14 | YV counts five restorations of Earth by the tortoise, a twelfth ocean churning and three descents of Earth through Hiraṇyākṣa. MU 12 changes the first scene to gods raised from the ocean, compared to tortoises. LY 158 and its gloss agree with YV on Kūrma. |
+| 12–14 | 12–14 | YV counts five restorations of Earth by the tortoise, a twelfth ocean churning and three descents of Earth through Hiraṇyākṣa. MU 12 changes the first scene to gods raised from the ocean, compared to tortoises. LY 158 agrees with YV on Kūrma. |
 | 15–16 | 15–16 | The son of Reṇukā destroys the Kṣatriyas for a sixth time. The next verse pairs a hundred Kali ages with a hundred Buddha states of Hari. MU has the clearer reference to a Śākya ruler. |
 | 17–18 | 17–18 | Thirty disturbances of Tripura, two destructions of Dakṣa’s sacrifice and ten blows against Śakra in YV, Śukra in MU. Then eight battles between Hari and Śarva concerning Bāṇa. |
 | 19–21 | 19–21 | Vedic practice and recitation vary. Purāṇas have multiple readings. Some accounts recur from age to age and others are different. This introduces the two literary counts. |
@@ -67,7 +67,7 @@ Bhuśuṇḍa addresses Vasiṣṭha. In MU the parallel is chapter 23. In the o
 | 52, last two lines | No corresponding lines here | YV describes ten mentally constructed creations with airy beings and no earthly form. Their identity with the group of ten in verse 11 is unstated. |
 | 53 | 52 | The closing verse gathers different places, configurations, kinds of action and beings across Brahmā’s days. |
 
-### What the shorter version clarifies
+### Recension and commentary notes
 
 **A Rāmāyaṇa of knowledge.** LY 6.1.164–165 preserves the twelfth composition. Its accompanying Sanskrit commentary identifies this Rāmāyaṇa as an exposition of the means to liberation and distinguishes it from the familiar epic about the killing of Rāvaṇa. This is the commentator’s interpretation. The base verse itself calls the work a ज्ञानशास्त्र. A count of twelve military campaigns or twelve surviving manuscripts would go beyond either passage.
 

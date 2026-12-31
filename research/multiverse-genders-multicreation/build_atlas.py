@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 import re
 from markdown_it import MarkdownIt
+from corpus import publish
 
 ROOT = Path(__file__).resolve().parent
 SLUG = "multiverse-genders-multicreation"
@@ -146,6 +147,7 @@ overview = """
   <span class="go">Follow the cycles →</span>
  </a>
 </div>
+<div class="survey-link"><div><strong>18 Purāṇas and two Sanskrit epics</strong><small>60 readings, including Vāyu and Devī Bhāgavata for comparison</small></div><a href="#corpus">Search the passages →</a></div>
 <div class="callout"><div><div class="eyebrow">Where the three themes meet</div>
 <p>The Goddess gives Brahmā, Viṣṇu and Śiva female forms. In the mirror of her toenail they recognize an entire world, including themselves.</p></div><a href="#devi">The mirror of Devī →</a></div>
 <div class="grid">
@@ -154,6 +156,14 @@ overview = """
 </div>
 """
 page('Start here','overview','Overview','home study', '', '', '', overview)
+
+survey_intro, survey_html = publish(render)
+page('Start here','corpus','Sanskrit register','18 Puranas corpus register Arjuni Triśaṅku Somaśarman evidence 60','Primary texts',
+     'Sanskrit passages by text',survey_intro,survey_html)
+page('Start here','commentaries','Commentaries','gloss Sayana Sankara Shankara Bhasya', 'Interpretation',
+     'Commentaries',read('commentaries.md').split('\n\n')[1],
+     render(read('commentaries.md').split('\n\n',2)[2]).replace('<blockquote>', '<blockquote lang="sa">')+
+     '<div class="refs"><a href="#corpus">Return to the primary passages →</a></div>')
 
 # The main study contains the topic pages. Keep the older verse guide addressable
 # separately, including its exact verse-range anchors.
@@ -166,6 +176,10 @@ def topic(group,slug,label,name,keywords,extra=''):
     summary,detail=topics.pop(name)
     body=render(detail).replace('<h3>','<h2>').replace('</h3>','</h2>')
     body=body.replace('href="verse-guide.md"','href="#chapter-2-3"')
+    body=body.replace('href="'+LIVE+'#','href="#').replace('href="passages.md#','href="#')
+    body=body.replace('href="passages.md"', 'href="#corpus"').replace('href="commentaries.md"', 'href="#commentaries"')
+    if slug in ('gender', 'worlds', 'creations'):
+        body+='<div class="refs"><a href="#corpus">Search the Sanskrit register →</a><a href="#commentaries">Read commentary notes →</a></div>'
     page(group,slug,label,keywords,group,name,summary,body+extra)
 
 topic('Multiverse','worlds','Many universes','Many universes',
@@ -265,7 +279,7 @@ def document_link(name, label):
 
 topic(reading,'sources','Sources and method','Sources and method',
       'bibliography evidence text links methods download markdown',
-      '<div class="refs">'+document_link('study.md','Main study')+document_link('verse-guide.md','Supplementary verse guide')+
+      '<div class="refs">'+document_link('study.md','Main study')+document_link('passages.md','Sanskrit register')+document_link('commentaries.md','Commentaries')+document_link('verse-guide.md','Supplementary verse guide')+
       f'<a href="{SOURCE}">Source branch ↗︎</a></div><h2>Browse the sources</h2>'+source_list()+
       '<h2>Verse guide editions</h2>'+render(bibliography))
 assert not topics

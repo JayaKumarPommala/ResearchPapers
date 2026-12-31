@@ -76,6 +76,37 @@
     box.querySelector('button').onclick=()=>{reset[page.id]();query.focus()}
     filter()
   })
+  const work = el('work-select')
+  const theme = el('topic-select')
+  const phrase = el('passage-query')
+  const volumes = all('.work',el('corpus')).map(section=>({
+    section,
+    records: all('.record',section).map(row=>({
+      row, text: normalize(row.textContent.replace(/\s+/g,' '))
+    }))
+  }))
+  function choosePassages(){
+    let visible=0, books=0
+    const words=normalize(phrase.value).split(' ')
+    volumes.forEach(({section,records})=>{
+      let found=false
+      const allowed=!work.value || work.value===section.dataset.work
+      records.forEach(({row,text})=>{
+        row.hidden=!(allowed && (!theme.value || row.dataset.theme===theme.value)
+                     && words.every(w=>text.includes(w)))
+        if(!row.hidden){visible++;found=true}
+      })
+      section.hidden=!found
+      if(found)books++
+    })
+    el('matches').textContent=visible
+      ? visible+' passage'+(visible===1?'':'s')+' in '+books+' text'+(books===1?'':'s')
+      : 'No passages match. Clear a filter or try a shorter word.'
+  }
+  theme.onchange=work.onchange=phrase.oninput=choosePassages
+  reset.corpus=()=>{work.value=theme.value=phrase.value='';choosePassages()}
+  el('clear-passages').onclick=()=>{reset.corpus();phrase.focus()}
+  choosePassages()
   let current
   function progress(){
     const max = document.documentElement.scrollHeight-innerHeight

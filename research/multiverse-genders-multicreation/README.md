@@ -4,6 +4,12 @@
 
 This study compares three questions in Hindu texts and living traditions. How many worlds can exist at once? How do stories of changing bodies and social roles describe a person’s choices? What returns when a new creation begins?
 
+## Sanskrit survey
+
+[Search the register](https://jayakumarpommala.github.io/ResearchPapers/multiverse-genders-multicreation/#corpus) · [Passages by text](passages.md) · [Commentaries](commentaries.md) · [Search coverage](survey-method.md)
+
+The thematic register contains 60 selected readings across the 18 titles enumerated in Bhāgavata 12.13, both Sanskrit epics and two additional Purāṇas. Each record has a stable link. The English summaries and the separate commentary notes are excluded from the Sanskrit evidence count.
+
 ## Explore the themes
 
 | Theme | Readings |
@@ -28,4 +34,17 @@ python build_atlas.py
 python test_atlas.py
 ```
 
-The builder reads `study.md`, `verse-guide.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.
+The builder uses `corpus.py`, `evidence.tsv` and `survey-method.md` to regenerate `passages.md` and the register. It also reads `commentaries.md`, `study.md`, `verse-guide.md`, `atlas.html.in`, `atlas.css` and `atlas.js`. Use the `CHROMIUM` environment variable to select an existing browser for the optional tests. The publication is a byte-for-byte copy of `index.html` at `multiverse-genders-multicreation/index.html` on `gh-pages`.
+
+## Recheck the Sanskrit excerpts
+
+The optional audit uses Python 3.11 or later. Its inputs are the [Sanskrit Wikisource article dump](https://dumps.wikimedia.org/sawikisource/20261201/sawikisource-20261201-pages-articles.xml.bz2), the [GRETIL Mahābhārata](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh1-18u.zip) and the [GRETIL Rāmāyaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml). The verifier checks the SHA-256 of each input. Wikimedia rotates snapshots, so a later dump can require a new audit.
+
+```sh
+python -m pip install lxml indic-transliteration
+python verify_survey.py sawikisource-20261201-pages-articles.xml.bz2 mbh1-18u.zip sa_rAmAyaNa.xml
+```
+
+The script reports the search coverage and checks each quotation against its page revision or epic line. For the epics it converts Devanāgarī back to IAST before comparison. M, G and C in the search output count candidate pages or lines for the three themes. Even a reference to an ordinary egg can produce a match. The 60 entries reflect editorial selection and contextual reading.
+
+Each row in `evidence.tsv` contains a stable link ID, theme, evidence type, printed reference, Sanskrit and an English reading. For the Purāṇas, `key` and `source` give the Wikisource revision and article title. For the epics they give the line key and original transliteration.
