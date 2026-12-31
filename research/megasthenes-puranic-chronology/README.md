@@ -1,5 +1,7 @@
 # Megasthenes and Purāṇic chronological reconstruction
 
+[Historical Association · Iranian and Greek audit](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#iranian-greek-audit) compares the family trees, six military clues across 2,894 Persian couplets, Middle Persian textual layers and three Greek comparisons. The additional passages are cited inline, outside the frozen datasets.
+
 ## Historical Association
 
 [Seven groups](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#historical-association) · [People & inscriptions](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#people-details) · [Independent accounts](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-identification) · [Egyptian evidence](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#egyptian-passages) · [Number checks](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-comparison) · [Passage reader](https://jayakumarpommala.github.io/ResearchPapers/megasthenes-puranic-chronology/#war-passages)

@@ -32,7 +32,7 @@ const script=html.split('<script>')[1].split('</script>')[0];
 vm.runInContext(script,ctx);
 const run=x=>vm.runInContext(x,ctx);
 const check=(name,fn)=>{fn();console.log('PASS',name)};
-check('page registry and links',()=>{assert.equal(run('pages.length'),35);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
+check('page registry and links',()=>{assert.equal(run('pages.length'),36);for(const id of run('pages.map(p=>p.id)')){assert(ids.has(id));location.hash='#'+id;run('navigate()');assert(ids.get('crumb').textContent.length>5);}});
 check('overview',()=>assert.equal((ids.get('overviewCards').innerHTML.match(/class="card"/g)||[]).length,4));
 check('event network',()=>{assert.equal(run("reach('R','K')"),true);assert.equal(run("reach('K','L')||reach('L','K')"),false);ids.get('eventA').value='K';ids.get('eventB').value='L';run('compare()');assert.match(ids.get('eventRelation').innerHTML,/Order not established/);});
 check('dynasty lanes',()=>{assert.match(ids.get('laneCount').textContent,/19 of 19/);ids.get('laneSearch').value='Kuru';run('renderLanes()');assert.match(ids.get('lanes').innerHTML,/Kuru/);});
@@ -51,9 +51,9 @@ check('R07 pair constraints',()=>{assert.equal(run("sum7('known_pairs')"),254);a
 check('R07 ethnonym filtering',()=>{ids.get('r07PeopleSearch').value='Pahlava';run('r07PeopleRender()');assert.match(ids.get('r07PeopleTable').innerHTML,/Parthava/);assert.equal(run('r07PeopleRows().length'),1);});
 check('R07 river and commentary filters',()=>{ids.get('r07RiverSearch').value='Volga';run('r07RiverRender()');assert.match(ids.get('r07RiverTable').innerHTML,/Rha/);assert.match(ids.get('commentList').innerHTML,/Sāyaṇa/);assert.match(ids.get('r07RiverPassages').innerHTML,/phalarasaḥ/);});
 check('Historical Association navigation and sources',()=>{
-  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),10);
+  assert.equal(run("pages.filter(p=>p.group==='Historical Association').length"),11);
   assert.equal(run("pages.find(p=>p.id==='sam-lineage').group"),'Historical Association');
-  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,10);
+  assert.equal((html.match(/href="#sam-lineage"/g)||[]).length,11);
   assert.match(html,/PROVISIONAL_GENEALOGICAL_LINK/);
   assert.equal(run('haTexts.length'),82);
   assert.equal(run('new Set(haTexts.map(x=>x.locus)).size'),82);
@@ -167,5 +167,14 @@ check('Regional map, family trees and source links',()=>{
   // Preserve every field of the original 153 records, including source and status.
   assert.equal(digest(JSON.stringify(rows)),'cc6e9d699fd4d77082978134dd3dd1fa534482ec89cc5a426e83c24872a31ec3');
   assert.deepEqual(rows.map(x=>Number(x.ordinal)),Array.from({length:153},(_,i)=>i+1));
+});
+check('Iranian and Greek audit, trees and deep links',()=>{
+ const audit=html.split('id="iranian-greek-audit"')[1].split('</section>')[0];
+ assert.equal((audit.match(/class="rl-tree"/g)||[]).length,6);
+ for(const label of ['Rohhām','Bāzūr','yabbū-xāgān','Bānūgošasp','گردان بلخ','Σάγγαλα','Jayadratha','1,472','1,422']) assert.ok(audit.includes(label));
+ for(const id of ['families','campaign','iran','greece','verdict']){
+  ids.get('audit-'+id).scrollIntoView=()=>{};
+  location.hash='#audit-'+id;run('navigate()');assert.equal(run('active'),'iranian-greek-audit');
+ }
 });
 console.log('All static-atlas contract tests passed.');
