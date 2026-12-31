@@ -28,6 +28,8 @@ These five focused chapters bring the source passages and the two research chain
 - [Śyena and Garuḍa Amṛta expeditions — narrative transport and gateway mechanisms](index.html#syena-garuda-amrita)
 
 - [Three-motion-rate reconciliation and Vāyu gateway](index.html#three-solar-rates-gateway)
+- [NASA probes, Lokāloka and Vāyu: observation and falsification audit](index.html#nasa-probe-audit)
+- [Garuḍa, Vāyu and the gateway: carrier transfer versus plasma connectivity](index.html#garuda-vayu-plasma-gateway)
 
 ## Evidence policy
 
@@ -2303,6 +2305,235 @@ Reproduction check: at [NASA COHOWeb PSP](https://omniweb.gsfc.nasa.gov/coho/for
 | Spacecraft data analysis | 360/360 hourly Parker records analyzed; Voyager published results verified; raw high-cadence CDF and independent Voyager reduction remain open. |
 
 All source-specific positions, earlier Sanskrit witnesses and named exclusions remain intact. No new normalization, physical identity, manuscript-complete collation, or FTL claim is made.
+
+---
+
+# Garuḍa, Vāyu and the gateway: carrier transfer versus plasma connectivity
+
+31 December 2026 — follow-up to [Śyena and Garuḍa](index.html#syena-garuda-amrita), the [Brahmāṇḍa crossing](index.html#vayu-brahmanda-crossing) and [NASA probe analysis](index.html#nasa-probe-audit). **All source-specific positions of Meru, Dhruva, Lokāloka, Brahmāṇḍa, the three Puruṣas and the frozen 14.6 km/yojana standard remain unchanged.** The question is operational: why change carriers at a boundary? Does the medium open a route, itself convey the traveller, or both? Test Garuḍa as a possible vehicle and Vāyu as a plasma/electromagnetic transport analogy, without conflating literal spacecraft travel, the spiritual ascent of the Upaniṣads and the physical transport of ions. No physical identity is presumed.
+
+## 1. The actual reason for Suparṇa's handoff — two classical commentators
+
+Bṛhadāraṇyaka Upaniṣad 3.3.2, Kāṇva; parallel Śatapatha 14.6.3.2, Mādhyandina (the latter has the Pārikṣitas at the destination in its narrative):
+
+> तद्यावती क्षुरस्य धारा यावद्वा मक्षिकायाः पत्रं तावानन्तरेणाकाशः ।
+> तानिन्द्रः सुपर्णो भूत्वा वायवे प्रायच्छत् ।
+> तान्वायुरात्मनि धित्वा तत्रागमयत् ।
+
+The sequence of the entire passage is: question about the destination of the Pārikṣitas → solar-chariot measure of this loka → surrounding earth → surrounding ocean → extremely narrow space → Indra as Suparṇa gives the travellers to Vāyu → Vāyu receives them within itself and conveys them to the destination → praise of Vāyu as vyaṣṭi and samaṣṭi → overcoming repeated death. The solar-day distance is the extent of a region, not the passenger's travel duration. Neither air pressure nor an engine is specified.
+
+**Śaṅkara's bhāṣya, Bṛhadāraṇyaka 3.3.2:** identifies the aperture as a gap between the halves of the cosmic egg, prior to the transfer:
+
+> अण्डकपालयोर्विवरपरिमाणमुच्यते ।
+> मूर्तत्वान्नास्त्यात्मनो गतिस्तत्रेति ।
+
+His reasoning is that the bird-formed Indra cannot proceed through that opening because he has a formed/gross embodiment. Vāyu makes the transferred Pārikṣitas part of itself (स्वात्मभूतान्कृत्वा). The final gloss identifies Vāyu with Sūtrātman in its collective aspect and interprets the result in relation to repeated death. This is not simply a bird's aerodynamic problem in a vacuum.
+
+**Vāsudevaprakāśikā on Śatapatha 14.6.3.2:** gives the most explicit causal formulation:
+
+> स्वस्य स्थूलत्वेनोक्तच्छिद्रद्वारा अण्डाद्बहिर्गमनासम्भवात् युक्तं वायवे प्रदानमिति भावः ।
+
+Suparṇa's gross form makes passage out of the egg through the stated aperture impossible, hence transferring the travellers to Vāyu is appropriate. Vāsudeva, like Śaṅkara, identifies the bird with the bird-form fire of the Aśvamedha; Vāyu is the cosmic Sūtra characterized by activity (क्रियाशक्तिप्रधानं सूत्रम्). The traveller is placed in Vāyu and treated as its own (स्वात्मभूतान् कृत्वा). The two glosses agree on the restriction of the initial carrier. They do not demonstrate physical dimensions in metres, spacecraft miniaturization, or the conversion of a human into plasma.
+
+| Operational feature | Evidence | Status |
+| --- | --- | --- |
+| Initial carrier reaches interface | Indra in Suparṇa form | Direct |
+| Existing narrow aperture | Razor edge / fly wing simile; Śaṅkara identifies shell seam | Direct and commentary |
+| Initial carrier unable to proceed | Śaṅkara: मूर्तत्वात्; Vāsudeva: स्थूलत्वेन | Explicit commentarial rationale |
+| Travellers transferred | वायवे प्रायच्छत् | Direct |
+| Recipient incorporates travellers | आत्मनि धित्वा; स्वात्मभूतान्कृत्वा | Direct and commentary |
+| Destination reached | तत्रागमयत् | Direct, no clock |
+| Passage engineered or opened in 3.3.2 | No explicit act of opening by Suparṇa or Vāyu in this particular passage | Not stated |
+| Intact material passengers, mechanical docking, vacuum suction or plasma-state change | No specific physical details | Hypotheses only |
+
+**Madhva–Raghūttama alternative:** the earlier [gateway collation](index.html#three-solar-rates-gateway) records Madhva's Tattva-saṃhitā quotation: the golden egg is pierced by Hari and has razor-edge-scale openings in all directions. Raghūttama independently explains Indra here as Garuḍa (इन्द्रः सुपर्णो गरुड इत्यभिधानात्) and distinguishes the bird form from the human form. But his reading of the recipient in this episode explicitly says अत्र वायुशब्देन चतुर्मुखो विवक्षितः. Do not replace this theological interpretation with ambient solar-wind plasma. The Saṃhitā quotations remain quotation witnesses; no independently authenticated manuscript of those specific passages was recovered. For the cosmic shell geometry and 32-fold measure, the source models and constants in the existing register remain separate.
+
+Sources: [Kāṇva root 3.3.2](https://heritage.iitk.ac.in/BRU/section/655) · [Śṛṅgeri original Śaṅkara bhāṣya, 3.3.2](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/) · [Mādhyandina root and Vāsudeva, 14.6.3.2](https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/sarva-prastutiH/14/01-05_bRhad-AraNyakopaniShat/05-06_khila-kANDaH/06/3/) · [Raghūttama original Ṭippaṇī, Bhujyubrāhmaṇa](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani).
+
+**A direct Purāṇic counterpart to incorporation:** Bhāgavata 2.2.23 describes movement of yogins inside and outside trilokī (पवनान्तरात्मनाम्). The earlier collation recovered Śrīdhara's explanation that the yogins' liṅga-śarīra is within Pavana, पवनस्यान्तः आत्मा लिङ्गशरीरं येषामिति, and Viśvanātha's parallel gloss. Madhva's alternate parsing instead concerns the inner Self of Vāyu. The original mūla has been checked again; the classical commentary repository did not supply readable lines on this pass, so the prior verified Sanskrit excerpts and attribution remain in the [Vāyu crossing audit, §5](index.html#vayu-brahmanda-crossing). This is strong evidence for the interpretive importance of the traveller's subtle state; it works against replacing that state with an intact gross body in a plasma flow. [Root Bhāgavata 2.2.23](https://vedabase.io/en/library/sb/2/2/23/) · [Śrīdhara source recorded previously](https://vislesaka.sastranidhi.org/puranatilakam/canto/2/chapter/2/verse/23).
+
+## 2. Independent gateway evidence: Vāyu itself opens the path
+
+Bṛhadāraṇyaka 5.10.1 (Kāṇva, full central sequence):
+
+> यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति ।
+> तस्मै स तत्र विजिहीते यथा रथचक्रस्य खम् ।
+> तेन स ऊर्ध्व आक्रमते ।
+> स आदित्यमागच्छति तस्मै स तत्र विजिहीते यथा लम्बरस्य खम् ।
+> तेन स ऊर्ध्व आक्रमते ।
+> स चन्द्रमसमागच्छति तस्मै स तत्र विजिहीते यथा दुन्दुभेः खम् ।
+> तेन स ऊर्ध्व आक्रमते ।
+> स लोकमागच्छत्यशोकमहिमम् तस्मिन्वसति शाश्वतीः समाः ॥
+
+The text distinguishes a succession of access points, Vāyu → Āditya → Candra → the sorrowless, cold-free realm. Here the opening is active and traveller-specific, unlike the already described narrow space in 3.3.2. The similes give kinds of aperture, not calibrated widths. The route as ordered is not a simple radial Earth–Moon–Sun trajectory: the Sun precedes the Moon. No heliocentric coordinates or metric can be inferred from that order.
+
+**Śaṅkara on 5.10.1:** the knower leaves the body (शरीरं परित्यजति). Vāyu is described in the mid-space as initially still and impassable (स्तिमितः अभेद्यः). He then explains the opening:
+
+> स्वात्मावयवान् विगमयति छिद्रीकरोत्यात्मानमित्यर्थः ।
+
+Vāyu separates its own constituents/parts and makes an aperture in itself. Āditya initially blocks the route toward Brahmaloka and then grants entry to the qualified upāsaka; Candra similarly opens a route. Śaṅkara identifies the eventual realm as Prajāpatiloka. This is an explicit gateway role, not an inference from the word Vāyu alone.
+
+**Raghūttama on the corresponding passage** (the online Ṭippaṇī has a different brāhmaṇa sequence): identifies the first Vāyu as प्रवहं वायुम् and explains why an unqualified person cannot enter its loka. He explicitly glosses the action:
+
+> आगमनमार्गे छिद्रं करोतीत्यर्थः ।
+
+He gives two ways of reading it: the opening allows arrival into Vāyu's own domain, or permits the qualified traveller already in that domain to go on to the next. Qualification, departure from the body and the role of the presiding deity are integral to his interpretation. The wind called Pravaha here is not thereby established as the propellant of the Amṛta expedition or of Arjuna's chariot. His alternative destination readings include Satyaloka or Viṣṇuloka, not a single fixed physical coordinate.
+
+| Passage | Boundary operation | Who performs it? | Traveller state |
+| --- | --- | --- | --- |
+| BU 3.3.2 | Transfer into a second carrier at a pre-described gap | Suparṇa gives; Vāyu receives/conveys | Pārikṣitas; repeated-death context |
+| BU 5.10.1 | Opening in Vāyu itself; further gates in Āditya/Candra | Presiding Vāyu, Sun, Moon | Departing knower; Śaṅkara explicitly separates from gross body |
+| Bhāgavata 10.89.48–51 | Opens/navigates through dark region | Kṛṣṇa sends Sudarśana ahead | Returning Kṛṣṇa–Arjuna chariot narrative |
+
+Thus “transfer or portal?” is a false dichotomy at the level of the comparative hypothesis. The text of 3.3.2 explicitly gives the transfer and an aperture; 5.10.1 explicitly supplies an active aperture mechanism. Combining both into a modern design is a legitimate **hypothesis**, but the texts do not state that the same event, opening, Vāyu or traveller appears in both passages. Neither supports an intact human being physically transformed into ionized matter.
+
+Sources: [BU 5.10.1 root](https://heritage.iitk.ac.in/BRU/5.10.1) · [Śaṅkara Sanskrit bhāṣya, 5.10.1](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/5/) · [Raghūttama original Ṭippaṇī](https://anandamakaranda.in/Bruhadaranyaka/Vyakhya/RaghuttamaTippani).
+
+## 3. Garuḍa as a vehicle: what the entire Amṛta mission actually distinguishes
+
+The Mahābhārata Ādiparvan CE 1.29.1–4 describes the shining, golden form of the bird, a continuously rotating sharp iron wheel, a god-made apparatus guarding Amṛta, and its inter-spoke passage:
+
+> स चक्रं क्षुरपर्यन्तमपश्यदमृतान्तिके ।
+> परिभ्रमन्तमनिशं तीक्ष्णधारमयस्मयम् ॥ १.२९.२ ॥
+> ज्वलनार्कप्रभं घोरं छेदनं सोमहारिणाम् ।
+> घोररूपं तदत्यर्थं यन्त्रं देवैः सुनिर्मितम् ॥ १.२९.३ ॥
+> तस्यान्तरं स दृष्ट्वैव पर्यवर्तत खेचरः ।
+> अरान्तरेणाभ्यपतत्संक्षिप्याङ्गं क्षणेन ह ॥ १.२९.४ ॥
+
+Garuḍa sees the access path between the spokes, contracts his own body and passes through. The Southern compilation's ṭīkā (Ādi 1.33.4) explicitly glosses संक्षिप्य अणुतरं कृत्वा, becoming smaller. It labels this gloss merely ṭīkā; attribution to Nīlakaṇṭha would be unjustified without a named witness. The Amṛta expedition's wheel is unequivocally called a yantra, but it is an external guard mechanism, not Garuḍa. The text independently describes Garuḍa disabling the wheel on exit (CE 1.29.10), retaining the Amṛta without drinking it, meeting Viṣṇu, receiving boons and becoming his vehicle:
+
+> तं वव्रे वाहनं कृष्णो गरुत्मन्तं महाबलम् ।
+> ध्वजं च चक्रे भगवानुपरि स्थास्यसीति तम् ॥ १.२९.१६ ॥
+
+In the complete episode, CE 1.29.17–23, Indra is a distinct participant, Garuḍa converses, casts one feather, and receives the name Suparṇa in the narrative. The Southern 1.33.19 version additionally describes him as competing with Vāyu in speed (वायुं स्पर्धन्); ṭīkā interprets this as behaving as if in competition, not using Vāyu as propulsion. This additional reading is not in the CE at the corresponding verse and cannot be silently generalized. Likewise, a divine bird serving as vāhana is not intrinsically an artificial machine.
+
+The Purāṇic support for load transport is explicit: Bhāgavata 8.6.38–39 describes Mandara being transported with Garuḍa and then unloaded; 8.6.39 calls him Suparṇa and shows departure after the unloading. It establishes cargo/carrier imagery, without mechanical construction details.
+
+Earlier independent Vedic evidence retained: Sāyaṇa's reading of RV 4.26.4, अचक्रया चक्रवर्जितया स्वधया रथेन, explicitly allows a wheel-less chariot associated with Suparṇa. The same tradition also describes Gāyatrī/metrical or sacrificial bird-form retrieval (RV 1.93.6, TS 6.1.6, Aitareya 3.25–27), including nonmechanical explanations. This is why a bird-shaped flying apparatus is a testable interpretive possibility, not a translation of all uses of Suparṇa. No ancient evidence here identifies feathers as manufactured panels, gives an engine, or ties Garuḍa to modern electromagnetic thrust by an explicit equation.
+
+| Witness | Initial state | Boundary action | Return or onward journey |
+| --- | --- | --- | --- |
+| Ṛgveda Śyena / later Vedic Soma retrieval | Bird or metaphorical bird; Sāyaṇa's wheel-less chariot gloss | Special access; ritual/metre traditions | Cargo delivered to Manu/Indra |
+| Epic Garuḍa, CE 1.29 | Golden bird with agency | Existing rotating yantra, shape contraction, inter-spoke passage | Carries Amṛta out; no Vāyu handoff |
+| BU 3.3.2 | Indra/Suparṇa as gross carrier | Cannot enter narrow aperture; transfers travellers | Vāyu conveys them; no ordinary return |
+| BU 5.10.1 | Departing knower | Vāyu, Sun, Moon provide successive openings | Attainment, not a spacecraft flight |
+| Arjuna's rescue | Chariot with horses | Kṛṣṇa sends Sudarśana to make/follow a path | Same named travellers return |
+
+The repeated structure is boundary/access constraint, conditional access, and a means of reaching the inaccessible region. The actual mechanisms differ. The razor-edge opening of Bṛhadāraṇyaka and the razor-edged wheel of CE 1.29 are not explicitly equated by the texts or the commentaries examined. No conversion of kṣaṇa in Garuḍa's momentary contraction into a measured travel time is possible.
+
+Sources: [GRETIL CE 1.29](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/b01/b01c029.htm) (Devanāgarī from constituted text) · [Southern 1.33 and ṭīkā](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/01_Adiparva/05_AstIkaparva/02_kadrU-paNa-bandhaH/033_viShNusaMyogaH/) · [Bhāgavata 8.6.38](https://vedabase.io/en/library/sb/8/6/38/) · [8.6.39](https://vedabase.io/en/library/sb/8/6/39/) · [Sāyaṇa RV 4.26](https://indike.org/pramana/in.veda.samhita.rg!sayana.4.26) · [full Soma expedition audit](index.html#syena-garuda-amrita).
+
+## 4. The Moon as a gateway and Moon-to-Earth passage in original Upaniṣads
+
+**Kauṣītaki 1.2**, with variant readings preserved separately in editions:
+
+> एतद्वै स्वर्गस्य लोकस्य द्वारं यश्चन्द्रमाः ।
+
+The surrounding passage describes passage onward if the traveller answers, or return through rain and rebirth according to karma and knowledge. This is a conditional junction, not a description of a physical wormhole on the lunar surface. The following 1.3 onward route concerns the Brahman world and its successive realms, not Apollo-like flight.
+
+**Raṅgarāmānuja, Kauṣītakyupaniṣatprakāśikā** (printed page 105 / scan page 198, subpassages 11–12) glosses the Moon as a door-keeper-like access point for Bhagavalloka (भगवल्लोकस्य द्वारं दौवारिकप्राय इत्यर्थः). He interprets the successful reply as permission to continue and explicitly quotes Chāndogya's descending route for the unsuccessful traveller. This is an actual classical cross-reference between the Moon gateway and return through Vāyu, rather than a modern analogy based on matching words. The scanned edition and web transcription have some typographical defects; no uncertain wording is normalized into a new physical claim. Śaṅkarānanda's Dīpikā is catalogued but its specific passage could not be recovered in independently readable Sanskrit during this run.
+
+**Chāndogya 5.10.5–6** describes the return after the relevant karma is exhausted:
+
+> तस्मिन् यावत्संपातमुषित्वाथैतमेवाध्वानं पुनर्निवर्तन्ते ।
+> आकाशमाकाशाद्वायुम् । वायुर्भूत्वा धूमो भवति ।
+> धूमो भूत्वाभ्रं भवति ॥
+> अभ्रं भूत्वा मेघो भवति मेघो भूत्वा प्रवर्षति ।
+
+From the lunar realm the return is through ākāśa, Vāyu, smoke, mist/cloud and rain, followed by food and embodiment. Śaṅkara's 5.10.5 bhāṣya explicitly explains the moon-body constituents in terms of subtle water and their dissolution as karma is exhausted, including association with Vāyu. He also points out that the return order is not exactly the inverse of the ascent order. The Brahmasūtra 3.1.22 similarity doctrine in the earlier [attainment audit](index.html#brahmaloka-attainment) prevents automatically taking these stages as physical conversion of a person to air. This is an account of rebirth in a Vedāntic framework, not a claim that astronauts ride a water/air tunnel.
+
+| Route | Textual sequence |
+| --- | --- |
+| BU 5.10.1 ascent | Vāyu → Āditya → Candra → further loka |
+| Kauṣītaki 1.2 | Candra → permission onward or descent |
+| Chāndogya 5.10.4–6 | Lunar realm → ākāśa → Vāyu → smoke/mist/cloud → rain → Earthly life |
+| Apollo 11 | Lunar ascent stage → docking → crew transfer to command module → trans-Earth propulsion → atmospheric reentry |
+
+The Moon-to-Earth notion as a **passage** is valid as a comparative research question. The old texts discuss a spiritual path and different eligibility states, whereas NASA's lunar mission is a physical transfer of embodied passengers. Neither maps the other to exact astronomical coordinates.
+
+Sources: [Kauṣītaki Sanskrit 1.2](https://www.vrii.cc/upanishad/kaushitaki/1.2) · [Kauṣītaki edition, MIU](https://vedicreserve.miu.edu/upanishads/fifteen_upanishads_12_kaushitaki.pdf) · [Raṅgarāmānuja original scan and Sanskrit transcription, p.105](https://sa.wikisource.org/wiki/पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९८) · [Chāndogya root 5.10.5](https://upanishads.org.in/u/chhandogya/p/5.10.5) · [Śaṅkara Chāndogya bhāṣya 5.10.5](https://advaitasharada.sringeri.net/read/chandogya-bhashya/5/) · [NASA Apollo architecture](https://www.nasa.gov/the-apollo-program/) · [Apollo 11 original mission press kit, printed p.187](https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_11.pdf#page=191).
+
+## 5. NASA's actual field-connected pathways and lunar plasma transfer
+
+Interplanetary space is an extremely low-density medium with ions, electrons, neutral dust/gas, radiation and fields. These are not synonymous: solar wind is flowing plasma, magnetic field is a component of the electromagnetic field, and plasma can carry magnetic flux in approximate ideal magnetohydrodynamics. A magnetic field by itself is not a flowing material carrier. Charged particles respond to fields; approximately neutral bulk objects require a coupling system. The space between Moon and Earth is not a coherent atmospheric suction pipe.
+
+| Observational witness | What it establishes | Distinction from proposed human travel |
+| --- | --- | --- |
+| Apollo lunar orbit rendezvous (1969) | Lunar module and command/service module were different vehicles for different flight environments; crew and equipment transferred via docking hatch for return | Physical carrier transfer, with intact crew and a pressure-sealed mechanical opening; not solar-wind carriage |
+| NASA terminology, July 2012 | Magnetic reconnection at X-points provides entry for solar-wind particles into Earth's magnetic environment, sometimes termed magnetic portals | Topological connection of magnetic fields in ordinary space, not a spacetime shortcut |
+| MMS, Burch et al. 2016 | Four spacecraft measured electron-scale reconnection; direct observation of particle/field dynamics | Plasma-scale transport, not passage of a spacecraft through a hole in spacetime |
+| ARTEMIS P1, 13 Feb 2010, Halekas et al. 2011 | At ~3.5 lunar radii downstream, protons, alpha particles and electrons refilled the lunar wake from both flanks along magnetic field lines | Real low-density wake refilling; no vacuum suction of a massive object |
+| ARTEMIS P2 in terrestrial magnetotail, Halekas et al. 2011 | Magnetic connection to sunlit lunar surface over >8,000 km and observations of incident and surface-origin plasma populations | Field-line connection and particles, not a traversable tunnel between planetary surfaces |
+| Kaguya/SELENE, Terada et al. 2017 | 1–10 keV O⁺ ions observed at Moon when in Earth's plasma sheet; authors infer terrestrial oxygen transport and implantation | Actual Earth-to-Moon matter transfer through Earth wind; not travel of persons or reverse-direction spacecraft |
+| Parker, first encounter 2018 | Previously analyzed 360 hourly measurements; near-Sun median V_R 317.7 km/s, median V_T 40.3 km/s at 0.17–0.18 AU | Wind has multiple components, not rigid planetary carriage; no new raw-data download this run |
+| Voyager 1/2 | Heliospheric/ISM transition near 121.6/119.0 AU | Ordinary physical boundary crossing without switching vehicle, and without crossing an event horizon |
+
+The closest observational analogy to the user's proposed Vāyu gateway is **magnetic reconnection**, where changed field connectivity permits particles and energy to enter a previously more isolated plasma region. The closest analogue to “Vāyu receives them within himself” is population incorporation or magnetic guidance of charged particles, but the latter does not conserve a traveller's identity, living body, or structure if that body is ionized. The closest engineering analogy to the simultaneous transfer and gateway is Apollo docking and controlled passage, not a plasma tunnel.
+
+The lunar case is particularly instructive. At most times the Moon has no strong global magnetosphere and is exposed to solar wind because its atmosphere is extremely tenuous. Near full Moon it traverses Earth's magnetotail; observations distinguish solar-wind exposure, plasma sheet and magnetotail lobes. The Kaguya paper reports at least 2.6×10⁴ terrestrial O⁺ ions/cm²/s reaching the lunar region during the relevant environment. This is transport by a planetary plasma wind, and makes the broader concept of cosmic wind more appropriate than specifically equating every Vāyu with solar wind. It is not evidence that sunlight, air, oxygen, or travellers are moving in a literal Moon–Earth portal.
+
+Primary science sources: [NASA Apollo program](https://www.nasa.gov/the-apollo-program/) · [NASA magnetic portals/X-points](https://www.nasa.gov/image-article/x-marks-spot-magnetic-reconnection/) · [Burch et al., Science 352 (2016), doi:10.1126/science.aaf2939](https://pubmed.ncbi.nlm.nih.gov/27174677/) · [NASA MMS instruments](https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/magnetic-reconnections-in-space/) · [Halekas et al., Space Sci. Rev. 165 (2011), doi:10.1007/s11214-010-9738-8](https://ntrs.nasa.gov/citations/20150011016) · [Halekas et al., JGR 116 (2011), doi:10.1029/2011JA016542](https://research.ssl.berkeley.edu/~matt/pubs/halekas_et_al_2011.pdf) · [Halekas 2014, wake refilling](https://doi.org/10.1002/2014JA020083) · [Terada et al., Nature Astronomy 1 (2017)](https://www.nature.com/articles/s41550-016-0026) · [NASA ARTEMIS Moon plasma mission](https://science.nasa.gov/svs/artemis-orbits-magnetic-moon/) · [NASA Moon's magnetotail crossing](https://science.nasa.gov/svs/the-moon-passes-through-earths-magnetotail/) · [NASA Moon solar wind](https://science.nasa.gov/moon/solar-wind/) · [Parker and Voyager evidence already audited](index.html#nasa-probe-audit).
+
+## 6. Quantitative tests: why plasma flow cannot be equated to vehicle speed
+
+The Lorentz force on an isolated charge is F = q(E + v × B). Magnetic forces alone are perpendicular to the velocity, so magnetic fields alone do no work on that charge; electric fields, pressure gradients, electromagnetic coupling and energy exchange can accelerate plasma or a properly designed spacecraft. Momentum coupling, power, control, shielding, integrity and direction must all be specified. A neutral mass cannot simply adopt the flow speed by entering a field.
+
+For illustrative flow pressure use P = n m_p v² (proton-only momentum flux, normal incidence, perfect absorption; reflection could change the coefficient). Representative near-Earth conditions of 5 protons/cm³ and 400 km/s give 1.338 nPa; the previous Parker near-Sun separate bin medians of 351.2 protons/cm³ and 317.7 km/s give an indicative 59.29 nPa. These are not measured joint-pressure medians or universal conditions; the Parker statistic is derived from separate medians.
+
+| Diagnostic | Result | Interpretation |
+| --- | ---: | --- |
+| Idealized 1 AU radial pressure | 1.338 nPa | Extremely low mass flux |
+| Indicative near-Sun pressure using prior Parker medians | 59.29 nPa | Local conditions; not universal wind |
+| Force on perfectly absorbing 100 m² at 1 AU | 1.338×10⁻⁷ N | Tiny without large effective interaction area |
+| Acceleration of a 1,000 kg vehicle from that force alone | 1.338×10⁻¹⁰ m/s² | Not instant capture or entrainment |
+| Added speed after one day at constant force | 1.16×10⁻⁵ m/s | Illustrative passive-area test, not electric-sail performance |
+| Kaguya O⁺ reported 1–10 keV energies | 109.8–347.3 km/s | Nonrelativistic individual ion speed; no measured passenger travel speed |
+| Kaguya minimum number flux × oxygen ion mass | 6.91×10⁻¹⁸ kg/m²/s | Mass flux associated with reported lower bound, not the entire wind or a vehicle's transport rate |
+
+NASA electric-sail research enlarges the effective interaction cross-section using biased tethers, coupling to solar-wind ions without chemical propellant thrust. HERTS is a studied concept, not a completed mission. The engineering challenge is therefore not whether a charged plasma exists but how to couple a large, neutral, protected payload to it (or to an external transporter) with controlled thrust. An open magnetic connection enables particle transport but does not by itself propel, dock, protect or resize an intact spacecraft.
+
+Mean Earth–Moon centre separation is 384,400 km. Light takes 1.282 s over that straight-line separation. A hypothetical directed 400 km/s parcel would cover the same distance in 16.02 minutes; actual solar-wind direction is predominantly solar-radial and field path lengths or velocities differ, so this is not a Moon–Earth journey time. O⁺ ion speeds, flow speeds, field-line rearrangement speeds and spacecraft speeds are distinct. A physical portal with instantaneous transport or an actionable wormhole has not been observed. [NASA Earth–Moon comparison](https://science.nasa.gov/moon/by-the-numbers/) · [NASA solar wind background](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/) · [NASA E-sail propulsion](https://ntrs.nasa.gov/search.jsp?R=20200001008).
+
+## 7. Arjuna's comparison: same conveyance, different boundary operation
+
+Bhāgavata 10.89.48–52 and the Harivaṃśa account (CE 104) provide the structure: chariot reaches darkness after passing Lokāloka; horses lose their path; Kṛṣṇa sends his disc before them; Sudarśana penetrates the darkness; they follow the path opened by the disc; there is light and water stirred by powerful wind; later the travellers return.
+
+> तमसि भ्रष्टगतयो बभूवुर्भरतर्षभ ॥ ४८ ॥
+> सहस्रादित्यसङ्काशं स्वचक्रं प्राहिणोत् पुरः ॥ ४९ ॥
+> मनोजवं निर्विविशे सुदर्शनम् । 
+> द्वारेण चक्रानुपथेन ।
+
+The last two lines are extracts from 10.89.50–51, not a complete verse. Existing classical commentary evidence in the [gateway chapter](index.html#three-solar-rates-gateway) distinguishes the seven coverings (Vaṃśīdhara) and entry into the water by chariot. The exterior water is stirred by nabhasvat, not said to carry the passengers. Harivaṃśa's Arjuna explicitly asks why the long route was shortened and quickly traversed; yogaśakti occurs in the Ś1 insertion, not the critical-edition main text. The epic and Purāṇic events are not automatically physical reports, nor is Arjuna's reported travel time numerically recoverable.
+
+The Indraloka trip with Mātali has a different sequence: chariot, horses, named charioteer, celestial ascent, access to Amarāvatī and subsequent return. Nīlakaṇṭha's previously audited gloss describes vehicle-generated wind in relation to speed, not proof of a solar-wind power system. Mahābhārata 12.315.43 names Saṃvaha carrying vimānas (योऽसौ वहति देवानां विमानानि विहायसा), whereas siddhāntic Pravaha is linked to celestial kinematics. No witness assigns either wind expressly to the disc's barrier-opening operation. See [Arjuna travel operations](index.html#arjuna-travel-operations), [Amarāvatī and Nīlakaṇṭha](index.html#amaravati-nilakantha), [original Bhāgavata 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/), [50](https://vedabase.io/en/library/sb/10/89/50/), [51](https://vedabase.io/en/library/sb/10/89/51/), [52](https://vedabase.io/en/library/sb/10/89/52/), [Harivaṃśa critical text and star passages](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm).
+
+| Mechanism dimension | Suparṇa–Vāyu | Arjuna–Kṛṣṇa |
+| --- | --- | --- |
+| Initiating traveller | Pārikṣitas | Kṛṣṇa and Arjuna |
+| Initial vehicle/agent | Indra assuming Suparṇa form; Garuḍa in Dvaita | Horse-drawn chariot |
+| Constraint | Small aperture; gross carrier cannot proceed | Darkness and navigational loss |
+| Response | Transfer to Vāyu | Disc opens route |
+| Recipient/carrying agent | Vāyu receives into itself | No independent transfer to Vāyu stated |
+| Route | Existing cosmic gap; onward passage | Actively cleared and followed |
+| Return | No comparable bodily round trip | Returned together by the way they came |
+| Modern comparative concept | Docking/medium transition; field coupling conditional | Navigation/path opening; electromagnetic boundary analogy conditional |
+
+The operational difference is decisive: if a new carrier can traverse an otherwise impassable interface, transfer may be appropriate; if it is possible to modify or find a suitable route, the original conveyance can continue. This explains why one narrative features a transfer and another features an opening without proving a common apparatus.
+
+## 8. Falsification and decision register
+
+| Model | Support | Required missing evidence / rejected inference |
+| --- | --- | --- |
+| Separate physical spacecraft plus docking | Modern Apollo configuration shows actual carrier transfer for mission-design reasons; Suparṇa–Vāyu narrative provides comparable operation | No physical docking mechanism or material specification in root/commentaries |
+| Bird-shaped machine | Garuḍa is expressly a vāhana; Sāyaṇa's separate wheel-less chariot reading | Epic yantra is the external guarding wheel, not Garuḍa; personal agency and sacred-bird readings remain |
+| Solar wind as local physical Vāyu analogy | Parker measurements, HERTS engineering | Solar wind does not fill all space, is predominantly outward and does not match an unmeasured cosmic agent beyond its heliopause |
+| Broader plasma/electromagnetic environment | ARTEMIS wake refilling; Kaguya Earth wind; MMS reconnection | An approximate field-guided particle transport is real; a neutral living payload needs a viable coupling and survival mechanism |
+| Portal as field connectivity | BU 5.10.1 explicit active openings; magnetic reconnection creates new particle access pathways | Magnetic topology is not a change of spacetime topology; no human-scale wormhole or shortcut observed |
+| Transfer and passage combined | BU 3.3.2 provides both gap and incorporation; Śaṅkara/Vāsudeva state restriction; BU 5.10.1 provides opening independently | Cannot assert same aperture, active opening in 3.3.2, exact geometry or identical theological referent |
+| Vacuum suction tunnel | Lunar plasma refill is real, but driven by particle distributions/fields | Vacuum alone does not exert a pulling force. No continuous pressure differential/tube or macroscopic entrainment is shown |
+| Hypothesis as proven ancient technology | None | No modern instrument observation of the narrative events, measured timings, or construction record; no falsification threshold for the Sanskrit–physics identity |
+
+**Conclusions:** A carrier handoff due to restricted access and an independently documented Vāyu-opened passage are explicit classical interpretations. There is an additional directly attested Moon gate, with Raṅgarāmānuja explicitly connecting the return to Chāndogya's Vāyu path. In science, actual plasma matter can move through field-connected regions, including from Earth to Moon, and a modern multi-stage crewed mission uses a carrier handoff and docking passage. These are different classes of evidence. They strengthen the plausibility of investigating a carrier/medium/interface model, not a historical claim of spacecraft, plasma portals, or faster-than-light transportation. All frozen cosmographic coordinates and previously rejected numerical rescalings remain untouched. No exhaustive manuscript collation, raw reduction of MMS/ARTEMIS/Kaguya records, mechanical reconstruction of Garuḍa or calibrated speed of mind is claimed.
 
 ---
 
