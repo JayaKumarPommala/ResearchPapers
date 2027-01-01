@@ -2,6 +2,8 @@
 
 ## Research question
 
+**Frozen cosmological hierarchy (controlling research constraint): Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.** All original source coordinates are retained. Raw numerical comparisons are not the topology; see [the order-constrained folding and Voyager placement audit](index.html#frozen-order-voyager-placement) for the rigorous mapping conditions, textual variants and conditional placements.
+
 **Research correction:** [Brahmaloka attainment](index.html#brahmaloka-attainment) is treated independently of Arjuna’s returned bodily journeys. The previous gateway-index addition was reverted; spatial models remain textual, not a route for physical attainment.
 
 Where are Kāraṇodakaśāyī, Garbhodakaśāyī and Kṣīrodakaśāyī Viṣṇu positioned in relation to their oceans, Brahmāṇḍa, Lokāloka, the seven dvīpas and the celestial system? Can any of these be identified with the galactic centre or a black hole?
@@ -36,6 +38,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Does the sixty-fold solar circuit refer to the galactic orbit?](index.html#galactic-orbit-60-fold)
 - [Folding and unfolding of Bhakakṣā, Ākāśakakṣā and Brahmāṇḍa: independent Voyager audit](index.html#cosmic-folding-unfolding-voyager)
 - [The 30-fold and 365-fold tests: calendar, geometry and independent heliopause mapping](index.html#folding-30-365-voyager)
+- [Frozen four-boundary hierarchy: order-constrained folding and Voyager placement](index.html#frozen-order-voyager-placement)
 
 ## Evidence policy
 
@@ -3488,6 +3491,8 @@ Viśvanātha's Sārārthadarśinī ad 5.20.38, Sanskrit in transliteration in th
 
 ## 8. Test for an actual common spatial scale
 
+**Hierarchy clarification:** the following raw numerical comparisons are not an inward-to-outward order. The controlling hierarchy is Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell; [see strict-order reconciliation](index.html#frozen-order-voyager-placement).
+
 Frozen SS C = 2√10 R convention, with 14.6 km/yojana only as the previous diagnostic; 1 AU = 149,597,870.7 km. These are conditional scale comparisons rather than identifications.
 
 | Native radius or position | Yojanas | Diagnostic AU |
@@ -3678,6 +3683,153 @@ Voyager crossed the solar-wind plasma boundary, not an observed all-light cutoff
 | A single jointly validated unfolding or physical shell identification | Not established. |
 
 Scope: checked the cited Sanskrit passages and directly accessible Raṅganātha, Parameśvara, Kamalākara, Bhāskara II and Vedāṅga commentary readings, alongside Purāṇic metrology and surrounding solar-motion passages. Unavailable or unverified full manuscript commentaries (including a Sāyaṇa gloss for the five-night rite and a full independent Śrīdhara passage for VP 2.8.69) are not represented as checked. A genuine new folding theory must supply a Sanskrit rule identifying the quantities, an independently justified unit conversion, centre and geometric transformation, and predictions of the measured directional/time dependence and physical boundary observables. No constant or frozen coordinate has been adjusted.
+
+---
+
+# Frozen four-boundary hierarchy: order-constrained folding and Voyager placement
+
+31 December 2026 — This chapter is the controlling hierarchy for the research model. Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell, strictly inward-to-outward. Neither the earlier numerical table nor a comparison with Voyager may reorder the hierarchy. All previous native coordinates, variants, C = 2√10 R, 14.6 km/yojana, calendar constants and observations remain intact. Earlier tables sorted by raw numerical size are diagnostic cross-model comparisons, not a competing cosmological order. Here the distinction between retained source coordinates and an unvalidated common-space mapping is made explicit.
+
+## 1. Source-by-source positional constraints and the unresolved variant
+
+Sūryasiddhānta 12.29–30 (received text):
+
+> ब्रह्माण्डम् एतत् सुषिरं तत्रेदं भूर्भुवादिकम् । कटाहद्वितयस्येव सम्पुटं गोलकाकृति ॥
+
+> ब्रह्माण्डमध्ये परिधिर्व्योमकक्षाभिधीयते । तन्मध्ये भ्रमणं भानामधोऽधः क्रमशस्तथा ॥
+
+The egg is hollow, with the worlds contained within; the vyomakakṣā is within the egg and the revolutions of the stellar bodies are inside it. These are containment constraints, not a measured clearance from the sky circumference to the physical shell. The following verses 12.31–32 order the planets and place the Earth globe centrally. Raṅganātha ad 12.30–31 identifies Vyomakakṣā with the later Ākāśakakṣā. SS 12.80 explicitly gives the sixty-fold Bhakakṣā; ad 12.80 its circle is Earth-centred (भूगोलादभितः परिभ्रमति). The already verified 12.81–82 formula gives sky circumference from the product of orbital circumference and kalpa revolution count and its inverse. Ad 12.81 the illuminated sky sphere is within the cosmic egg.
+
+**Important limiting variant, previously underemphasized:** SS 12.90 gives the same numerical circumference of 18,712,080,864,000,000 yojanas as the Brahmāṇḍa enclosure, with the words ब्रह्माण्डसम्पुटपरिभ्रमणं समन्ताद् अभ्यन्तरे दिनकरस्य करप्रसारः. In his gloss Raṅganātha explicitly explains that the circumference of the region reached by the rays is equal to that enclosure (सूर्यकिरणप्रचारदेशस्य परिधिस्तत्तुल्यः). His remarks ad 12.30 also treat the vyomakakṣā as equal to the egg's internal circumference. Thus the received SS permits coincident numerical sky/egg circumferences, or an inner circumference bounding an enclosing surface, not a separately measured positive gap. The frozen strict order is the project's chosen cross-text topology; a strict A < P is not universally stated by the textual witnesses. Do not silently treat the equality variant as an inequality or overwrite either coordinate. [SS chapter 12 with Raṅganātha, especially 29–32, 80–84 and 90](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/).
+
+Brahmāṇḍa Purāṇa, Prakriyāpāda 1.3.31:
+
+> चन्द्रादित्यौ सनक्षत्रौ संग्रहः सह वायुना । लोकालोकं च यत्किंचिदण्डे तस्मिन्प्रतिष्ठितम् ॥
+
+Lokāloka and the luminaries are contained in the egg. The verse does not compare the quantitative Lokāloka radius with SS Ākāśakakṣā. [Brahmāṇḍa Purāṇa 1.3 Sanskrit](https://www.sanskritam.world/puranas/brahmandpuranam/1/1/3); [alternate Sanskrit witness](https://vaidhikadharma.org/puranas/brahmanda/purva/prakriya/adhyaya-3/).
+
+Bhāgavata 5.20.37 describes the lights' rays unable to extend past Lokāloka (न कदाचित्पराचीना भवितुमुत्सहन्ते); 5.20.38 specifies a quarter of the 50-koṭi bhūgola; 5.20.42 puts Aloka outside Lokāloka (यद्बहिर्लोकालोकाचलात्); 5.20.43 gives the Sun-to-egg distance as 25 koṭi yojanas (सूर्याण्डगोलयोर्मध्ये कोट्यः स्युः पञ्चविंशतिः). [5.20.37](https://vedabase.io/en/library/sb/5/20/37/); [5.20.38](https://vedabase.io/en/library/sb/5/20/38/); [5.20.42](https://vedabase.io/en/library/sb/5/20/42/); [5.20.43](https://vedabase.io/en/library/sb/5/20/43/).
+
+Viśvanātha Cakravartī's Sārārthadarśinī ad 5.20.38 interprets the quarter as mountain breadth and height, sārdha-dvādaśa-koṭi-yojana-vistārocchrāya, and gives meru-lokālokayor antarālam ekādaśa-śal-lakṣādhika-catuṣ-koṭi-parimitam (as printed in the accessible original Sanskrit transliteration; an evident duplicated śal in this witness is retained here rather than treated as a distinct number). That is 41.1 million yojanas to inner Lokāloka; the mountain breadth is 125 million yojanas, outer radius 166.1 million, Aloka extends a further 82.2 million to 248.3 million, leaving a 1.7 million gap to the adopted egg radius 250 million. No Ākāśakakṣā radius is supplied by this gloss; the Meru-centred horizontal measure must not be silently substituted for the Earth-centred Siddhāntic radius or a Sun-centred spherical boundary. [Original Sanskrit transliterated in the Hindi edition](https://vedabase.cc/hi/sb/5/20/38).
+
+Bhāskara II records earlier alternatives equating the sky circumference with the cosmic-shell enclosure or the visible/invisible mountain, but declines to certify the shell size. His Vāsanābhāṣya ad Bhuvanakośa 66–69 says प्रमाणशून्यत्वात् प्रयोजनाभावाच्चास्माभिर्ब्रह्माण्डमानं न कथितमित्यर्थः. His own adopted Khakakṣā definition is total orbital path accumulated in a kalpa. This separates an astronomical computational parameter from a demonstrated spatial boundary. [Siddhāntaśiromaṇi, printed Sanskrit commentary, p. 368](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/410).
+
+| Constraint | Evidence | Status |
+| --- | --- | --- |
+| Bhakakṣā inside Ākāśakakṣā | SS 12.30, 80–82 | Explicit within the SS model. |
+| Lokāloka inside Brahmāṇḍa | Brahmāṇḍa Purāṇa 1.3.31; BhP 5.20.42–43 | Explicit containment. |
+| Ākāśakakṣā inside Brahmāṇḍa | SS 12.30, 12.81 commentary | Containment; 12.90 also gives equal circumference, so a positive intervening radial gap is not determined. |
+| Bhakakṣā strictly inside Lokāloka, and Lokāloka strictly inside Ākāśakakṣā | Cross-text synthesis | Frozen research constraint; no direct recovered verse states the full four-item sequence. |
+| Both Lokāloka and Ākāśakakṣā are literal, distinct, global outer cutoffs of the same light | BhP 5.20.37 vs SS 12.81, 90 | Incompatible if understood as two distinct spherical boundaries of the identical solar-light domain; requires separate definitions or geometry, not a numerical conversion. |
+
+Śaṅkara's cosmic aperture and the Vāyu-carrier narrative (Bṛhadāraṇyaka 3.3.2) concern passage, not a numerical four-boundary scale. No precise heliocentric radius follows from their wording. The separate Arjuna and Vāyu evidence chapters are preserved.
+
+## 2. Frozen native coordinates, displayed in the required order
+
+These are the source-specific retained values, not a physical Sun-relative map. The same working yojana conversion is displayed only to show the numerical conflict. The native SS centre is Earth, Viśvanātha's horizontal radii are measured from Meru, and BhP 5.20.43 states a Sun-to-egg distance. Common-centre, spherical radial comparison is an explicitly hypothetical projection. Even a one-AU origin adjustment would exceed the tiny native B–L inner difference (0.000759391 AU, about 113,603 km); it would not resolve the millions-fold A/P mismatch. No actual common centres are inferred.
+
+| Frozen order | Symbol | Native yojanas | Diagnostic AU |
+| --- | --- | ---: | ---: |
+| 1. Bhakakṣā (SS) | B | 41,092,218.9524246 | 4.010393957 |
+| 2. Lokāloka inner edge (Viśvanātha) | L_i | 41,100,000 | 4.011153349 |
+| 2. Lokāloka outer edge | L_o | 166,100,000 | 16.210524847 |
+| 3. Ākāśakakṣā (SS) | A | 2,958,639,764,574,571 | 288,748,364.937715 |
+| 4. Brahmāṇḍa shell (BhP) | P | 250,000,000 | 24.398742996 |
+
+Auxiliary retained Aloka outer edge E = 248,300,000 yoj or 24.232831544 AU lies beyond L_o and inside P in the Purāṇic reconstruction. Its position relative to A is not specified by the user-defined four-level hierarchy; an additional optional test treats A as beyond E. The entire mountain extent, not just its inner edge, must be inside A if Lokāloka is a separate bounded layer. This is a conservative geometric interpretation of the frozen sequence.
+
+The raw numerical data themselves have P < A; they cannot all be physical radial coordinates in a single untransformed frame with the strict frozen order. Any single strictly increasing map f of all native lengths would preserve P < A, so applying the same folding or unfolding factor to every number cannot help. The contradiction is resolved algebraically only by different source-specific transformations or by a nonuniform model that explicitly distinguishes which coordinate is transformed. Such a map is an extra hypothesis, not a change to the native ledger.
+
+## 3. Order-constrained simultaneous unfolding of the two traditions
+
+Let α be a positive common-scale multiplier on SS lengths B and A, and β on the Purāṇic lengths L_i, L_o, E and P. Multipliers are diagnostic geometric transforms, not new accepted physical yojana lengths. The common-scale positions in AU are x_B = α B_AU, x_A = α A_AU, x_L = β L_AU, x_P = β P_AU. Define k = β/α.
+
+Require x_B < x_Li ≤ x_Lo < x_A < x_P. Dividing by positive α gives the three necessary inequalities: k > B/L_i, k < A/L_o and k > A/P. Here A/P is the stronger lower bound. Thus the exact allowable interval is:
+
+**11,834,559.058298284 < k < 17,812,400.74999742.**
+
+If Lokāloka signifies only its inner interface, the weaker upper bound is A/L_i = 71,986,368.96775112, which could put A inside the mountain itself and is not the preferred strict layer test. If A must instead lie beyond the whole Aloka region too, the optional interval narrows to 11,834,559.058298284 < k < 11,915,585.036546802 (from A/E). Neither bound is a multiplier stated in Sanskrit; they are consequences of all frozen inputs and the requested order. Equality at either endpoint is excluded for strict distinct boundaries.
+
+Crucially, this family preserves both internal source ratios, A/B = 72,000,000 and P/L_i = 6.082725060827. It does **not** identify B with L or A with P. Unlike the earlier attempted equality mapping, there are infinitely many order-compatible two-scale maps. Order fixes a ratio interval but not the absolute physical scale α. A literal unit reading with α = 1 would imply β × 14.6 km per Purāṇic yojana exceeds 172,784,562 km, incompatible with treating the same unit as the ordinary small terrestrial length. That warns against presenting the required factor as an authentic metrological conversion. Bhāskara's acknowledgment of different yojanas is not evidence for a factor of millions; the prior native metrology remains unchanged.
+
+## 4. Two opposite anchor choices, and the order-constrained position of Voyager
+
+### A. Retain the SS diagnostic AU scale (α = 1)
+
+Under the uniform Purāṇic unfolding family above, x_B = 4.010393957 AU and x_A = 288,748,364.937715 AU. From the lower bound alone, x_Li > 47,470,231.195760 AU and x_P > 288,748,364.937715 AU. In every allowed k, all observed Voyager crossing radii and present snapshot radii fall strictly between B and L_i. This result is derived from inequalities without selecting a particular k or fitting a Voyager observation. It is a **conditional placement, not proof of a physical Bhakakṣā crossing**.
+
+For a transparent numerical illustration only, choose k = 12,000,000 (inside the interval, round-number example, not independently selected by a text). This preserves the mountain breadth ratio and P/L ratios; A lies after L_o but before E, so the optional stronger condition A beyond E would not be satisfied.
+
+| Order | α = 1, k = 12,000,000 example (AU) |
+| --- | ---: |
+| 1. Bhakakṣā | 4.010394 |
+| Voyager 2 (Sun-relative snapshot) | 144.883297 |
+| Voyager 1 (Sun-relative snapshot) | 172.812122 |
+| 2. Lokāloka inner / outer edge | 48,133,840.183 / 194,526,298.161 |
+| 3. Ākāśakakṣā | 288,748,364.938 |
+| 4. Brahmāṇḍa shell | 292,784,915.955 |
+
+Native L and P numbers have not been overwritten: the table explicitly gives transformed coordinates for a hypothetical common frame. The bound result, not this illustrative number, is invariant throughout this anchored family.
+
+### B. Retain the Purāṇic diagnostic AU scale (β = 1)
+
+Set α = 1/k, using the same strict interval. Then x_B < 0.000000339 AU, x_Lo = 16.210524847 AU, 16.210524847 < x_A < 24.398742996 AU and x_P = 24.398742996 AU. All Voyager observations would be numerically beyond the shell. This alternative is also mathematically order-compatible, but predicts passage beyond the literal light-blocking mountain and physical shell without corresponding measured properties. It is not an established crossing. The order alone therefore cannot determine which region the real spacecraft occupy.
+
+### C. Both absolute anchors are unestablished
+
+For a fixed allowed k, all transformed boundaries are proportional to α. The intervals for a spacecraft at heliocentric distance H are:
+
+| Possible region | Condition on α (all native radii in diagnostic AU) |
+| --- | --- |
+| Inside Bhakakṣā | α > H/B |
+| Beyond B, before inner L | H/(k L_i) < α < H/B |
+| Within projected Lokāloka band | H/(k L_o) < α < H/(k L_i) |
+| Beyond entire L, before A | H/A < α < H/(k L_o) |
+| Beyond A, before shell | H/(k P) < α < H/A |
+| Beyond shell | 0 < α < H/(k P) |
+
+Equality means an event at the corresponding hypothetical mapped boundary, not a detected crossing. Every interval is nonempty for strictly ordered mapped radii. Without an independently justified absolute mapping and centre there is no unique physical placement. The earlier 30-fold fit does not supply that independent mapping.
+
+## 5. Surgical test of the folding factors under the strict order
+
+A separate nonuniform diagnostic keeps B, L_i, L_o and P at their native diagnostic AU numbers and folds **only** A by a positive divisor F. Then the strict order L_o < A/F < P requires exactly 11,834,559.058298284 < F < 17,812,400.74999742. This is algebraically the same interval derived from the upper and lower Purāṇic boundaries, but the operation is different: A alone is folded and the other native radii are not transformed. It is not supported merely because it satisfies inequalities.
+
+| Candidate F | A/F (AU) | Strict order with full Lokāloka and fixed P |
+| --- | ---: | --- |
+| 1,000 (kalpa/yuga path count) | 288,748.365 | Fails: beyond P |
+| 72,000 (yuga sky/stellar ratio) | 4,010.394 | Fails: beyond P |
+| 10,000,000 (10⁷) | 28.874836 | Fails: beyond P |
+| 30 × 365 × 1,000 = 10,950,000 | 26.369714 | Fails: beyond P |
+| 30 × 365.258756481 × 1,000 | 26.351033 | Fails: beyond P |
+| 60⁴ = 12,960,000 | 22.279966 | Passes: between L_o and P |
+| 2²⁴ = 16,777,216 | 17.210744 | Passes: between L_o and P |
+| 365³ = 48,627,125 | 5.938010 | Fails: inside Lokāloka band |
+| 72,000,000 (SS sky/stellar ratio) | 4.010394 | Fails: equals B, below L_i |
+
+The earlier 60⁴ candidate failed the equality test with P; it now passes the **different** test of strict containment, which is a useful new observation. It does not become a textual folding rule. SS explicitly supplies 60 once between B and the solar circumference and 1,000 for epoch-count normalization; it does not authorize four successive radial divisions by 60 or 24 by 2. No factor in the table is selected as the new coordinate. Any A-only folding that passes still leaves both Voyager craft numerically beyond P in this diagnostic (and hence conflicts with a proposed literal shell crossing). Applying 30 or 365 globally would preserve the original P < A conflict. Under a common 30-fold transform of B and L alone their inner radii would be 120.311819 and 120.334600 AU, outer L would be 486.315745 AU; both current Voyagers would lie within that projected mountain band if the rest of the model were separately made order-compatible. At heliopause crossing Voyager 1 was above both inner surfaces and Voyager 2 below both. This is another conditional outcome, not a new identification. No optical/mountain or solid-wall encounter was detected.
+
+The Purāṇic repeated tenfold coverings offer genuinely textual scaling, but not this transformation. BhP 3.26.52: एतदण्डं विशेषाख्यं क्रमवृद्धैर्दशोत्तरैः । तोयादिभिः परिवृतं प्रधानेनावृतैर्बहिः । The layers envelop the egg externally; Brahmāṇḍa Purāṇa 1.3.32–34 gives corresponding external coverings. Their sizes or thicknesses must be distinguished from the inner egg's own radius. Even if one tested 10⁷ as an interior-radius fold it is too small; 10⁸ would fold A to 2.88748 AU, below the inner boundaries. The explicit tenfold **external** covering rule cannot be used to relabel an outer covering as the original inner shell or an inside boundary without changing what the texts measure. [BhP 3.26.52 original Sanskrit](https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1242562.html); [Brahmāṇḍa chapter 3](https://vaidhikadharma.org/puranas/brahmanda/purva/prakriya/adhyaya-3/).
+
+## 6. Verified Voyager observations and conditional ordering
+
+| Event | Heliocentric radius (AU) | H/B native diagnostic | Placement in anchored family A | Placement in anchored family B |
+| --- | ---: | ---: | --- | --- |
+| Voyager 1 heliopause, 25 Aug 2012 | 121.6 | 30.321211 | B < H < L_i | Beyond P |
+| Voyager 2 heliopause, 5 Nov 2018 | 119.0 | 29.672895 | B < H < L_i | Beyond P |
+| Voyager 1 NASA table snapshot, 31 Dec 2026 | 172.81212233 | 43.091059 | B < H < L_i | Beyond P |
+| Voyager 2 NASA table snapshot, 31 Dec 2026 | 144.88329663 | 36.126949 | B < H < L_i | Beyond P |
+
+The NASA table's cached snapshot is reproduced as observed, not guaranteed live at second-level precision; the Earth-distance column differs (173.55367503 and 145.63946975 AU). The plain direct table is JavaScript-dependent and was blank in the direct open; the indexed table returned the populated values. The recorded crossing locations are historical heliocentric events, not simultaneous measurements of a sphere. [NASA distance table](https://science.nasa.gov/specials/apps/voyager-vital-signs/table/); [crossings, Burlaga et al. 2019](https://www.nature.com/articles/s41550-019-0920-y); [NASA official crossing report](https://science.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-2-probe-enters-interstellar-space/).
+
+The physical heliopause is independently confirmed by particles, plasma and fields, not visible-light extinction or transfer to another carrier; the 2021 IBEX map additionally estimates 110–120 AU near the nose, 160–180 AU at flanks and poles, and a much longer tail. A constant radius derived by multiplying the mean of two crossings cannot represent the full surface. Both craft remain outside the heliosphere, far inside the modeled inner Oort cloud, and the Sun's photons and radio waves are not confined by the heliopause. Inverse-square irradiance in vacuum at the four listed distances is approximately 0.0920, 0.0961, 0.0456 and 0.0648 W/m² (1361 W/m² reference at 1 AU); this is a physical calculation, not a Voyager optical measurement. [IBEX 3D map](https://iopscience.iop.org/article/10.3847/1538-4365/abf658); [NASA Oort Cloud](https://science.nasa.gov/solar-system/oort-cloud/facts/). The heliopause therefore cannot be equated to literal Lokāloka solely from its plasma transition. Solar-system motion does not remove a crossing measured relative to the Sun.
+
+## 7. Controlling conclusion and evidence gates
+
+The frozen four-level topology is now explicitly separated from numerical native coordinate sizes. The order-compatible interval is derived independently of the Voyager observations and applies to the two-scale mapping of the source traditions; the same interval allows an A-only diagnostic fold with different anchoring. The 30-fold and 365-fold numerical relationships do not by themselves solve the order, and no unique physical map is recovered.
+
+**Conditional research placement:** if the SS diagnostic AU scale is retained and the entire Purāṇic coordinate set is unfolded consistently to satisfy the frozen order, Voyager 1 and 2 lie after Bhakakṣā and strictly before Lokāloka at their recorded crossing locations and at the NASA snapshot. This answers where the spacecraft would be in that specified common-scale model. It does not establish that they physically crossed Bhakakṣā (the stellar circumference itself is not a measured spacecraft-crossable surface) or any Purāṇic boundary. Keeping the other tradition's scale instead produces a different placement, so no unconditional Voyager location in this ancient hierarchy is determined.
+
+**Empirical statement:** both crossed the heliopause; no measured crossing of Lokāloka, Ākāśakakṣā or Brahmāṇḍa has been established. The topology remains frozen. A unique identification requires an independently justified mapping of the source centres, dimensional units, the full three-dimensional geometry, the distinct meanings of the light domains, and predicted boundary observables before further comparison. The SS equality variant and Bhāskara's recorded alternate identifications stay in the evidence register, rather than being treated as if they supplied the chosen strict order. This is a targeted audit of accessible Sanskrit and commentary passages, not a critical collation of every Purāṇa or manuscript. No previously frozen coordinate, unit, solar rate, or hierarchy is replaced by any illustrative transformed value.
 
 ---
 
