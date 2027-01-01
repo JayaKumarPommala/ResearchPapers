@@ -517,3 +517,8 @@ The verse references below identify the works, chapters and editions used. Sansk
 [plate-09]: figures/plate-09.png
 
 [plate-10]: figures/plate-10.png
+
+
+## Addendum — Prākṛtika Pralaya and renewed creation (1 January 2027)
+
+[Full Sanskrit, original commentaries, cosmological comparison and frozen Earth-timeline audit](Prakritika_Pralaya_Renewed_Creation.md) · [Published reading edition](https://jayakumarpommala.github.io/ResearchPapers/prakritika/). This is an additive analysis; all prior dates, values, tables, source-record hashes, and calculation settings remain unchanged. Viṣṇu Purāṇa 1.2.25–29 and 6.4.46–49 distinguish full elemental dissolution and figurative higher-order day/night from Brahmā’s recurrent kalpas. Numerical closeness of geological dates is retained with uncertainty and nearest-sample controls, not interpreted as proof of a cosmic bounce.

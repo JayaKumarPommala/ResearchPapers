@@ -75,3 +75,5 @@ Run `python3 evidence/Paper_Companion/reproduce.py` for the original calendar, z
 ## Research addendum
 
 - [Dhruva, Polar Wander, Ice Ages and Earth’s Rotational Evolution Across Kalpas](reference/Dhruva_Polar_Wander_Ice_Ages.md) — scoped evidence review and reproducible quantitative screening.
+
+- [Prākṛtika Pralaya and renewed creation — original Sanskrit, commentaries, Big Bang / Big Bounce and frozen geological comparison](reference/Prakritika_Pralaya_Renewed_Creation.md) · [HTML reading edition](https://jayakumarpommala.github.io/ResearchPapers/prakritika/).
