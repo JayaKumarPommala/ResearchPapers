@@ -41,6 +41,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Frozen four-boundary hierarchy: order-constrained folding and Voyager placement](index.html#frozen-order-voyager-placement)
 - [Independent absolute-scale audit: why the near-30 factor arises](index.html#absolute-scale-metrology)
 - [Text-defined spatial expansion: exact Lokāloka reconstruction and optical boundary test](index.html#text-defined-spatial-expansion)
+- [Common reference frame: Earth, Meru, solar orbit, Mānasottara and Dhruva](index.html#common-reference-frame)
 
 ## Evidence policy
 
@@ -4041,6 +4042,164 @@ The confirmed new result is a complete seven-annulus reconstruction yielding exa
 | Have they demonstrably crossed Lokāloka, Ākāśakakṣā or Brahmāṇḍa? | Not established. The conditional positions in the earlier chapter are not physical identifications. |
 
 The project topology and prior coordinates are unchanged. No physical portal size, new folding constant, or solar-system-to-galaxy identification is frozen.
+
+# Common reference frame: Earth, Meru, solar orbit, Mānasottara and Dhruva
+
+31 December 2026 — Common-reference-frame audit, with all frozen coordinates retained. This chapter starts at the Earth/Meru/solar-circuit reference system rather than jumping straight from Bhakakṣā to Lokāloka. Root texts, commentarial variants, geometric deductions and physical hypotheses are kept separate.
+
+## 1. Establish the origin and axis before comparing distances
+
+Sūrya Siddhānta 12.32 locates the Earth globe at the centre of the cosmic egg:
+
+> मध्ये समन्ताद् अण्डस्य भूगोलो व्योम्नि तिष्ठति ।
+
+Raṅganātha (Gūḍhārthaprakāśikā, ad loc.) explicitly describes the centre as मध्यस्थाने केन्द्ररूप आकाशे. SS 12.34 then gives the axis:
+
+> भूगोलमध्यगो मेरुरुभयत्र विनिर्गतः ।
+
+Raṅganātha describes the Earth globe as threaded through the staff-like golden mountain (दण्डाकारस्वर्णाद्रिमध्ये भूगोलः प्रोतोऽस्ति). His gloss on 12.37 makes the origin unambiguous:
+
+> मेरुमध्याद्दण्डाकारमेरोर्मध्यप्रदेशाद्भूगोलगर्भात्मकादिति त्वर्थः ।
+
+Here the centre of the Earth globe and the midpoint of the staff-like Meru coincide. SS 1.59 gives the native Earth diameter as 1,600 yojanas (radius 800), retained in that system. The lengths of Meru's two projecting portions are not thereby calculated. In SS 12.41–44, the two poles are related to the north and south ends of Meru; Raṅganātha ad 12.43 says मेरोरुभयतो दक्षिणोत्तराग्रयोराकाशस्थिते ध्रुवतारे. SS 12.72 links terrestrial latitude with the visible altitude of Dhruva:
+
+> ध्रुवोन्नतिर् भचक्रस्य नतिर् मेरुं प्रयास्यतः ।
+
+Thus the SS construction is origin O = Earth-globe centre = Meru midpoint, with a north–south axial direction defined by the pole directions. In an ideal spherical Earth construction the celestial pole altitude is the observer's latitude. These are geometrical statements about a pole direction, not an identification with a particular modern star, the galactic centre, or a measured distance to Dhruva.
+
+In Bhāgavata 5.16.7 Meru is situated in the centre of Ilāvṛta and is the pericarp of the lotus of Bhū-maṇḍala:
+
+> यस्य नाभ्यामवस्थितः ... मेरुः ... कर्णिकाभूतः कुवलयकमलस्य ।
+
+Śrīdhara explains नाभ्यां मध्ये and the exposed height of 84,000 yojanas; the total is 100,000, with 16,000 below bhūtala, base breadth 16,000 and summit breadth 32,000 (5.16.7). This geometry is independent of the Earth-globe radius in SS. Choose the horizontal Meru-axis intersection with bhūtala as the Purāṇic reference origin O_P and z=0 at bhūtala. The two coordinate systems share a polar/central role; equality of the physical origins or their heights is not supplied by this passage.
+
+A particularly important constraint: Raṅganātha ad SS 12.36 actually maps Jambūdvīpa to the northern half of the Earth globe and the other six islands and oceans to the southern half (समुद्रादुत्तरं भूगोलस्यार्द्धं जम्बूद्वीपं ... समुद्राद्दक्षिणं ... षड्द्वीपषट्समुद्रोभयात्मकं). This is not the seven concentric horizontal annuli of Bhāgavata 5.20. The difference must be retained rather than silently treating both drawings as the same metric space.
+
+Sources: [Sūrya Siddhānta chapter 12 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/); [Bhāgavata 5.16.7](https://vedabase.io/en/library/sb/5/16/7/); [Bhāgavata 5.16 and commentaries](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/).
+
+## 2. Independent proof of the common angular frame: the four quarter-directions
+
+SS 12.37–44 locates four equatorial reference cities at quarter-circumference intervals: Yamakoṭī in Bhadrāśva, Laṅkā in Bhārata, Romakā in Ketumāla and Siddhapurī in Kuru. SS 12.70–71 and Raṅganātha give their four simultaneous local solar phases. Bhāgavata 5.21.7 gives four stations around Mānasottara: Devadhānī (Indra, east), Saṃyamanī (Yama, south), Nimlocanī (Varuṇa, west), Vibhāvarī (Soma, north). BhP 5.21.9 explicitly relates diametrically opposed events:
+
+> यत्रोदेति ... समानसूत्रनिपाते ।
+
+BhP 5.21.10 gives 15 ghaṭikās from the east station to the south, a quarter-day, while 5.21.11 completes the daily sequence. Align the two directional cycles by solar meridian phase, not by physically identifying the named cities.
+
+| Phase coordinate θ | Sūrya Siddhānta terrestrial reference | Bhāgavata cosmic solar-road station | Local phase when Sun is over E |
+| --- | --- | --- | --- |
+| 0° E | Yamakoṭī / Bhadrāśva | Devadhānī / Indra | Noon |
+| 90° S | Laṅkā / Bhārata | Saṃyamanī / Yama | Sunrise |
+| 180° W | Romakā / Ketumāla | Nimlocanī / Varuṇa | Midnight |
+| 270° N | Siddhapurī / Kuru | Vibhāvarī / Soma | Sunset |
+
+The angular labels are a cyclic convention, not a statement that the terrestrial cities are situated at geographic north or south latitude. All four SS locations are equatorial references. Direction of phase increase is E→S→W→N.
+
+Let θ_s be the solar phase and θ_o the observer/station phase; H = wrap(θ_s − θ_o) to [−180°,180°). H = −90° gives sunrise, 0° noon, +90° sunset and ±180° midnight in the idealized equal-quarter cycle. This project-defined angular parametrization reproduces both four-station event sequences without changing a single source-native distance. For actual terrestrial observers the sunrise hour angle also depends on latitude and declination; the equal-quarter idealization is not a universal sunrise formula.
+
+Sources: [SS 12.37–44, 70–71 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/); [BhP 5.21.7](https://vedabase.io/en/library/sb/5/21/7/); [5.21.9](https://vedabase.io/en/library/sb/5/21/9/); [5.21.10](https://vedabase.io/en/library/sb/5/21/10/); [5.21.11](https://vedabase.io/en/library/sb/5/21/11/).
+
+## 3. Exact solar-road geometry recovered from Viśvanātha
+
+The previous chapter reconstructs Meru→Mānasottara centreline = 15,750,000 yojanas. The diameter between opposite Mānasottara centrelines is 31,500,000 yojanas. Śrīdhara ad 5.21.7 derives the circumference from this span:
+
+> मेरोरुभयतो मानसोत्तरस्यान्तर्-विस्तारेण पञ्चदश-लक्षाधिक-कोटि-त्रय-परिमितेनेदं परिमण्डल-मानम् उन्नेयम् ।
+
+Viśvanātha's Sārārthadarśinī ad 5.21.7 then supplies the previously missing quantity:
+
+> मेरोर् उभयतो मानसोत्तरस्यान्तर्-विस्तारो ... पञ्चदश-लक्षाधिक-कोटि-त्रयं, सूर्य-रथ-वर्त्मनश् च लक्ष-द्वयम् ... सप्तदश-लक्षोत्तर-कोटि-त्रयेण त्रिगुणीकृतेनैतत् परिमण्डल-मानम् ।
+
+Translation of the numerical construction: the span on both sides of Meru is 31.5 million; add a two-lakh extent of the solar chariot road, producing 31.7 million; take three times that quantity to obtain the stated circumference.
+
+| Quantity | Yojanas |
+| --- | ---: |
+| Frozen Meru→Mānasottara centreline | 15,750,000 |
+| Opposite centreline span | 31,500,000 |
+| Additional solar-road extent (total diameter increment, not radial increment) | 200,000 |
+| Effective track diameter from the gloss | 31,700,000 |
+| Viśvanātha's multiplier | 3 |
+| Exact circumference | 95,100,000 |
+
+31,700,000 × 3 = 95,100,000 exactly; residual zero. If the extent is distributed symmetrically, the effective road radius under that particular construction is 15,850,000, not a replacement for the frozen Mānasottara radius. This is a commentarial reconstruction, not an inference that the physical value of π is three. The previous 95.1-million versus 2π×15.75-million discrepancy remains correct for a modern-circle comparison using the centreline, but it is not unexplained inside Viśvanātha's own construction. Do not transfer the 200,000-yojana road extent or a new radius into unrelated coordinate ledgers.
+
+Sources: [BhP 5.21 chapter with Śrīdhara, Jīva, Viśvanātha](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/21_jyotish-chakre_sUrya-ratha-varNanaM/); [BhP 5.21.7](https://vedabase.io/en/library/sb/5/21/7/).
+
+## 4. Build the vertical geometry: Meru, wheel, solar seat and Dhruva
+
+BhP 5.21.13–14 gives the first axle between Meru and Mānasottara, a wheel revolving like that of an oil press (तैलयन्त्रचक्रवत्), and a second axle measured by one-fourth of the first with its upper end attached to Dhruva. There are genuine commentator-specific geometries; do not merge them.
+
+| Text or commentary | First axle / wheel geometry | Second axle / upper support |
+| --- | --- | --- |
+| BhP 5.21.13–14 | Meru to Mānasottara, wheel at its outer region | Quarter of first; upper attachment to Dhruva |
+| Śrīdhara | First interval 15,750,000; a wind-supported level above Mānasottara (मानसोत्तर-गिरौ लक्षार्धाद् उपरि वायु-बद्ध-भूमौ) | 3,937,500; at wheel end, bound with Vāyu (वायु-पाशेन) |
+| Viśvanātha | Meru attachment below summit (मेरोर् मूर्धनि मूर्धाधः-प्रदेशे); wheel plane 50,000 above 10,000-high Mānasottara, i.e. z=60,000 | Describes a lower tie aligned with the salt ocean (लवण-सागर-समान-सूत्र-पाते प्रथमाक्ष-प्रदेशे ग्रथित); upper Dhruva tie |
+| Jīva | Distinct explanatory construction: wind-supported road 90,000 above Mānasottara summit and 16,000 above Meru summit, both at z=100,000 | His gloss on the quarter measure is distinct; no combined geometry imposed |
+| Viṣṇu Purāṇa 2.8.3–7 | First axle 15,700,000 if niyuta=100,000 (सार्धकोटिस् तथा सप्त नियुतान्यधिकानि); wheel on Mānasottara | Short second axle 45,500 yojanas, supported by Dhruva; independent variant |
+
+Viśvanātha ad 5.21.15 locates the solar seat 40,000 above the wheel (चक्राच् चत्वारिंशत् सहस्रोपरितने स्थाने). Therefore his construction is z_wheel=60,000 and z_Sun=100,000. His commentary ad 5.22.8 gives the Moon 200,000 above terrestrial level, consistent with Sun 100,000 and Moon another 100,000 higher. Do not add Viśvanātha's solar-seat offset to Jīva's alternative 100,000 axle plane.
+
+The first axle is a 15,750,000 horizontal interval in the reconstruction. The mathematical quarter is 3,937,500. The accessible Viśvanātha wording appears to give 3,937,000 (without the extra half-thousand in Śrīdhara); the 500 difference is kept as a source-witness issue, not silently corrected or used to adjust any frozen metric.
+
+Dhruva height variants: the additive BhP 5.22.8, 11–17; 5.23.1 ladder from the Sun is Moon +100,000, nakṣatras +200,000 or +300,000 according to dvi/tri witnesses, five planetary steps +200,000 each, sages +1,100,000, Dhruva +1,300,000. This gives +3,700,000 / +3,800,000 relative to the Sun. In the explicitly stated Sun-height convention, z_Dhruva=3,800,000 / 3,900,000 relative to bhūtala. Viśvanātha's sages height of 2,600,000 above bhūtala agrees with the latter branch. The previously adopted Sun-relative 3,800,000 remains frozen. The vertical coordinate interpretation is a model of the stated upper intervals, not a measured Euclidean radius.
+
+### Straight-axle falsification test (not a new coordinate fit)
+
+Assume for this diagnostic only a centered axial Dhruva and straight rigid second axle. If its lower end were at the Mānasottara wheel radius, minimum horizontal separation 15,750,000 already exceeds length 3,937,500. Hence that literal combination is impossible, irrespective of vertical heights. Viśvanātha's salt-ocean attachment avoids this particular inequality. The previous annular construction fixes the salt ocean at 50,000–150,000 horizontal radius. With z_wheel=60,000 and z_Dhruva=3,900,000, straight distance from that interval to the axis is 3,840,326–3,842,929; an exact quarter-length straight member would instead require horizontal separation approximately 870,808. The dvi-height branch would require 1,231,384. Neither lies in the salt-ocean interval; without an independently specified attachment position, inclination, path length or rope geometry, a fully rigid 3D solution is not proved. The Vāyu-tie wording is real; introducing a numerical force, machine or magnetic-field model without evidence is not warranted.
+
+Sources: [BhP 5.21.13](https://vedabase.io/en/library/sb/5/21/13/); [5.21.14](https://vedabase.io/en/library/sb/5/21/14/); [5.21.15](https://vedabase.io/en/library/sb/5/21/15/); [5.22](https://vedabase.io/en/library/sb/5/22/); [5.23.1](https://vedabase.io/en/library/sb/5/23/1/); [commentarial chapters 5.21–23](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/); [Viṣṇu Purāṇa Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm).
+
+## 5. Two motions, one axial reference — not one physical orbit
+
+BhP 5.22.1–2 uses the potter's wheel and ants (कुलालचक्रेण ... पिपीलिकादीनाम्) for the distinction between the common motion around Dhruva and Meru (ध्रुवं मेरुं च प्रदक्षिणेन) and the individual motion of planets against the rāśis/nakṣatras. BhP 5.23.2–3 uses an anchored post and a revolving system; Śrīdhara glosses मेढी-स्तम्भे and Viśvanātha स एवैकः स्थिर. These are textual support for reference motion versus relative motion. They do not fix an inertial frame in modern physics or prove that Dhruva is a galactic centre.
+
+SS distinguishes its diurnal celestial rotation and annual relative solar motion. SS 2.28 gives the sine of maximal declination as 1397 (परमापक्रमज्या तु सप्तरन्ध्रगुणेन्दवः); Raṅganātha reads चतुर्विंशत्यंशानाम्, i.e. 24° obliquity. In SS equatorial Cartesian coordinates, a circular ecliptic point of radius R and longitude λ is (R cos λ, R cos ε sin λ, R sin ε sin λ), ε=24°. Its projected equatorial radial distance is ρ/R=√(1−sin²ε sin²λ), bounded between 0.913545 and 1. Inclination alone consequently cannot account for a factor near 23. This is a diagnostic spherical-geometric deduction, not a change to SS constants.
+
+The Purāṇic circumference from 5.21.7–11 belongs to the daily four-station road, whereas the Siddhāntic native Sun kakṣā uses its own kalpa revolution framework. We must identify which motion, centre, plane, period, radial measure and metrological scale a number represents before comparing it to the next system's number.
+
+| Diagnostic ratio only (not a mapping) | Value |
+| --- | ---: |
+| Purāṇic Mānasottara radius / SS native solar kakṣā radius | 22.99705453 |
+| Commentarial effective road radius / SS solar kakṣā radius | 23.14306757 |
+| Purāṇic daily circumference / SS native circumference (2√10 R) | 21.95544167 |
+
+The differences arise from different radii, circumference conventions and rotation definitions. Neither ratio is a newly established folding factor. In particular the native Siddhāntic Bhakakṣā/Sun ratio 60 cannot automatically be applied to the Mānasottara daily-road radius.
+
+Sources: [BhP 5.22.1–2](https://vedabase.io/en/library/sb/5/22/2/); [BhP 5.23 commentaries](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/23_shishumAra-saMsthAnam/); [SS 2.28 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/02/).
+
+## 6. Traditional treatments of the scale problem — a genuine lead and a genuine objection
+
+Jīva Gosvāmin, Krama-sandarbha ad BhP 5.21.12, explicitly addresses the apparent smaller solar circuit when computed by Jyotiḥśāstra from local sunrise observations:
+
+> यत् तु ज्योतिः-शास्त्र-रीत्या ... रवि-परिक्रमणीयं मण्डलम् इदं स्वल्पम् एव प्रतीयते ।
+
+His commentary uses the analogy of seeing distant trees and their changing apparent positions, and discusses the observed shadow. This is a traditional perspective/apparent-motion explanation for the disparity, not an explicit numerical conversion, coordinate folding, or evidence for gravitational wormholes. Crucially the commentary itself notices the relationship between Jyotiḥśāstra's observed quantities and the larger Purāṇic circuit. His gloss on 5.21.13 also treats the independent and common motions using the wheel analogy.
+
+Bhāskara II, Siddhāntaśiromaṇi, Golādhyāya Bhuvanakośa 11–15 and the Vāsanā, raises an explicit contrary geometrical objection to making the Purāṇic flat-land, doubling-island and solar-chariot descriptions one literal visible terrestrial surface; with a mountain producing nighttime, why would the Sun not still be visible within the mountain's domain?
+
+> यदि निशाजनकः कनकाचलः किमु तदन्तरगः स न दृश्यते ।
+
+He explains the small locally flat-looking patch of a spherical Earth and relates latitude and meridional distance to circumference. Compare the SS polar half-year daylight explanation (12.48–50, Raṅganātha) with BhP 5.21.8's Meru perpetual midday description. Both traditional treatments must be visible. The angular agreement in section 2 does not eliminate different polar visibility predictions or prove that the planar and spherical Earth interpretations have one Euclidean surface.
+
+Sources: [Jīva and Viśvanātha on BhP 5.21](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/21_jyotish-chakre_sUrya-ratha-varNanaM/); [Siddhāntaśiromaṇi, scanned page with Sanskrit transcription, printed p. 346](https://sa.wikisource.org/wiki/पृष्ठम्:Siddhānta_Śiromaṇi,_Sanskrit.djvu/३८८); [Golādhyāya witness](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/golAdhyAyaH/). Transcriptions are accessible textual witnesses, not an exhaustive critical-edition collation; ellipses indicate excerpts, and variants remain visible.
+
+## 7. Frozen coordinate register and the next legitimate comparison
+
+| Register | Retained quantity | Native yojanas |
+| --- | --- | ---: |
+| SS | Earth globe radius | 800 |
+| SS | Solar kakṣā radius | 684870.3158737434 |
+| SS | Bhakakṣā radius | 41092218.9524246 |
+| BhP | Mānasottara centreline radius | 15750000 |
+| BhP | Lokāloka inner radius | 41100000 |
+| BhP | Lokāloka outer radius | 166100000 |
+| BhP | Aloka outer radius | 248300000 |
+| SS | Ākāśakakṣā radius | 2958639764574571 |
+| BhP | Adopted Brahmāṇḍa shell radius | 250000000 |
+
+Retain the prior 14.6 km/yojana project conversion and the separately registered metrological variants unchanged; neither is proof that all registers refer to one physical ruler. The user's frozen **topological order**, not a sorted list of cross-register raw numbers, remains **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell**. Retain the pre-existing cross-scale conditional bounds and all earlier calculations; no new scaling fit or Voyager reassignment.
+
+The corrected comparison protocol is Earth globe and its origin → Meru axis → matched angular phase and two motions → each system's solar path → Mānasottara centreline and explicitly reconstructed solar road → only then Bhakakṣā and Lokāloka as separate native radial systems. The common phase map is identified; the physical transformation between the systems is not. To establish one physical 3D frame requires at least independent common metric anchors, an origin/plane relation consistent with the different source constructions, and a transformation tested on withheld boundaries. In particular numerical closeness of Bhakakṣā and the inner Lokāloka radius is not by itself evidence of equality. No new claims about Voyager crossings, Arjuna's mechanism, a solar-wind portal, black holes, or galactic identification follow from the angular alignment.
+
+**Result:** (1) the Earth-centre–Meru-axis relation is explicit in Raṅganātha; (2) the four solar stations have a common normalized angular phase relation; (3) Viśvanātha resolves the 95.1-million circumference exactly by adding the road extent; (4) Jīva supplies a traditional apparent-scale interpretation; (5) the vertical axle variants and Bhāskara's objection prevent treating the common angular frame as a proved common Euclidean metric. All frozen coordinates remain unchanged.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
