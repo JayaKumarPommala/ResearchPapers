@@ -34,6 +34,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Bhakakṣā, Ākāśakakṣā and Lokāloka: the 60-fold geometry and Arjuna's crossing](index.html#bhakaksa-akasakaksa-lokaloka)
 - [Moving Lokāloka, Dhruva, folding and the Voyager crossing](index.html#moving-lokaloka-dhruva-voyager)
 - [Does the sixty-fold solar circuit refer to the galactic orbit?](index.html#galactic-orbit-60-fold)
+- [Folding and unfolding of Bhakakṣā, Ākāśakakṣā and Brahmāṇḍa: independent Voyager audit](index.html#cosmic-folding-unfolding-voyager)
 
 ## Evidence policy
 
@@ -3388,6 +3389,180 @@ If the proposed 60 R_0 sphere were genuinely Galactic-centred, the minimum dista
 | Arjuna's route, Lokāloka or Brahmāṇḍa identified with a physical Galactic boundary | Unresolved, no defensible identification from this test |
 
 **Conclusion:** Galactic motion is real and worth comparing independently. The literal sixty-fold solar revolution in the cited mathematical texts is not the Sun's Galactic orbit: the texts specify the annual solar circuit and give a common rule of orbit lengths. Their more expansive Ākāśakakṣā and the Purāṇic light/dark transition remain independent research subjects. The most promising additional textual lead is Nīlakaṇṭha's sky/shell connection, to be checked against a reliable print scan and the other siddhāntic sky-circumference discussions. No previous coordinates or conclusions are silently replaced. The accessible commentaries above were investigated; this is not a claim that every manuscript or commentary has been collated.
+
+---
+
+# Folding and unfolding of Bhakakṣā, Ākāśakakṣā and Brahmāṇḍa: independent Voyager audit
+
+31 December 2026 — Follow-up to the sixty-fold Galactic orbit and moving-reference-frame studies. No frozen coordinate, model, radii, metrology, previously adopted variant or solar-motion constant has been modified. All numerical transformations in this chapter are diagnostic counterfactuals. The existing 14.6 km/yojana remains a working conversion, not a determination of the physical length of every ancient yojana.
+
+## 1. The distinction that resolves the mathematical ambiguity
+
+Define C_i as the circumference of one planetary orbit, N_i as its revolution count during the specified epoch, C_B as Bhakakṣā (stellar circumference), C_A as Ākāśakakṣā (sky circumference), and R_P as the independent Purāṇic Sun-to-egg working radius. All lengths are in their original model's units; distinguish circumference, diameter, centre-to-boundary radius, surface-to-boundary height and total distance travelled. The word "folding" is a modern description of an operation, not a claim of a Sanskrit technical term for spacetime folding.
+
+An orbit traversed N times produces path length L = N × C_i; dividing L by N recovers a single circumference. This is exact mathematics, not a process that changes a physical body's distance from the centre. Many different orbit/time pairs can have the same accumulated length. A statement equating that length with a cosmic circumference is an additional model assumption, not an independently observed size. A further identification of that circumference with a particular Purāṇic enclosure requires separate textual and dimensional evidence.
+
+## 2. Sūryasiddhānta: the precise reversible rule
+
+Sūryasiddhānta 12.80:
+
+> भवेद्भकक्षा तीक्ष्णांशोर्भ्रमणं षष्टिताडितम् ।
+> सर्वोपरिष्टाद्भ्रमति योजनैस्तैर्भमण्डलम् ॥
+
+SS 12.81–82:
+
+> कल्पोक्तचन्द्रभगणा गुणिताः शशिकक्षया ।
+> आकाशकक्षा सा ज्ञेया करव्याप्तिस्तथा रवेः ॥
+> सैव यत्कल्पभगणैर्भक्ता तद्भ्रमणं भवेत् ।
+> कुवासरैर्विभज्याह्नः सर्वेषां प्राग्गतिः स्मृता ॥
+
+The first verse defines the sixty-fold stellar circuit; the next two define the sky circuit as the product of lunar revolutions in a kalpa and lunar circumference, and explicitly reverse that product by division by a planet's kalpa revolution count. Division by kalpa civil days yields the common mean path travelled per day. The prior 12.80 Raṅganātha discussion explains the stellar factor using a hypothetical stellar angular motion and specifies a terrestrial reference frame.
+
+Raṅganātha, Gūḍhārthaprakāśaka ad 12.81, comments that kalpa lunar revolutions are one thousand times the yuga revolutions, and addresses how an unlimited sky could have a circumference: it is the sphere restricted by the propagation of sunlight, within the Brahmāṇḍa shell (“ब्रह्माण्डकटाहन्तर्गतस्य परिधिमानं सम्भवत्येव”). His justification is “भगणकक्षाघातः खकक्षा सिद्धा” — the product of revolution count and circumference supplies Khakakṣā. Ad 12.82 he explicitly reverses it to obtain an individual orbit and explains the daily path. This confirms the arithmetic, but Raṅganātha also retains the textual spatial interpretation of the resulting sky circumference. It would be wrong to claim he describes *only* accumulated distance.
+
+SS 12.84 and Raṅganātha separately prescribe the geometric conversion from circumference to diameter and from diameter to height above Earth's surface. The native SS diameter is 1,600 yojanas and its circumference is 1,600√10; hence D = C/√10, R = C/(2√10), and height above the Earth globe h = R − 800. Subtracting Earth's radius is a datum correction, not folding space. Neither it nor diameter/2 supplies arbitrary multiplication or division of another boundary. [SS 12.80–84, Raṅganātha in Sanskrit](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/); [SS 1.34–40](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.1.34-40).
+
+## 3. Additional independent source: Brahmagupta
+
+Brāhmasphuṭasiddhānta 21.11 (normalized from the OCR-bearing Sanskrit witness; consult the linked page for the transcription):
+
+> अम्बरयोजनपरिधिः शशिभगणाः शून्यखखजिनाग्निगुणाः ।
+> यस्य भगणैर्विभक्तास्तत्कक्षार्को भषष्ट्यंशः ॥ ११ ॥
+
+Here the lunar revolutions are multiplied by 324,000 (the lunar orbit length), divided by any planet's own revolutions to recover that planet's circumference, and the solar circuit is one sixtieth of the stellar circumference. The later Sudhākara/modern editorial Sanskrit-Hindi explanatory material explicitly derives C_A = 18,712,069,200,000,000 yojanas from its lunar count and distinguishes the computational circuit; its OCR-bearing commentary also questions whether a moving Sun's region of illumination is necessarily a circle. This is later interpretation, not an observation or a new statement of Brahmagupta.
+
+The value is distinct from the frozen SS value 18,712,080,864,000,000 yojanas owing to 57,753,300,000 rather than 57,753,336,000 lunar revolutions. This is an independent variant; its difference is −0.0000623341%, not a factor-of-millions transformation. [Brāhmasphuṭasiddhānta, part 4, chapter 21.11 and explanations](https://sa.wikisource.org/wiki/ब्रह्मस्फुटसिद्धान्तः_भागः_४). The same verse is quoted in the Siddhāntaśiromaṇi edition in its Kākṣādhikāra apparatus. [Sanskrit printed edition](https://www.vpmthane.org/bhaskara900/books/Sidhhantshiromani-sanskrit.pdf#page=108).
+
+## 4. Bhāskara II explicitly records the Brahmāṇḍa–Lokāloka interpretation — and its limit
+
+Siddhāntaśiromaṇi, Madhyādhikāra, Kakṣādhyāya 1–4; same discussion in Golādhyāya, Bhuvanakośa 67–69. The latter preserves the different opinions (“केचित्” / some) regarding the numerical sky circumference: some take it as a wrapping around the Brahmāṇḍa shell, and some as the mountain between the seen and unseen. The printed verse 67 contains the explicit expressions “तद्ब्रह्माण्डकटाहसंपुटतटे” and “अदृश्यदृश्यकगिरिं पौराणिकाः सूरयः” (minor OCR variants in the digital witnesses).
+
+He then states:
+
+> ब्रह्माण्डमेतन्मितमस्तु नो वा कल्पे ग्रहः क्रामति योजनानि ।
+> यावन्ति पूर्वैरिह तत्प्रमाणं प्रोक्तं खकक्षाख्यमिदं मतं नः ॥
+
+Whether the Brahmāṇḍa has that measurement or not, his adopted definition of Khakakṣā is the distance a planet travels in a kalpa. The following verse supplies the inverse:
+
+> ग्रहस्य चक्रैर्विहृता खकक्षा भवेत्स्वकक्षा निजकक्षिकायाम् ।
+> ग्रहः खकक्षामितयोजनानि भ्रमत्यजस्रं परिवर्त्तमानः ॥
+
+His own Vāsanābhāṣya on Kakṣādhyāya 1–2 clarifies the alternative views: “केचिल्लोकालोकं वदन्ति” (some say Lokāloka); then “एवमन्ये वदन्तीति नास्माकं मतमित्यर्थः । प्रमाणशून्यत्वात् ।” He does not accept this other view owing to lack of evidence. In the Bhuvanakośa commentary ad 66–69, “प्रमाणशून्यत्वात् प्रयोजनाभावाच्चास्माभिर्ब्रह्माण्डमानं न कथितमित्यर्थः” expressly states why a definite egg measurement was not given by him. This is the strongest direct evidence distinguishing computational accumulated path from empirically certified cosmic size; it records the historical connection without validating an equality. [Siddhāntaśiromaṇi text, Kakṣādhyāya 1–4](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/siddhAnta-shiromaNiH/sarva-prastutiH/05/); [Bhuvanakośa Sanskrit and Vāsanābhāṣya, printed p. 368](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/410); [Vāsanābhāṣya on Kakṣādhyāya](https://indike.org/pramana/in.astro.siddhanta.early.siddhantasiromani!vasana); [further Sanskrit witness](https://sa.wikisource.org/wiki/सिद्धान्तशिरोमणिः.pdf).
+
+Bhāskara II ad Kakṣādhyāya 5 supplies the 60 convention from traditional authority, “अर्को भषष्ट्यंश इत्यागमप्रामाण्येनाङ्गीकृता”. The OCR numerals differ among witnesses, but the independently computed C_S = 4,331,497.5 and C_B = 259,889,850 satisfy both C_A/N_S and 60 × C_S exactly for his C_A, N_S = 4.32 billion and C_M = 324,000. Thus an inconsistent transcript digit is not used to overwrite a frozen value. [Sanskrit Vāsanābhāṣya, Grahagaṇita](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/siddhAnta-shiromaNiH/sarva-prastutiH/11_vAsanAbhAShyam_grahagaNitam/).
+
+Mohanadāsa's Prabhā commentary ad Kakṣādhyāya 4 independently explains the proportion: “अतः कल्पभगणसमे चक्रभ्रमणे खकक्षासमा योजनगतिर्लभ्यते”, then asks what corresponds to one revolution. Ad 5 he reiterates “अत्रार्ककक्षातो भकक्षा षष्टिगुणा”. [Mohanadāsa, Sanskrit commentary, part 1](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/pramANa-sankalanam/early_siddhantasiromani/mohanadasa/01/). Additional available online indices of Nṛsiṃha's Vāsanāvārttika and Munīśvara's Marīci were inspected; no directly accessible relevant full passage was located there. They are not claimed as independent witnesses for this formula.
+
+Śrīpati, Siddhāntaśekhara 15.41, as quoted in the Sanskrit Siddhāntaśiromaṇi Bhuvanakośa edition: “तस्यैव बाह्यः परिधिः खकक्षा विवस्वतः सा महसां च सीमा” — the outer circumference and limit of the Sun's light. This is a Sanskrit quotation of Śrīpati, not an independent collation of his chapter XV print edition. The 1947 part II scan was located but could not be read through the retrieval tool; [catalogued edition](https://epustakalay.com/book/279488-the-siddhanta-sekhara-of-sripati-part-2-by-babuaji-mishra-shripati/). It supports the existence of traditional spatial readings, not a documented unit conversion. Preserve the distinctions among these commentators rather than harmonize them by selecting the desired conclusion.
+
+## 5. Āryabhaṭa, Nīlakaṇṭha and Vaṭeśvara
+
+Āryabhaṭīya Kālakriyā 12 directly measures path length in each graha's own circuit over sixty solar years and over a divine yuga. Bhāskara I, ad 3.12, says the planets cover equal stellar-circumference distances, not that they fly outward, and says the stellar circumference was not itself observed by him. Nīlakaṇṭha ad Kālakriyā 12 describes a cord made as long as all the circuits in a yuga extending around the sky region touching the shell: the OCR-bearing text reads “प्रह्माण्डकटाहसंस्पृष्टं” (provisionally normalized ब्रह्माण्डकटाहसंस्पृष्टं). Treat this as a spatial reading of the sky circle with an explicit cumulative-path construction, not evidence of physical compression of the shell. [Bhāskara I, Sanskrit Aryabhatiya commentary](https://vishvasa.github.io/jyotiSham/observation/history/hindu/AryabhaTaH/AryabhaTIyam_saTIkam/); [Nīlakaṇṭha, part 2, Kālakriyā](https://sa.wikisource.org/wiki/आर्यभटीयम्-भागः_२_(व्याख्या-नीलकण्ठसोमसुत्वन्)).
+
+Vaṭeśvarasiddhānta, Madhyagatyadhikāra, seventh pariccheda, 5–6 explicitly supplies both inverse division by the respective revolution counts and the 60-fold stellar circuit and a further rule: divide the sky circumference by 72,000 for the stellar circumference. “निजभगणविभक्ता सा ग्रहस्य स्वकक्ष्या भवति खरसनिघ्ना सूर्यकक्ष्या भकक्ष्या” is its independently attested operation. Its sky scale is based on the yuga, not the SS kalpa. [Vaṭeśvara Sanskrit edition](https://sa.wikisource.org/wiki/वटेश्वरसिद्धान्तः). These independent models demonstrate genuine mathematical folding/unfolding by time and revolution counts, but none says to divide the resulting Khakakṣā by 11,834,559 to arrive at Bhāgavata's aṇḍagola.
+
+## 6. Source-specific time and unit conversion (not a new metrology)
+
+| Model | C_S (yoj) | C_B (yoj) | C_A (yoj) | C_A / C_B |
+| --- | --- | --- | --- | --- |
+| SS (frozen) | 4,331,500.2 | 259,890,012 | 18,712,080,864,000,000 | 72,000,000 |
+| Brahmagupta/Bhāskara II (separate variant) | 4,331,497.5 | 259,889,850 | 18,712,069,200,000,000 | 72,000,000 |
+| Āryabhaṭīya | 2,887,666.8 | 173,260,008 | 12,474,720,576,000 | 72,000 |
+| Vaṭeśvara | 2,887,666.8 derived | 173,260,008 | 12,474,720,576,000 | 72,000 |
+
+SS to Āryabhaṭa raw circumference ratios are 1.5 for C_S and C_B, and 1,500 for C_A. This splits exactly as the 1.5 lunar-circumference ratio (324,000/216,000) and the 1,000 kalpa-to-yuga factor. It is not a physical folding from one shell into another. The ratios follow from the arithmetic anchors.
+
+Bhāskara II's own discussion in the Golādhyāya p. 360 also expressly explains the difference between the Āryabhaṭa and Saura Earth measurements by different sizes of the yojana: “आर्यभट-सौरसिद्धान्तयोर्योभूप्रमाणभेदः स योजनलघुत्वालघुत्वकृतः”. [Printed Sanskrit](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/402). Thus a unit distinction has textual basis. Earth-diameter normalization is an optional diagnostic: D_SS = 1,600 yoj and D_AB = 1,050 yoj; matching their Earth diameters would make one AB yojana = 32/21 SS yojanas. After *both* time normalization and 32/21 unit normalization, the SS/AB circumference ratio is 0.984375 (−1.5625% from equality; SS smaller); the sky-circumference ratio without time normalization is 984.375, not exactly 1,000. This is a comparison of the two mathematical traditions, not evidence for a Purāṇic-to-Siddhāntic yojana conversion; no unit scale is replaced.
+
+## 7. The Purāṇic measure is independently spatial
+
+Bhāgavata 5.20.43 explicitly gives the Sun-to-egg distance:
+
+> अण्डमध्यगतः सूर्यो द्यावाभूम्योर्यदन्तरम् ।
+> सूर्याण्डगोलयोर्मध्ये कोट्यः स्युः पञ्चविंशतिः ॥ ४३ ॥
+
+This is 25 koṭi = 250,000,000 yojanas in the Sun-to-shell datum, preserving our working R_P. It is not explicitly a product of kalpa revolution counts. Bhāgavata 5.20.37 specifies that the rays of the lights spreading over the three lokas do not extend beyond Lokāloka; 5.20.38 specifies the 50-koṭi bhūgola and quarter measure. In 5.20.42 the aloka breadth is tied to the inner extent. [5.20.37](https://vedabase.io/en/library/sb/5/20/37/); [5.20.38](https://vedabase.io/en/library/sb/5/20/38/); [5.20.42](https://vedabase.io/en/library/sb/5/20/42/); [5.20.43](https://vedabase.io/en/library/sb/5/20/43/).
+
+Viśvanātha's Sārārthadarśinī ad 5.20.38, Sanskrit in transliteration in the cited edition (see existing detailed chapter), gives 41.1 million yojanas Meru-to-inner Lokāloka, 125 million mountain extent, 82.2 million outer aloka interval, leaving 1.7 million of space to the aṇḍagola on each side. [Commentary citation printed in Hindi edition with original Sanskrit transliteration](https://vedabase.cc/hi/sb/5/20/38). These are distinct from the SS Earth-centred circular orbits; no new common centre is assumed. The 125 million is a mountain extent in this commentary reconstruction, not a replacement for the 41.1 million inner radius. Other Purāṇic source-specific reconstructions remain unchanged.
+
+## 8. Test for an actual common spatial scale
+
+Frozen SS C = 2√10 R convention, with 14.6 km/yojana only as the previous diagnostic; 1 AU = 149,597,870.7 km. These are conditional scale comparisons rather than identifications.
+
+| Native radius or position | Yojanas | Diagnostic AU |
+| --- | --- | --- |
+| SS solar orbit R_S | 684,870.315874 | 0.0668399 |
+| SS stellar orbit R_B | 41,092,218.952425 | 4.01039396 |
+| Purāṇic inner Lokāloka R_L | 41,100,000 | 4.01115335 |
+| Purāṇic outer Lokāloka | 166,100,000 | 16.21052485 |
+| Purāṇic outer Aloka | 248,300,000 | 24.23283154 |
+| Purāṇic R_P Sun-to-shell | 250,000,000 | 24.39874300 |
+| SS sky R_A | 2,958,639,764,574,571 | 288,748,364.94 (about 4,565.84 ly) |
+
+If an actual uniform spatial or unit change s identified SS R_B with R_L and SS R_A with R_P, the dimensionless ratios would have to agree: R_A/R_B = R_P/R_L. They do not: 72,000,000 versus 6.08272506. The scale needed by R_B is s_B = R_L/R_B = 1.00018935574; the scale needed by R_A is s_A = R_P/R_A = 0.0000000844982897186. They differ by about 11.84 million. For example, if the sky radius is mapped to the 250-million shell, the same transform maps the stellar radius to only 3.472222 yojanas, not 41.1 million. Even the yuga-based Āryabhaṭa ratio of 72,000 would imply 3,472.22 yojanas, not 41.1 million. This result survives any common multiplicative change of units or common choice of circle constant, because both cancel. It remains conditional on the proposed pair identifications; their spatial centres are not independently established.
+
+Exact compression required for R_A to R_P alone: F_required = 11,834,559.0582983. This quotient is *computed from the two desired endpoints*, not an independently derived rule. The following alternatives are tested without changing frozen coordinates.
+
+| Candidate divisor of SS R_A | Resulting AU | Relative to target R_P | Textual status |
+| --- | --- | --- | --- |
+| 60 | 4,812,472.75 | − no match | Source has 60 for R_B/R_S, not R_A/R_P |
+| 1,000 | 288,748.36 | − no match | Genuine kalpa/yuga change, not shell mapping |
+| 72,000 | 4,010.39 | − no match | Āryabhaṭa/Vaṭeśvara ratio, not SS shell divisor |
+| 72,000,000 | 4.01039 | −83.563% | Exact SS R_A-to-R_B inverse |
+| 60⁴ = 12,960,000 | 22.27997 | −8.684% | Exploratory, four applications not prescribed |
+| 2²³ | 34.42149 | +41.079% | Exploratory, no textual 23-fold halving |
+| 2²⁴ | 17.21074 | −29.461% | Exploratory, no textual 24-fold halving |
+| 11,834,559.0582983 | 24.39874 | 0 by construction | Target-fitted; no evidentiary value |
+
+The actual planetary inverse is R_A/N_i for the corresponding orbit, such as division by N_S = 4.32 billion for R_S or N_M = 57,753,336,000 for the lunar orbit; inverse division by 72 million yields R_B via the separate sixty rule. None yields R_P. The correct operation is reversible and must specify the target orbit and epoch, rather than merely select an integer that gives an attractive distance.
+
+## 9. A new numerical lead from the civil-day count — deliberately not a confirmation
+
+The frozen Purāṇic R_P / SS R_S = 365.032611584. The SS solar-year duration from its recorded yuga counts (SS 1.37: 1,577,917,828 civil days / 4,320,000 solar years) is 365.258756481 days. Multiplying R_S by the numerical year-day count gives 250,154,879.926 yojanas, +0.061952% from R_P. This is a closer arithmetic comparison than the four-sixty-power hypothesis, and is worth retaining as a diagnostic.
+
+But days per year and a number of *completed solar circuits* are distinct quantities. The Sun travels one apparent circuit per solar year, not 365 circuits in that same year. The SS equal daily path is C_A / D_kalpa = 11,858.716932 yojanas/day; the numerical F_required/1,000 = 11,834.559058 is close as well, but is dimensionless. Dividing a distance by a speed yields a time, not another spatial radius. These two near matches are algebraically related, not two independent confirmations. No Sanskrit passage recovered prescribes multiplying the solar *radius* by its numerical year-day count to obtain this Purāṇic shell. To promote the lead, independently establish a dimensionless conversion, common centre and unit; do not tune it by Voyager or insert it into the geometry. [SS 1.34–40 with original Sanskrit](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.1.34-40).
+
+## 10. Voyager comparison: two fixed events, two distinct current distances
+
+Burlaga et al. (Nature Astronomy 2019) report heliopause crossings at heliocentric radii 121.6 AU (Voyager 1, 25 August 2012) and about 119.0 AU (Voyager 2, 5 November 2018). They are measured in different directions and at different times, not endpoints of a diameter. Their average 120.3 AU is only a descriptive arithmetic mean, not a measured global spherical radius. NASA's vital-signs snapshot retrieved for this audit displays Sun-relative distances 172.81212233 AU and 144.88329663 AU, respectively; these vary continuously and are not the crossing locations. [Crossing observations](https://www.nature.com/articles/s41550-019-0920-y); [Voyager 2 plasma observations](https://www.nature.com/articles/s41550-019-0929-2); [NASA live status table](https://science.nasa.gov/specials/apps/voyager-vital-signs/table/).
+
+| Event | AU from Sun | H/R_B (frozen Bhakakṣā) | H/R_P (frozen shell) | R_A/H (required inverse factor) |
+| --- | --- | --- | --- | --- |
+| Voyager 1 heliopause | 121.6 | 30.32121 | 4.98386 | 2,374,575.37 |
+| Voyager 2 heliopause | 119.0 | 29.67290 | 4.87730 | 2,426,456.85 |
+| Crossing mean (descriptive only) | 120.3 | 29.99705 | 4.93058 | — |
+| Voyager 1 snapshot | 172.8121 | 43.09106 | 7.08283 | — |
+| Voyager 2 snapshot | 144.8833 | 36.12695 | 5.93815 | — |
+
+Here H is the heliocentric distance; the frozen SS and Purāṇic centres are not physically equated to the Sun by this calculation. The ratios assume the previous working metrology and are exclusively numerical tests.
+
+**New near-match:** 30 × R_B = 120.311819 AU, only 0.011819 AU (0.00982%) larger than the two crossing radii's mean. Against the two independent crossings the signed prediction deviations are −1.05936% and +1.10237%, respectively. Separately 5 × R_P = 121.993715 AU, deviations +0.32378% and +2.51573%. These are after-the-fact integer relationships, not predicted observation or proof of a common boundary. The number 30 is half of 60, but C_B = 60 C_S already holds for circumference; the same ratio also holds for radius-to-radius. Halving only one radius or repeating the multiplier without independent evidence double-counts the geometry. No primary source recovered says to multiply the *stellar radius* by 30 to obtain a heliopause, or the egg radius by five. No precision claim can be inferred from averaging two unequal, time-varying plasma boundaries.
+
+## 11. Physical cross-check: light, gravity and Vāyu
+
+The heliopause is a dynamic interface between solar and interstellar plasma, not a solid wall or an optical extinction surface. Voyager measurements of magnetic fields, charged particles, plasma waves and density establish the crossing. Solar-origin interstellar shocks have also been detected beyond it; the plasma environment remains coupled to events from the Sun. [Gurnett et al. 2021](https://iopscience.iop.org/article/10.3847/1538-3881/abc337); [Voyager 1 electron densities beyond 160 AU](https://iopscience.iop.org/article/10.3847/2041-8213/ad2617). The craft currently operate outside the heliosphere, but not outside every region of solar gravitational influence; NASA describes the hypothesized Oort cloud much farther out, roughly 5,000–100,000 AU. [NASA Oort Cloud](https://science.nasa.gov/solar-system/oort-cloud/facts/).
+
+At the two measured crossing radii, ideal inverse-square irradiance at 1361 W/m² at 1 AU gives approximately 0.0920 and 0.0961 W/m². Solar illumination is weak; the NASA FAQ describes darkness and confirms imagery was discontinued to save resources, not that the Sun's light vanished at the interface. Current radio communications across the boundary demonstrate electromagnetic propagation. [NASA Voyager FAQ](https://science.nasa.gov/mission/voyager/frequently-asked-questions/); [NASA Voyager interstellar science](https://science.nasa.gov/mission/voyager/interstellar-science/). This is consistent with a changing plasma/solar-wind regime and does not establish an all-radiation cutoff as in a literal interpretation of Bhāgavata 5.20.37.
+
+Solar-system translation in the Galaxy does not invalidate a relative Sun-to-spacecraft distance or crossing; the earlier reference-frame audit remains unchanged. No new evidence locates Arjuna's route, Dhruva or a physical carrier transition at the heliopause. The analogy of Vāyu to a plasma or magnetic transport medium is separate from an empirically demonstrated propulsion mechanism. Actual Voyager trajectories do not require a switch of carrier at the interface.
+
+## 12. Evidence decision and verification plan
+
+| Claim | Classification |
+| --- | --- |
+| C_i × N_i = C_A, and reverse C_A/N_i | Explicit Sanskrit rule; exact reversible mathematics |
+| C_B = 60 × C_S | Explicit across multiple astronomical traditions |
+| Kalpa/yuga factor 1,000 and differing yojanas | Textually attested; units and epochs must remain explicit |
+| Ancient identification of Khakakṣā with egg enclosure or Lokāloka | Historically attested in Bhāskara II's record of others' views |
+| Bhāskara II endorses measured cosmic-egg radius | Rejected by his explicit statements of uncertainty and lack of evidence |
+| One constant scale maps both independent coordinate pairs | Mathematically impossible under those two proposed anchor identifications |
+| F_required ≈ 11.83456 million | Exact required quotient, not an independently supported folding rule |
+| Shell radius ≈ 365 × SS solar radius | New exploratory arithmetic correspondence; no sanctioned orbit or unit conversion |
+| 30 × Bhakakṣā ≈ Voyager mean crossing | New close post-hoc numerical relationship, not physical identification |
+| 5 × egg shell ≈ heliopause | After-the-fact alternative; no independent rule |
+| Voyager crossed a cosmic light barrier, Lokāloka or Brahmāṇḍa | Not established; instruments observed a heliopause plasma transition |
+
+**Conclusion:** The reversible orbit/epoch transformation is established. A single spatial folding between the Siddhāntic Ākāśakakṣā and the separately measured Purāṇic Brahmāṇḍa is not established; the two proposed anchors actually demonstrate why uniform scaling cannot solve the mismatch. Bhāskara II is especially important because he explicitly acknowledges the older connection of the sky circumference with Lokāloka or the Brahmāṇḍa enclosure, while declining to certify the egg size. The next decisive step is independent metrology or a documented nonlinear coordinate mapping (with stated centre, time and what lengths are preserved), plus independent predictions of boundary physics before looking at spacecraft measurements. Reconcile where supported, preserve variant models where not. Nothing in this chapter changes any pre-existing coordinate.
 
 ---
 
