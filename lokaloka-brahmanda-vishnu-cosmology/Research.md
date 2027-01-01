@@ -35,6 +35,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Moving Lokāloka, Dhruva, folding and the Voyager crossing](index.html#moving-lokaloka-dhruva-voyager)
 - [Does the sixty-fold solar circuit refer to the galactic orbit?](index.html#galactic-orbit-60-fold)
 - [Folding and unfolding of Bhakakṣā, Ākāśakakṣā and Brahmāṇḍa: independent Voyager audit](index.html#cosmic-folding-unfolding-voyager)
+- [The 30-fold and 365-fold tests: calendar, geometry and independent heliopause mapping](index.html#folding-30-365-voyager)
 
 ## Evidence policy
 
@@ -3563,6 +3564,120 @@ Solar-system translation in the Galaxy does not invalidate a relative Sun-to-spa
 | Voyager crossed a cosmic light barrier, Lokāloka or Brahmāṇḍa | Not established; instruments observed a heliopause plasma transition |
 
 **Conclusion:** The reversible orbit/epoch transformation is established. A single spatial folding between the Siddhāntic Ākāśakakṣā and the separately measured Purāṇic Brahmāṇḍa is not established; the two proposed anchors actually demonstrate why uniform scaling cannot solve the mismatch. Bhāskara II is especially important because he explicitly acknowledges the older connection of the sky circumference with Lokāloka or the Brahmāṇḍa enclosure, while declining to certify the egg size. The next decisive step is independent metrology or a documented nonlinear coordinate mapping (with stated centre, time and what lengths are preserved), plus independent predictions of boundary physics before looking at spacecraft measurements. Reconcile where supported, preserve variant models where not. Nothing in this chapter changes any pre-existing coordinate.
+
+---
+
+# The 30-fold and 365-fold tests: calendar, geometry and independent heliopause mapping
+
+31 December 2026 — follow-up to the cosmic-folding audit. The existing coordinates, source variants, conversion convention (14.6 km/yojana), and reference frames remain frozen. This chapter tests candidate multipliers, not a replacement coordinate model. The two hypotheses were generated after comparing known endpoints; they are not blind predictions.
+
+## 1. Sanskrit evidence: what thirty actually measures
+
+| Source | Original Sanskrit (relevant reading) | Meaning and constraint |
+| --- | --- | --- |
+| Sūryasiddhānta 1.12 | नाडीषष्ट्या तु नाक्षत्रम् अहोरात्रं प्रकीर्तितम् । तत्त्रिंशता भवेन् मासः सावनोऽर्कोदयैस्तथा ॥ | 60 nāḍīs per sidereal day; 30 such days per sidereal month, or 30 sunrise intervals per civil month. Neither is 30 spatial shells. |
+| SS 1.13 | ऐन्दवस्तिथिभिस्तद्वत् संक्रान्त्या सौर उच्यते | Distinguish the tithi-counted month from the solar ingress-to-ingress month; the 30 is not an orbit-count of the Sun. |
+| SS 1.28 | तत्त्रिंशता भवेद्राशिः | 30 angular degrees form one zodiacal sign; twelve signs make a bhagaṇa, not thirty bhagaṇas. |
+| Raṅganātha, ad 1.28 | भागत्रिंशता राशिः स्यात् | Explicitly an angular subdivision. |
+| Viṣṇupurāṇa 2.8.69 | त्रिंशन्मुहूर्तं कथितमहोरात्रं तु यन्मया । तानि पञ्चदश ब्रह्मन् पक्ष इत्यभिधीयते ॥ | 30 muhūrtas per day-night; 15 days per fortnight. This is a clock, not a radial factor. |
+| Mahābhārata Śāntiparvan 231 (received text) | त्रिंशन्मुहूर्तं तु भवेदहश्च … मासः स्मृतो रात्र्यहनी च त्रिंशत् | Human day-night and civil month metrology, consistent with the Purāṇic clock; numbering differs across editions. |
+
+Sources: [SS chapter 1 with Raṅganātha, Parameśvara and Kamalākara](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/01/); [VP 2.8 Sanskrit](https://library.livingbliss.org/puranas/vishnu/2-8); [Mahābhārata Śānti 231](https://vishvasa.github.io/mahAbhAratam/vyAsaH/goraxapura-pAThaH/sarva-prastutiH/12_shAntiparva/03_moxadharmaparva/231_shukAnuprashne/). The commentaries distinguish the sidereal rotation of the star sphere, successive solar risings and solar ingress. In SS 12.56 Raṅganātha also treats 30 nāḍīs as the equal daylight and night intervals at the equator. None of these warrants multiplying a stellar radius by 30. The angular use would instead multiply a circumference by 30/360 to find an arc, or by 12 to recover a full revolution from the 30-degree arc.
+
+## 2. The legitimate 60-fold relation and its reversible time interpretation
+
+SS 12.80:
+
+> भवेद्भकक्षा तीक्ष्णांशोर्भ्रमणं षष्टिताडितम् । सर्वोपरिष्टाद्भ्रमति योजनैस्तैर्भमण्डलम् ॥
+
+Raṅganātha explicitly identifies the solar measure as कक्षापरिधिमानं योजनात्मकम् and explains the conventional 1-kalā stellar reference by नक्षत्रगत्यभावेऽप्येककलागतिकल्पनया. This is the factor 60 between circumferences; it is also 60 between radii with the same geometry. Following SS 12.81–82, the commentary gives the dimensional inverse भगणकक्षाघातः खकक्षा सिद्धा: all modeled circuits in a kalpa times the respective circumference equal the sky-path parameter. The daily distance is obtained by dividing this by civil days in a kalpa. [SS 12.80–84 with commentary](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/).
+
+Frozen C_S = 4,331,500.2 yoj, C_B = 259,890,012 yoj, C_A = 18,712,080,864,000,000 yoj. The radii R_S = 684,870.3158737434, R_B = 41,092,218.9524246 and R_A = 2,958,639,764,574,571 yoj are calculated with C = 2√10 R. No anchor is modified. C_A/C_B = 72,000,000 and C_A/C_S = 4,320,000,000. At the Siddhāntic equal-linear-path convention, if one solar orbit takes one solar year, one hypothetical Bhakakṣā circuit at that same speed takes 60 solar years; 30 such circuits accumulate 1,800 solar annual path lengths over 1,800 years. This is an exact path-time identity under the convention; accumulated travel is not a radial displacement. It does not state that the heliosphere is 30 Bhakakṣā radii. With the same rule, making the proposed 30-fold circumference gives C_A/(30 C_B) = 2,400,000 hypothetical cycles per kalpa, not an attested new orbit or shell. A radius-to-diameter change cannot supply an extra 30, since converting both radii to diameters leaves the ratio 60 intact.
+
+Bhāskara II, Siddhāntaśiromaṇi Kakṣādhyāya 3:
+
+> ब्रह्माण्डमेतन्मितमस्तु नो वा कल्पे ग्रहः क्रामति योजनानि । यावन्ति पूर्वैरिह तत्प्रमाणं प्रोक्तं खकक्षाख्यमिदं मतं नः ॥
+
+He allows uncertainty about identifying the physical egg size and defines Khakakṣā through accumulated planetary travel. His Vāsanābhāṣya calls the Sun-to-stellar-circumference ratio one sixtieth by received authority (अर्को भषष्ट्यंश इत्यागमप्रामाण्येनाङ्गीकृता). This is an especially important restriction against using arbitrary further time or spatial multipliers. [Kakṣādhyāya](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/siddhAnta-shiromaNiH/sarva-prastutiH/05/); [Vāsanābhāṣya](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/siddhAnta-shiromaNiH/sarva-prastutiH/11_vAsanAbhAShyam_grahagaNitam/).
+
+## 3. Does 365 have an independent textual basis?
+
+SS 1.36 defines the civil day (उदयादुदयं भानोर्भूमिसावनवासरः); 1.37 gives 1,577,917,828 civil days in a Mahāyuga, 1.29 gives 4,320,000 solar bhagaṇas, and 1.39–40 distinguish stellar risings from civil days and scale up to a kalpa. Thus D = 1,577,917,828 / 4,320,000 = 365.2587564814815 civil days per solar revolution. The stellar-day count is D+1, not D. Raṅganātha and Parameśvara explain successive sunrise intervals and the separate count of star-sphere circuits. This establishes D independently and does not say 365 solar circuits occur annually. SS 12.82's day-wise path is C_A/(1,577,917,828,000) = C_S/D = 11,858.716931868 yoj/day, so multiplying this daily path by D simply recovers C_S, not a separate sphere.
+
+Earlier Vedic-year testimony must be kept independent:
+
+| Witness | Original Sanskrit | Calendar quantity, not length |
+| --- | --- | --- |
+| Śatapatha Brāhmaṇa 10.4.3.19 | षष्टिश्च ह वै त्रीणि च शतानि संवत्सरस्याहानि | Ritual year of 360 days. |
+| Taittirīyasaṃhitā 7.1.10.3 | अनाप्तश्चतूरात्रोऽतिरिक्तः षड्रात्रः | Four-night rite insufficient, six-night excessive; the five-night rite is appropriate. The immediate context is seasonal ritual, not explicit 365 spatial revolutions or a stated 360+5 algebraic year. |
+| Yājuṣa Vedāṅga Jyotiṣa 28 | त्रिशत्यह्नां सषट्षष्टिरब्दः षट् चर्त्तवोऽयने । मासा द्वादश सौराः स्युरेतत् पञ्चगुणं युगे ॥ | 366 civil days/year and five-year yuga of 1,830 days. |
+| YJ commentary ad 28–31 | अत्र वेधेन सौरवर्षे स्थूलाः ३६६ सावनदिवसा आनीताः | Explicitly treats 366 as an approximate solar-year observation; its 1,830/5 count is not a sphere scale. |
+
+Sources: [Śatapatha 10.4.3.19 Sanskrit](https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-sanskrit/d/doc1056585.html) (Devanagari transcribed from the roman text); [TS 7.1.10.3](https://vedshala.org/taittiriya-samhita/7/1/10/3); [Yājuṣa Jyotiṣa with commentary](https://sa.wikisource.org/wiki/Jyautisha_Vedangam/याजुषज्यौतिषम्). No claim is made for a direct Sāyaṇa equation of 365 or a 365-fold radial factor: that commentary passage was not independently recovered. In the accessible Jyotiṣa commentaries 360 is an idealized civil-calendar count, 366 belongs to the Vedāṅga model, and 365.25875648 belongs to the received SS model. Do not replace one by another without identifying the clock.
+
+## 4. Test against the frozen Brahmāṇḍa shell
+
+Bhāgavata 5.20.43:
+
+> अण्डमध्यगतः सूर्यो द्यावाभूम्योर्यदन्तरम् । सूर्याण्डगोलयोर्मध्ये कोट्यः स्युः पञ्चविंशतिः ॥ ४३ ॥
+
+R_P = 250,000,000 yoj as adopted in the previous chapter; this describes distance from Sun to egg globe, not 365 SS solar-orbit radii. Bhāgavata 5.21.2 uses the two-part grain analogy for estimating the upper and lower regions, not a repeated folding of space. Bhāgavata 5.21.7 names a 95,100,000-yojana Mānasottara circuit associated with the four daily phases around Meru. 5.21.10 gives a quarter circuit in 15 ghaṭikās; the full daily circuit is 60 ghaṭikās. Thus the Purāṇic daily path is distinct from the SS annual circumference; their path-length ratio is 21.95544167, not 365 or 30. Taking one fourth of the Purāṇic circumference gives a path, not a shell radius. The earlier separate rate audit and all its variants remain unchanged. [BhP shell](https://vedabase.io/en/library/sb/5/20/43/); [two-part analogy](https://vedabase.io/en/library/sb/5/21/2/); [daily circuit](https://vedabase.io/en/library/sb/5/21/7/); [quarter circuit](https://vedabase.io/en/library/sb/5/21/10/).
+
+| Candidate multiplier on SS R_S | Result in yoj | Result in AU | Signed residual relative to Purāṇic R_P |
+| --- | ---: | ---: | ---: |
+| 360 (idealized civil year) | 246,553,313.715 | 24.062364 | −1.378675% |
+| 365 (integer civil-year candidate) | 249,977,665.294 | 24.396563 | −0.008934% |
+| 365.258756481 (SS exact civil year) | 250,154,879.927 | 24.413858 | +0.061952% |
+| 366 (Vedāṅga civil year) | 250,662,535.610 | 24.463403 | +0.265014% |
+| 366.258756481 (SS sidereal count) | 250,839,750.243 | 24.480698 | +0.335900% |
+| Frozen R_P | 250,000,000.000 | 24.398743 | 0 |
+
+Exact required factor R_P/R_S = 365.0326115844. The rounded integer 365 is closer than the textual exact SS civil-year value; no independent text specifies rounding the latter to obtain an egg radius. The 365 match is an internal numerical correspondence in yojanas, independent of multiplying both by 14.6 km/yoj only if the two traditions' yojanas are physically identical. Bhāskara II explicitly recognizes differing yojana sizes across Siddhāntas (आर्यभट-सौरसिद्धान्तयोर्योभूप्रमाणभेदः स योजनलघुत्वालघुत्वकृतः, Golādhyāya, Bhuvanakośa 51 in cited edition). [Printed Sanskrit](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/402). Geometry sensitivity, not an alternative adopted coordinate: with modern π, R_S* = C_S/(2π) = 689,379.668 yoj, required shell ratio = 362.64487, and 365×R_S* exceeds R_P by 0.64943%. The close numerical match depends on the frozen native geometry, not an independent measurement of the universe. Under the original equal-path interpretation, 365 complete solar circuits are 365 solar years; the number of civil days in one year is not that number of annual circuits.
+
+## 5. Voyager: test each spacecraft, not merely the average
+
+Frozen 1 AU = 149,597,870.7 km, working yojana = 14.6 km. R_B = 4.010393957 AU; R_P = 24.398742996 AU. Proposed unfolded H30 = 30 R_B = 1,232,766,568.573 yoj or 120.311818724 AU.
+
+| Observation | Measured radius (AU) | Required H/R_B | H30 minus H (AU) | Signed relative residual | Required yojana (km), if 30 forced |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Voyager 1, 25 Aug 2012 | 121.6 | 30.321211 | −1.288181 | −1.05936% | 14.756323 |
+| Voyager 2, 5 Nov 2018 | 119.0 | 29.672895 | +1.311819 | +1.10237% | 14.440809 |
+| Descriptive mean | 120.3 | 29.997053 | +0.011819 | +0.009824% | 14.598566 |
+
+The two radii are heliocentric and obtained at distinct epochs and directions. No physical yojana adjustment is performed. The required yojanas shown are counterfactual inversion diagnostics. Even a nominal rounding interval 14.55–14.65 km (if 14.6 was rounded to the nearest tenth) gives H30 = 119.900–120.724 AU; decimal precision of 0.009824% is therefore arithmetic, not observational or metrological precision. At 12 and 13.6 km the same diagnostic gives 98.886 and 112.071 AU, respectively. The frozen value is not changed. Modern-π geometry alone would yield 121.104 AU for H30; also not adopted.
+
+Neither average matching nor two unequal crossing distances establish a spherical boundary. The independent 2021 IBEX three-dimensional reconstruction from 2009–2019 energetic neutral atom observations estimates 110–120 AU toward the nose and 160–180 AU toward flanks/poles. In frozen Bhakakṣā units these are approximately 27.43–29.92 and 39.90–44.88. It is a remote inference with modeling assumptions, not a third in situ crossing, but it rules out a globally exact spherical 30-fold heliopause mapping under the proposed Sun-centred interpretation. In the simple steady radial-wind approximation, outward ram pressure falls with r⁻² and boundary pressure balance yields R proportional to sqrt(P_SW at 1 AU / P_external); real heliospheric plasma and field geometry is much more complex. A changing solar-wind or interstellar environment changes the boundary, whereas the frozen coordinate is constant. [Voyager crossing observations, Burlaga et al. 2019](https://www.nature.com/articles/s41550-019-0920-y); [plasma density jump, Gurnett and Kurth 2019](https://www.nature.com/articles/s41550-019-0918-5); [IBEX 3D map](https://iopscience.iop.org/article/10.3847/1538-4365/abf658); [time-varying heliopause](https://iopscience.iop.org/article/10.3847/2041-8213/aa8556); [NASA solar wind](https://science.nasa.gov/sun/what-is-the-solar-wind/).
+
+## 6. Joint closure test: the two attractive numbers are not one unfolding
+
+Because R_B = 60 R_S, H30 = 1,800 R_S. Five ideal 360-day years also have 1,800 day units, while five 365-day years have 1,825; this is an arithmetic analogy between a time count and a radius multiplier, not a physical bridge.
+
+| Proposed identity | Exact diagnostic | Decision |
+| --- | --- | --- |
+| R_P = 365 R_S | 365.0326115844 required | Very close integer; not a textual spatial equation. |
+| H30 = 30 R_B | 120.311819 AU | Exact result of the conjecture, not a prediction from Sanskrit. |
+| H30 = 5 R_P | 5 R_P = 121.993715 AU | Difference 1.681896 AU; 5 R_P is 1.39795% larger than H30. No joint exact closure. |
+| H30/R_P | 4.9305818754 for mean H/R_P; H30/R_P ≈ 4.93107 | Neither uniquely 5 nor 30. |
+| R_A / H30 | 2,400,000 | Exact algebraic quotient inherited from R_A/R_B = 72,000,000; no textual shell folding. |
+| R_A / R_P | 11,834,559.0583 | Still the previous endpoint-derived factor; no independent mapping. |
+
+Applying 365 directly to Bhakakṣā instead of the solar radius predicts 1,463.7938 AU, not the heliopause. Multiplying the egg radius by 30 predicts 731.9623 AU, not either crossing. The separate proposed 30 and 365 transforms must not be interchanged or compounded to manufacture an agreement. Neither the Sanskrit nor this arithmetic identifies Lokāloka with the heliopause. The frozen inner Lokāloka coordinate (41,100,000 yoj) would give 120.334600 AU if separately multiplied by 30; it is close because that native radius is already close to R_B, not an independent confirmation. The known inner and outer Lokāloka, Aloka and Brahmāṇḍa coordinates are retained exactly.
+
+## 7. Physical interpretation and status
+
+Voyager crossed the solar-wind plasma boundary, not an observed all-light cutoff. Independent particle, field and plasma-wave data confirm it; the Voyager 2 density jump is about twenty-fold. NASA's Oort Cloud account explicitly continues the Sun's light beyond the heliopause, and places the proposed inner Oort edge at 2,000–5,000 AU, outer edge at 10,000–100,000 AU. No optical barrier, discontinuity in spacecraft inertia, portal, or required carrier transfer was measured. [NASA Oort Cloud](https://science.nasa.gov/solar-system/oort-cloud/facts/). This rejects identification with the literal light-blocking property of Lokāloka; it does not exclude a literary analogy of a changed environment or an independently specified nonliteral model. The Sun's Galactic movement is removed by using heliocentric distances; it does not undo either crossing. There is no newly established link to Arjuna's carrier.
+
+| Evidence status | Result |
+| --- | --- |
+| 30 muhūrtas/day, 30 day or tithi units/month, 30 degrees/sign | Textual time/angle definitions verified; not 30 radial scales. |
+| 60-fold Bhakakṣā / solar circumference and reversible kalpa path transform | Textually and mathematically established, unchanged. |
+| 365.258756481 civil days per SS solar revolution | Independently derived from SS constants; calendar relationship verified. |
+| 365×SS solar radius ≈ Purāṇic egg radius | Arithmetic near-match with native geometry; no independent spatial rule. |
+| 30×Bhakakṣā ≈ two Voyager crossing mean | Arithmetic near-match; does not predict individual directions or times. |
+| Global 30-fold heliopause | Inconsistent with the independent IBEX directional map under fixed spherical interpretation. |
+| A single jointly validated unfolding or physical shell identification | Not established. |
+
+Scope: checked the cited Sanskrit passages and directly accessible Raṅganātha, Parameśvara, Kamalākara, Bhāskara II and Vedāṅga commentary readings, alongside Purāṇic metrology and surrounding solar-motion passages. Unavailable or unverified full manuscript commentaries (including a Sāyaṇa gloss for the five-night rite and a full independent Śrīdhara passage for VP 2.8.69) are not represented as checked. A genuine new folding theory must supply a Sanskrit rule identifying the quantities, an independently justified unit conversion, centre and geometric transformation, and predictions of the measured directional/time dependence and physical boundary observables. No constant or frozen coordinate has been adjusted.
 
 ---
 
