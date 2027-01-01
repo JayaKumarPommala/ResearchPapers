@@ -32,6 +32,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Garuḍa, Vāyu and the gateway: carrier transfer versus plasma connectivity](index.html#garuda-vayu-plasma-gateway)
 - [Gross carriers, the Brahmāṇḍa boundary and Vāyu: material-state and plasma test](index.html#gross-carrier-boundary)
 - [Bhakakṣā, Ākāśakakṣā and Lokāloka: the 60-fold geometry and Arjuna's crossing](index.html#bhakaksa-akasakaksa-lokaloka)
+- [Moving Lokāloka, Dhruva, folding and the Voyager crossing](index.html#moving-lokaloka-dhruva-voyager)
 
 ## Evidence policy
 
@@ -3087,6 +3088,172 @@ Sources: [NASA Juno mission, sunlight and solar arrays](https://science.nasa.gov
 Reproduction requires only the encoded lunar and solar revolution counts, lunar circumference and factor 60, followed by 1.59/12.84's radius conversion, and the independent 15.75 + 9.6 + 15.75 Purāṇic sum. The numerical comparison should be repeated against independent manuscripts of Viśvanātha, Raṅganātha, other Siddhāntic commentaries and the Purāṇic variant geometries, particularly any explicit reference to one text by another. The different definitions of yojana, coordinate centre and geometric surfaces must be resolved before a single physical coordinate is accepted. A physical interpretation additionally requires a predictive optical or carrier-transport model supported by independent observation, and an actual clock and path for Arjuna before a travel speed or contraction factor can be estimated.
 
 **Conclusion:** the most promising new result is a near-equality of the SS stellar-radius construction with Viśvanātha's inner Lokāloka. The distinct Ākāśakakṣā, very much larger, is not that radius; the darkness in Arjuna's narrative occurs after the mountain crossing, not at the mathematical inner-face correspondence itself. No pre-existing coordinate, 14.6 km/yojana assumption, solar-motion rate, Harivaṃśa variant or independent yogic-attainment account was altered. No claim of exhaustive manuscript collation, actual physical stellar shell, measured light cutoff, calibrated speed of mind or verified spacetime shortcut is made.
+
+---
+
+# Moving Lokāloka, Dhruva, folding and the Voyager crossing
+
+31 December 2026 — Follow-up to the [60-fold geometry](index.html#bhakaksa-akasakaksa-lokaloka), [three solar rates and gateway](index.html#three-solar-rates-gateway), [NASA probe audit](index.html#nasa-probe-audit), and [gross-carrier boundary](index.html#gross-carrier-boundary). The question is whether a moving solar system prevents a spacecraft from crossing its moving boundary; and whether Sanskrit evidence independently supports a moving Lokāloka, rotating Dhruva, a factor-of-two folding, and a carrier-specific Arjuna boundary. Preserve every frozen coordinate and the 14.6 km/yojana diagnostic. No NASA datum is used to refit ancient constants.
+
+**Principal findings:** Bhāgavata 5.22.1–2 explicitly distinguishes motion carried by a rotating system from local motion within it; Viṣṇu Purāṇa 2.8.39–40 and Śrīdhara and Viṣṇucitta explicitly distinguish Dhruva's rotation from departure from its hub. This supports a rotating reference system, not a measured galactic translation. Lokāloka is textually a fixed surrounding boundary of the described loka arrangement, not explicitly an independently moving heliocentric surface. The Voyager heliopause crossings are relative to the moving Sun and directly detected in plasma/particle observations; the common galactic motion cancels. The two crossing directions are separated by 74.97°, not 180°. An authentic factor-of-two radius/diameter conversion exists in siddhāntic geometry, but it cancels in the 60-fold circumference ratio and does not establish a one-sided folding of NASA heliopause radii. Arjuna's narrated impediment is darkness and lost course after Lokāloka, followed by a cakra-led passage; Voyager required no corresponding carrier transition. Ordinary electromagnetic radiation crosses the heliopause.
+
+## 1. Bhāgavata: two motions in one reference system
+
+[Bhāgavata 5.22.1](https://vedabase.io/en/library/sb/5/22/1/) asks how the Sun's circuit around Meru and Dhruva can coexist with the oppositely directed motion measured toward the zodiac. The reply, [5.22.2](https://vedabase.io/en/library/sb/5/22/2/), contains the moving-wheel analogy:
+
+> यथा कुलालचक्रेण भ्रमता सह भ्रमतां तदाश्रयाणां पिपीलिकादीनां गतिरन्यैव प्रदेशान्तरेष्वप्युपलभ्यमानत्वात् …
+
+> … सूर्यादीनां ग्रहाणां गतिरन्यैव नक्षत्रान्तरे राश्यन्तरे चोपलभ्यमानत्वात् ॥ २ ॥
+
+The wheel carries the ants while they move to other positions on the wheel. The latter part applies this distinction to the Sun and other grahas relative to nakṣatras and rāśis, while the kālacakra circles Dhruva and Meru. [Independent original Sanskrit witness](https://indike.org/pramana/in.purana.bhagavata.5.22.2). Viśvanātha's available [English-rendered Sārārthadarśinī on 5.22.2](https://shastriyashraddha.su/books/visvanatha-cakravarti-thakura/sarartha-darsini/en/bhanu-swami/5/22/2) is supplementary only; the Sanskrit commentary for this particular verse was not independently recovered in this pass.
+
+Modern kinematic expression of the analogy (not a formula claimed in the Purāṇa): if a moving frame has origin X(t) and rotation Q(t), a point with local position x(t) has inertial position r(t)=X(t)+Q(t)x(t). Its velocity is dX/dt + Ω × [Qx] + Q dx/dt. The first term is common translation, the second is frame rotation, and the third is motion within that frame. A point can move relative to the wheel without leaving it, and can leave the wheel even though the wheel continues moving. No galactic orbital rate, axes, or physical Ω value is given by the verse.
+
+Independent astronomical witness: Āryabhaṭīya Golapāda 9 uses a moving boat rather than a potter's wheel:
+
+> अनुलोमगतिर् नौस्थः पश्यत्य् अचलं विलोमगं यद्वत् ।
+> अचलानि भानि समपश्चिमगानि लङ्कायाम् ॥ ९ ॥
+
+[Āryabhaṭīya with Bhāskara I, Golapāda 9](https://vishvasa.github.io/jyotiSham/observation/history/hindu/AryabhaTaH/AryabhaTIyam_saTIkam/). Bhāskara I first explains the apparent reverse motion of stationary objects on the banks from a moving boat, and the interpretation of an eastward-rotating Earth under a stationary star field. He subsequently argues against Earth's rotation in that passage and proposes a Pravaha-driven moving sky instead. Preserve both sides of his commentary, not merely the first interpretation. The relative-motion principle itself is clear; these sources do not jointly establish a modern heliocentric or galactocentric model.
+
+## 2. Dhruva: a fixed hub can still rotate
+
+[Viṣṇu Purāṇa 2.8.39–40, with Śrīdhara and Viṣṇucitta](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/shrIdhara-viShNu-chittau/2/08_sUrya-naxatrAdi-vyavasthA/):
+
+> कुलालचक्रनाभिस्तु यथा तत्रैव वर्तते ।
+> ध्रुवस्तथा हि मैत्रेय तत्रैव परिवर्तते ॥ ४० ॥
+
+Śrīdhara on 2.8.40: ध्रुवः परिभ्रमन्नपि तत्स्थानं न त्यजतीत्यर्थः — rotating, Dhruva does not abandon that location. Viṣṇucitta: अतो ध्रुवो भ्रमन्नपि न नाभिं त्यजति — Dhruva does not abandon the hub even while rotating. The preceding 2.8.39 compares the central clay lump and slower motion near the hub (separate from solar motion in the adjacent verses).
+
+[Viṣṇu Purāṇa 2.12.24–28, Śrīdhara's Ātmaprakāśa](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/shrIdhara-viShNu-chittau/2/12_nava-graha-varNanam/) adds a reciprocal rotation of the connected system:
+
+> यावन्त्यश्चैव तारास्तास्तावन्तो वातरश्मयः ।
+> सर्वे ध्रुवे निबद्धास्ते भ्रमन्तो भ्रामयन्ति तम् ॥ २६ ॥
+
+> अलातचक्रवद्यान्ति वातचक्रेरितानि तु ।
+> यस्माज्ज्योतींषि वहति प्रवहस्तेन स स्मृतः ॥ २८ ॥
+
+Śrīdhara glosses proper individual courses as स्वस्वोचितगत्या, the wind-wheel as प्रवहाख्यवातचक्रप्रेरितानि, and the wind domains as प्रवहस्यैव भेदाः सर्वे वायुस्कन्धाः. The model is not a simple rigidly rotating solid: there is individual motion and common coupling. It is not a quantitative MHD or gravitational torque law.
+
+[Bhāgavata 5.23.2](https://vedabase.io/en/library/sb/5/23/2/) calls Dhruva a support like a fixed post (स्थाणुरिवावष्टम्भ); [5.23.3](https://vedabase.io/en/library/sb/5/23/3/) compares animals in circular tracks about a threshing post and says the luminaries circle depending on Dhruva, impelled by Vāyu: ध्रुवमेवावलम्ब्य वायुनोदीर्यमाणा आकल्पान्तं परिचङ्क्रमन्ति नभसि. [Śrīdhara and Viśvanātha's Sanskrit commentaries on 5.23](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/23_shishumAra-saMsthAnam/) explain spatial divisions and differing locations; Viśvanātha glosses the wind-driven motion as चाल्यमाणाः. This commentary witness appeared in indexed Sanskrit excerpts; the full chapter could not be re-opened during this pass.
+
+| Question | Answer from selected witnesses |
+| --- | --- |
+| Does Dhruva serve as a hub/support? | Yes. |
+| Does Dhruva also rotate? | Explicit in Viṣṇu Purāṇa 2.8.39–40 and 2.12.26; the commentaries distinguish rotation from leaving the hub. |
+| Do different celestial bodies have individual courses? | Yes, Bhāgavata 5.22.2 and Viṣṇu Purāṇa 2.12.25. |
+| Does the whole hub translate around a further centre? | Not established by these witnesses. |
+| Is Dhruva the Galactic Centre, Sgr A*, the Sun or a specific physical pole star in every source? | No such identity is established here. |
+
+## 3. Lokāloka's reference frame: fixed locally, external motion unknown
+
+[Bhāgavata 5.20.34](https://vedabase.io/en/library/sb/5/20/34/):
+
+> ततः परस्ताल्लोकालोकनामाचलो लोकालोकयोरन्तराले परित उपक्षिप्तः ॥ ३४ ॥
+
+The word अचलः denotes the mountain; परितः denotes its surrounding extent, and अन्तराले its position between loka and aloka. This describes relative geometry, not absolute inertial rest. The ordinary mountain noun alone cannot prove that a larger system containing it has zero translational velocity. [5.20.36–37](https://vedabase.io/en/library/sb/5/20/37/) distinguishes the inner and outer areas and explicitly gives the limits of rays of the luminaries, including Dhruva. [5.20.38](https://vedabase.io/en/library/sb/5/20/38/) gives a quarter measure; these verses do not specify a time-dependent Lokāloka motion or angular speed.
+
+Gaṅgāsahāya, [Anvitārthaprakāśikā 125.59 on 5.20.38](https://indike.org/pramana/in.purana.bhagavata%21anvitarthaprakasika.125.59), explicitly lays out a Meru-to-boundary section (merum ārabhya) and a kaṭāha-to-kaṭāha line (samānasūtre), with the opposite side likewise measured. His 125-million-yojana quarter-extent model remains distinct from Viśvanātha's 41.1-million-yojana inner face and 166.1-million exterior. The Sanskrit source is transliterated here from the linked Roman e-text. Viśvanātha's available [translated 5.20.34 commentary](https://shastriyashraddha.su/books/visvanatha-cakravarti-thakura/sarartha-darsini/en/bhanu-swami/5/20/34) emphasizes the circular separator, not a velocity; original Sanskrit for that gloss was not secured afresh. Śaṅkara on Bṛhadāraṇyaka 3.3.2 describes the loka as लोकालोकगिरिणा परिक्षिप्तः (enclosed by the mountain), with successive surrounding regions and a final egg-shell aperture. [Original bhāṣya](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/).
+
+Three logically different hypotheses must be kept distinct:
+
+| Model | Textual status |
+| --- | --- |
+| Boundary fixed relative to its own loka/Meru geometry | Compatible with placement and enclosure language; baseline descriptive model. |
+| Whole geometry translates together in a larger reference frame | Kinematically possible; no external frame or translation law specified in the selected verses. |
+| Boundary convects with solar-origin plasma, expands/contracts, and has heliopause pressure balance | Modern heliophysics hypothesis; no Sanskrit quantitative proof. Ordinary sunlight crossing the observed heliopause contradicts a literal identity with the no-ray boundary. |
+
+A perfectly circular radial surface is unchanged under rotation about its centre; rotation cannot by itself turn a 4-AU length into a 120-AU length. Translation does not change its internal dimensions either. For non-spherical surfaces the angular orientation matters. Do not treat textual mountain height as a heliopause shape measurement.
+
+## 4. NASA: translating frame, true crossing and actual directions
+
+The heliosphere is a dynamic magnetic/plasma environment around the moving Sun, not a stationary Galactic-coordinate shell. NASA's [solar-system facts](https://science.nasa.gov/solar-system/solar-system-facts/) give about 230 km/s galactic orbital motion. [Unified Picture of the Local Interstellar Magnetic Field from Voyager and IBEX (2023)](https://iopscience.iop.org/article/10.3847/2041-8213/acbd4e) gives approximately 26 km/s relative motion between the Sun and local interstellar medium, and the heliopause positions. The galactic and cloud-relative velocities use different reference systems and must not be arithmetically added to heliocentric radial distance.
+
+With r_V(t) and r_S(t) in the same inertial frame, the heliocentric range is R_V=|r_V−r_S|. If the Sun and spacecraft share a common uniform translation X(t), subtracting the two positions cancels X(t). The moving boundary can be represented by an instantaneous directional radius R_HP(n,t). The signed crossing test is F(t)=R_V(t)−R_HP(n(t),t); a passage from negative to positive F is an outward crossing, independently of common translation. For general non-spherical surfaces use the actual signed surface test; no global spherical radius assumed. Neither the Sun's motion nor a larger galactic path erases the observed crossing.
+
+Illustrative constant-speed shared-frame displacements between each launch and heliopause crossing (1 AU=149,597,870.7 km; 365.25 days/year):
+
+| Probe | Launch to heliopause (yr) | Solar path estimate at 230 km/s (AU) | Relative-to-cloud estimate at 26 km/s (AU) | Observed Sun-relative crossing (AU) |
+| --- | ---: | ---: | ---: | ---: |
+| Voyager 1 | 34.9706 | 1696.72 | 191.80 | 121.6 |
+| Voyager 2 | 41.2101 | 1999.45 | 226.02 | 119.0 |
+
+The two path estimates are illustrative translations, not actual integrated Galactic ephemerides or net spacecraft path lengths. The Voyager values are radial distances from the Sun, not path lengths from Earth along the planetary flybys. A spacecraft that only shared the common translation without increasing its separation would not cross a comoving boundary.
+
+[Stone et al., Nature (2008)](https://www.nature.com/articles/nature07022) reports the southern termination shock crossing at 83.7 AU versus approximately 94 AU in the north; physical causes include interstellar-field pressure asymmetry, shock motion and solar wind pressure variation. The outer boundary is also time/direction dependent. [NASA mission overview](https://science.nasa.gov/mission/voyager/interstellar-mission/) and [Burlaga et al. (2019)](https://www.nature.com/articles/s41550-019-0920-y) give the crossing measurements. Voyager 1 crossed on 25 August 2012, Voyager 2 on 5 November 2018. Different speeds, planetary flybys, directions and solar-cycle phases explain their different transit durations, not a special relativity shortcut.
+
+The 2023 paper gives solar-ecliptic longitude λ and latitude β at the respective heliopause crossings. Convert with x=R cosβ cosλ, y=R cosβ sinλ, z=R sinβ (angles in degrees, ecliptic axes). These are Sun-relative coordinates at **different epochs**, not simultaneous inertial positions.
+
+| Probe | R (AU) | λ | β | x (AU) | y (AU) | z (AU) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Voyager 1 | 121.6 | 255.0° | +35.0° | −25.781 | −96.215 | +69.747 |
+| Voyager 2 | 119.0 | 290.4° | −32.2° | +35.100 | −94.381 | −63.412 |
+
+Angle between sample directions = arccos[(p1·p2)/(R1 R2)] = **74.96735°**, not 180°. Both have negative ecliptic y; north/south latitude does not make them opposite sides of a diameter. If the two samples are overlaid as local vectors solely to illustrate their geometry, the straight chord between their endpoints is 146.428 AU, not 240.6 AU. Since they sample different times, this chord is not a measured simultaneous heliopause width, nor does their average establish a global spherical radius.
+
+Voyager plasma instruments independently confirmed the environmental transition. [Gurnett & Kurth (2019)](https://www.nature.com/articles/s41550-019-0918-5) report interstellar electron density 0.055 cm⁻³ near Voyager 1 at 122.6 AU in October 2013 and 0.039 cm⁻³ near Voyager 2 at 119.7 AU in January 2019. These density measurements are not exact crossing-time values. NASA's [Oort Cloud facts](https://science.nasa.gov/solar-system/oort-cloud/facts/) distinguish the much larger gravitationally associated comet region (~2,000–5,000 AU inner edge, ~10,000–100,000 AU outer edge; estimates vary) from the heliopause. Voyager is already on an escape trajectory but has not travelled across the Oort Cloud; solar gravity does not abruptly end at a finite boundary. Sunlight propagates beyond the heliopause.
+
+## 5. Independent factor-of-two evidence: genuine geometry, no one-sided identification
+
+[Sūryasiddhānta 1.59 and Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/01/#159):
+
+> योजनानि शतान्यष्टौ भूकर्णो द्विगुणानि तु ।
+> तद्वर्गतो दशगुणात् पदं भूपरिधिर्भवेत् ॥
+
+800 is explicitly doubled to give the Earth diameter 1600; the radius is a centre-to-periphery line. [SS 12.84](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/#1284) halves the difference between the orbit diameter and Earth diameter to give height above the Earth's surface (दलीकृताः). Raṅganātha explicitly distinguishes the diameter (व्यास), the radius (व्यासार्ध), and the surface-relative height. This is an independently attested factor-of-two geometry.
+
+[SS 12.80 with the same commentary](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/#1280) defines the Sun's C_S as orbital circumference (कक्षापरिधिमानं योजनात्मकम्) and gives C_B=60C_S. For consistent circular geometry, D_B=60D_S and R_B=60R_S. Halving both diameters preserves the ratio; it cannot transform 120 into 60 unless one quantity is independently identified as a diameter and the other as a radius. The Earth-Sun distance (1 AU) as a normalization is a modern conditional assumption, not a recovered siddhāntic unit.
+
+| Voyager radial sample | H/1 AU (same radius-scale ratio) | H/(2 AU) (mixed radius/orbital diameter) | Residual vs conditional H=120 AU |
+| --- | ---: | ---: | ---: |
+| Voyager 1 | 121.60 | 60.80 | +1.60 AU (+1.333%) |
+| Voyager 2 | 119.00 | 59.50 | −1.00 AU (−0.833%) |
+| Arithmetic mean (not global radius) | 120.30 | 60.15 | +0.30 AU (+0.250%) |
+
+The 120-AU model requires an additional independent factor of two on top of SS's 60. Without that textual bridge it is a post-hoc mixed-geometry observation, not a verified prediction. The two sample directions and epochs also preclude constructing a measured diameter by adding their radial distances. No statistical significance claimed.
+
+A separate doubling model occurs in Bṛhadāraṇyaka 3.3.2 with Śaṅkara, who explains surrounding earth and ocean as twice the preceding extent (द्विगुणपरिमाणविस्तारेण; द्विगुणेन परिमाणेन). [Original Upaniṣad and bhāṣya](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/). This doubling is successive regional expansion, not a statement that Lokāloka or heliopause radius equals sixty diameters of the Earth's solar orbit. Vāsudeva's separate 32×95,100,000 yojana extent, previously audited, conditionally becomes R=122.055 AU at 12 km/yojana IF its extent is a diameter; at frozen 14.6 km it is 148.501 AU. The former cannot be substituted for the frozen scale or independently validate the 60 factor. See [NASA probe audit](index.html#nasa-probe-audit). No chosen geometry or SI metrology is retroactively tuned.
+
+Native SS geometry remains R_B=41,092,219 yojanas, compared with Viśvanātha's inner Lokāloka radius 41,100,000 yojanas (−0.018932%); at the frozen diagnostic 14.6 km/yojana these are 4.01039 and 4.01115 AU respectively. The outer 166.1-million face remains 16.21052 AU; working shell 250 million remains 24.39874 AU. These are model lengths compared in AU, not established shared-origin heliocentric predictions. Their disagreement with 119–121.6 AU is not corrected by translation or by an arbitrary folding.
+
+## 6. Arjuna versus Voyager: different restrictions and different transitions
+
+[Bhāgavata 10.89.47](https://vedabase.io/en/library/sb/10/89/47/) says लोकालोकं तथातीत्य विवेश सुमहत्तमः: after crossing Lokāloka, entry into great darkness. The next two verses [10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/) describe the named horses and their lost course:
+
+> तत्राश्वाः शैब्यसुग्रीवमेघपुष्पबलाहकाः ।
+> तमसि भ्रष्टगतयो बभूवुर्भरतर्षभ ॥ ४८ ॥
+> तान् दृष्ट्वा भगवान् कृष्णो महायोगेश्वरेश्वरः ।
+> सहस्रादित्यसङ्काशं स्वचक्रं प्राहिणोत् पुरः ॥ ४९ ॥
+
+[10.89.51](https://vedabase.io/en/library/sb/10/89/51/) gives the route through the darkness: द्वारेण चक्रानुपथेन; Arjuna then shuts his eyes at the overwhelming brightness. The chronological order is essential: Lokāloka crossing occurs before the horses' loss of course. It is not stated that the same chariot stopped at a solar plasma discontinuity or that all material vehicles are forbidden beyond Lokāloka. The earlier collated classical commentaries include Vaṃśīdhara's सप्तावरणभेदेन and entry into the water by chariot; those saved commentary readings were not freshly collated in this pass. Do not transfer them to the root verse or to other manuscripts. In the [Harivaṃśa CE 104.6–7, 13 and Ś1-only *1135](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm), Arjuna's question concerns abbreviated travel and short elapsed time; योगशक्त्या is an apparatus insertion, not the common constituted text. No metric, speed or exact coordinates are supplied.
+
+The Vāyu transfer in Bṛhadāraṇyaka 3.3.2 with Śaṅkara is a different case: the Aśvamedha/Pārikṣita passage through the egg-shell opening and Indra/Suparṇa handing the travellers to Vāyu. It establishes a distinct theological carrier handover, not that Arjuna changed vehicles or Voyager crossed the same gateway. Keep Brahmaloka attainment and Arjuna's bodily return separate.
+
+| Feature | Voyager at heliopause | Arjuna in Bhāgavata |
+| --- | --- | --- |
+| Crossing identified by | Fields, charged particles and plasma observations | Explicit narrative transition at Lokāloka, then darkness |
+| Ordinary light/radio transmission | Continues across heliopause | Described no-ray region; special disc and subsequent brightness |
+| Vehicle restriction | No obstacle requiring new vehicle; probe coasts through | Named horses lose their course in the darkness; Kṛṣṇa sends the disc ahead |
+| Transport medium | Solar-origin plasma to interstellar plasma; not empty vacuum | Chariot remains narrative carrier; no explicit plasma propulsion mechanism |
+| Return | No return crossing | Return with children in 10.89.60–61 |
+| Special gateway | No confirmed portal; physical plasma interface | Cakra-following passage, shell gloss in a classical commentary |
+| Mechanism status | Measured heliophysics | Textual/theological description; modern physical mechanism unknown |
+
+Voyager used launch propulsion, gravity assists and small attitude/trajectory thrusters; RTGs supply electricity, not direct continuous thrust. [NASA spacecraft](https://science.nasa.gov/mission/voyager/spacecraft/) and [gravity assist primer](https://science.nasa.gov/learn/basics-of-space-flight/primer/). The heliopause selectively constrains solar-wind plasma; it does not act as an impermeable wall for neutral bulk spacecraft or all electromagnetic waves. If the literal no-ray boundary is retained as the definition of Lokāloka, the heliopause is a counterexample to identifying the two under ordinary electromagnetic physics. A plasma or magnetic coupling analogy for Vāyu remains a testable comparison, not a demonstrated ancient propulsion technology.
+
+## 7. Findings and remaining tests
+
+| Claim | Status |
+| --- | --- |
+| Shared-frame vs local motion in a celestial system | Direct texts: Bhāgavata 5.22.1–2 and Āryabhaṭīya Golapāda 9. |
+| Dhruva rotates without leaving its hub | Direct Viṣṇu Purāṇa and explicit Śrīdhara/Viṣṇucitta commentary. |
+| Lokāloka has fixed relative enclosure geometry | Textually supported; absolute rest, uniform translation, specific period and a modern moving shape not established. |
+| Geometry permits a factor of two | Independently established for radius/diameter and separately for concentric extent doubling; no bridge equating those operations. |
+| Voyagers can cross a moving heliopause | Direct in-situ evidence and coordinate-invariant relative crossing test. |
+| 60.15 mean establishes a folding prediction | No: one-sided choice, different epochs, ~75° separation, no independent identification. |
+| Arjuna's boundary identical to Voyager heliopause | Literal physical identification fails the ray-transmission and carrier-transition tests. No claim that an event horizon, wormhole or spacecraft has been demonstrated. |
+
+Next tests require a text that places Lokāloka specifically in an externally translating/rotating coordinate frame; an independently attested numerator-only twofold scale transformation for the specific Bhakakṣā relationship; and a quantitatively described physical carrier coupling. The selected Sanskrit/commentary investigation has narrowed the claims, not exhausted all manuscripts or all Purāṇic variants. Previous source-specific models, radii, all solar-motion constants and 14.6 km/yojana diagnostic remain frozen.
 
 ---
 
