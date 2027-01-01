@@ -33,6 +33,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Gross carriers, the Brahmāṇḍa boundary and Vāyu: material-state and plasma test](index.html#gross-carrier-boundary)
 - [Bhakakṣā, Ākāśakakṣā and Lokāloka: the 60-fold geometry and Arjuna's crossing](index.html#bhakaksa-akasakaksa-lokaloka)
 - [Moving Lokāloka, Dhruva, folding and the Voyager crossing](index.html#moving-lokaloka-dhruva-voyager)
+- [Does the sixty-fold solar circuit refer to the galactic orbit?](index.html#galactic-orbit-60-fold)
 
 ## Evidence policy
 
@@ -3254,6 +3255,139 @@ Voyager used launch propulsion, gravity assists and small attitude/trajectory th
 | Arjuna's boundary identical to Voyager heliopause | Literal physical identification fails the ray-transmission and carrier-transition tests. No claim that an event horizon, wormhole or spacecraft has been demonstrated. |
 
 Next tests require a text that places Lokāloka specifically in an externally translating/rotating coordinate frame; an independently attested numerator-only twofold scale transformation for the specific Bhakakṣā relationship; and a quantitatively described physical carrier coupling. The selected Sanskrit/commentary investigation has narrowed the claims, not exhausted all manuscripts or all Purāṇic variants. Previous source-specific models, radii, all solar-motion constants and 14.6 km/yojana diagnostic remain frozen.
+
+---
+
+# Does the sixty-fold solar circuit refer to the galactic orbit?
+
+31 December 2026 — Independent Sanskrit and observational falsification audit. The preceding coordinate system is frozen: this chapter neither moves any previously located realm nor changes yojana, cosmological radii, solar-motion constants or the selected commentary variants.
+
+## 1. Three separate motions, not a single solar revolution
+
+Modern astronomy distinguishes the Sun's axial rotation (about 25 Earth days at the equator and about 36 near the poles), Earth's annual heliocentric orbit (the apparent solar circuit through the zodiac), and the motion of the whole solar system around the Galactic centre (NASA's approximate 230 million years). A moving solar system is entirely compatible with planets orbiting the Sun, and a spacecraft can leave a solar-wind bubble that moves with the Sun. These motions are relative to different centres. A Sanskrit reference to a solar revolution must first be identified by its stated period, reference frame and distance; “revolution” alone does not establish a galactocentric orbit. [NASA Sun facts](https://science.nasa.gov/sun/facts/) and [Solar System facts](https://science.nasa.gov/solar-system/solar-system-facts/).
+
+## 2. Sūryasiddhānta: the sixty is a circumference ratio
+
+Sūryasiddhānta 12.80 (received text):
+
+> भवेद् भकक्षा तीक्ष्णांशोर्भ्रमणं षष्टिताडितम् ।
+> सर्वोपरिष्टाद् भ्रमति योजनैस्तैर्भमण्डलम् ॥
+
+The stellar circuit is sixty times the solar circuit. The mathematical quantity is a path length in yojanas, not sixty solar axial rotations or sixty Galactic years. Raṅganātha, Gūḍhārthaprakāśaka ad 12.80, explicitly glosses the Sun's bhramaṇa as “कक्षापरिधिमानं योजनात्मकम्” (orbital circumference in yojanas); the stellar circle is described as “भूगोलादभितः परिभ्रमति” (circulating around the terrestrial globe). His derivation uses “नक्षत्रगत्यभावेऽप्येककलागतिकल्पनया”: a hypothetical one-kalā stellar rate despite lack of such stellar motion, compared with the conventional solar 60-kalā rate. This is a rule of proportion, not an independently measured stellar revolution. [Sanskrit text and commentary, SS 12.80](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/).
+
+The surrounding cosmography requires nested circles. SS 12.29 describes a hollow spherical Brahmāṇḍa; SS 12.30 states:
+
+> ब्रह्माण्डमध्ये परिधिर्व्योमकक्षाभिधीयते ।
+> तन्मध्ये भ्रमणं भानामधोऽधः क्रमशस्तथा ॥
+
+Raṅganātha on 12.30–32 places the vyomakakṣā inside Brahmāṇḍa, then the nakṣatras and successive planetary circuits inside it, and the terrestrial globe at the centre. The reference frame is explicit, not Sgr A*. Read 12.29–32 and 12.79–86 together. SS 1.29–30, 1.40 count 4,320,000 solar revolutions in 4,320,000 solar years and 4,320,000,000 in a kalpa. Replacing these with Galactic or axial revolutions would break both planetary and calendar computations. This is a separate check from any conversion of yojana.
+
+## 3. Āryabhaṭa and the commentators define the solar year
+
+Āryabhaṭīya Gītikā 6: “भवांशेऽर्कः” — the solar circuit is one sixtieth of the stellar circumference. Kālakriyāpāda 5 explicitly starts with “रविभगणाः रव्यब्दाः”, identifying solar revolutions with solar years. Bhāskara I ad 3.7 equates the Sun's revolution with the human year (“रवेः भगणभोगः मानुषाणां वर्षम्”). The decisive verse is Kālakriyā 12:
+
+> षष्ट्या सूर्याब्दानां प्रपूरयन्ति ग्रहाः भपरिणाहम् ।
+> दिव्येन नभःपरिधिं समं भ्रमन्तः स्वकक्ष्यासु ॥
+
+The planets travel lengths equal to the stellar circumference in sixty ordinary solar years, and to the sky circumference in a common divine yuga, each within its own orbit. It does not say the planets fly outward to a stellar boundary, nor that the stars physically orbit once in sixty years.
+
+Bhāskara I, ad 3.12, explains the travel as equivalent yojanas in their respective circuits (“नक्षत्रकक्ष्यातुल्यानि योजनानि स्वासु स्वासु कक्ष्यासु गच्छन्ति”). His important methodological admission is “न एततस्माभिः नक्षत्रकक्ष्याप्रमाणं दृष्टम्”: the stellar circumference was not observed by him; it is derived from Gītikā 6. His numerical circumference is 173,260,008 yojanas. [Āryabhaṭīya with Bhāskara I, Gītikā 6, Kālakriyā 5, 7, 12–14](https://vishvasa.github.io/jyotiSham/observation/history/hindu/AryabhaTaH/AryabhaTIyam_saTIkam/).
+
+Nīlakaṇṭha Somayājī ad Kālakriyā 12 explicitly develops the equal linear distances in individual orbits over a yuga; the available scan-derived transcript includes the compound “प्रह्माण्डकटाहसंस्पृष्टं” (OCR spelling; provisionally normalized ब्रह्माण्डकटाहसंस्पृष्टं). His image is of a cord made as long as all the circuits traveled by a planet in a yuga being sufficient to surround the sky region touching Brahmāṇḍa's shell. This connects the **larger नभःपरिधि / Ākāśakakṣā** to a shell-related region, not the 60-fold stellar circuit. The wording is significant but the OCR requires collation with the printed edition before quoting a complete normalized commentary sentence or identifying a physical wall. [Nīlakaṇṭha, Āryabhaṭīya bhāṣya, part 2, Kālakriyā section](https://sa.wikisource.org/wiki/आर्यभटीयम्-भागः_२_(व्याख्या-नीलकण्ठसोमसुत्वन्)).
+
+Parameśvara's commentary ad 3.12 is a further corroborating lead: the indexed Sanskrit snippet describes the planets covering an equal length in sixty solar years and the sky circumference over a common caturyuga. The full page transcript was access-restricted on retrieval; this is not a fully verified independent commentary and is not required for the conclusion. [Parameśvara commentary, page 92](https://sarvakosh.com/hi/granth/aryabhatiya-aryabhata-hindi/92).
+
+## 4. New independent mathematical witness: Vaṭeśvara
+
+Vaṭeśvarasiddhānta, Madhyagatyadhikāra, seventh pariccheda (कक्ष्याविधान-ग्रहानयनविधिः), 3–7. The edited text 7.5 reads:
+
+> रविशशियुगाघातः खाक्षिभक्तः खकक्ष्या शशिभगणहता वा दिग्घ्नचक्रस्य लिप्ताः ॥
+> निजभगणविभक्ता सा ग्रहस्य स्वकक्ष्या भवति खरसनिघ्ना सूर्यकक्ष्या भकक्ष्या ॥ ५ ॥
+
+The number words are explicitly glossed as 20, 10 and 60 in the edition. The next verse gives the sky circumference divided by 72,000 as another expression for bhakakṣā. The earlier verse 7.3 gives 12,474,720,576,000 yojanas for the sky circuit and 7.4 separately discusses the reach of solar illumination. Thus Vaṭeśvara independently distinguishes a light-related khakakṣā and the 60-fold bhakakṣā. The 60 is again found in a rule for computing planetary orbit lengths from revolution counts; it is not a galactocentric period. The model has the same 72,000 ratio as Āryabhaṭa, not the 72,000,000 SS ratio. [Vaṭeśvarasiddhānta, edited Sanskrit text, seventh pariccheda, 3–7](https://sa.wikisource.org/wiki/वटेश्वरसिद्धान्तः). [Rāmasvarūpa Śarmā edition, Madhyamādhikāra, notes on the same verses](https://sa.wikisource.org/wiki/वटेश्वरसिद्धान्तः_(रामस्वरूप_शर्मणा_सम्पादितः)/मध्यमाधिकारः).
+
+Śrīpati and Bhāskara II are also quoted in Śarmā's discussion of 7.4 as describing the sky circumference in relation to darkness dispelled by the Sun's rays. These are secondary quotations in that edition, not newly collated original commentaries. They refer to khakakṣā in that discussion, and must not be silently attached to the next verse's bhakakṣā. The original Vaṭeśvara witness and the distinction of the quantities are direct.
+
+## 5. Ratios and coordinate constraints (all previously frozen values retained)
+
+Let C_S, C_B and C_A designate solar, stellar and sky circumferences. R denotes radius calculated with the same circle convention in the same model.
+
+| Quantity | Sūryasiddhānta (frozen) | Āryabhaṭīya (independent) | Vaṭeśvara (independent) |
+| --- | --- | --- | --- |
+| C_S (yojana) | 4,331,500.2 | 2,887,666.8 | 2,887,666.8 derived; verse 7 rounds to 2,887,667 |
+| C_B (yojana) | 259,890,012 | 173,260,008 | 173,260,008 via 7.5–6 |
+| C_A (yojana) | 18,712,080,864,000,000 | 12,474,720,576,000 | 12,474,720,576,000 |
+| C_B / C_S | 60 | 60 | 60 |
+| C_A / C_B | 72,000,000 | 72,000 | 72,000 |
+| C_A / C_S | 4,320,000,000 | 4,320,000 | 4,320,000 |
+
+The factor of 1,000 in the last two SS ratios is a difference in the selected kalpa versus yuga construction; it is not a newly discovered scale transformation. Model-specific absolute yojanas cannot be exchanged without independent metrological justification.
+
+SS frozen native radius convention (circumference = 2√10 times radius) and 14.6 km/yojana diagnostic: R_S = 684,870.315874 yojanas (0.0668399 AU); R_B = 41,092,218.952425 yojanas (4.01039 AU); R_A = 2,958,639,764,574,571 yojanas (about 4,565.84 light-years). The prior inner Lokāloka working radius of 41.1 million yojanas is numerically close to the SS R_B but its common centre and physical metrology have not been established. Outer Lokāloka, Aloka, egg shell, Dhruva and all three Viṣṇu locations remain frozen. The separate Nīlakaṇṭha reading cannot be used to overwrite this geometry.
+
+Neither circumference ratio nor radius ratio authorizes changing radius to diameter halfway through a comparison. C_B = 60 C_S implies R_B = 60 R_S only for a shared centre and same circular geometry. The previous 60.15 heliopause comparison used a diameter as divisor and is not a radius-to-radius test.
+
+## 6. Modern galactocentric geometry: test the proposal without fitting
+
+NASA locates the Sun in the Orion Spur and gives an approximate 230-million-year Galactic year. NASA's Milky Way multiwavelength map places the centre roughly 26,000 light-years away, and its general description gives a luminous disk about 100,000 light-years across. A direct geometric determination using S2's orbit (GRAVITY Collaboration 2019) yields R_0 = 8.178 ± 0.013 (statistical) ± 0.022 (systematic) kpc. Eilers et al. 2019 derive a local circular velocity of 229.0 ± 0.2 km/s (formal, with 2–5% systematics) from stellar kinematics. These are independent observational inputs, not parameters selected to obtain a sixty-fold match.
+
+Use 1 kpc = 3,261.5638 light-years and 206,264,806.247 AU. Assuming circular motion for an illustrative scale calculation, C_G = 2πR_0 = 51.38389 kpc, and T_G = 2πR_0 / v_c ≈ 219.40 Myr. The latter is an illustrative combination of two studies and differs from NASA's rounded 230 Myr; neither is an exact clock for the Sun's changing Galactic orbit.
+
+| Test | Calculation | Numerical outcome | Assessment |
+| --- | --- | --- | --- |
+| Radius of Sun's Galactic orbit | R_0 | 8.178 kpc = 26,673 ly ≈ 1.687 billion AU | Observation-based |
+| Literal 60-fold radius if Galactic orbit substituted | 60 × R_0 | 490.680 kpc = 1,600,384 ly | Counterfactual new radius, NOT frozen geometry |
+| Corresponding circumference | 60 × 2πR_0 | 3,083.033 kpc | Same geometry |
+| Radius of nominal luminous disk | 100,000 ly / 2 | 15.33 kpc | Far below 60× |
+| Model-based MW halo edge, Deason et al. 2020 | 292 ± 61 kpc | 35.71 ± 7.46 R_0 | Different from 60; not a photon boundary |
+| Post-hoc half of 60 R_0 | 30 × R_0 | 245.340 kpc | Halo-scale, but no independent folding rule |
+| Annual solar radius normalized to modern 1 AU | 60 × 1 AU | 60 AU | Neither Galactic radius nor Voyager heliopause |
+| Frozen SS R_S versus observed R_0 | R_0 / 0.0668399 AU | 25.24 billion | Uniform direct scale identification fails |
+| Frozen SS R_A versus observed R_0 | R_0 / 4,565.84 ly | 5.842 | Frozen Ākāśakakṣā is smaller than current Sun's galactocentric radius in this diagnostic |
+
+The halo comparison deliberately uses the radius of the model's density/velocity caustic, not a luminous disk or arbitrary virial radius. 60 R_0 is about 1.680 times Deason et al.'s central edge estimate. This is not a formal statistical rejection of every alternative halo definition; it rules out claiming an observationally established match to this specific estimate. Andromeda's observed diffuse plasma halo extends about 1.3 million light-years in typical directions and up to 2 million in some; that is a different galaxy and its measurements cannot validate a Milky Way 1.6-million-light-year shell. Indeed Hubble measured its halo using photons from quasars behind it. A low-density plasma halo and darkness to an observer are not an impermeable light cutoff.
+
+Sources: [NASA Milky Way in multiple wavelengths](https://science.nasa.gov/resource/milky-way-in-multiple-wavelengths/); [NASA galaxy size](https://www.nasa.gov/science-research/astrophysics/how-big-is-space-we-asked-a-nasa-expert-episode-61/); [GRAVITY Collaboration, 2019](https://arxiv.org/abs/1904.05721); [Eilers et al., 2019](https://arxiv.org/abs/1810.09466); [Deason et al., The Edge of the Galaxy, 2020](https://arxiv.org/abs/2002.09497); [NASA Hubble: Andromeda halo](https://science.nasa.gov/missions/hubble/hubble-maps-giant-halo-around-andromeda-galaxy/).
+
+## 7. Independent time-domain test: not just a length comparison
+
+| Hypothesis | Computation | Result |
+| --- | --- | --- |
+| 60 solar years in Āryabhaṭa | 60 × 1 human solar year | 60 years; explicit Sanskrit |
+| 60 modern Galactic years, NASA rounded period | 60 × 230 Myr | 13.8 Gyr |
+| 60 circular-orbit estimates using R_0 and v_c above | 60 × 219.40 Myr | 13.164 Gyr |
+| Number of modern Galactic years since Sun's formation (constant period approximation) | 4.6 Gyr / 230 Myr | ~20 |
+| Galactic years per Brahmā daytime | 4.32 Gyr / 230 Myr | ~18.78, not 4.32 billion |
+| 60 Mahāyugas | 60 × 4.32 Myr | 259.2 Myr |
+| Independent prior Kakudmī candidate, not used as input | 54 × 4.32 Myr | 233.28 Myr |
+
+The 13.8-Gyr arithmetic coincidence is interesting, but NASA's rounded period and the cosmic age are independent estimates, and the Sun did not exist for the whole cosmic age. A modest change within modern Galactic orbit approximations breaks the equality. The source defines the sixty as terrestrial solar years/path lengths, not sixty Galactic years, and the Sun has not completed sixty Galactic revolutions. The 54-Mahāyuga hypothesis is an independent investigation; no 54-to-60 substitution, averaging, or retuning is made. [NASA Sun age](https://science.nasa.gov/sun/facts/); [NASA universe age](https://science.nasa.gov/exoplanets/what-is-the-universe/).
+
+As an additional reductio, if the **entire SS geometry** were interpreted uniformly with R_S = R_0, the sky radius would become 4.32 billion × R_0, or about 115 trillion light-years. That is not a fit to measured observable cosmology and would eliminate the existing frozen coordinates. It is a counterfactual consequence of rescaling, not a new claim about the universe's total size.
+
+## 8. Moving reference frame, Voyager, darkness and Arjuna
+
+Your moving-solar-system objection is physically important, but crossing is defined by the relative position r_V(t) − r_S(t) compared with the moving, asymmetric heliopause. Translation of the whole solar system cancels in that subtraction. Both Voyagers crossed the plasma boundary while the system continued moving around the Galaxy. Their particle, magnetic and plasma-wave evidence concerns the solar wind, not the Galactic halo.
+
+NASA says the cameras were shut down beginning in 1990; its FAQ describes the present environment as very dark without implying the absence of all light. Voyager 1 reached roughly one light-day from Earth (173 AU scale, 0.00274 light-years), compared with the Sun's roughly 26,673-light-year galactocentric radius. It has not tested any proposed 490.68-kpc boundary. Communications across the heliopause demonstrate electromagnetic propagation. A solar irradiance of 1361 W/m² at 1 AU falls as 1/r² in empty space; at 120 AU it is about 0.0945 W/m², without a sharp cutoff. Different observation bands, dust, instruments and plasma conditions must not be conflated. [NASA Voyager FAQ](https://science.nasa.gov/mission/voyager/frequently-asked-questions/); [NASA Voyager current mission location and one-light-day milestone](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/); [NASA interstellar science](https://science.nasa.gov/mission/voyager/interstellar-science/).
+
+If the proposed 60 R_0 sphere were genuinely Galactic-centred, the minimum distance from the Sun to that sphere would be (60 − 1)R_0 ≈ 1.574 million light-years, and the return distance at least as large. Ordinary light-speed travel would require at least about 3.15 million years in the Galactic frame, before considering motion and trajectory. Arjuna and Kṛṣṇa's reported extraordinary journey, darkness and carrier restrictions remain a separate textual inquiry; no independently timed route, coordinates or physically observed plasma/portal mechanism connects their travel to that hypothetical halo sphere. This test does not establish a wormhole, black hole, solar-wind gateway or a Galactic identification of Vāyu or Dhruva.
+
+## 9. Findings and open leads
+
+| Claim | Evidence classification |
+| --- | --- |
+| Sixty-fold solar-to-stellar circumference | Confirmed Sanskrit primary sources: SS 12.80, Āryabhaṭa Gītikā 6 and Kālakriyā 12, Vaṭeśvara 7.5–6 |
+| The solar revolution is annual in these calculations | Confirmed by explicit Kālakriyā 5, 7, 12, Bhāskara I and SS counts |
+| Solar illumination-related sky boundary is the same as the sixty-fold circle | Not established; Vaṭeśvara 7.4–6 and the different ratios distinguish them |
+| Nīlakaṇṭha connects the larger sky circumference to the Brahmāṇḍa shell | Strong textual lead; meaning supported by surrounding explanation, exact OCR reading requires printed-page collation |
+| 60 R_0 matches a measured Galactic boundary | Not supported; 490.68 kpc differs from the stated Milky Way halo edge estimate and is not a photon limit |
+| 60 Galactic years equals cosmic age | Approximate numerical coincidence with NASA's rounded period, not a source interpretation or invariant |
+| 30 R_0 (folded) near a Galactic halo scale | Hypothesis only; no independently justified halving |
+| Solar system and its heliosphere move together around the Galaxy | Established modern astronomy; does not undo Voyager's relative crossing |
+| Arjuna's route, Lokāloka or Brahmāṇḍa identified with a physical Galactic boundary | Unresolved, no defensible identification from this test |
+
+**Conclusion:** Galactic motion is real and worth comparing independently. The literal sixty-fold solar revolution in the cited mathematical texts is not the Sun's Galactic orbit: the texts specify the annual solar circuit and give a common rule of orbit lengths. Their more expansive Ākāśakakṣā and the Purāṇic light/dark transition remain independent research subjects. The most promising additional textual lead is Nīlakaṇṭha's sky/shell connection, to be checked against a reliable print scan and the other siddhāntic sky-circumference discussions. No previous coordinates or conclusions are silently replaced. The accessible commentaries above were investigated; this is not a claim that every manuscript or commentary has been collated.
 
 ---
 
