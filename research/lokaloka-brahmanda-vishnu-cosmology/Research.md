@@ -43,6 +43,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Text-defined spatial expansion: exact Lokāloka reconstruction and optical boundary test](index.html#text-defined-spatial-expansion)
 - [Common reference frame: Earth, Meru, solar orbit, Mānasottara and Dhruva](index.html#common-reference-frame)
 - [Iterative closure audit: alternate expansion, perspective, Vāyu axle and scale tests](index.html#iterative-reference-closure)
+- [Remaining evidence: measurement, stations and folding](index.html#remaining-evidence-closure)
 
 ## Evidence policy
 
@@ -4388,6 +4389,126 @@ Voyager's observed heliopause crossings are not affected by the relative solar m
 | Voyager & Arjuna identification | No new proof of crossing a mapped Purāṇic boundary; existing findings intact |
 
 Stop condition: nine passes performed, cross-references checked against accessible Sanskrit, the competing growth sequences and scalar/power-map candidates independently calculated, all failed conditions recorded. An exhaustive collation of surviving Sanskrit manuscripts and all classical commentaries remains open, as does a uniquely calibrated physical three-dimensional transformation. Further passes must bring new independent textual or observational anchors rather than fitting the numerical boundary values. **Frozen order remains Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.**
+
+# Remaining-evidence closure: radial metrology, Meru–Dhruva, threefold stations and expansion mapping
+
+31 December 2026 — Second bounded loop following the nine-pass geometry audit. This supplement keeps every previously frozen native coordinate, unit, reference plane, solar rate, Yojana conversion, and the controlling order **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell** unchanged. It distinguishes original root text, traditional commentary, and the present author's mathematical tests. No manuscript or modern astronomical identification is inferred from a mere numerical match.
+
+## 1. A classical explanation for two-sided extent versus radial ring width
+
+The Yoga tradition independently distinguishes a central extent from the radial interval on each side. Vyāsa's bhāṣya on Yoga Sūtra 3.26 gives central Jambū an overall 100,000 yojanas; Vācaspati Miśra's Tattvavaiśāradī explains the half measure as 50,000 in each direction from Sumeru. His treatment of the world-disc as arranged and compactly disposed inside Brahmāṇḍa employs व्यूढं सङ्क्षिप्तं; it is a description of arrangement, not a spacetime transformation. Vijñānabhikṣu's Yogavārttika makes the decisive distinction when explaining why the ocean is described as double the island yet Viṣṇu Purāṇa 2.3.28 assigns the surrounding salt ocean 100,000:
+
+> समुद्रस्य द्वीप-द्विगुणत्वं पार्श्व-द्वयेयन बोध्यम् ।
+
+The printed electronic witness reads पार्श्व-द्वयेयन (likely a transcription of पार्श्वद्वयेन; no silent emendation). The commentary's meaning is to understand doubling with respect to both sides. The same commentary cites Viṣṇu Purāṇa 2.2.8–9,16 to reconstruct Jambū's extent from Meru's upper breadth and surrounding regions. In other words, width on one radial transect must not be confused with the sum across two sides.
+
+| Measurement, using the unchanged BhP-compatible central convention | Yojanas |
+| --- | ---: |
+| Jambū diameter | 100,000 |
+| Jambū radius (centre to edge) | 50,000 |
+| Salt ocean radial breadth | 100,000 |
+| Both salt-ocean widths across a diameter, excluding Jambū itself | 200,000 |
+| Outer radius of salt ocean | 150,000 |
+| Full outer diameter of salt-ocean circle, including Jambū | 300,000 |
+
+The second and fourth entries are different geometric quantities, not conflicting estimates of a single extent. This is direct commentarial support for a factor-of-two measurement convention and independently favors the existing 50,000-centre correction. It does not license applying a factor of two whenever two astronomical figures differ. In particular a diameter/circumference or radial/circumferential conversion must be justified separately at each source location. The numerical coincidence of a 60.15 versus 120.3 Voyager comparison is not proof of folding, because the corresponding physical boundary and reference metric have not been independently established.
+
+Sources: [Yoga Sūtra 3.26 with Vyāsa, Vācaspati and Vijñānabhikṣu, original Sanskrit, especially electronic lines 844–849, 868–869 and 898–912](https://sa.wikisource.org/wiki/पातञ्जलयोगदर्शनम्_व्यासभाष्य-तत्त्ववैशारदी-योगवार्तिक-समेतम्/विभूतिपादः); [Viṣṇu Purāṇa 2.3](https://library.livingbliss.org/puranas/vishnu/2-3). Commentarial spelling retained; ancient primary text and commentary are not modern physical data.
+
+## 2. Independent growth rule witnesses, golden land and Lokāloka variants
+
+BhP 5.1.31–33 independently narrates the seven ocean trenches and identifies oceans equal to their immediately inner islands (अभ्यन्तरद्वीपसमाना). It supplies the doubling of successive island measures (द्विगुणमानेन). VP 2.4.87 likewise uses the equal pair and doubling rule: द्वीपश्चैव समुद्रश्च समानौ द्विगुणौ परौ. Neither supports Vāmana's alternate individual-member doubling universally. Matsya 122.76–79 and 92–104 explicitly put Kuśa after Śāka, Krauñca after Kuśa, and Śālmala outside Krauñca; its Śālmala and Surā sea lie outside the curd sea rather than occupying the same labels' BhP positions. The Matsya and Yoga traditions therefore cannot be reindexed as identical physical concentric regions merely because their quantities grow dyadically.
+
+VP 2.4.74–77 explicitly makes Mānasottara a central annular divider within Puṣkara. Unlike BhP 5.20, its own breadth and height are each 50,000. Vāyu 49.106–112 distinguishes eastern Citrāsānu/Mahāśilā (25,000 extent and 34,000 height) and Mānasa/Mānasottama, 50,000 wide and high, with two adjacent regions on either side of the Mānasa ring. Garuḍa Purāṇa Ācārakāṇḍa 56 independently gives the 50,000 height and equal width. These descriptions reinforce the ring-divider topology but require separate model registers.
+
+VP 2.4.93–96, Vāyu 49.143–148, Garuḍa Ācārakāṇḍa 56 and Brahma Purāṇa 20.96–99 all present the golden land, Lokāloka, darkness and enclosure in the same broad sequence. VP 2.4.93 reads पुरतो दृश्यते ऽलोकसंस्थितिः in one witness and परितो दृस्यते लोकसंस्थितिः in another. Its golden land is द्विगुणा; the Gita Press rendering interprets it as twice the sweet sea, but the Sanskrit alone does not numerically identify an extent to which every other Purāṇa must refer. The geographic meaning of the lit/uninhabited transition should not be silently normalized across editions. Vāyu 49.144–146 calls Lokāloka a circular boundary and distinguishes प्रकाश and अप्रकाश; its inside is lit and outside unlit. Its wall is 10,000 in height and breadth, consistent with VP, not the independently defined BhP quarter measure (whose interpretive variants remain in the register). Vāyu 49.147's electronic witness reads आलोकः despite adjacent nirāloka language; retain the ambiguity rather than forcing an outer-darkness width from this reading.
+
+A conditional numerical check is useful. Using the unchanged pair-breadth model and central diameter correction, the edge of the seven seas is 25,350,000. If the VP golden land's double is of the 6,400,000 sweet ocean breadth, it would give 12,800,000 more, hence a *conditional VP* inner edge at 38,150,000, then outer edge 38,160,000. If instead the golden extent refers to the entire inner domain, those results change. These are not the BhP 41,100,000/166,100,000 boundaries, and the conditional VP values are **not** admitted to the frozen coordinate register. A readable original Śrīdhara/Viṣṇucitta gloss specifically fixing the referent of dviguṇā in VP 2.4.93 was not secured here. The 50,000 difference between VP's first axle and the BhP first axle also remains an explicit variant, not a rounding correction.
+
+Sources: [BhP 5.1.31–33 Sanskrit](https://sanskritsahitya.org/srimadbhagavatam/5.1); [VP 2.4.74–96 Sanskrit](https://library.livingbliss.org/puranas/vishnu/2-4); [VP 2.4.93 alternate reading](https://www.sanskritsahitya.org/vishnupuranam/2.4.93); [Gita Press VP, PDF p.120](https://vedpuran.net/wp-content/uploads/2011/10/vishnu-puran.pdf#page=120); [Vāyu 49](https://vishvasa.github.io/purANam/vAyu-purANam/dvi-khaNDa-saMskaraNam/1/49/); [Garuḍa Ācāra 56](https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_५६); [Brahma 20.96](https://shastriyashraddha.su/scriptures/brahma-purana/20/96); [Matsya 122](https://www.sanskritsahitya.org/matsyapuranam/122). No edition's automated gloss is accepted as traditional commentary.
+
+## 3. Exact algebraic relation between two growth schemes — and its limit
+
+The previous loop fixed the two independently sourced extent sequences through the milk ocean (BhP pair doubling, Vāmana individual doubling). Let d=100,000, i=0 to 5 (Jambū through Śāka), with B and V denoting sums of named native breadths, not actual radii. For BhP, the two members of pair i each measure d·2^i; for Vāmana they measure d·4^i and 2d·4^i respectively. Therefore the island-only breadth correspondence is v=b²/d, whereas the associated ocean has v=2b²/d. One BhP width corresponds to two Vāmana widths; no single-valued width-only transformation fits both.
+
+For accumulated breadths through a completed pair, define B_i=2d(2^(i+1)−1), V_i=d(4^(i+1)−1). Eliminating i gives the exact algebraic identity:
+
+**V_i = B_i + B_i²/(4d).**
+
+At the intermediate island edge rather than after the ocean, B'_i=d(3·2^i−2) and V'_i=d(2·4^i−1), so:
+
+**V'_i = 2d[(B'_i/d+2)/3]²−d.**
+
+| Pair completed | BhP accumulated breadth | Vāmana accumulated breadth | Full-pair identity residual |
+| --- | ---: | ---: | ---: |
+| Jambū + salt | 200,000 | 300,000 | 0 |
+| Plakṣa + sugarcane | 600,000 | 1,500,000 | 0 |
+| Śālmala + surā | 1,400,000 | 6,300,000 | 0 |
+| Kuśa + ghee | 3,000,000 | 25,500,000 | 0 |
+| Krauñca + curd | 6,200,000 | 102,300,000 | 0 |
+| Śāka + milk | 12,600,000 | 409,500,000 | 0 |
+
+Names of the oceans here follow the detailed earlier chapter's sequence; the BhP 5.1.33 enumeration of milk and curd appears in a different order from the description in 5.20. Retain that textual discrepancy rather than changing coordinates. All twelve source-sum endpoints pass their own appropriate formula. Applying the completed-pair rule to island endpoints does not hold generally. A crucial out-of-sample test fails: Vāmana 11.41–42 explicitly resets Puṣkara and its associated ocean to 45.2 million each. Extending individual doubling would instead predict 409.6 and 819.2 million, making the total 1,638.3 million (before enclosure), not the textual 499.9 million. Thus the formula is an exact discrete correspondence over six pairs, not a metric law extending to Lokāloka or Brahmāṇḍa. Nor is it a common-reference-frame solution for SS's Ākāśakakṣā. No strength of fit on the endpoints of the two geometric progressions establishes a physical spacetime fold; the algebra follows directly from the respective recurrence relations.
+
+Sources: [Vāmana 11.31–43](https://sa.wikisource.org/wiki/वामनपुराणम्/एकादशोऽध्यायः); [BhP chapter 5.20](https://vedabase.io/en/library/sb/5/20/). This derivation is original mathematical analysis, not a quotation from a commentary.
+
+## 4. Meru, Dhruva and wind-borne celestial bodies in parallel Sanskrit witnesses
+
+The difficult Matsya 127.28 wording मेरोरन्तरमूर्द्धनि becomes clearer in Vāyu 52.98 and Brahmāṇḍa 1.23.108, both of which have the unambiguous summit compound:
+
+> एक एव भ्रमत्येष मेरुपर्वतमूर्द्धनि ।
+
+Dhruva is depicted as revolving at/above Meru's summit; the next clause describes the downward-facing Dhruva drawing the celestial wheel and looking toward Meru. Vāyu's सदा and the Brahmāṇḍa digital witness's गदा are retained as differing readings; neither supplies a precise altitude. This supports a common qualitative axial relation and orientation. The descriptions do not warrant merging Dhruva with the literal mountain summit or with the modern galactic centre. If the frozen BhP axial 3.9-million Dhruva height and VP-style 84,000 Meru summit height were literally identical in a Euclidean datum, the residual would be 3,816,000 native yojanas; the separate textual models do not justify such an equality.
+
+Brahmāṇḍa 1.23.93–99 has the same riverboat-current comparison and invisible wind links, and 23.95 explicitly extends the description to the abodes of gods:
+
+> तथा देवालया ह्येते ऊह्यन्ते वात-रश्मिभिः ।
+
+This is a stronger textual witness for wind-mediated transport of celestial abodes than a reference only to planets. The following lines bind the stellar wind-rays to Dhruva and name Pravaha as carrier of the luminaries. The related Vāyu and Matsya witnesses may share textual ancestry; they are not independent observations of a measurable physical medium.
+
+More significantly, the Yoga tradition independently distinguishes Bhūrloka through Meru's summit from the Antarikṣa/Bhuvar domain reaching Dhruva, and places Mahendra's Svar beyond that in its own scheme. Vijñānabhikṣu's Yogavārttika on 3.26 compares Dhruva to a fixed pivot post, the grahas and stars to cattle tied by Vāyu ropes, and the prescribed circular wind motion to that of a ploughman. It distinguishes terrestrial and celestial reference descriptions, not heliocentric galactic trajectories. This commentary's fixed pivot does not require discarding the rotating Dhruva described in Purāṇic passages; they address different descriptions and we preserve both.
+
+Sources: [Vāyu 52.97–99](https://vishvasa.github.io/purANam/vAyu-purANam/dvi-khaNDa-saMskaraNam/1/52/); [Brahmāṇḍa 1.23.93–108](https://vishvasa.github.io/purANam/brahmANDa-purANam/sarva-prastutiH/1/23/); [Matsya 127](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_१२७); [Yoga bhāṣya/Vārttika 3.26, electronic lines 844 and 938](https://sa.wikisource.org/wiki/पातञ्जलयोगदर्शनम्_व्यासभाष्य-तत्त्ववैशारदी-योगवार्तिक-समेतम्/विभूतिपादः).
+
+## 5. Three different stations of the same deity: Vallabhācārya diagnostic
+
+A particularly relevant witness is the Sarvanirṇaya-prakaraṇa, around verse 131. Its Sanskrit gives the three stations of Lokapālas: लोकालोके मानसे च मेरोमूर्ध्निं तथेव च (digital PDF reading; exact typography/number should be checked from a clean printed leaf). The adjacent Sanskrit explains Lokāloka, Mānasottara and Meru's summit as distinct places for the gods. The accompanying traditional Vraj-bhāṣā commentary distinguishes the modes as follows:
+
+| Place | Corresponding mode in that commentary |
+| --- | --- |
+| Meru | Ādhibhautika (material/elemental manifestation) |
+| Mānasottara | Ādhyātmika (inner/individual manifestation) |
+| Lokāloka | Ādhidaivika (divine manifestation) |
+
+It also distinguishes Purandara/Indra in the middle Svar realm. The immediately following discussion separates Brahmā's forms and locations, including Satyaloka, the cosmic-body-associated form and the Meru summit; it expressly separates the guṇāvatāra born in the navel-lotus. It likewise distinguishes Vaikuṇṭha, Dhruva's station and Śvetadvīpa in its theological account. These statements caution against assuming each name must denote exactly one physical coordinate. They are a classical theological account of manifestation, not a physical portal, higher-dimensional metric, celestial vehicle itinerary, or authorization to revise the previous Purāṇic coordinate register. The literal Vraj labels are reported as commentary, not attributed verbatim to the Sanskrit root.
+
+Source: [Sarvanirṇaya-prakaraṇa with Vraj commentary, original Sanskrit and traditional commentary, digital PDF near printed pp. 158–159 / extracted lines 6457–6542](https://pushtimarg.net/pushti/ebooks-unicode/Shastrath_Sarvanirnay%20Prakran/Sarvanirnay%20prakran%20vraj%20bhasha%20tika.pdf#page=80). Accessible extracted text mixes the two columns; verse numbering and exact readings require collation against the printed page. The threefold classification is explicit in the Vraj commentary.
+
+## 6. Axle joint inverse calculation; knowledge of vimānas is not travel
+
+The previous salt-ocean attachment test uses R=50,000 to 150,000, z_wheel=60,000, axial Dhruva z=3,900,000 (tri-height variant) or 3,800,000 (dvi-height variant), and secondary quarter-length L=3,937,500. These are frozen test inputs, not an absolute physical claim. Invert the straight rigid-member relation z_D=z_wheel+sqrt(L²−R²). Conditional outputs are 3,997,182.527 at the inner salt shore and 3,994,641.820 at its outer shore. Against the tri-height value the excess is 94,641.820 to 97,182.527, and against the dvi-height value the excess is 194,641.820 to 197,182.527. The direct straight-line assumption thus does not solve the joint. The inverse radial solution at the fixed tri/dvi heights falls respectively in the Śālmala island (870,807.815) and associated sea (1,231,383.876) in the existing annular model, not the salt ocean. A flexible tether, noncollinear assembly, other modeled joint or another coordinate system might avoid the inequality; no particular one is selected. No source gives sufficient constraints for a unique 3D engineering reconstruction.
+
+Yoga Sūtra 3.26–28 describes knowledge of the worlds through saṃyama on the Sun, knowledge of star arrangements on the Moon, and knowledge of their motion on Dhruva. The bhāṣya further mentions saṃyama on the higher vimānas, and the Yogavārttika identifies them with the chariots of the Sun and related celestial bodies. Its wording describes acquiring knowledge/realization of them, not entering and riding them. This is a valuable classical witness for celestial chariots and Dhruva as a reference, but not a new route for Arjuna or proof of mechanical transit by yogins. The previously established epic descriptions of the two Arjuna journeys (Mātali and Kṛṣṇa), Saṃvaha's carrying, Bṛhadāraṇyaka's carrier transfer, and the Garuḍa/Śyena journeys remain separately sourced.
+
+Source: [Yoga Sūtra 3.26–28, Vyāsa and Yogavārttika, electronic lines 960–980](https://sa.wikisource.org/wiki/पातञ्जलयोगदर्शनम्_व्यासभाष्य-तत्त्ववैशारदी-योगवार्तिक-समेतम्/विभूतिपादः). The inverse calculation tests one specific rigid configuration, not all mechanical possibilities.
+
+## 7. End-of-loop evidence gates
+
+| Question | Disposition after this loop |
+| --- | --- |
+| Factor of two | Classical two-sided/radial measurement distinction now verified; no universal multiplier |
+| Alternate expansion schemes | Exact quadratic breadth-sum relation through six pairs; Puṣkara holdout fails extension |
+| Meru–Dhruva reference | Explicit parallel summit/orientation and fixed-pivot commentary verified |
+| Heavenly stations | Three distinct modes in Sarvanirṇaya commentary; do not collapse their places |
+| Lokāloka variants | Ring boundary and light/dark distinction verified; 10,000 versus BhP measure retained |
+| VP golden-land antecedent | Conditional calculation only; exact traditional gloss still unverified |
+| Solar rates / 60-, 30-, 365-fold | Prior audited native equations unchanged; no new independent physical mapping |
+| Axle and propulsion | New wind/abode and chariot knowledge witnesses; unique joint/path/force not supplied |
+| Arjuna's travel | Vehicle narratives remain distinct from meditative knowledge and carrier handoff; no new quantitative travel duration |
+| Voyager 1 and 2 | Both crossed the locally measured heliopause; not established as having crossed any frozen Sanskrit boundary |
+| Physical folding, speed of mind | No source-defined metric or numerical speed established |
+
+Closure is an evidence classification, not a claim to have inspected every manuscript or commentary. Concrete source limitations: VP 2.4.93 classical gloss not obtained, some edited texts' spellings differ, Sarvanirṇaya PDF has mixed-column extraction, and no independent observed non-solar co-referential anchor exists for the cross-register physical map. The earlier strict frozen-order and reference-frame tests, NASA observations and original Sanskrit travel evidence are retained without substitutions. Do not introduce an arbitrary physical distance conversion, claim a verified wormhole/plasma vehicle, or relocate Voyager to force agreement. **The controlling order remains Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.**
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
