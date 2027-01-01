@@ -46,6 +46,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Remaining evidence: measurement, stations and folding](index.html#remaining-evidence-closure)
 - [Reference-plane transformations and Arjuna’s transport](index.html#reference-plane-travel-audit)
 - [Return-specific shortening and plasma evidence](index.html#return-shortcut-plasma-audit)
+- [Brahmāṇḍa coverings, Virajā and radio light-time](index.html#shell-crossing-radio-audit)
 
 ## Evidence policy
 
@@ -4813,6 +4814,109 @@ Sources: [Samarāṅgaṇasūtradhāra 31.95–98, Devanagari witness](https://s
 | Voyager crossed the heliopause; did it cross a frozen Sanskrit layer? | No independently calibrated correspondence established; keep observations and source register unchanged |
 
 The scientific research target is now narrower: obtain independently anchored path length and reference-clock data that can distinguish a different actual route from a projection or clock conversion. Until then, neither the strict Euclidean realization nor a tuned compression model can be assigned as the physical cosmos. The narrative and theological identities, original Sanskrit coordinates, frozen constants and boundary order remain intact.
+
+# Brahmāṇḍa-covering gateway, Virajā and the radio-light-time test
+
+1 January 2027 — Additive follow-up to the return-specific transport audit. The frozen order **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell**, source-native coordinates, previous scales and all prior results are retained. The purpose here is to test the shell-crossing interpretation, identify its water-boundary commentary variants, and distinguish geometric coordinate folding from a physical shortcut using an independent observational control.
+
+## 1. Re-audit the vehicle and sequence in Bhāgavata 10.89
+
+The root text gives a westward divine-chariot itinerary. Original Sanskrit anchors (standard verse numbering):
+
+| Stage | Root verse | Diagnostic Sanskrit | Direct reading |
+| --- | --- | --- | --- |
+| Departure | 10.89.46 | दिव्यं स्वरथमास्थाय प्रतीचीं दिशमाविशत् | Mounts his own divine chariot; westward |
+| Boundary | 10.89.47 | लोकालोकं तथातीत्य विवेश सुमहत्तमः | Crosses Lokāloka, enters immense darkness |
+| Restriction | 10.89.48 | तमसि भ्रष्टगतयो | The four named horses lose their course in darkness |
+| Activation | 10.89.49 | स्वचक्रं प्राहिणोत् पुरः | Kṛṣṇa sends the Cakra ahead, shining like a thousand suns |
+| Penetration | 10.89.50 | मनोजवं निर्विविशे सुदर्शनम् | Sudarśana enters/cuts through; mind-speed epithet attaches to the discus |
+| Gateway | 10.89.51 | द्वारेण चक्रानुपथेन | Arjuna follows the Cakra's path through darkness and sees extraordinary light |
+| Water and palace | 10.89.52 | ततः प्रविष्टः सलिलं नभस्वता | Enters a wave-filled body of water stirred by strong wind; sees the palace |
+| Return | 10.89.61 | न्यवर्तेतां स्वकं धाम सम्प्रहृष्टौ यथागतम् | Retrieval and return by the same way, not permanent release from saṃsāra |
+
+The horses are not shown being exchanged for another craft. The wind in 10.89.52 stirs the water; it is not said to transport the occupants. The Bṛhadāraṇyaka 3.3.2 Indra–Vāyu carrier handoff is an independent story and cannot be inserted into this itinerary. Likewise the Cakra's speed adjective does not numerically calibrate mind speed, nor does it specify the chariot's velocity. Jīva's Laghu-vaiṣṇava-toṣaṇī describes the horses as from Vaikuṇṭha and their loss of course and the Cakra's remedy as part of the divine līlā intended to amaze Arjuna. Thus even a divinely originated vehicle has restricted access within this narrative; the commentary does not attribute the difficulty simply to gross material construction, fluid drag, or lack of a propulsion medium.
+
+Sources: [BhP 10.89.46](https://vedabase.io/en/library/sb/10/89/46/), [47](https://vedabase.io/en/library/sb/10/89/47/), [48–49](https://vedabase.io/en/library/sb/10/89/48-49/), [50](https://vedabase.io/en/library/sb/10/89/50/), [51](https://vedabase.io/en/library/sb/10/89/51/), [52](https://vedabase.io/en/library/sb/10/89/52/), [60–61](https://vedabase.io/en/library/sb/10/89/60-61/); [Jīva and other Sanskrit commentaries, Gauḍīya-prastuti, ad departure](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=kharoshthi). Digital Sanskrit commentary numbering is shifted by one at the gateway/water verses (10.89.52–53 there = standard 51–52); identify by incipit, not by number alone. Search-index extracts were accessible, but a full facsimile edition and manuscript genealogy were not independently checked.
+
+## 2. Seven coverings: corroboration and limits
+
+The root 10.89.51 does not count coverings. The earlier Vaṃśīdhara evidence is now complemented by Jīva and Viśvanātha:
+
+| Commentary | Sanskrit anchor | Meaning and status |
+| --- | --- | --- |
+| Śrīdhara, Bhāvārthadīpikā | cakrānupathena | A gateway in the track of the Cakra |
+| Jīva, Laghu-vaiṣṇava-toṣaṇī | सप्तावरण-भेदेन | Penetrating the seven coverings, beyond material prakṛti |
+| Vaṃśīdhara, Bhāvārthadīpikā-prakāśa | सप्तावरणभेदेन | Likewise through seven coverings |
+| Viśvanātha, Sārārthadarśinī | चक्रेणैव सप्तावरणभेदो ज्ञेयः | Explicitly attributes penetration of seven coverings to the Cakra; also goes beyond prakṛti as an eighth covering |
+
+Sources: [Jīva and Viśvanātha ad gateway, indexed original Sanskrit](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=tibetan), [Vaṃśīdhara and others](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=modi). Jīva and Vaṃśīdhara have strikingly similar phrasing; these witnesses establish the existence of the interpretation, not three independent observations. Viśvanātha's eighth prakṛti covering is recorded separately, not an additional measured coordinate. No seven-fold distance multiplier follows merely from seven coverings. The Harivaṃśa return-time evidence remains independent: its received route crosses Lokāloka explicitly but does not explicitly number seven shell coverings. Do not silently merge the two recensions' travel clocks or cardinal directions.
+
+## 3. Locate the Virajā quotation in its original Purāṇa context
+
+The direct searchable Sanskrit witness is Padma Purāṇa Uttarakhaṇḍa 6.227, Umā–Maheśvara dialogue, Tripād-vibhūti chapter. Its sequence is decisive; numbering can differ between editions and later excerpts.
+
+| Locus | Sanskrit anchor | Reading |
+| --- | --- | --- |
+| 6.227.45–46 | सप्तावरणसंवृतम् | Egg surrounded by seven coverings; tenfold increase is stated in this context |
+| 6.227.54–55 | निबिडध्वान्तमव्ययम् | Dense darkness characterizes the region of prakṛti; Virajā is at the boundary above |
+| 6.227.56 | विकाससंकोचावस्थे तस्यां सर्गलयौ स्मृतौ | Expansion and contraction correspond to creation and dissolution |
+| 6.227.58 | प्रधान परमव्योम्नोरंतरे विरजा नदी | Virajā between pradhāna and paravyoman |
+| 6.227.59–64 | Beyond Virajā: eternal tripād-vibhūti | Higher luminous domain, described as not lit by Sun, Moon or fire |
+| 6.227.69, 77–79 | Knowing/yogic vision and mokṣa | The supreme dhāma is the attainment from which the liberated do not return |
+
+Source: [Padma Purāṇa 6.227, original Sanskrit, vv. 45–79](https://sa.wikisource.org/wiki/पद्मपुराणम्/उत्तर_खण्ड/अध्यायः_२२७). The direct located edition is 227, not the differently numbered 255 found in a later quotation tradition; no claim of identical chapter numbering across editions is made. This passage's expansion/contraction is cosmogenesis and dissolution in prakṛti, not an operation on a traveller's path. It does not supply a spatial contraction function, time interval, or metric. In particular the seven covers and their tenfold growth do not determine the conversion between the frozen Siddhāntic and Purāṇic coordinate systems.
+
+Crucially, Jīva's Laghu-vaiṣṇava-toṣaṇī ad BhP 10.89.52 expressly calls the water Virajā (सलिलं विरजा-नदी-रूपं) and cites the Padmottarakhaṇḍa boundary statement. This is an actual Sanskrit commentarial connection between the Padma boundary cosmology and Arjuna's journey, not merely a modern matching of words. Viśvanātha, by contrast, reads the water as the causal ocean (कारणार्णवोदकम्). He cites a Mṛtyuñjaya Tantra passage and identifies Mahākālapura, associated with Mahāvaikuṇṭha, as the palace within that ocean. Vaṃśīdhara explicitly says the chariot enters the water. Jīva on the following verse further distinguishes the Ananta seen there from the Śeṣa of Kāraṇārṇavaśāyin. These are related but not interchangeable descriptions: the water is named Virajā by one commentator and Kāraṇārṇava by another. They do not provide a shared metric or prove that Virajā and Kāraṇodaka occupy an identical geometric surface. Mṛtyuñjaya Tantra is available here as a commentary-embedded citation, not an independently collated Tantra edition.
+
+Sources: [Jīva and Vaṃśīdhara on the water/gateway](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=grantha), [Viśvanātha on Kāraṇārṇava and Mahākālapura](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=iast), [Jīva distinguishing the two Ananta forms](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=lao_pali). Preserve the distinction between the causal-ocean context outside the egg, Garbhodaka within the egg, and Kṣīra on the internal cosmographic scheme. This supplies no numerical position or proof that any form of Viṣṇu is a galaxy centre or black hole. A temporary, exceptional deity-assisted visit and return cannot be identified with the Padma chapter's final no-return mokṣa. No coordinate is assigned to the external water on the basis of this passage.
+
+## 4. Conditional shell-distance bound — keeping all native coordinates frozen
+
+Extend the earlier strict-order uniform-scale lower bound from the outer Lokāloka boundary to the Brahmāṇḍa shell. Using the same constants as the previous chapter, let the frozen inner shell marker P=250,000,000, r₀≤50,000, A/S=4.32×10⁹, and the physical-radius ordering P_phys>A_phys. Under the *same assumed* shared centre, closed spherical shell and linear Purāṇic scale, distance to the shell D_shell>(P−r₀)A_phys/P=0.9998×4.32×10⁹ R_S=4,319,136,000 R_S. This is a strict lower bound, 1.5052695 times the earlier outer Lokāloka-bound of 2,869,344,000 R_S. It does not include the layers' thicknesses, the water beyond, any stops, vertical travel or detours. The extra covers can only raise the ordinary Euclidean distance under this geometry. This marker is the beginning of the shell test, not the terminal exterior of the seven coverings.
+
+Retain the preceding illustrative 12h external elapsed-time scenario, with 48min dwell on that same external clock and 11.2h residual travel. These are sensitivity assumptions based on Harivaṃśa timing, not an independently measured Bhāgavata clock. The shell distance is from the Bhāgavata commentarial interpretation; combining the two is a hypothesis test, not a single textual claim. The combined locally causal path budget is 80.80082858 AU, or 40.40041429 AU per equal leg. The minimum equal-leg effective shortening factor is 2D_shell/(c T_move).
+
+| Prior solar anchor (unchanged) | Minimum D_shell AU | One-way light-travel time (yr) | Minimum equal-leg shortening factor |
+| --- | ---: | ---: | ---: |
+| R_S=1 AU | 4,319,136,000 | 68,296.37 | 106,908,211 |
+| R_S=0.03435194213481395 AU, lunar distance ratio | 148,370,710 | 2,346.11 | 3,672,505 |
+| R_S=0.06683989929113779 AU, SS native scale at 14.6 km/yojana | 288,690,615 | 4,564.92 | 7,145,734 |
+
+For the 1 AU anchor, a conventional round-trip light signal would require at least 136,592.74 years; if the return were instantaneous, an ordinary outward leg still exceeds the entire residual time budget by a factor of more than 53,454,105. The same objection applies to both other anchors. Extending the destination to the shell makes the joint physical problem harder. A stationary coordinate projection, or a longitude-derived local clock offset, cannot remove this elapsed-time constraint; a varying physical metric or shortcut would require independent empirical evidence.
+
+As a separate, deliberately non-reconciled comparator, literal Purāṇic scale 14.6 km/yojana gives (250,000,000−50,000)×14.6 km=24.39386325 AU. Its minimal light-speed round trip is 6.76258581h. The required mean speed on an 11.2h symmetric ordinary path to that marker and back is about 0.6038023c, with no detours, starts/stops or shell thickness. This comparator does not satisfy the previously frozen combined physical order with SS; it is a sensitivity check, not a new proposed coordinate system. It does not validate a propulsion system, nor show an observed spacecraft reaching a textual shell.
+
+## 5. Independent scientific control: Voyager signal timing and an open gate versus global folding
+
+NASA's 18 November 2026 milestone places Voyager 1 one light-day from Earth (approximately 173.14463 AU in the ideal conversion); the 22 December mission report confirms the command and response each require about one day. Both probes have crossed the heliopause (Voyager 1 in 2012, Voyager 2 in 2018). These observations refer to a moving heliosphere, not a static galactic-origin distance or an optical extinction wall. Earth-referenced radio distance and heliocentric crossing distances must be distinguished.
+
+| Reference distance | Ideal round-trip light time in hours (same fixed Earth reference for calculation) | Interpretation |
+| --- | ---: | --- |
+| 60 AU | 16.63349 | Example, not Voyager's measured boundary |
+| 121.6 AU | 33.71055 | Illustrative Voyager 1 heliopause solar distance |
+| 119 AU | 32.98976 | Illustrative Voyager 2 heliopause solar distance |
+| One light-day, 173.14463 AU | 48.00000 | Voyager 1 recent Earth-referenced milestone |
+
+The middle rows idealize the Earth as being at the heliocentric origin; Earth's actual position changes the range and time. No raw measured delay at crossing is implied. NASA's operational report confirms that telemetry resumes across the heliopause; the Nov–Dec 2026 data interruption was a spacecraft-data issue, not a universal absorption boundary. The field and particle populations change; sunlight and radio propagation do not stop at the heliopause. In ideal free propagation the solar flux at 121.6 AU is about 1/14,787 of that at 1 AU; it becomes weaker, not zero. At 173 AU it is about 1/29,929. The darkness of the sky need not indicate a physical boundary.
+
+Suppose, as a falsifiable hypothetical, the same uniform 106,908,211-fold time-of-flight reduction required in the strict 1 AU shell scenario acted on the actual entire Earth–Voyager radio path. A 48h nominal round trip would become about 1.62 milliseconds, in conflict with the operational two-day timescale. For the other two anchoring cases the equally hypothetical predictions would be 47.1 ms and 24.2 ms. A universal radial light-time compression applied to the already tracked region is therefore not permissible. This does not falsify an access-selective, separate hypothetical shortcut that the Voyager radio path never uses, or a proposed phenomenon beyond the range of the probes. It also does not locate the Purāṇic boundaries. Ordinary DSN ranging already uses signal travel time, so comparing a range derived only from light-time with light-time is circular; additional observables such as Doppler, independently angular measurements, orbit/trajectory constraints and calibrated timing are needed for a non-circular experiment. JPL's DSN technical specification explicitly describes complementary delta-DOR angular, Doppler and range observables. This chapter uses mission timing and operational behavior, not a new raw tracking dataset or a claim that every relevant observable was measured on the particular Voyager pass.
+
+Sources: [NASA, Voyager one-light-day milestone, historical date 18 November 2026](https://science.nasa.gov/resource/voyager-one-light-day-downloads/); [NASA, 22 December 2026 return of science data and two-day control loop](https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/); [NASA/JPL DSN 810-007 module 103, range and delta-DOR](https://deepspace.jpl.nasa.gov/files/810-007/103.pdf). Crossing distances rounded from the earlier preserved Voyager audit.
+
+## 6. Mechanism discrimination and remaining evidentiary gates
+
+| Candidate | Sanskrit evidence | Science/engineering result |
+| --- | --- | --- |
+| Ordinary divine chariot through cleared path | Root BhP and commentarial sequence; divine horses and Cakra | Narrative access restriction, no measured propulsion or thrust |
+| Vāyu carrier handoff | Bṛhadāraṇyaka 3.3.2 distinct episode | No evidence for identical route or hardware in Arjuna story |
+| Plasma or magnetic-field propulsion | Possible physical analogy to Vāyu; no quantitative parameters in relevant root or commentary | Can transfer momentum, not automatically shorten path; known heliopause is permeable to radio |
+| Mathematical projection, deśāntara | Confirmed SS and Arya source-specific transformations in preceding chapter | Changes coordinate/view/clock representation, not invariant elapsed time for return to same clock |
+| Cosmic expansion and contraction | Padma 6.227.56 | Creation/dissolution context; no established physical travel shortcut |
+| Localized access-specific shortcut | Cakra pathway and HV return-specific commentary suggest hypothesis | Would need distinct physical path, independent timing and geometry; no observed wormhole or validated craft |
+| Ordinary black-hole event horizon | Superficial darkness analogy only | Returning outward through an ordinary future event horizon is not possible |
+| Spiritual attainment | Padma 6.227.77–79, no return; separate Upaniṣadic attainment passages | Not equivalent to Arjuna's exceptional visit and return |
+
+Outcome: root-level Cakra-enabled progression is clear; the shell crossing and named external water have direct commentarial evidence; Virajā versus causal ocean remains an explicit variant. Padma's expansion-contraction language supports a separate process of cosmic evolution, not a proved universal folding factor. The earlier Harivaṃśa return-specific interpretation survives as a textual hypothesis but cannot by itself reconcile the assumed external clock with a literal combined uniform Euclidean geometry, even with an instantaneous return. Voyager establishes a tested electromagnetic link across the known heliopause, not a cosmic shell measurement. No new fixed coordinate, yojana conversion, or numerical speed of mind is inferred. Full facsimile collation of commentary readings, independent Tantra text, physical route dimensions and independently synchronized journey clocks are still open; no physical identification is marked confirmed.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
