@@ -42,6 +42,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Independent absolute-scale audit: why the near-30 factor arises](index.html#absolute-scale-metrology)
 - [Text-defined spatial expansion: exact Lokāloka reconstruction and optical boundary test](index.html#text-defined-spatial-expansion)
 - [Common reference frame: Earth, Meru, solar orbit, Mānasottara and Dhruva](index.html#common-reference-frame)
+- [Iterative closure audit: alternate expansion, perspective, Vāyu axle and scale tests](index.html#iterative-reference-closure)
 
 ## Evidence policy
 
@@ -4200,6 +4201,193 @@ Retain the prior 14.6 km/yojana project conversion and the separately registered
 The corrected comparison protocol is Earth globe and its origin → Meru axis → matched angular phase and two motions → each system's solar path → Mānasottara centreline and explicitly reconstructed solar road → only then Bhakakṣā and Lokāloka as separate native radial systems. The common phase map is identified; the physical transformation between the systems is not. To establish one physical 3D frame requires at least independent common metric anchors, an origin/plane relation consistent with the different source constructions, and a transformation tested on withheld boundaries. In particular numerical closeness of Bhakakṣā and the inner Lokāloka radius is not by itself evidence of equality. No new claims about Voyager crossings, Arjuna's mechanism, a solar-wind portal, black holes, or galactic identification follow from the angular alignment.
 
 **Result:** (1) the Earth-centre–Meru-axis relation is explicit in Raṅganātha; (2) the four solar stations have a common normalized angular phase relation; (3) Viśvanātha resolves the 95.1-million circumference exactly by adding the road extent; (4) Jīva supplies a traditional apparent-scale interpretation; (5) the vertical axle variants and Bhāskara's objection prevent treating the common angular frame as a proved common Euclidean metric. All frozen coordinates remain unchanged.
+
+# Iterative closure audit: alternate expansion, perspective, Vāyu axle and scale tests
+
+31 December 2026 — Iterative closure audit of the outstanding questions in the common-reference-frame chapter. Nine passes: textual growth rule → numerical closure → observational reference frame → Jīva's perspective → axle assembly → Vāyu witnesses → SS 60-fold construction → candidate-transform falsification → travel/Voyager constraints. No frozen native coordinate, metrological conversion, chronology or previous variant is changed. Each pass has an explicit outcome; a failure is retained rather than fitting a new constant.
+
+## Pass 1 — A second, genuinely different textbook expansion rule
+
+The earlier Bhāgavata 5.20 reconstruction doubles each successive island–ocean pair: if first breadth d=100,000, then both island and associated sea i have width d·2^i. This was independently checked against Viśvanātha's 15.75-million Meru–Mānasottara distance and 41.1-million Lokāloka inner edge.
+
+A separate Purāṇic witness emerges from a Siddhāntaśiromaṇi commentary on Bhuvanakośa (printed p. 357, scan folio 399), where the commentator explicitly attributes the different salt-ocean measure to the Vāmana Purāṇa (तद् वामनपुराणाभिप्रायेण). Rather than taking that quotation as the root text, cross-check Vāmana Purāṇa 11.31–43 in the full Sanskrit witness. 11.31 states a total extent of fifty crore (पञ्चाशत्कोटिरायता), 11.32 places the lotus-pericarp-like central mountain, 11.34 gives Jambū 100,000, and 11.35 begins the alternative rule:
+
+> ततो जलनिधी रौद्रो बाह्यतो द्विगुणः स्थितः । तस्यापि द्विगुणः प्लक्षो बाह्यतः संप्रतिष्ठितः ॥
+
+11.36–39 continue doubling each *individual* island and ocean through the milk ocean; एते च द्विगुणाः सर्वे परस्परमपि स्थिताः. This is not the same formula as Bhāgavata. With i indexing each island–ocean pair, B_i=d·2^i for both members of the BhP pair, whereas V_i(island)=d·4^i and V_i(ocean)=2d·4^i through Śāka.
+
+| Region (native breadth, not absolute radius) | BhP (yoj) | Vāmana (yoj) | Vāmana/BhP |
+| --- | ---: | ---: | ---: |
+| Jambū | 100,000 | 100,000 | 1 |
+| Salt ocean | 100,000 | 200,000 | 2 |
+| Plakṣa | 200,000 | 400,000 | 2 |
+| Sugarcane ocean | 200,000 | 800,000 | 4 |
+| Śālmala | 400,000 | 1,600,000 | 4 |
+| Surā ocean | 400,000 | 3,200,000 | 8 |
+| Kuśa | 800,000 | 6,400,000 | 8 |
+| Ghee ocean | 800,000 | 12,800,000 | 16 |
+| Krauñca | 1,600,000 | 25,600,000 | 16 |
+| Curd ocean | 1,600,000 | 51,200,000 | 32 |
+| Śāka | 3,200,000 | 102,400,000 | 32 |
+| Milk ocean | 3,200,000 | 204,800,000 | 64 |
+| Straight sum through milk ocean | 12,600,000 | 409,500,000 | 32.5 |
+
+The exact sum ratio = (2^12−1)/(2(2^6−1)) = 32.5. This is a real independently text-defined *relative growth of native extent sums*. It is not the 29.1104 ratio derived independently from orbital calibration, not a rounded 30-fold universal conversion, and not a spacecraft measurement. Sum versus centre-to-edge radius matters: the central Jambū diameter convention used in the earlier BhP reconstruction subtracts half its diameter. Do not equate either sum with a physical centre-to-edge distance without verifying that convention in that source.
+
+Sources: [Vāmana Purāṇa 11.31–43 Sanskrit](https://sa.wikisource.org/wiki/वामनपुराणम्/एकादशोऽध्यायः); [second Sanskrit witness](https://library.livingbliss.org/puranas/vamana/11); [Siddhāntaśiromaṇi commentary p. 357](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/399); [BhP chapter 5.20](https://vedabase.io/en/library/sb/5/20/). Outcome: separate dyadic schemes established, not a physical folding process.
+
+## Pass 2 — Vāmana's second exact 500-million extent closure and a remaining variant
+
+The Vāmana sequence gives sum d(2^12−1)=409,500,000 through the milk ocean. 11.40 writes चत्वारिंशदिमाः कोट्यो लक्षाश्च नवतिः स्मृताः ... पञ्च च: forty crore, ninety lakhs, and five. The surrounding doubling explicitly requires the last five to be five lakhs. The Gita Press Hindi rendering, however, reads five individual yojanas (चालीस करोड़ नब्बे लाख पाँच योजन); that alternative is not silently corrected. The Sanskrit compound and arithmetic justify testing both.
+
+11.41–42 expressly interrupt further doubling: कोट्यश्चतस्रो लक्षाणां द्विपञ्चाशच्च = four crore and fifty-two lakhs, 45,200,000 for Puṣkara, with equal ocean, followed by the lakh-valued egg enclosure (लक्षमण्डकटाहेन समन्तादभिपूरितम्). Treat the latter as a 100,000 additive extent only for this internal numerical check, not a proven shell thickness in all directions.
+
+| Component | Extent in yojanas |
+| --- | ---: |
+| Twelve individually doubling terms | 409,500,000 |
+| Puṣkara stated measure | 45,200,000 |
+| Sweet-water sea stated equal measure | 45,200,000 |
+| Lakh-valued enclosure, additive reading | 100,000 |
+| Total | 500,000,000 |
+| Residual relative to explicit 11.31 total | 0 |
+
+The literal five-yojana reading instead yields 499,500,005, residual −499,995. Thus the independent geometric sum and the explicit total both favor carrying the lakh unit through pañca. This is an arithmetic disambiguation of the reading, not a manuscript emendation. Notice that Puṣkara is 45.2 million, not the next doubled value 409.6 million. Its stated value is essential to the closure. The Vāmana arrangement differs sharply from BhP even though both have a 500-million-scale overall numeral. This is powerful evidence against universal identification by a shared outer number alone. In Vāmana, Hari on Śeṣa is explicitly placed in the milk ocean (11.39); no equation of that location with a black hole is inferred.
+
+Sources: [Vāmana Sanskrit, 11.31 and 11.40–42](https://sa.wikisource.org/wiki/वामनपुराणम्/एकादशोऽध्यायः); [Gita Press printed p. 60, digital transcription and Hindi translation](https://bharatkosha.org/hi/granth/vaman-puran-gita-press/70); [second Sanskrit witness](https://library.livingbliss.org/puranas/vamana/11). Outcome: exact alternative numerical closure, alternative translation still visible; no transfer of new Vāmana numbers into frozen BhP coordinates.
+
+## Pass 3 — Observer, angular phase, and independently measured baseline
+
+Viṣṇu Purāṇa 2.8.8–15 independently names the four Mānasottara stations (Vasvaukasārā, Saṃyamanī, Sukhā, Vibhāvarī), preserving the east/south/west/north opposition while two names differ from BhP. 2.8.14–15 explicitly distinguish visibility and disappearance from the Sun's continued existence:
+
+> उदयास्तमनाख्यं हि दर्शनादर्शनं रवेः ।
+
+2.8.26–27 states the thirtieth-share muhūrta measure and compares the solar circuit to the rim of a potter's wheel. Thus the SS/BhP four-phase relation is not solely a modern alignment; the VP explicitly treats opposite sunrise/sunset and noon/midnight as observer-related. However VP 2.8.19–25 also gives its own Meru/Brahmā assembly and day/night light explanations; these cannot be replaced with modern spherical optics by translation alone.
+
+The Siddhāntaśiromaṇi Bhuvanakośa commentary, printed p. 357, provides an independently testable terrestrial reference. Its verse begins पुरान्तरं चेदिदमुक्तरं and uses the difference in elevation/latitude and a known meridional distance to infer the Earth circumference (the rule of three). It gives roughly 14 yojanas per degree of pole-altitude change; hence 14×360≈5,040 yojanas. It reports roughly 5,000 in SS (native 1,600√10 = 5,059.644256). An eastward baseline of ten yojanas and 7.2 palas of sunrise difference are its independent longitude/time example (at 24 s/pala, 172.8 seconds; 10/5,000×86,400 = 172.8 s). The Ujjayinī latitude example 22½° = one-sixteenth of 360° likewise explains the Laṅkā–Avanti meridional rule (निरक्षदेशात् क्षितिषोडशांशे भवेदवन्ती). These are native observational/geometry checks, not invented values for a cosmic ruler. In particular the commentary itself contrasts the large Purāṇic and small Siddhāntic Earth measures, then supports the latter with observable angular and time differences. The approximate examples do not establish all modern geodesy.
+
+Sources: [VP 2.8.8–27, original Sanskrit](https://library.livingbliss.org/puranas/vishnu/2-8); [Siddhāntaśiromaṇi p. 357](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/399); [SS 12 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/). Outcome: matched angular phases and terrestrial baseline testing established, not a common-distance equivalence.
+
+## Pass 4 — Test Jīva's perspective explanation against independent observers and shadows
+
+Krama-sandarbha on BhP 5.21.12 explicitly notes that the solar circuit derived by Jyotiḥśāstra from local sunrise sequences appears small (स्वल्पम् एव प्रतीयते). The long passage uses a distant tree and the fact that a moving observer can traverse many locations without a large change in apparent direction; the Sun at a great distance similarly preserves near-alignment. He explicitly rejects treating this solely as an optical illusion, arguing that the shadow follows the apparently slow motion (छायापि दृश्यमान-तद्-गति-मान्द्यम् अनुकरोति). This is a premodern account of perspective/apparent displacement, not an equation for changing physical distances.
+
+Modern diagnostic formulation (not attributed to Jīva): an observer at O sees direction unit vector u=(X−O)/|X−O|. All points O+k(X−O) with k>0 have the same sight direction at that observer. Consequently pure angular station matching alone cannot infer absolute distance. For two known separated observers, their angular difference provides a metric baseline. For an observer displaced by Earth radius E from the origin, horizontal parallax of a point at radial distance R is asin(E/R) in the spherical model. Hold E=800 in SS native units and compare separate hypothetical circular radii without altering the registers:
+
+| Same baseline diagnostic | Angular parallax |
+| --- | ---: |
+| E=800, SS solar radius 684870.3158737434 | 240.938874 arcsec (4.01565 arcmin) |
+| E=800, hypothetical shared unit and Purāṇic effective track radius 15850000 | 10.410842 arcsec |
+| Same track with Sun height 100000 (distance by hypotenuse) | 10.410635 arcsec |
+
+The predicted parallax differs by about 23.14. A common line of sight at one origin is compatible with scaled circles, but a known unchanged baseline can distinguish them. A rescaled observer baseline could restore the same ratio only by introducing another scale; that requires independent geometry, not the apparent-motion analogy.
+
+A further conditional shadow test: Viśvanātha's z_Sun=100000 and effective radius 15850000 treated as an actual unoccluded circular track above a planar, central observer at z=0. The Sun's elevation is atan2(z,R)≈0.361483°, never below the horizon over the whole revolution. For observers within 50,000 horizontally of the axis (central Jambū interval in the BhP annular reconstruction), elevation lies between 0.360346° and 0.362627°. A vertical gnomon's shadow is length/height=cot(elevation)≈158–159, not a short noon shadow. This calculation is not saying the text places an actual terrestrial person at those planar coordinates; it checks the particular literal flat/Euclidean shared-observer model. An occluding mountain could restrict visibility but cannot by itself turn this low elevation into a high solar altitude. The root texts and commentaries supply no calibrated alternative refractive or non-Euclidean ray map. Bhāskara's own critique (Bhuvanakośa 11–15) explicitly asks why a distant Sun above a flat Earth would not be visible, and this makes the conditional issue historically relevant.
+
+Sources: [Jīva, Krama-sandarbha ad BhP 5.21.12 and 13](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/21_jyotish-chakre_sUrya-ratha-varNanaM/); [Bhāskara's Vāsanā, Sanskrit p.346](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/388). Outcome: perspective causes angular degeneracy; two-observer or shadow constraints discriminate the proposed geometry. No measured folding factor from Jīva.
+
+## Pass 5 — New original Sanskrit axle assembly witnesses
+
+BhP 5.21.14 says:
+
+> तस्मिन्नक्षे कृतमूलो द्वितीयोऽक्षस्तुर्यमानेन सम्मितस्तैलयन्त्राक्षवद् ध्रुवे कृतोपरिभागः ॥
+
+The compound kṛtamūla describes a base made/fixed on the stated first axle; the root does not specify a precise radial joint. Śrīdhara and Vijayadhvaja locate a wheel-end attachment, while the later Viśvanātha salt-ocean-aligned attachment is a distinct solution. New independent commentator witnesses from the Dvaita edition:
+
+| Witness | Original Sanskrit evidence / meaning |
+| --- | --- |
+| Vijayadhvaja Tīrtha, Padaratnāvalī ad 5.21.14 | दीर्घाक्षचतुर्भागसमानः — the short member equals a quarter of the long. Also चक्रप्रोतदेशे कृतमूलः — fixed at the wheel-threaded region, not an exact numerical radial coordinate. |
+| Yadupati, Bhāgavata Prakāśikā ad 5.21.14–15 | चक्रप्रान्ते कृतमूलः; then explains the two axles with the VP yoke description, the yoke and half-yoke according to their measurements, two joint positions and Dhruva support. |
+| Yadupati on tether | ध्रुवस्थानादवलम्बमानो वायु-पाशेन बद्धः — the yoke component suspended from Dhruva's position is tied by a wind-tether. He specifies Uttānapāda-putra's loka, and acknowledges uncertain construction details: तत्त्वम् अरुणो विजानाति. |
+| Jīva ad 5.21.13 | Rejects Śrīdhara's elevated-wheel alternative because opposing simultaneous pulls could cancel/obstruct two motions (वैपरीत्येनाकर्षणयोः परस्पर-स्तम्भ-भावात्). Selects the Vāyu-supported ground model: 90,000 above Mānasottara and 16,000 above Meru, both z=100,000. |
+| Viṣṇu Purāṇa 2.8.3–7 | Two distinct axle measures (15,700,000 and 45,500 under stated niyuta convention); the short axle and corresponding yoke part Dhruva-supported. Year-wheel five spokes, unlike BhP's twelve. |
+
+Yadupati's mechanical account uses *separate yoke and tether components*. Do not impose the previous rigid wheel-edge-to-Dhruva straight line as the necessary meaning of the verse. It remains a rejected particular model: at R=15,750,000 with L2=3,937,500, direct rigid radial deficit is at least 11,812,500. Even adding one explicitly stated BhP yoke length of 3,600,000 as a straight end-to-end segment leaves minimum radial deficit 8,212,500. That does not prove an 8.2125-million tether length: it is merely a lower bound if that simplified wheel-origin/axial-end geometry and one yoke length apply. Orientation, extra links, support plane and tether path are unspecified. Viśvanātha's different attachment region avoids that wheel-end inequality but still does not close a unique straight rigid solution (previous chapter). VP's short 45,500 differs from BhP's quarter by the factor 86.53846; a small adjustment to the first axle (50,000) cannot reconcile both simultaneously. Do not combine dimensions across the two models.
+
+The Vijayadhvaja gloss on 5.21.12 confirms the 15-ghaṭī quarter circuit of 23,775,000 and its fourfold total 95,100,000 (पादोनाष्टत्रिंशल्लक्षोत्तरकोटिद्वयम्; सैकपञ्चाशल्लक्षनवकोटि). This independent commentary supports A, not the uniform equivalence of the root's B=3,400,800 per muhūrta. Existing A/B/C rate ledger and textual variants remain frozen. The indexed Tantrabhāgavatamāhātmya 133.10 witness has सार्धलक्षद्वयं in the quarter-distance phrase, rather than the standard सार्धद्वादशलक्षाणि, so it is not an independent confirmation of all digits; 133.12 preserves the 34-lakh-plus-800 wording. This is a variant witness, not a selected correction.
+
+Sources: [Vijayadhvaja and Yadupati, BhP 5.21, Sanskrit](https://dvaitavedanta.in/category-details/10998/10775/parana/sharam/paniac/ekavas); [author colophons in same edition, 5.2](https://dvaitavedanta.in/category-details/10979/10775/parana/sharam/paniac/thavat); [root BhP 5.21.14](https://vedabase.io/en/library/sb/5/21/14/); [Gauḍīya commentary witness](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/05/21_jyotish-chakre_sUrya-ratha-varNanaM/); [VP 2.8](https://library.livingbliss.org/puranas/vishnu/2-8); [Tantrabhāgavatamāhātmya](https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/pramANa-vaiShNavam/tantra_bhagavatamahatmya/sarva-prastutiH/14/). The Dvaita and Gauḍīya chapter sources were readable in Sanskrit via search-index excerpts; direct page retrieval failed during this turn. No exhaustive manuscript collation claimed. Outcome: component-level mechanism substantially clarified, numerical 3D assembly still underdetermined.
+
+## Pass 6 — Invisible Vāyu links and a more explicit Meru–Dhruva relationship in other Purāṇas
+
+Matsya 127.12–15 explicitly presents invisible wind-rays, and the analogy of a boat carried by a river:
+
+> वायव्याभिरदृश्याभिः प्रबद्धा वातरश्मिभिः ।
+
+Matsya 127.17–18 couples the oil-press and whirling firebrand analogies to Pravaha, named because it carries the luminaries. In 127.26–28 the cosmic lights go round Dhruva as a pivot (मेढीभूतं ध्रुवं), and it explicitly relates the rotating Dhruva to Meru (मेरोरन्तरमूर्द्धनि ... मेरुमालोकयन्नेव). This strengthens the qualitative Meru–Dhruva axial relationship, but the difficult compound and rotation wording do not give exact latitude, radial position or height. Preserve Dhruva's description as both pivot and participant in the described rotations. No equation to the modern galactic centre follows.
+
+Kūrma 1.41.25–26 (another witness numbers 26–27) has सर्वे ध्रुवे निबद्धा वै ग्रहास्ते वातरश्मिभिः and यस्माद् वहति तान् वायुः प्रवहस्तेन स स्मृतः. Liṅga 1.57.5–9 confirms rays, movement and the Dhruva pivot. Its traditional Śivatoṣiṇī (Gaṇeśa Ballāla, chapter-level comment) glosses वातरूपैः रश्मिभिः वातरश्मिभिः, wind-form rays. The adjacent modern machine glosses are not used as classical evidence. Mudgala 2.13.42–43 similarly ties all grahas and stellar sites to Dhruva by wind-rays. VP 2.12.24–28 describes the same general picture. These parallel formulations may be related textual traditions, not independent physical measurements.
+
+We can now separate three textual claims: (i) Vāyu supports/links or carries celestial bodies; (ii) the specific wind is Pravaha in multiple witnesses; (iii) a Prakāśikā description makes Vāyu a tether in the axle/yoke assembly. Matsya's river boat comparison is genuinely about a carrier/medium and is a closer textual analogy to the user's hypothesis than calling the cosmic wind simply atmospheric air. NASA confirms that solar wind consists of charged particles carrying the Sun's extended magnetic field, with magnetic plasma filling interplanetary space, and that its field trails back to the Sun. This is a meaningful analogy to invisible wind-links, **not an identification**: observed magnetic field structure is Sun-rooted, solar wind flows outward, planetary orbits are gravitational, and the Sanskrit passages neither specify charged particles nor supply magnetic field strength, charge-to-mass ratio, forces or energy. They do not explain carrier transfer at a Brahmāṇḍa aperture as plasma injection. The prior Bṛhadāraṇyaka 3.3.2 carrier restriction belongs to a different narrative/mechanism; do not project one Vāyu usage into every occurrence.
+
+Sources: [Matsya 127](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_१२७); [Kūrma 1.41 Sanskrit](https://library.livingbliss.org/puranas/kurma/1-41); [alternate numbering](https://vishvasa.github.io/purANam_vaiShNavam/kUrma-purANam/1/41/); [Liṅga 1.57 with Śivatoṣiṇī](https://vishvasa.github.io/purANam/shaivam/linga-purANam/01/057/); [Mudgala 2.13](https://vishvasa.github.io/purANam/mudgala-purANam/2_ekadanta-charitam/13_navagraharathAdivarNanam/); [VP 2.12](https://www.sanskritsahitya.org/vishnupuranam/2.12); [NASA Sun facts](https://science.nasa.gov/sun/facts/); [NASA heliosphere](https://science.nasa.gov/heliophysics/focus-areas/heliosphere/). Outcome: textual invisible support/transport linkage strengthened; physics identity not established.
+
+## Pass 7 — Raṅganātha's explicit derivation of the sixty-fold Bhakakṣā multiplier
+
+SS 12.80 states भवेद् भकक्षा तीक्ष्णांशोर् भ्रमणं षष्टिताडितम्. Raṅganātha explicitly calls solar bhramaṇa the circumference (कक्षापरिधिमानम्) and bha-kakṣā the middle circle of the star-bearing sphere. More importantly, his upapatti says the stars have no own rate in that modeled relation, so a one-kalā motion is hypothetically constructed for the proportion (एककलागतिकल्पनया); the Sun rate is conveniently set to sixty kalās (सूर्यगतिः षष्टिकलामिता). This is traditional reasoning for a modeling proportion:
+
+C_B/C_S = μ_S/μ_B = 60/1, assuming equal linear path measure for the proportional calculation. A kalā in this context is an angular minute, not a sixtyfold elapsed year or physical speed of light.
+
+SS 12.81 separately makes the Ākāśakakṣā the limit of ray propagation (करव्याप्तिः), calculated by lunar revolution count in a kalpa times lunar circumference. SS 12.82's equal eastward modeled linear motion and 12.84's orbital height conversion explain how numerical sizes are generated. 12.90 and Raṅganātha's सूर्यकिरणप्रचारदेशस्य परिधिस्तत्तुल्यः again allow the computed illuminated circumference to equal the enclosure's internal circumference in the SS witness. This native equality is not a separate observed shell thickness and remains distinct from the user's frozen inter-register research ordering. Bhāskara's ब्रह्माण्डमेतन्मितमस्तु नो वा remains the explicit uncertainty variant (previous audit).
+
+The result is discriminating: the 60-fold multiplier applies to the star circle versus the solar circumference in this astronomical convention; the solar-ray extent is another independent computational circumference. It is not sourced as a heliopause, a galactic orbit or a physical light cutoff at 60 solar revolutions. This resolves the commentarial rationale, without changing the 60-fold value.
+
+Source: [SS 12.80–90 and Raṅganātha, especially the upapatti at 12.80](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/). Outcome: reason for 60 verified; modern physical identifications not supported.
+
+## Pass 8 — Freeze the order and falsify the simplest common-coordinate transforms
+
+Set SS Sun S=684870.3158737434 and effective BhP road T=15850000 (derived diagnostic, not a new frozen coordinate). Let normalized SS radius x=r/S and BhP radius y=r/T. If one hypothesizes the same physical solar road in both systems, then their scale ratio β/α=S/T≈0.04320948365, with independent coordinates S and T unchanged.
+
+| Quantity | Normalized relative to corresponding native Sun radius |
+| --- | ---: |
+| SS Bhakakṣā B/S | 60 |
+| BhP Lokāloka inner L_i/T | 2.593059937 |
+| BhP Lokāloka outer L_o/T | 10.479495268 |
+| BhP Aloka outer/T | 15.665615142 |
+| SS Ākāśakakṣā A/S | 4,320,000,000 |
+| BhP egg P/T | 15.772870662 |
+
+Both the complete Lokāloka extent and the shell would then lie inside B, violating the frozen order. Using the frozen Mānasottara centreline instead of the effective road makes no qualitative difference (S/15,750,000≈0.04348382958). The earlier two-uniform-scale interval, 11,834,559.058298284 < β/α < 17,812,400.74999742, is incompatible with solar anchoring by more than 273,888,000 times at its lower edge. This *rejects the single pair of uniform physical linear scales with common solar path*. It does not reject a mere angular map, or prove that an arbitrary nonlinear transformation is physically real.
+
+A single monotone map applied to all raw native radii cannot reverse A_ss>P_bhp into A<P. If such a map is to preserve physical radial order, the source-specific transformation must differ or the variables cannot represent one physical radial metric. Test an illustrative family only, normalized solar anchor included, SS diagnostic x=r/S and a separate BhP y_phys=(r/T)^p, p>0. These are arbitrary dimensionless power maps, not laws present in Sanskrit. The sufficient strict frozen order is 60 < (L_i/T)^p, (L_o/T)^p < A/S < (P/T)^p; use the **outer** Lokāloka edge in the second inequality. Solving the logarithmic inequalities gives:
+
+- from inner Lokāloka: p > 4.2969968589;
+- from shell beyond A: p > 8.0435740394;
+- from A beyond outer Lokāloka: p < 9.4434015049.
+
+Thus 8.0435740394 < p < 9.4434015049 is a nonempty mathematical family; if additionally testing A beyond Aloka (not part of the frozen four-name order), p < 8.0635208876. The existence of many p demonstrates nonidentifiability, not that p≈8 is an ancient exponent. Sample sweep:
+| p (test only) | L inner mapped | L outer mapped | Shell mapped | Frozen order |
+| --- | ---: | ---: | ---: | --- |
+| 4 | 45.211636 | 12,060.393101 | 61,893.204464 | Fail |
+| 8 | 2,044.092019 | 145,453,081.749023 | 3,830,768,758.803829 | Fail |
+| 8.05 | 2,143.833586 | 163,583,669.289635 | 4,397,253,204.329552 | Pass |
+| 8.1 | 2,248.442046 | 183,974,217.228576 | 5,047,507,944.338592 | Pass |
+| 9 | 5,300.453122 | 1,524,274,881.925093 | 60,422,220,170.407394 | Pass |
+| 9.5 | 8,535.309536 | 4,934,390,046.922525 | 239,967,291,748.6193 | Fail |
+| 10 | 13,744.392638 | 15,973,631,412.476837 | 953,031,863,886.552 | Fail |
+
+A source-defined dyadic progression in *breadths of named regions*, as in passes 1–2, supplies no such global power law across scales. Even choosing an admissible p does not preserve their source-defined distance ratios or independently predict a second physical anchor. No p is selected. To identify a unique physical map, need at least independently co-referential physical radial anchors including a non-solar one, plus directions/planes and observer baseline; then predict a withheld boundary or observable. The solar anchoring itself is hypothetical: the daily and annual solar paths are different motion definitions. Outcome: falsification of uniform solar alignment, mathematical feasibility of non-unique nonlinear maps only, no frozen coordinate changed.
+
+## Pass 9 — Travel mechanisms, Voyager and end-of-loop disposition
+
+Separate the three travel/physical domains already investigated: Arjuna with Mātali and with Kṛṣṇa, Garuḍa/Śyena acquisition journeys, and Bṛhadāraṇyaka's Indra-to-Vāyu transfer at the shell aperture. The newly recovered root and axle commentaries are about celestial support, reference cycles and movement, not descriptions of these journeys crossing the same quantified radius. Neither the oil-press axle nor the tether is a proved vehicle interchange mechanism for Arjuna or modern craft. The Bṛhadāraṇyaka/Śaṅkara distinction between Lokāloka and a separate egg-seam aperture remains essential. No new travel duration, physical energy, carrier change, speed of mind or exact exit coordinate was recovered from these particular passages.
+
+Voyager's observed heliopause crossings are not affected by the relative solar motion/common reference frame: spacecraft–Sun radial distances are relative positions and heliopause crossings are local plasma observations. No new measurement equates Lokāloka, Bhakakṣā, Ākāśakakṣā or the egg with that boundary. Do not use the arbitrary power-map family to assign a new physical Voyager location. The saved observational data and earlier conditional mappings remain unchanged.
+
+| Outstanding question | End-of-loop result |
+| --- | --- |
+| Native frozen BhP expansion and geometry | Previously established; intact |
+| Vāmana independent growth sequence | Established as alternate individual doubling |
+| Vāmana 500M numerical closure | Exact with carried-lakh reading; literal five reading retained |
+| Common axial and angular reference | Strengthened via Matsya and VP and two-observer logic |
+| Jīva's perspective explanation | Established qualitative source; fails to determine a single distance transform |
+| Literal shared flat solar road | Conditional elevation/shadow test fails; different geometry/observer interpretation needed |
+| Second axle and Vāyu support | New independent commentaries clarify connected components; exact 3D path underdetermined |
+| SS 60-fold multiplier | Commentarial one-kalā proportional construction verified |
+| Cross-register physical folding | Uniform solar scale fails; nonlinear examples nonunique, not established |
+| Pravaha as plasma/magnetic fields | Analogy only; origin and physical forces not identified |
+| Voyager & Arjuna identification | No new proof of crossing a mapped Purāṇic boundary; existing findings intact |
+
+Stop condition: nine passes performed, cross-references checked against accessible Sanskrit, the competing growth sequences and scalar/power-map candidates independently calculated, all failed conditions recorded. An exhaustive collation of surviving Sanskrit manuscripts and all classical commentaries remains open, as does a uniquely calibrated physical three-dimensional transformation. Further passes must bring new independent textual or observational anchors rather than fitting the numerical boundary values. **Frozen order remains Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.**
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
