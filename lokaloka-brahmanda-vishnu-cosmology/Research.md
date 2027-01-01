@@ -39,6 +39,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Folding and unfolding of Bhakakṣā, Ākāśakakṣā and Brahmāṇḍa: independent Voyager audit](index.html#cosmic-folding-unfolding-voyager)
 - [The 30-fold and 365-fold tests: calendar, geometry and independent heliopause mapping](index.html#folding-30-365-voyager)
 - [Frozen four-boundary hierarchy: order-constrained folding and Voyager placement](index.html#frozen-order-voyager-placement)
+- [Independent absolute-scale audit: why the near-30 factor arises](index.html#absolute-scale-metrology)
 
 ## Evidence policy
 
@@ -3832,6 +3833,90 @@ The frozen four-level topology is now explicitly separated from numerical native
 **Empirical statement:** both crossed the heliopause; no measured crossing of Lokāloka, Ākāśakakṣā or Brahmāṇḍa has been established. The topology remains frozen. A unique identification requires an independently justified mapping of the source centres, dimensional units, the full three-dimensional geometry, the distinct meanings of the light domains, and predicted boundary observables before further comparison. The SS equality variant and Bhāskara's recorded alternate identifications stay in the evidence register, rather than being treated as if they supplied the chosen strict order. This is a targeted audit of accessible Sanskrit and commentary passages, not a critical collation of every Purāṇa or manuscript. No previously frozen coordinate, unit, solar rate, or hierarchy is replaced by any illustrative transformed value.
 
 ---
+
+# Independent absolute-scale audit: why the near-30 factor arises
+
+31 December 2026 — Follow-up to the frozen-order chapter. **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell** remains the controlling research hierarchy. No native coordinate, 14.6 km/yojana conversion, astronomical constant, earlier textual variant or published Voyager observation is changed. The following calibrations are independent diagnostic experiments, not replacements for the frozen values and not an assertion of a common physical radial center.
+
+## 1. Vāyu Purāṇa: the explicitly linked terrestrial and cosmological unit
+
+Vāyu Purāṇa, Uttarārdha / Anuṣaṅgapāda 39.121–128 establishes the sequence from grain to finger, hand, bow and yojana. The key Sanskrit readings are:
+
+> षण्णवत्यङ्गुलञ्चैव धनुराहुर्मनीषिणः । (39.124a)
+
+> अष्टौ धनुःसहस्राणि योजनन्तु विधीयते ॥ (39.126b)
+
+> एतेन योजनाग्रेण श्रृणुध्वं ब्रह्मणोऽन्तरम् ॥ (39.128b)
+
+The first states 96 aṅgulas per dhanus; the second prescribes 8,000 dhanus per yojana; the third explicitly introduces the distance to Brahmā using this yojana measure. The intervening verses specify 24 aṅgulas per hasta, 2,000 dhanus per gavyūti, and distinguish other metrological units. Immediately following 39.129 gives 100,000 yojanas from Earth's surface up to the Sun; 39.130 continues to the nakṣatra domain. The sequence runs through Satyaloka/Brahmaloka and the upper egg (39.141–144). The latter vertical measurements are not interchangeable with the Bhāgavata Purāṇa's horizontal Lokāloka or Sun-to-egg radius.
+
+Therefore in this particular textual model 1 yojana = 8,000 × 96 = **768,000 aṅgulas**. The frozen 14.6 km/yojana corresponds to a 19.0104 mm aṅgula. If 1 aṅgula were 18–20 mm, the implied yojana would be 13.824–15.360 km. This illustrative sensitivity range neither fixes an ancient SI length nor replaces the frozen conversion. The explicit connective एतेन makes a hidden, millions-fold increase in the *unit itself* unsupported within this sequence. The source does not supply a separate compression function for cosmic space. Preserve 39.127's additional thousand/Śakra-krośa reading as a variant in the measurement sequence; do not override the explicit 8,000 in 39.126. The two online Sanskrit transcriptions agree on the relevant chain and connective. Their modern automated glosses are not classical commentaries and are not evidence here.
+
+Source texts: [Vāyu Purāṇa 39, Sanskrit](https://vishvasa.github.io/purANam/vAyu-purANam/dvi-khaNDa-saMskaraNam/2/1_anuShanga-pAdaH/39/); [second Sanskrit witness, Vāyu Purāṇa Uttarārdha 39](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३९). This is a source-specific metrological constraint; it does not silently identify other Purāṇas' yojanas or prove a physical Brahmāṇḍa model.
+
+## 2. Sūryasiddhānta: the commentarial explanation of the near-30 ratio
+
+SS 12.81 determines the Ākāśakakṣā through lunar circumference × lunar revolutions in a kalpa; 12.82 then says:
+
+> सैव यत्कल्पभगणैर् भक्ता तद्भ्रमणं भवेत् । कुवासरैर् विभज्याह्नः सर्वेषां प्राग्गतिः स्मृता ॥
+
+Raṅganātha's Gūḍhārthaprakāśaka explicitly describes the resulting daily motion:
+
+> पूर्वगतिर्योजनात्मिका प्रत्यहं तुल्येत्युपपन्नम् ।
+
+The operational definition is equal eastward linear distance per day in yojanas for the modeled revolutions; therefore C_i × N_i = C_A, where N_i is the source's kalpa revolution number, C_i its circumference, and C_A its sky circumference. Equal angular motion is not asserted. This is a mathematical modeling convention. It is not a measured dynamical equality among modern orbital velocities, nor is it an instruction to fold space. Bhāskara II's Siddhāntaśiromaṇi, Golādhyāya, Bhuvanakośa 3–4, likewise derives khakakṣā from accumulated motion while explicitly allowing the egg to be of a different size: ब्रह्माण्डमेतन्मितमस्तु नो वा. His own vāsanā explains division of khakakṣā by a planet's revolutions. This is an independent traditional warning against equating the computational circumference with the physical size of the egg.
+
+SS 12.85 gives C_M = 324,000 yojanas; the frozen SS solar circumference C_S = 4,331,500.2 yojanas. The native modeled radius ratio is C_S/C_M = 13.3688277778. Using the modern mean Earth–Moon separation 384,400 km and 1 AU = 149,597,870.7 km, their corresponding modern distance ratio is 389.1724. The independent ratio of ratios is **29.1104356218**:
+
+- F = (149,597,870.7 / 384,400) / (4,331,500.2 / 324,000) = 29.1104356218.
+- It is approximately 30, without using any spacecraft observation or choosing a factor from the heliopause.
+- F is a mismatch between the model's common linear-motion convention and physical solar/lunar length scales. In the circular approximation, the actual Earth–Sun relative orbital speed is about 29.8 km/s and lunar geocentric speed about 1.02 km/s; their ratio is similarly about 29.1. This is consistent with the independently derived F.
+- Relative to the previous diagnostic 30 × R_B, F × R_B = approximately 116.744 AU under the frozen conversion (R_B = 4.010393957 AU); not a predicted heliopause. F is specific to these two independent length scales, not a universal new scaling factor, and cannot be transferred to a third boundary without a source-defined map.
+
+Sanskrit sources: [SS 12.81–90, with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/); [Bhāskara II, Siddhāntaśiromaṇi, printed p. 360 (scan folio 402)](https://sa.wikisource.org/wiki/पृष्ठम्:सिद्धान्तशिरोमणिः.djvu/402). The scan transcription is marked unproofread; the critical distinguishing phrase is clear. These are separate witnesses; SS 12.90 itself gives the egg circumference equal to the sky/light circumference, as retained in the previous variant ledger.
+
+## 3. Five independent calibration tests: no common physical conversion
+
+SS 1.59 gives Earth's diameter as 1,600 yojanas (Raṅganātha explicitly notes the radius is 800). His commentary acknowledges disagreement with Purāṇic values, reading पुराणविरुद्दोऽपि प्रत्यक्षसहकृतागमप्रमाणसिद्धः (digital transcription; normalize विरुद्धो). This is not a rule for reconciling the differing Earth measures by an arbitrary scale; rather, he claims his Siddhāntic value is established by observationally supported authority. SS 4.1 gives solar and lunar disk diameters 6,500 and 480 yojanas, respectively. Raṅganātha explicitly interprets viṣkambha as diameter (विष्कम्भो व्यासः), and applies true/mean motion corrections to the apparent disks. In the same computational geometry SS 12.84 uses the Earth diameter and circumference to obtain orbital heights; the radius convention used here is the frozen R = C/(2√10), not C/(2π).
+
+Each row below independently sets u = modern length / native length, in km/yojana, applies that u uniformly to the SS Bhakakṣā and Ākāśakakṣā only, and reports the implied B and A. Mean Earth diameter and approximate mean lunar data are illustrative modern comparators. The Sun diameter is IAU's nominal value, and AU is exact by definition. These are not revised frozen coordinates.
+
+| Independent anchor | Native length (yoj) | Modern length (km) | u (km/yoj) | B (AU) | A (AU) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Earth diameter | 1,600 | 12,742 | 7.963750 | 2.187519 | 157,501,356 |
+| Moon diameter | 480 | 3,475 | 7.239583 | 1.988601 | 143,179,305 |
+| Mean Moon orbital radius | 51,228.898095 | 384,400 | 7.503577 | 2.061117 | 148,400,390 |
+| Nominal Sun diameter | 6,500 | 1,391,400 | 214.061538 | 58.799390 | 4,233,556,111 |
+| Mean Earth–Sun distance | 684,870.315874 | 149,597,870.7 | 218.432406 | 60.000000 | 4,320,000,000 |
+
+Earth/Moon anchors lie around 7–8 km/yojana; Sun anchors around 214–219 km/yojana. A universal physical conversion cannot simultaneously satisfy these tests. Changing √10 to π changes circumference/radius conversion by about 0.66%, not a factor of 29. Modern vs native angular diameters (2 asin(D/(2R))) are considerably closer: solar 0.532906° vs 0.543788°, lunar 0.517959° vs 0.536847°. This helps explain why proportional disk/orbit geometry may remain useful despite inaccurate absolute physical radii. It does not show exact angular agreement, and actual apparent sizes vary with distance.
+
+Sources: [SS 1.59, Parameśvara and Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/01/); [SS 4.1–5, Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [NASA Earth–Moon comparison](https://science.nasa.gov/moon/by-the-numbers/); [IAU 2015 Resolution B3 and 2012 AU definition](https://www.iau.org/static/resolutions/IAU2015_English.pdf).
+
+## 4. Independent solar anchoring and the frozen four-boundary order
+
+The 60-fold relation is the same circumference-to-circumference and radius-to-radius: B/S = C_B/C_S = 60. If the actual Earth–Sun distance is used as the single SS diagnostic anchor, then B = 60 AU and A = 4.32 billion AU (about 68,310 light-years). The latter is an output of the cumulative kalpa path convention, not an independently observed edge of space. There is no factor of two warranted by radius/diameter conversion: using diameters consistently gives the same ratio. Both Voyagers crossed their respective heliopauses near 120 AU, approximately twice the hypothetical B = 60 AU, not a determination of B itself. No galactic orbit is implied by this calibration; it anchors the annual Earth–Sun relative motion.
+
+Re-use the previous source-specific uniform scalings α (SS) and β (Purāṇic), with k = β/α. The previously derived strict order interval 11,834,559.058298284 < k < 17,812,400.74999742 remains unchanged. For a solar anchor α = 218.432406/14.6 ≈ 14.9611, the frozen order requires the Lokāloka inner edge to be beyond about 710 million AU in this two-scale class. Thus both Voyagers would conditionally be between the mathematical B and Lokāloka in this experiment. But this requires an enormous Purāṇic relative rescaling for which the Vāyu metrological witness offers no independent support. With a Purāṇic human-scale unit supported by that witness, the previous literal comparison instead yields a shell too small to enclose the Voyager trajectories, and violates the raw common-space identification with SS A.
+
+A further independent check is the lexical meaning of stellar circumference: NASA places even the closest non-solar star, Proxima Centauri, roughly 4.24 light-years (268,000 AU) away. All five calibrated B values are far smaller than that distance. A physically observed sphere containing the stellar bodies cannot have a radius of 2–60 AU. This refutes identifying those conditional B values as a real star-containing boundary. Strictly, the native astronomical geometry is geocentric and the modern heliocentric distances are different frames; 1 AU offsets do not cure the orders-of-magnitude mismatch.
+
+## 5. Voyager conclusion and what would establish folding
+
+NASA Voyager 1 and 2 have crossed the heliopause (2012 and 2018). The prior saved sun-relative snapshot is about 172.812 AU and 144.883 AU. Both are beyond every diagnostic B in the table. The physical observation is crossing a boundary of solar-wind-dominated plasma; it is not an observation of a limit of sunlight, a stellar sphere, Lokāloka, Ākāśakakṣā or a Brahmāṇḍa shell. The spacecraft crossed in their own existing trajectories without a carrier change. No measurements in this audit establish an absolute four-boundary mapping.
+
+| Question | Result |
+| --- | --- |
+| Is there a Sanskrit-defined common physical yojana covering both texts' entire models? | No demonstrated common physical calibration; Vāyu links its own metrology to its cosmic distance sequence. |
+| Is the near-30 factor independently reproducible? | Yes, 29.1104356218 from solar/lunar model vs physical distance ratios. |
+| Is it a physical folding operation? | No evidence; the equal daily linear-distance convention explains the arithmetic mismatch. |
+| Does SS independently measure the true sky/egg radius? | No; it computes a cumulative equal-path circumference. Bhāskara explicitly distinguishes the uncertain egg size. |
+| Can Voyager placement relative to our frozen hierarchy be confirmed? | Only conditional positions within chosen mappings; physically confirmed heliopause crossing only. |
+| What could establish a folding map? | A primary-text or early commentarial transform defining which radial coordinate changes, in which direction, with what factor and center; at least two independent physical anchors that agree; an out-of-sample boundary prediction. No such map has yet been found. |
+
+Modern sources: [NASA Voyager 2 heliopause announcement (also Voyager 1)](https://science.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-2-probe-enters-interstellar-space/); [NASA Voyager sun-relative status table](https://science.nasa.gov/specials/apps/voyager-vital-signs/table/); [NASA Sun facts and Proxima Centauri distance](https://science.nasa.gov/sun/facts/).
+
+The conclusion is deliberately narrow: the native four-boundary hierarchy remains frozen, and the near-30 discrepancy now has an independent numerical and commentarial explanation. An absolute, physically verified folding rule remains unresolved. No new coordinates have been frozen and no prior section has been replaced.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
