@@ -67,6 +67,12 @@ The spider analogy names emission and drawing back. Aṅgiras teaches Śaunaka a
 
 Sequence from ātman through space, wind, fire, water and earth to plant, food and person. Do not read the five bhūtas as five chemical elements, particles, or chronological epochs of the standard cosmological model.
 
+**Subāla Upaniṣad, dissolution passage (section 2 in traditional commentary; verse 4 in the linked witness)** · [Original Sanskrit](https://sa.wikisource.org/wiki/सुबालोपनिषत्)
+
+> सोऽन्ते वैश्वानरो भूत्वा सन्दग्ध्वा सर्वाणि भूतानि पृथिव्यप्सु प्रलीयत आपस्तेजसि प्रलीयन्ते तेजो वायौ विलीयते वायुराकाशे विलीयत आकाशमिन्द्रियेष्विन्द्रियाणि तन्मात्रेषु तन्मात्राणि भूतादौ विलीयन्ते भूतादिर्महति विलीयते महानव्यक्ते विलीयतेऽव्यक्तमक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति परस्तान्न सन्नासन्न सदसदित्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ ४ ॥
+
+This directly describes a reverse chain: earthy constituents, water, fire, air, space, senses, subtle qualities, bhūtādi, mahat, unmanifest, akṣara, tamas, and the supreme divine ground. The sense-to-tanmātra order must be retained; do not forcibly harmonize all lists. Rāmānuja explicitly cites this passage on Gītā 9.7.
+
 **Manusmṛti 1.52, 54, 57** · [GRETIL Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm)
 
 > यदा स देवो जागर्ति तदेवं चेष्टते जगत् । यदा स्वपिति शान्तात्मा तदा सर्वं निमीलति ॥ ५२ ॥
@@ -483,7 +489,77 @@ Liṅga Purāṇa 1.4.50–56 explicitly ties dissolution to guṇa-equilibrium 
 
 > नैमित्तिकश्च कथितः प्रतिसर्गस्ततः परम् । प्राकृतः प्रलयश्चोर्द्ध्वं सबीजो योग एव च ॥ ४६.११८ ॥
 
-This colophon-style retrospective list separates Naimittika and Prākṛtika. Different online chapter numbering is evident; the exact detailed Prākṛtika chapter remains to be collated against a print witness. Vāyu 6, Brahmāṇḍa 1.5, Matsya 247 and Liṅga 1.4 provide restoration narratives; these are independent textual witnesses but may share literary tradition. Their one-thousand-yuga context is not itself a full Brahmā lifespan.
+This retrospective list separates Naimittika and Prākṛtika. The detailed account is independently located in Kūrma II.44 in the GRETIL witness, whose chapter/verse numbering differs from other editions. Vāyu 6, Brahmāṇḍa 1.5, Matsya 247 and Liṅga 1.4 provide restoration narratives; the witnesses may share literary tradition. Their one-thousand-yuga context is not itself a full Brahmā lifespan.
+
+**Kūrma Purāṇa II.44.1–3, 14–22, 25–27** · [GRETIL original](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) (Devanāgarī transliteration; [parallel witness](https://library.livingbliss.org/puranas/kurma/2-44) numbers these one lower)
+
+> अतः परं प्रवक्ष्यामि प्रतिसर्गमनुत्तमम् । प्राकृतं हि समासेन शृणुध्वं गदतो मम ॥ १ ॥
+>
+> गते परार्धद्वितये कालो लोकप्रकालनः । कालाग्निर्भस्मसात्कर्तुं करोति निकिलं मतिम् ॥ २ ॥
+>
+> स्वात्मन्यात्मानमावेश्य भूत्वा देवो महेश्वरः । दहेदशेषं ब्रह्माण्डं सदेवासुरमानुषम् ॥ ३ ॥
+>
+> संस्थितेष्वथ देवेषु ब्रह्मविष्णुपिनाकिषु । गुणैरशेषैः पृथिवी विलयं याति वारिषु ॥ १४ ॥
+>
+> स वारितत्त्वं सगुणं ग्रसते हव्यवाहनः । तेजस्तु गुणसंयुक्तं वायौ संयाति संक्षयम् ॥ १५ ॥
+>
+> आकाशे सगुणो वायुः प्रलयं याति विश्वभृत् । भूतादौ च तथाकाशं लीयते गुणसंयुतम् ॥ १६ ॥
+>
+> इन्द्रियाणि च सर्वाणि तैजसे यान्ति संक्षयम् । वैकारिके देवगणाः प्रलयं यान्ति सत्तमाः ॥ १७ ॥
+>
+> वैकारिकस्तैजसश्च भूतादिश्चेति सत्तमाः । त्रिविधोऽयमहङ्कारो महति प्रलयं व्रजेत् ॥ १८ ॥
+>
+> महान्तमेभिः सहितं ब्रह्माणमतितेजसम् । अव्यक्तं जगतो योनिः संहरेदेकमव्ययम् ॥ १९ ॥
+>
+> एवं संहृत्य भूतानि तत्त्वानि च महेश्वरः । वियोजयति चान्योन्यं प्रधानं पुरुषं परम् ॥ २० ॥
+>
+> प्रधानपुंसोरजयोरेष संहार ईरितः । महेश्वरेच्छाजनितो न स्वयं विद्यते लयः ॥ २१ ॥
+>
+> गुणसाम्यं तदव्यक्तं प्रकृतिः परिगीयते । प्रधानं जगतो योनिर्मायातत्त्वमचेतनम् ॥ २२ ॥
+>
+> योगिनामथ सर्वेषां ज्ञानविन्यस्तचेतसाम् । आत्यन्तिकं चैव लयं विदधातीह शङ्करः ॥ २५ ॥
+>
+> इत्येष भगवान् रुद्रः संहारं कुरुते वशी । स्थापिका मोहनी शक्तिर्नारायण इति श्रुतिः ॥ २६ ॥
+>
+> हिरण्यगर्भा भगवान् जगत् सदसदात्मकम् । सृजेदशेषं प्रकृतेस्तन्मयः पञ्चविंशकः ॥ २७ ॥
+
+The answer to listeners follows the periodic dissolution narrative in II.43: both parārdhas must end. Kūrma preserves the distinct Śaiva account of agency, explicitly describes separation of pradhāna and puruṣa, and the same passage names Ātyantika as a different laya for yogins. The Sanskrit source is electronically verified; print-collation remains pending.
+
+**Garuḍa Purāṇa 1.224.6–7, 9–12** · [Original Sanskrit witness](https://eternalraga.com/en/scriptures/puranas/garuda-purana/1/224)
+
+> सुप्त्वा वर्षसहस्रं स जगद्भूयोऽसृजद्धरिः । अथ प्राकृतिकं वक्ष्ये प्रलयं शृणु शौनक ॥ ६ ॥
+>
+> पूर्णे संवत्सरशते संहृत्य सकलं जगत् । ब्रह्माणं न्यस्य देहे हि मुक्तो योगबलैर्हरिः ॥ ७ ॥
+>
+> अन्तर्गतेन तोयेन भिन्नमण्डं जगत्पतेः । पूर्णे ब्रह्मायुषि गते भिद्यतेऽम्भसि लीयते ॥ ९ ॥
+>
+> एवं सा जगदाधारा तोये चोर्वो प्रलीयते । आपस्तेजसि लीयन्ते तेजो वायौ प्रलीयते ॥ १० ॥
+>
+> वायुः खे खञ्च भूतादौ विशते च तदा महान् । महान्प्रपद्यतेऽव्यक्तं प्रकृतिः पुरुषे परे ॥ ११ ॥
+>
+> शतवर्षं हरिः शेते सृजत्यथ दिनगमे । अव्यक्तादिक्रमेणैव व्यक्तीभूतं चराचरम् ॥ १२ ॥
+
+Sūta addresses Śaunaka. The first section describes Naimittika and 6 shifts to Prākṛtika; 9 explicitly says full Brahmā-life, 12 explicitly describes new manifestation from avyakta after repose. Garuḍa's years language is not automatically a terrestrial conversion; the text supplies no modern scale factor or radiation prediction. This is an additional direct witness of renewed creation after elemental dissolution.
+
+**Agni Purāṇa 368.1–3, 15, 17–18 and 24–25** · [Devanāgarī witness](https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_३६८); [GRETIL chapter 367](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/agp_bi_u.htm)
+
+> चतुर्विधस्तु प्रलयो नित्यो यः प्राणिनां लयः । सदा विनाशो जातानां ब्राह्मो नैमित्तिको लयः ॥ १ ॥
+>
+> चतुर्युगसहस्रान्ते प्राकृतः प्राकृतो लयः । लय आत्यन्तिको ज्ञानादात्मनः परमात्मनि ॥ २ ॥
+>
+> नैमित्तिकस्य कल्पान्ते वक्ष्ये रूपं लयस्य ते । चतुर्युगसहस्रान्ते क्षीणप्राये महीतले ॥ ३ ॥
+>
+> कल्पं शेते प्रबुद्धोऽथ ब्रह्मरूपी सृजत्यसौ । द्विपरार्धं ततो व्यक्तं प्रकृतौ लीयते द्विज ॥ १५ ॥
+>
+> परार्धं द्विगुणं यत्तु प्राकृतः प्रलयः स्मृतः । अनावृष्ट्याग्निसम्पर्कात् कृते संज्वलने द्विज ॥ १७ ॥
+>
+> महदादेर्विकारस्य विशेषान्तस्य संक्षये । कृष्णेच्छाकारिते तस्मिन् सम्प्राप्ते प्रतिसञ्चरे ॥ १८ ॥
+>
+> भूमिर्याति लयञ्चाप्सु आपो ज्योतिषि तद्व्रजेत् । वायौ वायुश्च खे खञ्च अहङ्कारे लयं स च ॥ २४ ॥
+>
+> महत्तत्त्वे महान्तञ्च प्रकृतिर्ग्रसते द्विज । व्यक्ताव्यक्ता च प्रकृतिर्व्यक्तस्याव्यक्तके लयः ॥ २५ ॥
+
+**Contradiction retained:** 367.2 in GRETIL (368.2 in Wikisource) places the wording “prākṛtaḥ prākṛto layaḥ” after a thousand caturyugas, whereas 15 and 17 explicitly distinguish the kalpa-restoration and full two-parārdha Prākṛta dissolution. Both electronic witnesses contain the conflicting opening reading; the GRETIL spelling is used above where the Devanāgarī witness has apparent typographical defects. The internal context favors the two-parārdha distinction but a critical edition/manuscript investigation is required. We neither silently repair the contradictory line nor adjust the frozen chronology.
 
 ## 7. Classical commentaries — separately attributed
 
@@ -525,7 +601,25 @@ These are ontological interpretations, not laboratory evidence of conservation o
 
 [Commentary edition](https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=42). Raṅganātha explains subtracting the creation interval for use in planetary computation, and cites the destruction of the planetary circle at the end of Brahmā's day. This is evidence against automatically projecting uninterrupted *Siddhāntic planetary calculation* through the night, not an independently dated cessation of Earth's physical rotation.
 
-**Commentary boundary:** direct Sanskrit snippets above were checked in the archived source register or the indicated electronic commentary witness. Rāmānuja, Śaṅkara, Madhusūdana and other Gītā commentators' complete original Sanskrit glosses, Sāyaṇa's complete Vedic glosses, and uncollated Purāṇic commentaries remain a separate edition-level research task. No argument from an unavailable commentary is included.
+**Śaṅkara, Gītābhāṣya 9.7** · [Original Sanskrit](https://sanskritdocuments.org/doc_giitaa/gItAshAMkarabhAShya.html)
+
+> सर्वभूतानि कौन्तेय प्रकृतिं त्रिगुणात्मिकाम् अपरां निकृष्टां यान्ति मामिकां मदीयां कल्पक्षये प्रलयकाले ।
+
+He explains kalpakṣaya as the time of dissolution and prakṛti as triguṇātmikā, and explains new creation as producing beings pūrvavat (as before).
+
+**Rāmānuja, Gītābhāṣya 9.7–8** · [GRETIL original](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/ramgbhpu.htm), Devanāgarī transliteration
+
+> स्थावरजङ्गमात्मकानि सर्वाणि भूतानि, मामिकां मच्छरीरभूतां, प्रकृतिं तमःशब्दवाच्यां नामरूपविभागानर्हां, कल्पक्षये चतुर्मुखावसानसमये मत्सङ्कल्पाद् यान्ति; तान्येव भूतानि कल्पादौ पुनर्विसृजाम्यहम् ।
+
+Rāmānuja specifically says *caturmukhāvasānasamaye* — at the end of the four-faced Brahmā — and brings Manu 1.5 onward and Subāla Upaniṣad into his explanation. His 9.8 describes repeated manifestation from his own transformable prakṛti. This is strong commentarial evidence that Gītā 9.7 can refer to the **full** lifetime dissolution; it should not be limited to the ordinary day/night simply because 8.17–19 discusses that scale. This is a textually grounded interpretive distinction, not a new numerical constraint.
+
+**Rāmānuja, Śrībhāṣya, Prakṛtyadhikaraṇa** · [Sanskrit commentary collection](https://vishvasa.github.io/rAmAnujIyam/tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/sarva-prastutiH/1_samanvayaH/4_chAyAnusArI/34_prakRtyadhikaraNam/)
+
+> अत्र मृत्यु-शब्देन परम-सूक्ष्मम् अचिद्-वस्तु तमश्-शब्द-वाच्यम् अभिधीयते ।
+
+This expressly identifies the Subāla usage with an extremely subtle non-conscious causal state called tamas. It is not a physical vacuum or dark matter.
+
+**Commentary boundary:** direct Sanskrit snippets above were checked in the archived source register or the indicated electronic commentary witness. Complete edition-level comparison of Madhusūdana and other Gītā commentators, Sāyaṇa's Vedic glosses, and uncollated Purāṇic commentaries remains pending. No argument from an unavailable commentary is included.
 
 ## 8. Frozen clock — reproduce, do not re-fit
 
@@ -622,16 +716,16 @@ Do not identify *tapas* with inflation, *avyakta* with the quantum vacuum, *gu�
 | Source unit | Speaker → listener / question | Context before and after / genre | Scope and recurrence / commentary / contradiction |
 |---|---|---|---|
 | RV 10.129, 10.190 | Seer hymn; no narrative interlocutor specified; origin question | Separate hymns, inquiry and cosmogony | Yathāpūrvam suggests a pattern; no scale or numeric period; Vedic commentary collation pending; 10.129 ends with epistemic uncertainty |
-| Muṇḍaka 1.1.7; Taittirīya 2.1.1 | Aṅgiras → Śaunaka (Muṇḍaka); instruction in Brahman knowledge (Taittirīya) | Analogy and emanation teaching | No period; distinct accounts; full bhāṣya collation pending |
+| Muṇḍaka 1.1.7; Taittirīya 2.1.1; Subāla dissolution passage | Aṅgiras → Śaunaka (Muṇḍaka); instruction in Brahman knowledge (Taittirīya) | Analogy, emanation and explicit reverse chain | No period; distinct accounts; full bhāṣya collation pending |
 | Manu 1.52–57 | Manu → sages; origin and dharma preface | Waking/sleeping metaphor followed by transmission | Recurrent but no duration in these verses; original Medhātithi/Kullūka glosses pending |
-| Gītā 8.17–20; 9.7–8 | Kṛṣṇa → Arjuna; imperishable and cosmic operation | 8.20 distinguishes enduring unmanifest, 9.9 follows with non-attachment | Recurring manifestation; not necessarily Prākṛtika; complete traditional Gītā glosses pending |
+| Gītā 8.17–20; 9.7–8 | Kṛṣṇa → Arjuna; imperishable and cosmic operation | 8.20 distinguishes enduring unmanifest, 9.9 follows with non-attachment | Recurring manifestation; Śaṅkara glosses dissolution generally, Rāmānuja explicitly end of Brahmā's life at 9.7 |
 | Viṣṇu 1.2; 6.3–4 | Parāśara → Maitreya; what is cause, duration and type? | Three discrete withdrawals; 6.4 passes from periodic to elemental then liberation | Full causal withdrawal at two parārdhas; Viṣṇucitta; 6.4.49 figurative higher day/night; no physical metric |
 | Bhāgavata 12.4; 3.26 | Śuka → Parīkṣit / Kapila → Devahūti; time and liberation | 12.4 distinguishes four types; 3.26 enumerates tattvas | Śrīdhara, Viśvanātha, Jīva excerpts; no literal void or geological timestamp; individual liberation distinct |
 | Bhāgavata 3.8 and 3.11; Vāyu 6; Brahmāṇḍa 1.5; Matsya 247; Liṅga 1.4 | Purāṇic narrative; Maitreya–Vidura for Bhāgavata; respective narrators of restoration | In situ revival/Varāha, emergence of cosmic order | Day/night context and prior creation; Liṅga 1.4.50–56 expressly describes guṇa equilibrium; complete parallel commentarial manuscripts not collated |
-| Kūrma II.46.118 | Retrospective contents summary | Separate Prākṛtika and Naimittika | Classification attested; detailed chapter numbering/printed text unresolved |
+| Kūrma II.44 and II.46.118; Garuḍa 1.224; Agni 367/368 | Kūrma speaking to listeners; Sūta to Śaunaka; Agni's exposition | Elemental sequence separated from the periodic account; Kūrma summary reiterates distinction | Two-parārdha duration in Kūrma and Agni; full Brahmā-life and recreation in Garuḍa; Agni 367/368.2 conflicts with 15/17; editions not fully collated |
 | Sūrya Siddhānta 1.15–24, 1.45–47 | Astronomical instructional dialogue; time reckoning | Clock then planetary arithmetic | Raṅganātha ties B to calculation of motions; freezes A and B, not a geological proof |
 
-Coverage status: core originals checked in this addendum or carried verbatim from the existing frozen corpus (Ṛgveda, two Upaniṣadic witnesses, Manu, Bhagavad Gītā, Viṣṇu, Bhāgavata, Liṅga, Matsya, Vāyu, Brahmāṇḍa, Kūrma summary and Sūrya Siddhānta). The existing 782-record register also surveys Atharvaveda, Taittirīya Saṃhitā and Brāhmaṇa, Śatapatha Brāhmaṇa and Āryabhaṭīya; no new Prākṛtika-specific conclusion is asserted from them here. Full edition-level review of other relevant Purāṇas (Brahma, Padma, Śiva, Nārada, Mārkaṇḍeya, Agni, Bhaviṣya, Brahmavaivarta, Varāha, Skanda, Vāmana, Garuḍa as applicable), Mahābhārata Mokṣadharma, Rāmāyaṇa, other Upaniṣads, and additional original commentaries remains pending. The 18-Purāṇa list differs by tradition. Date or chronology claims cannot be upgraded merely because additional texts mention creation.
+Coverage status: core originals checked in this addendum or carried verbatim from the existing frozen corpus (Ṛgveda, three Upaniṣadic witnesses, Manu, Bhagavad Gītā, Viṣṇu, Bhāgavata, Liṅga, Matsya, Vāyu, Brahmāṇḍa, Kūrma, Garuḍa, Agni and Sūrya Siddhānta). The existing 782-record register also surveys Atharvaveda, Taittirīya Saṃhitā and Brāhmaṇa, Śatapatha Brāhmaṇa and Āryabhaṭīya; no new Prākṛtika-specific conclusion is asserted from them here. Full edition-level review of other relevant Purāṇas (Brahma, Padma, Śiva, Nārada, Mārkaṇḍeya, Bhaviṣya, Brahmavaivarta, Varāha, Skanda, Vāmana as applicable), Mahābhārata Mokṣadharma, Rāmāyaṇa, other Upaniṣads, and additional original commentaries remains pending. The 18-Purāṇa list differs by tradition. Date or chronology claims cannot be upgraded merely because additional texts mention creation.
 
 ## 12. Research conclusion and reproducibility
 
