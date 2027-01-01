@@ -40,6 +40,7 @@ These five focused chapters bring the source passages and the two research chain
 - [The 30-fold and 365-fold tests: calendar, geometry and independent heliopause mapping](index.html#folding-30-365-voyager)
 - [Frozen four-boundary hierarchy: order-constrained folding and Voyager placement](index.html#frozen-order-voyager-placement)
 - [Independent absolute-scale audit: why the near-30 factor arises](index.html#absolute-scale-metrology)
+- [Text-defined spatial expansion: exact Lokāloka reconstruction and optical boundary test](index.html#text-defined-spatial-expansion)
 
 ## Evidence policy
 
@@ -3917,6 +3918,129 @@ NASA Voyager 1 and 2 have crossed the heliopause (2012 and 2018). The prior save
 Modern sources: [NASA Voyager 2 heliopause announcement (also Voyager 1)](https://science.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-2-probe-enters-interstellar-space/); [NASA Voyager sun-relative status table](https://science.nasa.gov/specials/apps/voyager-vital-signs/table/); [NASA Sun facts and Proxima Centauri distance](https://science.nasa.gov/sun/facts/).
 
 The conclusion is deliberately narrow: the native four-boundary hierarchy remains frozen, and the near-30 discrepancy now has an independent numerical and commentarial explanation. An absolute, physically verified folding rule remains unresolved. No new coordinates have been frozen and no prior section has been replaced.
+
+# Text-defined spatial expansion: exact Lokāloka reconstruction and optical boundary test
+
+31 December 2026 — This follow-up preserves the frozen project order **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell** and all existing source-native radii, conversions and variants. It separates genuine textual spatial-expansion rules from a proposed cross-system physical folding operation. No fitting to Voyager crossing distances has been performed.
+
+## 1. A genuine spatial rule: doubling the widths of island–ocean pairs
+
+Bhāgavata 5.20.2 describes Jambūdvīpa and its equal-width salt ocean, and Plakṣa as twice the latter breadth (द्विगुणविशालेन). 5.20.7 continues with Śālmala; 5.20.13 with Kuśa; 5.20.18 with Krauñca; 5.20.24 specifies Śāka at 32 lakṣas; 5.20.29 gives Puṣkara twice that measure, with a same-width sweet-water ocean:
+
+> पुष्करद्वीपस्ततो द्विगुणायामः
+
+The following verse 5.20.30 locates Mānasottara inside Puṣkara, separating its inner and outer varṣas (तद्द्वीपमध्ये मानसोत्तरनामैकः). This is a genuine spatial geometric progression, in the **breadth of successive annuli**, not successive doublings of accumulated radius or a transport transformation. Six doublings from Jambū to Puṣkara yield 64 times the initial breadth. The ocean widths equal their associated island widths.
+
+The base 100,000 yojanas can be recovered backwards from the unambiguous Śāka value at 5.20.24 (द्वात्रिंशल्लक्षयोजनायामः = 3,200,000) divided by 2⁵. This resolves the numerical convention for this reconstruction without assuming the sometimes-variable standalone value of niyuta in 5.16.5. In fact the linked 5.16.5 witness's English glossary gives one million while the explicit doubling sequence and Śāka reading require one hundred thousand. We use the latter with the commentarial check below; the lexical/gloss variant is retained, not silently corrected in earlier sections.
+
+Let d = 100,000 yojanas. Adopt a central circular Jambū with diameter d (central radius d/2), and annular widths d·2ⁱ for islands i=1…6, and d·2ⁱ for each paired ocean including i=0. The radius at the end of each ocean is rᵢ = 2d(2ⁱ⁺¹ − 1) − d/2. These assumptions are independently checked against Viśvanātha's explicit distances; they are a horizontal reconstruction, not a claim that the seven annuli are observed astronomical surfaces.
+
+| Island i | Island breadth (yoj) | Inner radius (yoj) | Island outer radius (yoj) | Paired ocean outer radius (yoj) |
+| --- | ---: | ---: | ---: | ---: |
+| Jambū | 100,000 | 0 | 50,000 | 150,000 |
+| Plakṣa | 200,000 | 150,000 | 350,000 | 550,000 |
+| Śālmala | 400,000 | 550,000 | 950,000 | 1,350,000 |
+| Kuśa | 800,000 | 1,350,000 | 2,150,000 | 2,950,000 |
+| Krauñca | 1,600,000 | 2,950,000 | 4,550,000 | 6,150,000 |
+| Śāka | 3,200,000 | 6,150,000 | 9,350,000 | 12,550,000 |
+| Puṣkara | 6,400,000 | 12,550,000 | 18,950,000 | 25,350,000 |
+
+Primary Sanskrit: [5.16.5](https://vedabase.io/en/library/sb/5/16/5/); [5.20.2](https://vedabase.io/en/library/sb/5/20/2/); [5.20.7](https://vedabase.io/en/library/sb/5/20/7/); [5.20.13](https://vedabase.io/en/library/sb/5/20/13/); [5.20.18](https://vedabase.io/en/library/sb/5/20/18/); [5.20.24](https://vedabase.io/en/library/sb/5/20/24/); [5.20.29](https://vedabase.io/en/library/sb/5/20/29/); [5.20.30](https://vedabase.io/en/library/sb/5/20/30/). The words are Sanskrit source excerpts, not an attribution of modern physics to the commentators.
+
+## 2. Exact reconstruction of the frozen Lokāloka coordinate
+
+Bhāgavata 5.20.34–35 places Lokāloka outside the last sweet-water ocean and describes the outer land extent via the Meru–Mānasottara interval:
+
+> यावन्मानसोत्तरमेर्वोरन्तरं तावती भूमिः
+
+Using the geometry above:
+
+- Meru → start of Puṣkara = 12,550,000 yojanas.
+- Puṣkara half-width = 3,200,000 yojanas.
+- Meru → centre of Mānasottara = 15,750,000 yojanas = 157.5d.
+- Mānasottara → end of sweet-water ocean = 3,200,000 + 6,400,000 = 9,600,000 yojanas.
+- Meru → end of sweet-water ocean = 25,350,000 yojanas = 253.5d.
+- Adding an exterior tract equal to the Meru–Mānasottara interval gives 25,350,000 + 15,750,000 = **41,100,000 yojanas = 411d**.
+
+This calculation uses only the root-text dimensions and can be compared with the explicitly recorded Sanskrit Sārārthadarśinī of Viśvanātha Cakravartī ad 5.20.38. In the accessible romanized witness, the phrases sārdha-sapta-pañcāśal-lakṣottara-koṭi-yojana-pramāṇam and ṣaṇ-ṇavati-lakṣa-yojana-pramāṇam give exactly 15.75 and 9.6 million yojanas. He then gives the golden land as another 15.75 million and the Meru–Lokāloka interval as 41.1 million. His reading treats the exterior tract in the foregoing arithmetic accordingly. This is not an independent second ancient observational dataset: it is an exact internal derivation and agreement with a traditional explanatory reconstruction. The transcription's anomalous duplicated syllable in the 41.1-million phrase is preserved in the earlier source ledger; the arithmetic independently resolves the intended value.
+
+His remaining numbers likewise close:
+
+| Retained radial boundary or extent | Derivation | Yojanas |
+| --- | --- | ---: |
+| Lokāloka inner edge | 411d | 41,100,000 |
+| Mountain breadth | 50 koṭi / 4 | 125,000,000 |
+| Lokāloka outer edge | inner edge + mountain breadth | 166,100,000 |
+| Aloka breadth (commentarial reading) | 2 × 41,100,000 | 82,200,000 |
+| Aloka outer edge | 166,100,000 + 82,200,000 | 248,300,000 |
+| Brahmāṇḍa shell (frozen adopted radius) | BhP 5.20.43, Sun–egg interval | 250,000,000 |
+| Remaining diagnostic interval | 250,000,000 − 248,300,000 | 1,700,000 |
+
+The last 1.7-million figure agrees with Viśvanātha's expressed sapta-daśa-lakṣa-yojanāvakāśe. His geometric explanation makes a clearance beyond the terrestrial extent meaningful; the full diameter of the terrestrial extent is 496,600,000, and the egg diameter in his interpretation is 500,000,000. His own commentarial variant is specifically being reproduced; alternative readings of the 5.20.38 quarter measure and 5.20.42 Aloka extent remain in the earlier ledger. The horizontal Meru-based radius and Sun-to-egg radial interval are compared in this diagnostic projection as before, not made identical by assumption in physical space.
+
+Sources: [5.20.34](https://vedabase.io/en/library/sb/5/20/34/), [5.20.35](https://vedabase.io/en/library/sb/5/20/35/), [Viśvanātha's original Sanskrit commentary, romanized in the Hindi edition at 5.20.38](https://vedabase.cc/hi/sb/5/20/38), [5.20.42](https://vedabase.io/en/library/sb/5/20/42/), [5.20.43](https://vedabase.io/en/library/sb/5/20/43/).
+
+## 3. The striking Bhakakṣā–Lokāloka proximity is reproduced, but not a physical identification
+
+The independent Siddhāntic construction (SS 12.80–82, frozen C=2√10 R) gives B = 60 × 4,331,500.2/(2√10) = 41,092,218.9524246 yojanas. The Purāṇic ring-width construction above gives Lᵢ = 41,100,000 yojanas. Their difference is only 7,781.0475754 yojanas, or 0.018932% of Lᵢ. Unlike choosing a yojana conversion to fit Voyager, this closeness is in the two unaltered source-number constructions.
+
+However, SS B is a geocentric stellar circumference converted to radius; the Purāṇic Lᵢ is a horizontal Meru-centred edge. The closeness has no established statistical significance or justified common physical origin. It is the existing numerical near-coincidence, now independently reproduced by the textual recurrence; it does not establish that the same metric or region was intended.
+
+A separate internal consistency check uses the solar road: BhP 5.20.30 and 5.21.13 expressly place the solar circuit on Mānasottara, but the stated circumference in 5.21.7 is 95,100,000 yojanas. For R_M = 15.75 million, 2πR_M = 98,960,168.588, while the frozen SS conversion 2√10 R_M = 99,611,746.295. The stated Purāṇic circumference is 3.90073% and 4.52933% below those respective geometrical estimates. Neither value changes the earlier audited solar-motion rates. This discrepancy rules out asserting exact consistency under either circular conversion, and warns against mixing the texts' distinct circuits, periods and centres.
+
+For an independent, deliberately hypothetical out-of-sample test, anchor both native solar radii to modern 1 AU without changing any native coordinates. This uses different scale factors: α = 1 AU/native SS solar radius and β = 1 AU/native Purāṇic Mānasottara radius after the same initial working conversion. Their ratio k = β/α = 684,870.3158737434 / 15,750,000 = 0.04348382958. The resulting diagnostic radii would be SS B=60 AU, Purāṇic Lᵢ=2.609524 AU, Lₒ=10.546032 AU, A=4.32 billion AU, P=15.873016 AU. The adopted four-boundary order fails at both B/L and A/P. The two circuits have different native astronomical descriptions, so this is a rejection of their proposed homologous 1-AU physical identification, not a new model. [BhP 5.21.7](https://vedabase.io/en/library/sb/5/21/7/), [5.21.13](https://vedabase.io/en/library/sb/5/21/13/), [SS 12](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/).
+
+## 4. Where genuine doubling and tenfold rules act
+
+Bṛhadāraṇyaka 3.3.2 uses द्विस्तावत् twice in successive regions, with Śaṅkara explaining the solar chariot and the narrow cosmic aperture, as retained in the Vedic gateway chapter. The two doublings apply to the surrounding earth and ocean extents, not 24 repeated doublings of an SS radial coordinate. The island pair widths undergo six explicit doublings; their accumulated radius is a sum of widths, not a simple power of two. These distinct spatial rules must not be conflated.
+
+Bhāgavata 3.26.52 is particularly explicit about elemental layers outside the egg:
+
+> एतदण्डं विशेषाख्यं क्रमवृद्धैर्दशोत्तरैः ।
+> तोयादिभिः परिवृतं प्रधानेनावृतैर्बहिः ।
+
+The decisive terms are क्रमवृद्धैः (successive increase), परिवृतम् (enclosed), and बहिः (outside). Viṣṇu Purāṇa 1.2.59–60 and 2.7.22–26 have the same exterior-enclosure organization, including pradhāna as the encompassing unmanifest principle. The original Sanskrit Yatīndramatadīpikā section 69, with Aṇṇaṅgarācārya's commentary, is an additional explicit interpretive witness: the egg including its shell is followed by water, its tenfold extent, then fire tenfold again (साण्डकटाह ब्रह्माण्डप्रमाणाद्दशगुणप्रमाणं जलावरणम्). He counts the Earth-shell with the five subsequent elemental/causal categories and mahat as seven coverings, with avyakta described as unlimited, rather than granting an arbitrary number of finite multipliers to the inner sky. This is a later traditional commentary, not a date-specific early Purāṇic witness.
+
+The previously derived uniform two-source required interval is 11,834,559.058298284 < k < 17,812,400.74999742 (the optional Aloka-inside-A upper bound is 11,915,585.036546802). Comparisons below are stress tests of transferring each operation to that interval, not proposed replacements for source-native coordinates.
+
+| Candidate borrowed operation | Numerical factor | Passes strict interval? | Textual applicability |
+| --- | ---: | --- | --- |
+| Two successive Upaniṣadic doublings | 4 | No | Surrounding extents only |
+| Six island-width doublings | 64 | No | Annular widths only |
+| Six finite tenfold factors outside the Earth-shell | 1,000,000 | No | External covers |
+| Even allowing seven tenfold factors | 10,000,000 | No | Not licensed as an inner scaling |
+| Additive thicknesses 1+10+…+10⁷ | 11,111,111 | No | Generous alternative construction, not asserted textually |
+| Eight tenfold factors | 100,000,000 | No | Exceeds interval, no such finite chain established |
+| 2²⁴ | 16,777,216 | Yes (not optional Aloka constraint) | No text establishes 24 consecutive doublings here |
+
+Thus neither doubling nor tenfold enclosures supply the required physical map. Even a numerically admissible power is insufficient without independent justification of the exponent, which coordinate is transformed, and the domain where the operation acts. A continuous strictly increasing common radial change cannot reverse the native A/P ordering; an actual change would have to distinguish the two coordinate systems. Textual enlargement of regions is not a demonstration of spacetime curvature, a wormhole, Lorentz contraction or compactification.
+
+Sanskrit sources: [Bṛhadāraṇyaka 3.3.2](https://heritage.iitk.ac.in/BRU/3.3.2); [Śaṅkara bhāṣya, earlier verified witness](https://advaitasharada.sringeri.net/read/brihadaranyaka-bhashya/3/); [BhP 3.26.52](https://vedabase.io/en/library/sb/3/26/52/); [Viṣṇu Purāṇa GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) (1.2.59–60 and 2.7.22–26; earlier ledger); [Yatīndramatadīpikā, 69, Sanskrit commentary](https://vishvasa.github.io/rAmAnujIyam/tattvam/parichaya-sanxepAH/shrInivAsaH_yatIndra-mata-dIpikA/sarva-prastutiH/04_prakRtiH/17_bhUmer_adho-bhAgasya_vistAra-varNanam/).
+
+## 5. An independent optical falsification test, not merely Voyager position
+
+The hypothesis that there is a universal spherical solar-light cutoff near 60 AU or the approximately 120 AU Voyager heliopause crossings makes a testable prediction: ordinary reflected solar light from objects farther out should not be observable. In 2018 the Subaru Telescope obtained optical discovery images of **2018 AG37 (Farfarout)** at about **132 AU heliocentric distance**. Its optical reflected brightness was used to estimate its size. The 2021 peer-reviewed Subaru telescope review (Iye, Proceedings of the Japan Academy, Series B, section 7.6 and Fig. 44) and discoverer's image pairs document this observation.
+
+For illustration, incident solar flux at 132 AU from inverse-square dilution is 1/17,424 of that at 1 AU, or about 0.078 W/m² using an approximate 1-AU irradiance of 1,361 W/m². This is faint, not zero. The surveyed object is in a different direction from Voyager, so it does not by itself establish the local heliopause distance in its direction. It does disprove a universal spherical cutoff of ordinary sunlight at 60 or 120 AU. It is independent of metrological fitting and does not require identifying Farfarout with any Purāṇic realm.
+
+A second direct observation is that Voyager 1's UVS recorded diffuse Lyman-alpha emission across 90–130 AU between 2003 and 2014, including the post-heliopause interval. Katushkina et al. (2017) report an additional component whose origin is uncertain (hydrogen-layer scattering or external emission); it must not be presented as an unambiguous direct measurement of solar visible light outside the heliopause. Radio-frequency telemetry continuing from both spacecraft also directly establishes electromagnetic propagation across their traversed heliopause directions. NASA defines that boundary by solar-wind and interstellar-plasma interaction, not extinction of light.
+
+Sources: [Subaru telescope peer-reviewed review, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8403531/); [discovery team's Farfarout image pair](https://sites.google.com/carnegiescience.edu/sheppard/farfarout); [Carnegie Science discovery confirmation](https://carnegiescience.edu/news/solar-systems-most-distant-known-member-confirmed?field_divisions_departments_target_id_1=269); [Katushkina et al., JGR Space Physics, DOI 10.1002/2017JA024205](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017JA024205); [NASA Voyager interstellar science](https://science.nasa.gov/mission/voyager/interstellar-science/); [NASA Voyager fact sheet](https://science.nasa.gov/mission/voyager/fact-sheet/).
+
+## 6. Result and boundary status
+
+The confirmed new result is a complete seven-annulus reconstruction yielding exactly the already frozen 41.1-million-yojana Lokāloka inner radius, and the explicit scope of two genuine expansion rules. The 60-fold Bhakakṣā numerical radius remains nearly equal to that coordinate in native units. The 29.1104356 solar/lunar convention discrepancy from the preceding audit remains separate. Reproducing these arithmetic relationships does not establish a physical map.
+
+| Question | Result |
+| --- | --- |
+| Does Sanskrit have genuine spatial expansion rules? | Yes: doubling annulus widths, doubling surrounding extents, tenfold exterior elemental enclosures. |
+| Does the Bhāgavata annulus recurrence reproduce Viśvanātha? | Exactly: 15.75M, 25.35M, 41.1M, followed by the recorded outer coordinates. |
+| Is a cross-text radial folding map established? | No; distinct source geometries and physical calibrations still conflict. |
+| Is 60–120 AU a universal optical darkness boundary? | No: independent optical observation of reflected sunlight at 132 AU. |
+| Have Voyager 1 and 2 crossed the heliopause? | Yes, directions and times differ. |
+| Have they demonstrably crossed Lokāloka, Ākāśakakṣā or Brahmāṇḍa? | Not established. The conditional positions in the earlier chapter are not physical identifications. |
+
+The project topology and prior coordinates are unchanged. No physical portal size, new folding constant, or solar-system-to-galaxy identification is frozen.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
