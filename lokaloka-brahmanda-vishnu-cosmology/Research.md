@@ -45,6 +45,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Iterative closure audit: alternate expansion, perspective, Vāyu axle and scale tests](index.html#iterative-reference-closure)
 - [Remaining evidence: measurement, stations and folding](index.html#remaining-evidence-closure)
 - [Reference-plane transformations and Arjuna’s transport](index.html#reference-plane-travel-audit)
+- [Return-specific shortening and plasma evidence](index.html#return-shortcut-plasma-audit)
 
 ## Evidence policy
 
@@ -4651,6 +4652,167 @@ Source: [NASA in-space propulsion technology review](https://www.nasa.gov/smalls
 | Voyager's native label | Both spacecraft crossed the measured heliopause; no independently calibrated link to the four frozen layers |
 
 To move beyond the conditional result, identify a second independently observable common anchor besides solar orientation (parallax, angular extent with known physical size, range or light time), establish which source quantities are widths, radii, heights or projections, and obtain independent outward/return clock endpoints and route geometry. Fit any proposed transformation to those data before evaluating Voyager or the travel mechanism; do not infer the transformation only from a desired placement or desired journey duration. All numerical results above are reproducible from the displayed formulas, using c=299,792.458 km/s and a Julian year of 365.25 days. These inequalities reject assumptions in combination, not the Sanskrit narratives or theological claims. **The native coordinate register and its frozen order remain unchanged.**
+
+# Return-specific shortening, reference-frame invariants and mercury/plasma evidence
+
+1 January 2027 — Continuation of the joint reference-plane/travel test. The fixed order **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell**, every source-native coordinate and the previous experimental calibration remain unchanged. This chapter adds a located direct commentary on the return, a directional travel budget, an independent geometrical control from deśāntara, and a primary-text versus engineering audit of mercury-powered vimāna claims.
+
+## 1. Locate and collate the exact timing interpretation
+
+Harivaṃśa critical edition (CE) 104.6–7 and the Chitrashala-style received Viṣṇuparvan 2.114.6–7 ask about the shortened road and the rapid going-and-coming. The Sanskrit core is:
+
+> यच्च ते दीर्घमध्वानं संक्षिप्तं तत्कथं पुनः ।
+> कथं चाल्पेन कालेन कृतं तत्तद्गतागतम् ।
+
+New direct witness: Nīlakaṇṭha Caturdhara, Bhāratabhāvadīpa ad received 2.114.6, as reproduced in Sanskrit ITRANS by the Harivaṃśa edition with commentary at Dvaipayana.net:
+
+> आगमनकाले ।
+
+The digital ITRANS reads AgamanakAle. Literally, at the time of coming/arrival; in the narrative context of Arjuna recounting his journey back to Dvārakā, the gloss supports reading the particular compression as pertaining to the coming back. This is a qualified interpretation, not an exact numerical clock or a claim that the outward route necessarily remained uncompressed. CE 104.7 still asks about going and returning in a short period. The received 2.113.30 (CE 103.29) says yathāgatā nivṛttāḥ sma tathaiva: they returned the way they came. Thus the commentary is compatible with the same sequence of places being differently traversable or appearing shortened on the return; it does not assert distinct topological endpoints, a new carrier, or independent external clock readings. A stationary path in a reciprocal stationary geometry has the same light travel time each way; asymmetric speeds, opening/closing access, differing actual routes, or time-dependent geometry are separate hypotheses.
+
+| Event or operation | Received Viṣṇuparvan | CE cross-reference / interpretation |
+| --- | --- | --- |
+| Prior child emergency after midnight | 2.112.7, gate 'rdharātrasamaye | 102.7; before the final chariot departure |
+| Dāruka is dismounted; Arjuna is asked to drive | 2.112.28–30; sārathyaṃ kriyatām; north, udīcī | 102 final verses; Kṛṣṇa, brāhmaṇa and Arjuna on board |
+| Ocean granted route limited to Kṛṣṇa; waters stilled | 2.113.3–12 | 103.3–12; exclusion and access, not measured thrust |
+| Mountains grant vivara; progress is unimpeded | 2.113.17–19 | CE 103.17–19 and associated apparatus variants |
+| Seven islands and Lokāloka crossed | 2.113.20 | CE 103.19x1128, supplementary route reading; independent BhP 10.89.47 |
+| Horses stop at dense darkness; disc reveals pathway | 2.113.21–23 | CE 103.20–22; vehicle blockage then enabled access |
+| Kṛṣṇa alone enters luminosity; Arjuna remains on chariot | 2.113.26 | CE 103.25; no transfer of the entire party into the luminous body |
+| Kṛṣṇa returns after muhūrta with four children | 2.113.27 | CE 103.26; interval of absence in narrative, not verified Earth-frame duration |
+| Back the same way; Dvārakā before half-day | 2.113.30–31 | CE 103.29–30; no date-stamped elapsed time |
+| Specifically asks why the long road was shortened | 2.114.6, Nīlakaṇṭha: āgamanakāle | CE 104.6; return-specific gloss in received commentary |
+| Asks why total going and returning was quick | 2.114.7 | CE 104.7; no measured leg timing |
+
+The received branch's explicit Lokāloka wording and Nīlakaṇṭha's return gloss can be read together in that received textual witness, unlike mechanically grafting all CE apparatus variants into one manuscript. The received 2.114 does not add a measured yogaśakti speed or an engineered wormhole. The separate CE Ś1 *1135 variant remains registered independently.
+
+Sources: [Received HV 2.112 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_112.html); [2.113 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html); [2.114 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_114.html); [CE 103 and critical text](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103); [CE 104](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.104). The Chitrashala-style online edition is an electronic transcription; 2.113 commentator entry for 24 has a typographical chapter-number duplication. Direct facsimile collation of these glosses is still desirable.
+
+## 2. What the commentator says about the route and the luminous destination
+
+The same commentary at received 2.113.17 glosses vivara as a hidden place:
+
+> विवरं गूढस्थानम् ।
+
+At 2.113.26, the being entered by Kṛṣṇa is glossed as the well-known Lord:
+
+> तं प्रसिद्धमीश्वरम् ।
+
+At 2.114.10 Nīlakaṇṭha identifies the higher prakṛti:
+
+> सा महत्तत्त्वाख्या प्रकृतिः परा ।
+
+He goes on to distinguish consciousness and insentient nature and to explain realization as a means to liberation. His note on 2.114.8–9 relates the great luminosity to Mahat and Kṛṣṇa's manifestation. This is a commentarial metaphysical interpretation, not an identification of that radiance with solar photons, an electromagnetic motor or a measured black-hole region. The root 2.114.21–22 identifies Kṛṣṇa with units of time and knowledge; the commentator does not derive an operational rate of clock transformation. Arjuna's embodied journey with a vehicle is kept distinct from the liberation mentioned in the theological explanation.
+
+The previously identified Śrīdhara Svāmī gloss on BhP 10.89.50 takes the darkness as a product of prakṛti, not simply absence of light. That agrees with the narrative's unusual resistance to the horses without supplying density, charge or magnetic-field measurements. The received northern itinerary (Uttarakuru, Gandhamādana, seven mountains including Meru) and the BhP western itinerary remain distinct in direction. Traversing a closed spherical layer would obey the radial length bound regardless of heading, while a purely annular picture would require a specified vertical extent and a validated off-plane path. Neither reading supplies enough distances to solve a unique 3D route.
+
+Sources: [HV 2.113 and commentary](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html); [HV 2.114 and commentary](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_114.html); earlier BhP and Śrīdhara collation in this research.
+
+## 3. Independent folding control: the local-circumference transformation
+
+A second geometry-dependent transformation, distinct from optical disk projection, is attested in SS 1.60–65 (deśāntara), with Raṅganātha and Parameśvara. The root 1.60:
+
+> लम्बज्याघ्नस् त्रिजीवाप्तः स्फुटो भूपरिधिः स्वकः ।
+> तेन देशान्तराभ्यस्ता ग्रहभुक्तिर्विभाजिता ॥
+
+The local parallel circumference C_φ=C_eq cos φ, where φ is geographic latitude. For distance d measured along that parallel, the dimensionless fraction q=d/C_φ, local longitude difference Δλ=360°q, and clock offset Δt=60q ghaṭikās (24h mean day). In the example formula the daily motion of a planet is multiplied by q. Raṅganātha explains why the parallel circumference diminishes toward the poles while the same fraction of a full circuit yields the corresponding correction. Parameśvara identifies deśāntara as the arc of the local circle between the meridians. In SS 1.64–65 actual lunar-eclipse timing is compared with calculated timing to recover this offset, providing an independently observable reference rather than fitting a desired celestial radius.
+
+Āryabhaṭīya Golapāda 13 independently synchronizes sunrise at Laṅkā, sunset at Siddhapura, midday at Yamakoṭi and midnight at Romaka. Bhāskara I explicitly uses one quarter of the Earth circumference east/west of Laṅkā:
+
+> pūrvasyām bhūparidhicaturbhāge yamakoṭiḥ
+
+The quarter-turn corresponds to 15 ghaṭikās (6h), irrespective of the absolute circumference adopted. This is a second confirmed type of mathematical folding: a longitude/arc-to-clock transform or ratio equivalence. Different native length units cancel if the displacement and its own reference circumference are scaled together: (k d)/(k C)=d/C. No physical time dilation or actual compression of the terrestrial road is implied. A traveller who leaves and returns to the same meridian has zero net longitude correction; any intermediate local clock offsets cannot by themselves remove the external elapsed time. Applying the same logic to Bhakakṣā, Lokāloka and Ākāśakakṣā requires identifying their actual reference circles and a measured independent clock/angle, not assuming the equal dimensionless fraction supplies their absolute radii.
+
+| Transformation | Invariant or output | Independent control |
+| --- | --- | --- |
+| SS 4.3 optical projection | Ratio D/R; angular disk | Apparent diameters and eclipse foreground order |
+| SS 1.60–65 deśāntara | d/C_φ; longitude/time offset | Local latitude and same lunar-eclipse event |
+| Āryabhaṭīya Golapāda 13 | Quarter circumference, quarter day | Simultaneous solar rising/setting relations |
+| Physical radial shortcut | Actual path travel time with local causal speed | Independent time-of-flight, range, geometry and endpoints |
+
+Sources: [SS 1 with Raṅganātha and Parameśvara, especially 1.60 and 1.64–65](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/01/); [Āryabhaṭīya with Bhāskara I, Golapāda 13, passage 1769](https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya%21bhaskara1.1714-1813). This confirms the deśāntara lead recovered from the earlier user research without adopting a numerical conversion from an unverified separate file.
+
+## 4. Clock budget including dwell and possible unequal legs
+
+The received narrative's midnight and half-day references are two distinct calendar-clock markers. They are not exact timestamps in the same location nor a guaranteed same-date pair. Treat a continuous same-morning midnight-to-noon reading as an illustrative external T=12h ceiling; a proposed T=6h is a more stringent sensitivity case. The convention of a 24-minute nāḍikā makes two nāḍikās=one muhūrta=48 minutes (BhP 3.11.8); this is not proven to be a fixed measured interval in the Harivaṃśa episode. Conditional on Kṛṣṇa's absence consuming one 48-minute external muhūrta, T_move≤11.2h. Other preparation, retrieval and stops only decrease the residual budget if they are on the same clock. We intentionally ignore them for a generous bound. With c=299,792.458 km/s, 1 AU=149,597,870.7 km:
+
+| External clock assumption | Combined available light path (AU) | Equal-leg maximum one-way path (AU) |
+| --- | ---: | ---: |
+| 12h, no stops | 86.5723 | 43.2862 |
+| 12h, 48min absence | 80.8008 | 40.4004 |
+| 6h, 48min absence | 37.5147 | 18.7573 |
+
+Unequal journey legs require L_out + L_back ≤ c(T−t_dwell), if both use the same external clock in a flat static locally causal geometry. This only constrains their sum; it cannot reveal the individual leg lengths. If only the return is shortened and the outward path is ordinary, the outward leg itself must fit in the residual budget; even instantaneous return cannot fix a violation of that inequality.
+
+For the previous strict-order model with source-specific uniform scales, keep C_S=4,331,500.2, C_M=324,000, S=684,870.3158737434, A/S=4.32×10⁹, L_o=166,100,000, P=250,000,000, and conditional central start r₀≤50,000. Then the previous minimum exterior one-way distance D>(L_o−r₀)A_phys/P = 0.6642×4.32×10⁹×R_S. Keeping every native coordinate unchanged, we now compute necessary compression factors. These are lower bounds for the tested hypothetical metric, not values established in the Sanskrit.
+
+| Independent illustrative solar anchoring | Ordinary one-way minimum (AU) | Ordinary one-way light time (yr) | Minimum equal-leg shortening factor, 12h and 48min dwell |
+| --- | ---: | ---: | ---: |
+| Modern Sun distance, R_S=1 AU | 2,869,344,000 | 45,371.52 | 71,022,638 |
+| Lunar semimajor axis plus native distance ratio | 98,567,539 | 1,558.60 | 2,439,766 |
+| Existing 14.6 km per yojana applied to SS S | 191,786,664 | 3,032.63 | 4,747,146 |
+
+Define a_out and a_back as effective travel-length fractions of the ordinary D (a=1 for ordinary path; a<1 for path shorter than D), not a universal scale multiplier applied to the original coordinates. For causal local travel in a flat static time convention with D as the common ordinary path lower bound, (a_out+a_back)D≤c(T−t_dwell). With R_S anchored to 1 AU the average a≤1/71,022,638. An ordinary outward journey (a_out=1) is impossible with this external clock even if a_back=0. The same conclusion holds under the other two anchor choices. Nīlakaṇṭha's return-specific gloss therefore does not by itself rescue the combined strict uniform Euclidean geometry; either both effective paths must be radically different, the short external-clock reading fails, or the mapping is not describing literal traversable radial distances.
+
+There is a useful weaker control: if B=60R_S=60 AU and the origin is near the common center, an ordinary outward light trip to B takes 8.31675h. An ordinary outward and return takes 16.63349h before reaching Lokāloka. In the conditional 11.2h residual, if the outward trip alone reaches B ordinarily, the return must have effective length at most 20.8008 AU (34.668% of 60 AU). This hypothetical return-only solution for B is already inadequate for the strict outer-Lokāloka bound. If the ordinary transit to B is retained both ways, no compression beyond B can rescue the 12h journey. For a start within 1 AU of the common center the two-way B bound still exceeds 16.35h. The calculation does not locate Dvārakā at the origin or assign Voyager to B.
+
+Under the Bhāgavata-only literal 14.6 km/yojana test, which does not satisfy the combined order with SS, the one-way outer-face lower bound is 16.205645 AU (2.2463 light-hours). The total round-trip average speed for 11.2h of motion becomes 120,254.46 km/s (40.1126% of c). This is a lower bound without acceleration, stops or detours, not measured vehicle performance. Shortening only the return in this literal scenario is not ruled out by the light-time bound, unlike the strict combined model.
+
+Sources: [BhP 3.11.8, Sanskrit](https://vedabase.io/en/library/sb/3/11/8/); [HV 2.112–2.113 with clocks](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html). Formulae are new dimensional analysis, not a commentary quotation.
+
+## 5. Physical metric versus coordinate folding — what would be testable?
+
+A coordinate remapping of a sphere can compress its displayed radial axis without affecting path length. A different physical metric is a distinct scientific hypothesis. For a static, spherically symmetric illustrative geometry, with areal radial coordinate r (a sphere area is 4πr²), write ds²=−N(r)²c²dt²+H(r)²dr²+r²dΩ², with positive N and H and N=1 at the reference clock. For locally causal radial travel dt≥H(r)|dr|/[c N(r)]; the observable same-clock light time depends on the integral of H/N along the route. Taking H=N=1 gives the previous ordinary flat-space lower bound. Choosing H much smaller than 1 while holding areal radii fixed changes the spatial metric, not just units; choosing N different from 1 changes the clock relation. Neither is inferred from the Siddhāntic projection. A stationary reciprocal route has the same light time in either direction; a return-specific change requires non-reciprocal route/access/clock conditions or a difference in vehicle speed. No stress-energy model, boundary conditions, stability result, or empirical evidence is provided by the narrative. This is a parameterization of necessary physics, not a proposed general-relativistic solution to the field equations.
+
+A traversable shortcut could reduce path length relative to an exterior route; this is conceptually different from plasma propulsion, which exchanges momentum and need not change geometry. Ordinary special-relativistic time dilation reduces traveller proper time, not the external round-trip duration. A classical black-hole event horizon cannot serve as a two-way escape route. NASA's discussion recognizes wormholes as mathematical possibilities without observed examples or established construction mechanisms. No existing Voyager data identify these boundary labels or validate the required metric. Calibrating H/N to force the desired chronology would be circular unless a second independently observed reference and path are independently established.
+
+Source: [NASA Goddard Cosmicopia: wormholes and faster-than-light theories](https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_sp_sl.html). The metric is an illustrative ansatz, with no assertion that the Sanskrit provides its functions.
+
+## 6. Vimana propulsion: the classical mechanical text, modern claims, and an actual flight
+
+The earlier conversation search produced two possible identities, not an exact match to the user's recalled individual: Shivkar Bāpuji Talpade (later claims about the Marutsakhā in 1895) and V. V. S. Nikhil Bharadwaj with M. Sai Dheeraj, authors of the September 2014 article Mechanics in Ancient Aircraft In Ancient Aeronautics, IJESRT 3(9), pp. 324–326. The published journal index confirms the latter authors and title. The article explicitly discusses a mercury plasma magnetic ring, purported gravity reduction and light-bending/near-relativistic claims; it does not establish a measured working antigravity device. A specific earlier chat naming either person was not recovered. Do not conflate the modern author's surname Bharadwaj with the ancient sage Bharadvāja.
+
+A further original Sanskrit source relevant to the bird-shaped machine hypothesis is Bhoja's medieval Samarāṅgaṇasūtradhāra, chapter 31 Yantravidhāna. Verse 95 describes a light wooden great bird with a rasa apparatus and a fire receptacle beneath; verse 96 explicitly associates the mounted human, the movement of air by the pair of wings and the power of mercury:
+
+> लघुदारुमयं महाविहङ्गं दृढसुश्लिष्टतनुं विधाय तस्य ।
+> उदरे रसयन्त्रमादधीत ज्वलनाधारमधोऽस्य चातिपूर्णम् ॥
+
+> तत्रारूढः पूरुषस्तस्य पक्षद्वन्द्वोच्चालप्रोज्झितेनानिलेन ।
+> सुप्तस्वान्तः पारदस्यास्य शक्त्या चित्रं कुर्वन्नम्बरे याति दूरम् ॥
+
+Verses 97–98 proceed to a wooden vimāna and vessels containing mercury, with heat and a roaring substance. The editions differ in some readings of 95–96 (e.g., cātipūrṇam/cāgnipūrṇam, suptasvāntaḥ/suptasyāntaḥ); this is a textual witness of mechanical imagination, not a complete experimental specification. The surrounding chapter treats many kinds of machines, including sound devices, automata and water machines. Neither 31.95–98 nor the located Harivaṃśa passage identifies Garuḍa or Arjuna's horses as that device, specifies ionization/electrode systems or states a vacuum-transit or spacetime-shortening law. This independent text should not be retrojected into Vedic or epic narratives merely because of similarities in bird shape, air or mercury.
+
+For historical source control, the 1974 IISc study by H. S. Mukunda and colleagues dates the Vaimānika Śāstra in its investigated form to approximately 1900–1922 and finds major engineering defects in the designs. That assessment concerns that specific work, not Bhoja's older text. The claimed Talpade 1895 flight lacks securely contemporary evidence in the sources located; later press recollections are not equivalent to an instrumented report.
+
+A positive independent modern result is NASA Space Electric Rocket Test (SERT). NASA's 1970 flight report on SERT II, an actual mercury electron-bombardment ion thruster, records approximately 28 mN thrust, 850 W input and 4,200 s specific impulse (effective exhaust velocity ≈41.19 km/s). This is a measured plasma-based vacuum propulsion technology, not an antigravity system. NASA's later historical account describes why xenon replaced the early mercury/cesium materials. Solar electricity may power ion acceleration, but light supplies electrical energy rather than proving a light-controlled portal.
+
+| Evidence | Verified scope | Limits |
+| --- | --- | --- |
+| Bhoja, chapter 31.95–98 | Sanskrit bird/wooden vimāna, air, mercury and fire vocabulary | No flight demonstration, quantified thrust, ionization or cosmic route |
+| Talpade / Marutsakhā | Later historical claim about a flight | Earlier individual not authenticated; no independently verified flight data in located sources |
+| Bharadwaj and Dheeraj, 2014 | Published plasma/gravity-disruption proposal | No verified antigravity measurement; not a classical commentary |
+| NASA SERT II, 1970 | Actual in-space mercury ion thrust 0.028 N, input 850 W, I_sp≈4,200s | Conventional momentum exchange, not demonstrated spacetime manipulation |
+| Saṃvaha, MBh CE 12.315.43 | The fourth Vāyu carries celestial vehicles | No operational identity with a specified mercury device |
+| HV 2.112–114 and commentary | Chariot driven by Arjuna, environment altered, return questioned | No named plasma engine, measured force or exact folded distance |
+
+For scale only, a constant 28 mN thrust over the illustrative 11.2h budget gives impulse 1,128.96 N·s. Applied to an illustrative constant 1,000 kg craft, neglecting all other forces and mass change, it changes speed by approximately 1.129 m/s. This is not a reconstruction of the epic vehicle, a rocket limit, or a claim the SERT spacecraft had that mass. It demonstrates why the existence of a mercury ion engine does not establish the enormous transit speed or compression implied by other conditional models.
+
+Sources: [Samarāṅgaṇasūtradhāra 31.95–98, Devanagari witness](https://sa.wikisource.org/wiki/समराङ्गणसूत्रधार_अध्याय_३१); [alternate electronic Sanskrit verse 31.95](https://www.wisdomlib.org/hinduism/book/samarangana-sutradhara-sanskrit/d/doc413884.html); [IJESRT 2014 official issue index](https://www.ijesrt.com/Old_IJESRT/September-2014.html); [2014 full paper witness](https://www.academia.edu/8949838/Mechanics_in_Ancient_Aircraft_In_Ancient_Aeronautics); [IISc 1974 critical study](https://cgpl.iisc.ac.in/oldwebcontent/site/Portals/0/Publications/ReferedJournal/ACriticalStudyOfTheWorkVaimanikaShastra.pdf); [Talpade historical reporting](https://www.rediff.com/business/report/pix-special-shivkar-talpade-first-man-to-fly-an-aircraft/20150114.htm); [NASA 1970 SERT II measured flight performance](https://ntrs.nasa.gov/api/citations/19700022477/downloads/19700022477.pdf); [NASA historical overview](https://www.nasa.gov/history/glenn-contributions-to-deep-space-1/).
+
+## 7. Evidence closure without changing frozen positions
+
+| Question | New outcome |
+| --- | --- |
+| Which leg does the commentator single out? | Nīlakaṇṭha's āgamanakāle supports reading the shortening on the coming back; individual times still unknown |
+| Is a deśāntara folding independent of disk projection? | Yes: original texts and classical explanations give a distance/circumference-to-clock relation; not physical compression |
+| Would a return-only shortcut suffice? | Not for the tested strict two-uniform-scale physical realization with the conditional external 12h clock: ordinary outbound leg alone fails |
+| What is required of a physical fold? | Path-time integral constraint; no uniquely derived metric or physical mechanism |
+| Is a bird-shaped mercury device described in Sanskrit? | Yes, in Bhoja 31.95–98; this does not establish Garuḍa's identity or Arjuna's engine |
+| Has mercury plasma propulsion actually flown? | Yes, NASA SERT; conventional thrust, not gravity reduction or a portal |
+| Did we identify the person from the earlier chat? | Two candidate names and a confirmed 2014 paper, but earlier exact attribution not authenticated |
+| Voyager crossed the heliopause; did it cross a frozen Sanskrit layer? | No independently calibrated correspondence established; keep observations and source register unchanged |
+
+The scientific research target is now narrower: obtain independently anchored path length and reference-clock data that can distinguish a different actual route from a projection or clock conversion. Until then, neither the strict Euclidean realization nor a tuned compression model can be assigned as the physical cosmos. The narrative and theological identities, original Sanskrit coordinates, frozen constants and boundary order remain intact.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
