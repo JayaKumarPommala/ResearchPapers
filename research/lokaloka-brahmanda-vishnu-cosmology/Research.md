@@ -44,6 +44,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Common reference frame: Earth, Meru, solar orbit, Mānasottara and Dhruva](index.html#common-reference-frame)
 - [Iterative closure audit: alternate expansion, perspective, Vāyu axle and scale tests](index.html#iterative-reference-closure)
 - [Remaining evidence: measurement, stations and folding](index.html#remaining-evidence-closure)
+- [Reference-plane transformations and Arjuna’s transport](index.html#reference-plane-travel-audit)
 
 ## Evidence policy
 
@@ -4509,6 +4510,147 @@ Source: [Yoga Sūtra 3.26–28, Vyāsa and Yogavārttika, electronic lines 960�
 | Physical folding, speed of mind | No source-defined metric or numerical speed established |
 
 Closure is an evidence classification, not a claim to have inspected every manuscript or commentary. Concrete source limitations: VP 2.4.93 classical gloss not obtained, some edited texts' spellings differ, Sarvanirṇaya PDF has mixed-column extraction, and no independent observed non-solar co-referential anchor exists for the cross-register physical map. The earlier strict frozen-order and reference-frame tests, NASA observations and original Sanskrit travel evidence are retained without substitutions. Do not introduce an arbitrary physical distance conversion, claim a verified wormhole/plasma vehicle, or relocate Voyager to force agreement. **The controlling order remains Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.**
+
+# Reference-plane transformations and Arjuna's transport: a joint falsification test
+
+1 January 2027 — Follow-up to the Āryabhaṭīya–Sūrya Siddhānta Sun–Moon folding investigation and the earlier Saṃvaha / light / plasma research. **Frozen order: Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.** No original radius, circumference, metrology, deity position or Voyager observation has been changed. The tests below concern derived mappings and physical travel hypotheses, not replacements for the source registers.
+
+## 1. Original Sanskrit distinguishes projection from real displacement
+
+Sūrya Siddhānta 4.3 directs the calculator to multiply a solar diameter by the lunar kakṣā and divide by the solar kakṣā:
+
+> शशाङ्ककक्षागुणितो भाजितो वाऽर्ककक्षया ।
+
+Raṅganātha, Gūḍhārthaprakāśaka ad 4.3, explicitly qualifies the resulting solar diameter at the lunar locus:
+
+> गणितार्थमवस्तुभूतः साधितः । न तु वस्तुतश्चन्द्रकच्चायां सूर्यमण्डलावस्थानं
+
+The projected disk is a computational construction, not an actual solar relocation. The immediate argument invokes solar eclipses: the Moon must remain able to occult the Sun. In 4.4 he distinguishes physical yojana diameters from the differing angular measures at the separate kakṣās; he derives the proportional crossing of the two sightlines at the lunar sphere. SS 4.9 treats the Moon as nearer than the Sun for solar obstruction. Bhāskara I on Āryabhaṭīya Kālakriyāpāda 25 similarly distinguishes planets at their own kakṣās from the optical calculation:
+
+> tāvat kakṣyāsthāḥ eva grahāḥ, atra punar ṅādiguṇakāraiḥ dṛṣṭiparikarma kriyate
+
+The passage occurs in a discussion of the corrected yojana-karṇa. Parameśvara's gloss on the lunar-kakṣā-reduced disk sizes (śaśikakṣyāsādhitā ete vyāsāḥ) is consistent with keeping the target plane explicit. See the existing research paper Yojana_Folding_Across_Siddhantas.md for the prior cross-Siddhānta normalization and textual register. These three commentaries do not assert that the coordinate transform is a physical transportation mechanism.
+
+For a central observer, angular diameter θ is approximately D/R (radians, small-angle approximation), so a reference sphere at distance R_ref has projected diameter D_ref=D×R_ref/R. The exact angular formula depends on the object geometry; the Siddhāntic proportional calculation is the operative approximation here. Mapping every point along a ray to that sphere is many-to-one: original depth has been lost unless supplied independently. An invertible coordinate relabeling u=f(r) alone likewise preserves actual radial distance: the Euclidean line element becomes ds²=(du/f′(r))²+r²dΩ². Its apparent coordinate speed du/dt changes, not the locally measured speed or journey time. A physical shortcut needs a separate hypothesis about the spatial metric, connectivity or actual route length.
+
+Sources: [SS 4, Sanskrit root and Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [Āryabhaṭīya with Bhāskara I, Sanskrit electronic edition, Kālakriyā 25](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm). The transliteration follows the electronic witness; no modern physics terminology is attributed to either commentator.
+
+## 2. Repeat the Sun–Moon experiment before touching Lokāloka
+
+| Native model | Solar diameter D_S | Lunar diameter D_M | Solar-to-lunar mean distance ratio | Solar disk projected to lunar locus | Projected Sun / Moon |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Āryabhaṭīya / Bhāskara I | 4,410 | 315 | 459,585 / 34,377 | 329.868403 | 1.047201 |
+| SS 4.1–3, existing derived kakṣās | 6,500 | 480 | 4,331,500.2 / 324,000 | 486.205680 | 1.012928 |
+
+The Ārya diameters are from Gītikā 7; the mean yojana-karṇas used in its associated traditional computational model are those in Bhāskara I's Mahābhāskarīya 5.2. For SS the circumference ratio equals the radius ratio if the same circumference rule is used for both; 4,331,500.2 is the already frozen derived mean circumference, not a new textual reading. The projected disks are near in size without putting the bodies on the same physical orbit.
+
+The earlier 32/21 normalization exactly relates the two native Earth and Moon diameters (Ārya Earth 1,050 and Moon 315; SS Earth 1,600 and Moon 480) but maps the Arya solar diameter to 6,720 rather than SS 6,500. This is a diameter normalization, not a universal distance transform. To test independent modern physical values use 1 AU=149,597,870.7 km, mean lunar semimajor axis 384,400 km, solar diameter 1,391,400 km, lunar diameter 3,474.8 km. Divide the modern distance ratio by the native distance ratio (F_R); separately divide the modern physical diameter ratio by the native diameter ratio (F_D).
+
+| Test | F_R, relative orbital distance | F_D, relative physical diameter | F_D/F_R |
+| --- | ---: | ---: | ---: |
+| Ārya | 29.110131 | 28.601852 | 0.982539 |
+| SS | 29.110436 | 29.569914 | 1.015784 |
+
+The approximately 29–30 relative scale is a diagnostic anchored to modern Sun/Moon ratios, not a factor universally prescribed for all cosmic layers. The two transforms disagree at roughly 1.7% and 1.6% respectively with each other within their own source model. This is expected to be sensitive to mean versus instantaneous distance and disk model; no constants are tuned. The modern observation confirms near-equal apparent Sun/Moon sizes with unequal actual sizes and distances, not a space fold.
+
+Sources: [NASA Moon fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html); [NASA solar fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html); IAU 2012 Resolution B2 for the defined AU.
+
+## 3. An independent Purāṇic foreground test — a height is not automatically an observer-distance
+
+Kūrma Purāṇa Pūrvabhāga 1.41.7–14 (alternative numbering 1.39) places the Sun 100,000 yojanas above Earth and the Moon another 100,000 above it in its own vertical register. It gives the solar diameter and doubled lunar extent:
+
+> नवयोजनसाहस्रो विष्कम्भः सवितुः स्मृतः
+> द्विगुणस्तस्य विस्ताराद् विस्तारः शशिनः स्मृतः
+
+Under a radial, co-centered and same-quantity reading, 9,000/100,000=18,000/200,000=0.09. These numbers provide equal apparent disk sizes in that conditional reading, but their absolute angles are not the SS angles. A direct positive radial scale also leaves the Moon behind the Sun. For the separate Siddhāntic physical occultation model the Moon must be foreground at eclipse. Merely identifying those axial heights as radial distances fails that control.
+
+If instead the Kūrma numbers denote axial coordinates z_S=100,000 and z_M=200,000, observer distances would be R_S=√(ρ_S²+z_S²), R_M=√(ρ_M²+z_M²) for an observer at the origin. Foreground order requires ρ_S²−ρ_M²>30,000,000,000 native yojana². This inequality is not a unique 3D solution. Furthermore, if the two Kūrma extents really are physical diameters and the apparent diameters equal, D_M=2D_S demands R_M=2R_S, incompatible with R_M<R_S at an aligned eclipse. A mere rotation of the reference plane cannot solve all three assumptions. Keep the vertical coordinate, disk extent, observer distance and source-specific interpretation separate. This is a cross-model necessary-condition test, not a claim that Kūrma itself follows SS eclipse physics.
+
+Source: [Kūrma Pūrvabhāga 41, original Sanskrit](https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/एकचत्वारिंशत्तमोऽध्यायः).
+
+## 4. Apply the same discipline to the frozen cosmic register
+
+| Label | Source/quantity | Frozen native value |
+| --- | --- | ---: |
+| S | SS solar radius (derived C_S/(2√10)) | 684,870.3158737434 |
+| B | SS Bhakakṣā/stellar radius | 41,092,218.9524246 |
+| L_i | BhP inner Lokāloka radius, adopted commentary register | 41,100,000 |
+| L_o | BhP outer Lokāloka radius | 166,100,000 |
+| A | SS Ākāśakakṣā radius | 2,958,639,764,574,571 |
+| P | BhP adopted shell radius | 250,000,000 |
+
+The same-source exact ratios B/S=60 and A/B=72,000,000 imply A/S=4,320,000,000. These are native radius ratios, not assignments of present-day astronomical structures. The prior 14.6 km/yojana experimental factor remains frozen and is not assigned universal validity. A single positive linear scale on both registers cannot realize A<P because their native numerical ordering is the opposite. The previously derived admissible interval 11,834,559.0583<β/α<17,812,400.7500 is a condition on separate positive uniform scales (α for SS and β for BhP), not a claim those scales are physically true.
+
+The new independent test is travel time. In a locally Euclidean common center model preserve the BhP internal ratios and the SS ratios, adopt S as a physical radius R_S, and enforce P_phys>A_phys. For a departure at native BhP radius r₀ no greater than 50,000 (conditional central Jambū start; Dvārakā's actual Meru coordinate remains unknown), the outbound path to the outer face of Lokāloka cannot be shorter than β(L_o−r₀). Since βP>αA, this exceeds [(L_o−r₀)/P]×A_phys. Thus at r₀=50,000 the outward distance exceeds 0.6642×4.32×10⁹×R_S. A return within the same stationary geometry at speed no greater than c needs t_RT>2×0.6642×4.32×10⁹×R_S/c. Any actual indirect path, stop or further destination lengthens this lower bound.
+
+| Independent illustrative anchoring (not fitted) | Physical R_S (AU) | Minimum round trip to outer Lokāloka under strict order |
+| --- | ---: | ---: |
+| Solar mean distance anchored to 1 AU | 1 | 90,743 years |
+| Lunar semimajor axis anchored to 384,400 km and SS native Sun/Moon ratio retained | 0.034351942 | 3,117 years |
+| Frozen 14.6 km/yojana applied to SS S only | 0.066839899 | 6,065 years |
+
+This is not an actual distance measurement. It rules out this particular two-uniform-scale, common-center, Euclidean, light-limited physical realization if the returned journey is short. It is independent of the exact β chosen in the allowed interval. Under a hypothetical 12-hour return clock, the maximum R_S compatible with that bound would be about 2.2568 km, smaller than Earth itself. Even the weaker solar-anchored condition of reaching B=60 AU from near the common center requires at least 16.6335 hours round trip at c, before reaching Lokāloka. A 12-hour round trip permits only 43.2862 AU of one-way light-path length; 6 hours permits 21.6431 AU. These are path lengths from the departure point, not radii unless the departure is at the origin.
+
+With the literal BhP 14.6 case alone (which does not close the strict combined hierarchy), the same central-start test gives:
+
+| Boundary | One-way lower distance (AU) | Round-trip light-time minimum |
+| --- | ---: | ---: |
+| Inner Lokāloka | 4.006274 | 1.1106 h |
+| Outer Lokāloka | 16.205645 | 4.4926 h |
+| Adopted shell | 24.393863 | 6.7626 h |
+
+The literal outer-face case would require at least 112,237.5 km/s average travel speed (0.374384c) for a 12-hour round trip, neglecting stops. A craft reaching even that speed from rest has a relativistic kinetic energy of at least 7.05×10¹⁵ J/kg at some point; this is not total trip energy and no craft mass is given. The source does not explicitly say Arjuna touched the material egg shell, so the shell row is a sensitivity calculation only. No Voyager correspondence follows from these conflicting scenarios.
+
+## 5. Arjuna: reconstruct the vehicle and access sequence, not a single isolated metaphor
+
+| Source | Vehicle, operation and support | What is not established |
+| --- | --- | --- |
+| MBh CE 3.43, 3.164 — Mātali and Indra | Indra's celestial chariot, Mātali as driver, Arjuna's ascent and return; ordinary chariot vocabulary in a divine setting | Numeric speed, a Lokāloka or shell crossing, light-engine specification |
+| Harivaṃśa CE 102–104 — Kṛṣṇa and Arjuna | Chariot with horses; obstruction by darkness; way cleared by Kṛṣṇa's instrument/power; Arjuna waits while Kṛṣṇa enters light; return via route | Exact departure clock, independent destination coordinates, measured velocity or thrust |
+| Harivaṃśa apparatus 103.19x1128 (D1/D2/D5) | Explicit Lokāloka wording in the supplementary route witness | Universal CE wording or proof of shell penetration |
+| Bhāgavata 10.89.47–50 | Lokāloka, intense darkness, horses unable to proceed, Sudarśana opens/illuminates the way; the travelers proceed | मनोजवम् describes the disc, not an instrument-measured chariot speed |
+| MBh CE 12.315.43 (received 12.328.43) | Saṃvaha explicitly carries divine aerial vehicles through sky | This wind is not expressly named as Arjuna's particular propulsion in either travel episode |
+| Bṛhadāraṇyaka 3.3.2 and Śaṅkara | Carrier-specific passage through the egg aperture and transfer from Indra to Vāyu | Not the same travelers or route; no plasma coupling constants |
+
+The Saṃvaha witness is especially relevant:
+
+> योऽसौ वहति देवानां विमानानि विहायसा ।
+> चतुर्थः संवहो नाम वायुः स गिरिमर्दनः ॥
+
+The received variant has भूतानां rather than देवानां. Keep that variant, Pravaha's different celestial-rotation function, and all seven Vāyu domains in their earlier chapter. The narrative distinction between carrying a vehicle and opening a route is crucial. In the rescue, horses become ineffective at a boundary and the route is made accessible; the account does not give a change to a named electric/plasma motor nor explicitly transfer Arjuna into Vāyu.
+
+The Harivaṃśa clock sequence is precise at the level of narration but not a stopwatch: CE 102.7–9 begins the child's emergency after midnight, prior to departure from Dvārakā at 102.21–23. CE 103.26 has muhūrta for Kṛṣṇa's emergence, 103.30 has asaṃprāpte 'rdhadivase (return before the half-day point), and 104.6–7 asks about the shortened long journey and rapid return. If the episode is taken as one continuous same-date morning, 12 hours is a generous sensitivity ceiling, not a verse-stated travel duration. The *1135 yogaśakti reading belongs to an isolated witness and cannot be imposed on the critical text or all manuscripts. The Lokāloka-conditioned speed test above combines route and clock only as a hypothesis about the received narrative; BhP 10.89 independently names the boundary but does not provide this duration. Neither the Mātali journey nor Kakudmī's disparate clocks nor Brahmaloka attainment is substituted for this clock.
+
+Sources: [Mahābhārata CE 3.43](https://ambuda.org/texts/mahabharatam/3.43); [Harivaṃśa CE and apparatus 102–104](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm); [BhP 10.89.47](https://vedabase.io/en/library/sb/10/89/47/); [Mahābhārata CE 12.315](https://ambuda.org/texts/mahabharatam/12.315); Bṛhadāraṇyaka 3.3.2 and the Śaṅkara investigation in the earlier gateway chapter.
+
+## 6. Plasma/light as propulsion versus plasma/light as enabling passage
+
+| Modern analogue | Physical operation | Relevance to the story | Constraints |
+| --- | --- | --- | --- |
+| Electric solar-wind sail | Deflects charged particles and exchanges momentum | An external medium can carry/accelerate a suitably coupled vehicle | Requires hardware and solar-wind pressure; not a geometric shortcut |
+| Photon sail | Reflects photons for momentum transfer; ideal normal-incidence force ≤2P_incident/c | Light can supply thrust, not merely illumination | Small thrust per incident watt; return and braking require separate control |
+| Ion / Hall propulsion | Accelerates ionized onboard propellant | A plasma engine can be used in vacuum | Requires power and reaction mass; does not use the vacuum itself as suction |
+| Magnetic field-guided motion / reconnection | Changes charged-particle access along magnetic field topology | A physical environment can have route-access restrictions | Cannot be equated with a traversable spacetime portal; bulk neutral travelers require coupling |
+| Physical metric/topological shortcut | Hypothetical reduction of actual journey length | Would address the short external-clock bound, if such a route exists | No established realizable transport mechanism or evidence of this itinerary |
+
+NASA's HERTS electric-sail concept study considered roughly 100–150 km/s mission speeds, not a demonstrated actual craft speed and not a universal plasma limit. Even 150 km/s gives about 374.125 days of constant-speed round-trip travel to the literal-BhP outer Lokāloka bound above. The conditional 12-hour model needs at least about 748 times that speed. No known plasma or light propulsion establishes the strict frozen-order journey with these clocks in ordinary Euclidean space. Special relativistic time dilation can reduce the traveler's proper time, not the Earth-frame time needed for a distant round trip. The text supplies no simultaneous clock comparison adequate to derive a gravitational metric. A reversible return also cannot be ordinary transit from within a classical black-hole event horizon.
+
+Source: [NASA in-space propulsion technology review](https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/); [NASA HERTS Phase II concept study](https://ntrs.nasa.gov/api/citations/20170001820/downloads/20170001820.pdf). The earlier discussion of proposed vimāna technology and individual modern proponents is not evidence identifying a Sanskrit device. The specific individual recalled in another conversation has not been authenticated by name here; no attribution is invented.
+
+## 7. Joint verdict — what would distinguish a real fold?
+
+| Candidate | Outcome |
+| --- | --- |
+| Same-plane proportional projection of the Sun/Moon | Verified in original Sanskrit and commentary |
+| Different source-specific scale transformations | Mathematically permissible where their own independent anchors hold |
+| One universal folding multiplier for all radii | Fails combined order and foreground controls |
+| Two uniform physical scales + strict order + common Euclidean center + short external clock | Fails light-time inequality under stated travel assumptions |
+| Different radial and axial descriptions | Possible, but not uniquely reconstructed and cannot alone fix the equal-size/foreground contradiction |
+| Plasma/light enables transport | Real momentum-exchange mechanisms are known; the epic mechanism and required performance remain unestablished |
+| Physical spacetime shortcut | Consistent as a speculative explanation for shortened path, not demonstrated by the astronomical projection or original travel evidence |
+| Voyager's native label | Both spacecraft crossed the measured heliopause; no independently calibrated link to the four frozen layers |
+
+To move beyond the conditional result, identify a second independently observable common anchor besides solar orientation (parallax, angular extent with known physical size, range or light time), establish which source quantities are widths, radii, heights or projections, and obtain independent outward/return clock endpoints and route geometry. Fit any proposed transformation to those data before evaluating Voyager or the travel mechanism; do not infer the transformation only from a desired placement or desired journey duration. All numerical results above are reproducible from the displayed formulas, using c=299,792.458 km/s and a Julian year of 365.25 days. These inequalities reject assumptions in combination, not the Sanskrit narratives or theological claims. **The native coordinate register and its frozen order remain unchanged.**
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
