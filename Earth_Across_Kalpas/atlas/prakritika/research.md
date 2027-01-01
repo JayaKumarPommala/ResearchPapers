@@ -732,3 +732,70 @@ Coverage status: core originals checked in this addendum or carried verbatim fro
 **Confirmed as textual:** multiple levels of recurring creation and withdrawal; an explicit Prākṛtika lifetime boundary; a causal continuity doctrine in Viṣṇu Purāṇa 1.2.25–29, and figurative Viṣṇu day/night equality in 6.4.47–49. **Confirmed as numerical:** A/B, 17.064 Myr and six junctions reproduced from the unaltered adopted clock; published nearby geological dates remain nearby. **Not confirmed as physical:** Big Bounce identity, a 311.04-trillion-year physical oscillation, exact global geological boundaries, or disappearance of Earth through the preceding night.
 
 Evidence chain: existing reference paper; frozen atlas/data/freeze.json; atlas/texts/combined.csv (782 records); atlas/origins/readings.csv; atlas/data/onega.csv; atlas/sulfate/dates.csv and windows.csv; atlas/coincidence/minerals.csv and control tables; atlas/bangiomorpha and six-junction evidence; Paper_Companion and Earth_Record_Audit. See the main atlas for the individual source links, code, and controls. Preserve original snapshots. The present work is an additive textual and cross-domain comparison, not a rerun of external laboratory measurements or an exhaustive manuscript search.
+
+## 13. Integrated deep-time chronology — Earth across the preceding night
+
+This supplement incorporates the earlier Earth Across Kalpas research without altering any frozen dates, input constants, clock epoch, sample classifications or statistical controls. It is a calendar-to-observation alignment, not a physical identification of Brahmā’s nights with cosmological contraction. Ga = billion years; Ma = million years. Decimal places below preserve arithmetic, not physical dating precision.
+
+### The complete chronological sequence (older to younger)
+
+| Event or phase | Frozen lookback (Ga) | Interpretation |
+|---|---|---|
+| Older kalpa begins | 19.252949127 | Extrapolated calendar boundary; beyond the measured age of the observable hot-Big-Bang history |
+| Older Brahmā night begins | 14.932949127 | Equal 4.32 Ga night |
+| Hot Big Bang age (Planck) | 13.797 ± 0.023 | Inside the older night; 1.135949127 Ga after its beginning using the nominal age |
+| Previous kalpa begins | 10.612949127 | 3.184050873 Ga after the nominal hot Big Bang age; not its date |
+| Preceding Brahmā night begins | 6.292949127 | End of previous 4.32 Ga daytime |
+| Solar System forms | ~4.6 | During that preceding night |
+| Earth forms | ~4.54 | During that night, nominally 1.752949127 Ga after its start |
+| Moodies tidal deposits | ~3.22 | ~13 h day under preferred interpretation; preceding night |
+| Joffre astronomical cycles | ~2.46 | 16.9 ± 0.2 h inferred day; preceding night |
+| Great Oxidation Episode | ~2.43–2.06 | Preceding night; evidence of oxygenation and life |
+| Vredefort impact | 2.023 ± 0.004 | Preserved terrestrial structure predates dawn |
+| A: present kalpa dawn | 1.972949127 | Earth already had ~2.567050873 Ga of physical history, if the calendar is aligned to measured ages |
+| B: astronomical calculation origin | 1.955885127 | 17.064 Myr after A; distinct from physical planet formation |
+| Dagushi astronomical cycles | ~1.79 | Two inferred day-length estimates: 17.69 ± 0.08 and 17.91 ± 0.13 h |
+| Xiamaling astronomical cycles | ~1.40 | 18.68 ± 0.25 h inferred day |
+| Present | 0 | Frozen reference, 5,127 elapsed Kali years |
+
+The archived phases.csv retains its rounded 13.8 Ga Big Bang input (1.132949127 Ga into the older night). The more precise, model-dependent Planck central estimate above is a separate observational comparison; it does not replace that input. Earth would have to be at least 6.292949127 Ga old to have existed during the previous kalpa's daytime on this clock. Its measured age is ~4.54 Ga, so the comparison supports placement in the intervening night, not the preceding daytime. The 4.32 Ga length of a kalpa and the Earth's ~4.54 Ga age differ by ~0.22 Ga. Their numerical similarity is not equality.
+
+Sources: [Planck 2018 cosmological parameters](https://arxiv.org/abs/1807.06209); [NASA hot Big Bang evidence](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-big-bang/); [USGS age of Earth](https://pubs.usgs.gov/gip/geotime/age.html); [Moodies](https://doi.org/10.1029/2022JE007466); [Joffre](https://doi.org/10.1073/pnas.2117146119); [Great Oxidation Episode](https://doi.org/10.1038/s41467-026-76597-y); [Vredefort](https://www.sciencedirect.com/science/article/pii/S0012821X9600180X); [Dagushi](https://doi.org/10.3390/sym18050778); [Xiamaling](https://doi.org/10.1073/pnas.1717689115).
+
+### Textual continuity, not a measured planetary date
+
+Ṛgveda 10.190.3 describes cosmic ordering *as before*:
+
+> सूर्याचन्द्रमसौ धाता यथापूर्वमकल्पयत् ।
+> दिवं च पृथिवीं चान्तरिक्षमथो स्वः ॥
+
+Viṣṇu Purāṇa 1.4.13 presents Earth addressing Janārdana about a prior raising:
+
+> त्वयाहमुद्धृता पूर्वं त्वन्मयाहं जनार्दन ।
+> तथान्यानि च भूतानि गगनादीन्यशेषतः ॥
+
+The recovery of Earth as a recognizable entity and the re-creation of mountains (1.4.47–49) differ in the narrative. Bhāgavata 3.13.15–17 says Earth is submerged while creation proceeds:
+
+> सृजतो मे क्षितिर्वार्भिः प्लाव्यमाना रसां गता ।
+> अथात्र किमनुष्ठेयमस्माभिः सर्गयोजितैः ।
+> यस्याहं हृदयादासं स ईशो विदधातु मे ॥ १७ ॥
+
+The phrase *pūrvam* is not a numeric age, and none of these passages asserts continued axial spin. Raṅganātha's commentary on Sūrya Siddhānta 1.45–47 instead treats the earlier planetary arrangement as dissolved before the new motion count. The contrasting textual evidence is retained, not reconciled by altering the clock. Bhagavad Gītā 8.17–19 concerns ordinary day-night recurrence; Rāmānuja's gloss of 9.7, *kalpa-kṣaye catur-mukhāvasāna-samaye*, explicitly interprets the ending of the four-faced Brahmā. Bhāgavata 12.4.5–6 assigns elemental dissolution to the end of the two parārdhas. The latter is not the ordinary night containing the Earth's formation. [Ṛgveda 10.190.3](https://dhee.apratiratha.in/scriptures/rigveda/excerpts/10.190.3); [Viṣṇu Purāṇa 1.4](https://satsangdhara.net/vp/adhyaya-01-04.htm); [Bhāgavata 3.13.17](https://vedabase.io/en/library/sb/3/13/17/); [Rāmānuja Gītā Bhāṣya](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/ramgbhau.htm); [Raṅganātha on 1.45–47, printed p. 27](https://www.vedicsanatana.com/wp-content/uploads/2024/10/13.-Surya-Siddhanta-In-Hindi.pdf#page=42).
+
+### Independent terrestrial constraints retained from the original paper
+
+- Vredefort's central age predates A by 50.050873 Myr; preserved geometry indicates material continuity through the proposed boundary, rather than total destruction and manufacture of a new globe.
+- Joffre and Dagushi nominal ages bracket A and B by about 670 Myr. The earlier record is 487.050873 Myr older than A, and the latter is 182.949127 Myr younger than A (165.885127 Myr younger than B). These observations imply rotation on both sides, not direct measurement throughout the 17.064 Myr interval. Earth's day is also inferred to be ~13 h at 3.22 Ga. A whole-night cessation of rotation or sunlight conflicts with these earlier records. A short unobserved interruption is not resolved by this bracket.
+- In the fixed-inertia spin comparison from the main paper, 16.90 h (Joffre) to 18.68 h (Xiamaling) gives an approximate minimum cumulative angular-momentum change of 0.79 × 10³³ kg m²/s for gradual slowing versus at least 15.77 × 10³³ for a path through zero spin. The latter requires ~20 times the cumulative change in this simplified model, not 20 times net change; it is a mechanical constraint, not a proof of uninterrupted rotation.
+- The archived sample windows hold 956 zircon records immediately before A, 835 within A–B (729 detrital and 106 igneous, 464 distinct sample IDs), and 761 immediately after B. These counts come from the original 6,242-row extract, not a new sample search or a year-by-year surface record.
+- Pudozhgora 1984 ± 8 Ma; Suna 1976 ± 9 Ma; Unoi 1970 ± 3 Ma; Surumu 1966 ± 5 and 1956 ± 5 Ma; Konchezero 1963 ± 6 Ma; and later Keshkal 1891–1883 Ma constrain ancient rock and remanence studies. The younger Surumu nominal age and Lebeshchina 1956 ± 5 Ma share the same 0.114873 Myr arithmetic offset from B; they are quite different rock constraints. Neither dates a magnetic reversal, field collapse or field recovery. Magnetic direction does not measure absolute intensity.
+- The Jangozero 1975.3 ± 2.8 Ma and Lebeshchina 1956 ± 5 Ma central ages differ by 19.3 Myr, 2.236 Myr longer than the frozen 17.064 Myr. They date separate processes; their uncertainties are much larger than putative year-level accuracy. Section 9 retains all six Manu junctions, Bangiomorpha comparison, held ages, misses and the controls.
+- In the original seven-Manu translation control, ~46.7% of allowed placements equal/exceed the proposed mean geological change score with 25 Myr bins and 100% do so with 50 Myr bins. The nearest-sample controls in section 9 likewise show common close dates. All these remain descriptive; no global repeated boundary is established.
+
+Sources: [Puetz et al. zircon compilation](https://doi.org/10.1038/s41597-023-02902-9); [Unoi U–Pb date](https://www.mgeo.lu.se/en/ulf-soderlund/publication/ac1cb6e5-0be5-4073-9c8a-bc2cc79acae2); [Karelia remanence](https://doi.org/10.1016/j.precamres.2017.01.011); [Konchezero](https://doi.org/10.31857/S2686739724040019); [Surumu](https://doi.org/10.1016/j.precamres.2013.08.005); [Onega geochronology](https://nora.nerc.ac.uk/id/eprint/510813/1/aMartin_etal_MultipleCBEs_accepted.pdf). See the parent Earth Across Kalpas paper for underlying tables, magnetic caveats and original audit code.
+
+### Next boundary and what the comparison can establish
+
+Remaining current kalpa daytime: 2.347050873 Ga. After another full 4.32 Ga night, the next dawn would lie 6.667050873 Ga in the future. [Tyler's tidal model](https://doi.org/10.3847/PSJ/abe53f) extends approximately 4.5 Ga into the future, through the first boundary but not the second. Stellar evolution models differ on planetary survival in the Sun's giant phases; [Schröder and Smith](https://doi.org/10.1111/j.1365-2966.2008.13022.x) predict eventual engulfment near a red-giant tip at ~7.59 Ga in their model, whereas [Esseldeurs et al.](https://doi.org/10.1051/0004-6361/202660576) find survival under some updated tidal and mass-loss assumptions. Neither establishes Earth or life at the next dawn.
+
+The ordinary day-night framework overlaps our physical history; Prākṛtika is a separate, full-lifetime dissolution. Viṣṇu Purāṇa 6.4.47–49 calls the two-parārdha span an attributed day of Viṣṇu and assigns an equal attributed night; 311.04 trillion years per half and 622.08 trillion for the pair are derived textual durations, not a measured cosmic period. Modern Big Bounce proposals offer an analogy of transition from a prior phase into renewed expansion; neither the Big Bang observations nor the dates above establish that such a bounce occurred or identify it with Prākṛtika. **The distinctive result is the distinction between planetary formation and renewed creation on the frozen calendar. It is not proof of a cosmic cycle or of greater precision than modern age measurements.**
