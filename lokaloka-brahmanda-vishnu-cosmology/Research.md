@@ -5127,6 +5127,59 @@ Where does the chariot stop? In the journey to Indra, Arjuna dismounts in Amarā
 
 7. **Return · a second viewpoint.** The waiting Pāṇḍavas see Indra’s luminous conveyance arrive under Mātali’s control. Arjuna gets down on the mountain. The brothers honour the vehicle and driver, and Mātali returns to Indra in the chariot. The text leaves the intermediate return route open. [3.161.16–26](https://ambuda.org/texts/mahabharatam/3.161)
 
+## Do the horses enter a wind path?
+
+**The leap happens in battle.** Arjuna’s first ascent from Mandara and the later fight with the Nivātakavacas answer different questions. The ascent tells us where Mātali drives. The battle shows what the team does when the ground is blocked. Only the separate account of the seven winds names a wind that carries divine vehicles.
+
+> उत्पत्य सहसा तस्थुरन्तरिक्षगमास्ततः ।
+>
+> “Then the horses capable of travelling through the air sprang up suddenly and held their position.” [Vana 3.169.6](https://ambuda.org/texts/mahabharatam/3.169)
+
+The preceding line says there was no room to move one foot ahead of another. **Utpatya** means “having sprung up” and **tasthuḥ** means “they stood” or “held position.” **Antarikṣagamāḥ** describes the horses’ ability to travel in midspace. The verse gives neither a named wind nor a height or a time aloft.
+
+| Stage | What happens | What this tells us about the wheels |
+| --- | --- | --- |
+| [3.167.7–9](https://ambuda.org/texts/mahabharatam/3.167) | Mātali controls the team with reins. Arjuna mentions the impact of hooves and the sound of wheel rims. | The narrative separately identifies the feet and the rims. |
+| [3.169.4–7](https://ambuda.org/texts/mahabharatam/3.169) | Debris blocks the ground. The horses leap. Attackers cover the sky. | The verb of upward motion applies to the horses. No action on the wheels is reported. |
+| [3.169.8–11](https://ambuda.org/texts/mahabharatam/3.169) | Other Dānavas reach from below and seize the horses’ feet and both wheels. The team and chariot are held fast. | Rathacakre is dual. The two wheels are objects of nyagṛhṇan, “they seized.” The attackers perform that action. |
+| [3.169.12–17](https://ambuda.org/texts/mahabharatam/3.169) | Mātali advises Arjuna to use the vajra weapon. Verse 17 again identifies the attackers below who held the chariot horses. | The episode resolves through action against the captors. There is no wheel release or extension command. |
+
+**Commentary.** [Nīlakaṇṭha on the northern text, 3.172.9](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/03_vanaparva/10_nivAtakavachayuddhaparva/172_nivAtakavachAnAM_saMhAraH/) glosses harīn with अत्यन्तं हरणशीलान्, emphasizing the horses’ remarkable carrying ability. His note also discusses two readings for the surrounding attack. It gives no mechanical explanation for the leap.
+
+**Aircraft comparison.** The useful parallel is the moment the team can move without taking another step on the ground. An aircraft with retractable landing gear stows its wheels to reduce drag. Here the next explicit action on the wheels is their seizure by enemies. The account leaves their exact position during the leap unspecified. [FAA Airplane Flying Handbook, chapter 12](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/13_afh_ch12.pdf#page=12)
+
+**Which passage describes the route, and which one describes a carrier?**
+
+| Text | Action in the Sanskrit | Connection to Arjuna |
+| --- | --- | --- |
+| [3.43.19–28](https://ambuda.org/texts/mahabharatam/3.43) | Mātali handles the team. Arjuna boards a divine ratha and proceeds upward (ūrdhvam). | The account locates the ascent at Mandara. It names no wind at liftoff. |
+| [3.43.36–38](https://ambuda.org/texts/mahabharatam/3.43) | Airāvata stands dvāri, “at the gate.” Arjuna takes Siddhamārga and passes the worlds of kings before seeing Amarāvatī. | The gate marks the approach. No transfer of passengers or change of vehicle is reported. |
+| [3.145.8](https://ambuda.org/texts/mahabharatam/3.145) | Lomaśa travels by a siddhamārga through his own power, svenaivātmaprabhāveṇa. | The same route term can be used without a chariot. Its use here does not establish identical geography. |
+| [3.44.7–12](https://ambuda.org/texts/mahabharatam/3.44) | After entering the city, Arjuna sees divine vimānas. Flower-scented winds fan him (anuvījitaḥ). He takes Suravīthī, the broad star route, at Indra’s command. | The winds here carry fragrance. The verb describes their effect on Arjuna. The passage does not assign propulsion to them. |
+| [3.44.16](https://ambuda.org/texts/mahabharatam/3.44) · [3.161.17–25](https://ambuda.org/texts/mahabharatam/3.161) | Arjuna dismounts before Indra. On his return to the mountain, he again arrives with Mātali and dismounts. | These are the places where the text explicitly describes him getting down. The intervening return course is unspecified. |
+
+**A separate northern gate.** In Garuḍa’s account to Gālava, [5.109.11–17](https://ambuda.org/texts/mahabharatam/5.109), the northern passage has its own setting and restrictions. [Nīlakaṇṭha on 5.111.16](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/05_udyogaparva/06_bhagavadyAnaparva/111_gAlavacharite/) explains Gāyantikā in the variant reading as a particular opening (bilaviśeṣa). Neither that gloss nor Arjuna’s itinerary identifies it with Airāvata’s gate or a passage through the Brahmāṇḍa shell.
+
+**The seven wind paths in the Critical Edition.** [Śānti 12.315.31–35](https://ambuda.org/texts/mahabharatam/12.315) introduces winds blowing on earth and in midspace. Its separate sequence of vital winds is Samāna, Udāna, Vyāna, Apāna and Prāṇa. Verse 38 draws a connection with bodily Udāna. The seven entries below describe functions. The chapter supplies no seven altitudes for Mātali to cross.
+
+> योऽसौ वहति देवानां विमानानि विहायसा । चतुर्थः संवहो नाम वायुः स गिरिमर्दनः ॥
+>
+> “The wind that carries the gods’ vimānas through the sky is the fourth, called Saṃvaha, the mountain-crusher.” [Śānti 12.315.43](https://ambuda.org/texts/mahabharatam/12.315)
+
+| Order | Wind | Work attributed to it | Śānti 12.315 |
+| --- | --- | --- | --- |
+| 1 | Pravaha · प्रवह | Drives masses of clouds arising from smoke and heat. | [36](https://ambuda.org/texts/mahabharatam/12.315) |
+| 2 | Āvaha · आवह | Blows with a roar amid moisture, clouds and lightning. | [37](https://ambuda.org/texts/mahabharatam/12.315) |
+| 3 | Udvaha · उद्वह | The passage describes the rising of celestial lights and the lifting of ocean water into clouds for Parjanya. | [38–40](https://ambuda.org/texts/mahabharatam/12.315) |
+| 4 | **Saṃvaha · संवह** | Gathers rain clouds and carries the gods’ vimānas through the sky. | [41–43](https://ambuda.org/texts/mahabharatam/12.315) |
+| 5 | Vivaha · विवह | Disrupts clouds with powerful dry gusts and accompanies thunderous disturbances. | [44–45](https://ambuda.org/texts/mahabharatam/12.315) |
+| 6 | Parivaha · परिवह | Supports the celestial Gaṅgā. The text also associates it with sunlight and the replenishment of Soma. | [46–48](https://ambuda.org/texts/mahabharatam/12.315) |
+| 7 | Parāvaha · परावह | Takes away life breaths at death. The verses also connect it with contemplation, immortality and nonreturn. | [49–52](https://ambuda.org/texts/mahabharatam/12.315) |
+
+**What changes between editions?** [Kumbhakoṇa 12.336.59–60, 66 and the parallel Pālimāru readings](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/12_shAntiparva/03_moxadharmaparva/336_anadhyAyanimittakathanam/) show a reversal. Kumbhakoṇa places Āvaha first and Pravaha second. Pālimāru 57–58 agrees with the Critical Edition. Kumbhakoṇa 66 still names Saṃvaha fourth. [Gorakhpur 12.328.43](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/12_shAntiparva/03_moxadharmaparva/328_anadhyAyanimittakathanam/) reads bhūtānām, “of beings,” where the Critical Edition has devānām, “of the gods.” Both retain the act of carrying vimānas and the fourth position.
+
+**How far the connection goes.** Saṃvaha is the strongest candidate for wind-assisted travel because the verb vahati explicitly makes it a carrier. Applying that statement to this trip would require identifying Mātali’s particular ratha with a vimāna carried by Saṃvaha. Arjuna sees other vimānas, but the account never names a wind taking charge of his chariot. Siddhamārga and Suravīthī give the order of travel. Neither is assigned to the fourth wind. No new distance, speed, altitude or change to the frozen coordinates follows.
+
 ## What moves the vehicle and what can stop it?
 
 The distinction between a vehicle, its driver and its route becomes clearest when something goes wrong. The following passages include later missions with Mātali, kept separate from the first ascent.
