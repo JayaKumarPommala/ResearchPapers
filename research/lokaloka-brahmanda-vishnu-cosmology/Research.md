@@ -47,6 +47,7 @@ These five focused chapters bring the source passages and the two research chain
 - [Reference-plane transformations and Arjuna’s transport](index.html#reference-plane-travel-audit)
 - [Return-specific shortening and plasma evidence](index.html#return-shortcut-plasma-audit)
 - [Brahmāṇḍa coverings, Virajā and radio light-time](index.html#shell-crossing-radio-audit)
+- [Recovered Arya–SS folding law and Arjuna's vehicle](index.html#arya-ss-folding-vehicle)
 
 ## Evidence policy
 
@@ -4917,6 +4918,111 @@ Sources: [NASA, Voyager one-light-day milestone, historical date 18 November 202
 | Spiritual attainment | Padma 6.227.77–79, no return; separate Upaniṣadic attainment passages | Not equivalent to Arjuna's exceptional visit and return |
 
 Outcome: root-level Cakra-enabled progression is clear; the shell crossing and named external water have direct commentarial evidence; Virajā versus causal ocean remains an explicit variant. Padma's expansion-contraction language supports a separate process of cosmic evolution, not a proved universal folding factor. The earlier Harivaṃśa return-specific interpretation survives as a textual hypothesis but cannot by itself reconcile the assumed external clock with a literal combined uniform Euclidean geometry, even with an instantaneous return. Voyager establishes a tested electromagnetic link across the known heliopause, not a cosmic shell measurement. No new fixed coordinate, yojana conversion, or numerical speed of mind is inferred. Full facsimile collation of commentary readings, independent Tantra text, physical route dimensions and independently synchronized journey clocks are still open; no physical identification is marked confirmed.
+
+# Recovered Arya–SS folding law applied to Arjuna's vehicle and the frozen layers
+
+2 January 2027 — Focused continuation of the user's original research question. This checkpoint retrieves the actual earlier papers, reproduces their operations, and applies only those verified operations to the frozen hierarchy **Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell**. All source-native values, conversions, variants and the agreed order are unchanged. No new physical distance calibration, assumed journey duration or fitted compression multiplier is introduced. The preceding travel-time tables remain conditional mathematical diagnostics, not the established folding mechanism.
+
+## 1. Retrieve and reproduce the controlling source records
+
+| Retrieved record | Identity / scope | Relevant result |
+| --- | --- | --- |
+| Yojana_Folding_Across_Siddhantas.md | ResearchPapers branch research/yojana-folding, commit 59c176eddb16561dd671619429b90633192804e9, v2.0 content | §§4–6, 10, 14.7–14.9, 15.1, 18.3, 19.4, 20–22; common-plane fold/unfold and separate corrected distance |
+| Sun_Moon_Distance_Ratios.md | Original saved report, v5, 158 lines | Exact classical period ratio 13.3688277778; independent modern ratio-of-ratios 29.11044; separate Earth-diameter calibration factor about 27.25 |
+| METROLOGY.md | Research/vedicAstro/time-and-distance, v22 | SS and Arya source-specific native measurement and angular conventions |
+| circumference_register.csv and verify_circumferences.py | ResearchPapers branch research/bhakaksha-akashakaksha, commit bd86e645acf349e1a8cf5595fc97d29b73573422 | Exact native lunar, solar, stellar and sky circumference arithmetic in both schools |
+
+Sources: [Yojana folding report, exact revision](https://github.com/JayaKumarPommala/ResearchPapers/blob/59c176eddb16561dd671619429b90633192804e9/yojana-folding/Yojana_Folding_Across_Siddhantas.md); [circumference register, exact revision](https://github.com/JayaKumarPommala/ResearchPapers/blob/bd86e645acf349e1a8cf5595fc97d29b73573422/bhakaksha-akashakaksha/circumference_register.csv); [verification program](https://github.com/JayaKumarPommala/ResearchPapers/blob/bd86e645acf349e1a8cf5595fc97d29b73573422/bhakaksha-akashakaksha/verify_circumferences.py). The two saved Library files were read, not modified. The v5 Sun–Moon report distinguishes 29.11 (relative distance ratio with Moon fixed) from about 27.25 (separate Earth-diameter calibrated comparison); neither is a universal transform. The native research paper is controlling for this checkpoint.
+
+## 2. Reconstruct the original mathematical operations, without adjusting constants
+
+SS 4.3 gives the proportional reduction of the solar diameter to the lunar locus: शशाङ्ककक्षागुणितो भाजितो वाऽर्ककक्षया. Raṅganātha expressly says that the projected diameter is nonphysical and calculated for mathematical purposes (गणितार्थमवस्तुभूतः साधितः). His solar-eclipse explanation requires the actual solar disk to remain beyond the lunar orbit. In Bhāskara I's Kālakriyā 25 gloss, the planets remain in their own orbits while the multipliers are used for sight correction (ṅādiguṇakāraiḥ dṛṣṭiparikarma kriyate). This is not a statement of physical distance contraction.
+
+Define F(D,R;Q)=D Q/R for a transverse disk D at observer-distance R, projected onto a reference sphere/plane at distance Q from the same observer. Its inverse is D=F R/Q if the original distance R is independently known; without R, unfolding is nonunique. In the circular-arc representation, one may replace R ratios by corresponding circumferences C ratios because the shared circle constant cancels. For a planar transverse disk, the exact tangent-angle relation is tan(θ/2)=D/(2R); the usual small-angle formula D/R approximates θ. This is a reversible similarity transformation on the diameter with known range, not a transport operation on the object.
+
+| Native quantity | Āryabhaṭīya / Bhāskara I | SS / Raṅganātha |
+| --- | ---: | ---: |
+| Earth diameter | 1,050 | 1,600 |
+| Lunar disk diameter | 315 | 480 |
+| Solar disk diameter | 4,410 | 6,500 |
+| Lunar circumference C_M | 216,000 | 324,000 |
+| Exact derived solar circumference C_S | 2,887,666.8 | 4,331,500.2 |
+| C_S/C_M=N_M/N_S | 13.368827777778 | 13.368827777778 |
+| Solar disk at lunar locus, mean revolution-count model | 329.8718536363 | 486.2056799628 |
+| Ratio of folded solar disk to lunar diameter | 1.0472122338 | 1.0129284999 |
+
+The exact ratio uses N_M=57,753,336 and N_S=4,320,000. It differs very slightly from the earlier Arya mean-karṇa example 459,585/34,377 (which uses rounded, separately transmitted mean distances), and the latter is not overwritten. The circumference ratios between Ārya and SS are 3/2, but the terrestrial and lunar diameter ratio is 32/21. These are different quantities and cannot be treated as the same unit conversion. The origin of the different source-specific apparent disk constants remains as documented in the folding paper.
+
+A direct Purāṇic control already recovered in the original paper is Kūrma 41.7–14: the solar sphere at 100,000 and lunar sphere a further 100,000, solar viṣkambha 9,000, lunar extent twice solar extent. Under the prior conditional same-geometry diameter interpretation, R_M=200,000 and D_M=18,000. Then F(18000,200000;100000)=9000, equal to the solar diameter. The ordering is reversed relative to Arya/SS but the projected disk sizes coincide. This is precisely why a projected ratio cannot determine which object or boundary lies closer; occultation or actual range is needed. Do not import the Kūrma values into frozen Bhāgavata geometry.
+
+Sources: [SS 4.1–3 and Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [Āryabhaṭīya with Bhāskara I, Kālakriyā 25](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm); [Kūrma Purāṇa 41 original Sanskrit](https://sa.wikisource.org/wiki/कूर्मपुराणम्-पूर्वभागः/एकचत्वारिंशत्तमोऽध्यायः).
+
+## 3. Apply the same folding operator to native cosmic orbital scales
+
+Āryabhaṭīya Gītikā 6 and Kālakriyā 12 define the stellar and sky measures through accumulated orbital motion. The latter explicitly distinguishes sixty solar years from the divine yuga. The parallel SS 12.80–82 sets stellar circumference C_B=60 C_S, and the sky circumference as the lunar circumference times the lunar revolutions in a kalpa (कल्पोक्तचन्द्रभगणा गुणिताः शशिकक्षया). Raṅganātha explicitly invokes the thousandfold kalpa counts of SS 1.40. Both use the common linear-path construction, not an axial solar spin. In each source C_A/C_S=N_S for the interval used to define its own sky.
+
+| Native circumference | Arya (yojanas) | SS (yojanas) |
+| --- | ---: | ---: |
+| Moon C_M | 216,000 | 324,000 |
+| Sun C_S (exact, not rounded text figure) | 2,887,666.8 | 4,331,500.2 |
+| Bhakakṣā C_B | 173,260,008 | 259,890,012 |
+| Ākāśakakṣā C_A | 12,474,720,576,000 | 18,712,080,864,000,000 |
+| C_B/C_S | 60 | 60 |
+| C_A/C_B | 72,000 | 72,000,000 |
+
+The exact SS/Arya sky circumference ratio is 1,500 = (3/2) × 1,000: the native lunar-circumference ratio times the defining time-interval ratio. The diagnostic calculation C_A,SS × (2/3) ÷ 1000 = 12,474,720,576,000 exactly, recovers the Arya value. It is a common-period and common-arc-scale normalization, not a change in the native sky or a spatial shortcut. This is the first necessary distinction when interpreting large reported lengths.
+
+Using the prior 21,600 kalās/circle convention, compute the arc length for a common angle of precisely one kalā. This is a reproducible application with an actual source-native angular reference, not an arbitrary choice of new object diameters.
+
+| Plane | Arya arc length for 1 kalā (yojanas) | SS arc length for 1 kalā (yojanas) |
+| --- | ---: | ---: |
+| Lunar reference | 10 | 15 |
+| Solar | 133.6882777778 | 200.5324166667 |
+| Bhakakṣā | 8,021.2966666667 | 12,031.945 |
+| Ākāśakakṣā | 577,533,360 | 866,300,040,000 |
+
+For SS fold the Bhakakṣā one-kalā arc onto the solar locus: 12,031.945/60=200.5324166667. Fold the sky one-kalā arc onto Bhakakṣā: 866,300,040,000/72,000,000=12,031.945. Fold the solar arc onto the lunar locus and it is 15. The inverse operations restore the original arc widths exactly with rational arithmetic. Arya's same test uses 72,000 at its own sky-to-stellar step. These are angular/linear representations of the same direction interval, NOT reductions of the length of a route from one plane to the next. The ratio 72,000,000 is entirely fixed by SS's given revolution counts; no claim of a physically compressed sky is made.
+
+Source: [Arya Gītikā 6 and Kālakriyā 12, Bhāskara I Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm); [SS 12.80–82 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/).
+
+## 4. Apply to the frozen four layers without replacing any coordinates
+
+| Frozen order | Retained native value in yojanas | Reference datum / transformation permitted |
+| --- | ---: | --- |
+| Bhakakṣā B | 41,092,218.9524246 | Earth-centred SS; fold transverse/arc measures to solar or lunar locus as above |
+| Lokāloka L_i / L_o | 41,100,000 / 166,100,000 | Meru-centred horizontal radii from Viśvanātha's reconstruction; same-frame optical projection from outer to inner face has ratio 411/1661 |
+| Ākāśakakṣā A | 2,958,639,764,574,571 | Earth-centred SS; fold transverse/arc measures to B by 1/72,000,000 |
+| Brahmāṇḍa P | 250,000,000 | BhP 5.20.43 Sun-to-egg marker, not an independently specified Meru-centred or SS radius; no numerical cross-frame fold justified |
+
+The Lokāloka same-origin conditional projection can be written F(D,L_o;L_i)=D×411/1661≈0.2474413004D; its inverse is D=F×1661/411. Here D is a transverse feature viewed from the Meru datum, not the radial mountain thickness of 125,000,000 or a physical change of that thickness. The formula is imported as mathematics only; no BhP commentator is claimed to prescribe this optical reduction. The near numerical match of B and L_i remains a prior cross-register lead, not an authenticated common origin or a shared reference plane. The adopted order is a project constraint and the source-specific coordinates are preserved. Cross-source projection between different centres requires line of sight and relative-origin data; no manipulation of A or P by any of the above factors can determine it. Thus the prior 29.11 modern Sun–Moon comparison, the 60 factor and the 1,000 interval normalization cannot simply be applied to a travel distance or to the shell coordinates.
+
+## 5. The direct narrative connection: Arjuna himself changes the viewing point
+
+Mahābhārata CE 3.43.28–31 gives ascent beyond the visual range of terrestrial observers, self-luminous abodes, and the crucial line: दीपवद्विप्रकृष्टत्वादणूनि सुमहान्त्यपि. Very large things appeared minute owing to their remoteness. Kumbhakonam 3.42.33 retains the same explanation with tanūni; the anonymous ṭīkā glosses viprakṛṣṭatvāt as dūratvāt and explains that large things look small. In the same southern narrative 3.42.37–38, Arjuna asks Mātali about the self-luminous realms and Mātali identifies what Arjuna had seen from Earth as star-like forms; the verse describes a changed observer, not the shrinking of those abodes. This is the closest original Sanskrit narrative analogue to the astronomical reference-plane mechanism.
+
+If the same object of fixed transverse size D is observed from Earth at range R_E and from Mātali's vehicle at range R_V, the tangent-angle ratio is tan(θ_V/2)/tan(θ_E/2)=R_E/R_V. The paper's proven folding formula therefore gives the correct mathematical relationship to compare Earth and vehicle views; it does not provide R_E or R_V without independently measured angles or distances. Even two angular observations only give a range ratio unless one absolute baseline or size is known. The text supplies qualitative apparent-size change but not angular measurements, parallax baseline or native orbit marker. Neither the position of Amarāvatī nor the vehicle's speed can be reconstructed from this passage alone, and no Lokāloka crossing is stated for this Indra journey.
+
+Source: [Mahābhārata CE 3.43.28–31 Sanskrit](https://ambuda.org/texts/mahabharatam/3.43); [Kumbhakonam and Palimaru text and Sanskrit ṭīkā on 3.42.33–38](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/05_indralokAbhigamanaparva/01_svarvRttAntam/042_arjunasya_svargaprasthAnam/).
+
+## 6. The vehicle operation is a separate problem, but the texts supply a useful operational distinction
+
+Compare the following stages from the complete Harivaṃśa journey (CE 102–104, received 2.112–114) and Bhāgavata 10.89.46–61. They are parallel witnesses with distinct north and west directions, not a merged itinerary. The received HV 2.113.20 Lokāloka line is an apparatus addition in the CE; BhP 10.89.47 independently names Lokāloka explicitly.
+
+| Stage | Original narrative evidence | Operation or limitation |
+| --- | --- | --- |
+| Same chariot, different driver | HV 2.112: Dāruka dismounted, Arjuna appointed driver, brāhmaṇa aboard | Vehicle/driver distinct from Kṛṣṇa's enabling actions |
+| Water boundary | HV 2.113.11–12: jalaṃ stambhaya; they go along stilled water | Negotiated change of route conditions; no new vehicle shown |
+| Mountain boundary | HV 2.113.17–19: vivaraṃ and rathamārgaḥ; Nīlakaṇṭha gloss vivaraṃ gūḍasthānam | A hidden opening/path is granted |
+| Darkness | HV 2.113.21–22: darkness portrayed as felt like mud and then mountain-like, horses cease moving; BhP 10.89.48: tamasi bhraṣṭagatayaḥ | A blockage presented as more than ordinary long distance; no quantitative medium density or cause supplied |
+| Cakra and usable route | HV 2.113.23: ākāśaṃ darśayāmāsa rathapanthānam uttamam; BhP 10.89.49–51: Cakra sent ahead, cleaves darkness, dvāreṇa cakrānupathena | Reveals/enables a route ahead of the chariot; Cakra not identified with the primary drive or the vehicle |
+| Radiance and destination | Received HV 2.113.26: Arjuna and brāhmaṇa stay in chariot while Kṛṣṇa goes in; BhP has both proceed to the palace | Preserve narrative difference; do not impose a carrier transfer or a single passenger history |
+| Return | HV 2.114.6–7 asks about shortened long road and rapid round trip; Nīlakaṇṭha gloss āgamanakāle | Route shortening asked about separately from Cakra passage; no numeric clock, speed or compression law |
+
+The episode presents two separate phenomena: (1) the Cakra makes a usable path through an obstacle; (2) the length or duration of the journey is questioned afterward. The former is a description of access, not a known spacetime metric; the latter is a question about exceptional transport, not the same operation as optical similarity. The Sanskrit supports a route-enabled travel hypothesis more directly than a thrust-only account. A light/range/navigation interpretation is compatible with part of the narrative (the visible route) but cannot explain the full portrayal of resistance or the shortened road by itself. Electric plasma, solar wind and magnetic field are possible modern analogies, not identities established from the original Sanskrit. The previously discussed V. V. S. Nikhil Bharadwaj and M. Sai Dheeraj paper, “Mechanics in Ancient Aircraft In Ancient Aeronautics,” IJESRT 3(9), September 2014, is a genuine retrieved publication and a candidate for the earlier discussion; the exact person intended by the user is not yet confirmed. Its speculative mercury/plasma interpretation is not proof of Arjuna's actual propulsion or a distance-folding mechanism. No new engineering performance or fuel claim is made here.
+
+Source: [HV 2.112](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_112.html), [2.113 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html), [2.114 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_114.html), [CE 103](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103), [BhP 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/), [50](https://vedabase.io/en/library/sb/10/89/50/), [51](https://vedabase.io/en/library/sb/10/89/51/); [IJESRT issue index, item 48](https://www.ijesrt.com/Old_IJESRT/September-2014.html). The vehicle source evidence is in the Sanskrit witness or named commentary, not the modern paper.
+
+**Conclusion:** The underlying Arya–SS common-reference folding mechanism has been retrieved and applied exactly to the Sun, Moon, Bhakakṣā and Ākāśakakṣā angular scales, with an explicitly conditional local projection for the Lokāloka faces. Arjuna's Indra journey supplies a qualitatively matching description of change in viewing distance; the other journey supplies evidence for path access and exceptional return. Conflating projection with physical path-shortening would discard the critical distinction made by both astronomical commentators. The missing link is a source-defined common reference frame between the two traditions and a physical mechanism associating the Cakra-enabled route with actual distance reduction. No speculative factor is used to fill that gap.
 
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
