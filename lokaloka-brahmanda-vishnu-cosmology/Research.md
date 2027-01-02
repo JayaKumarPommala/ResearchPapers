@@ -5024,6 +5024,85 @@ Source: [HV 2.112](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_112.htm
 
 **Conclusion:** The underlying Arya–SS common-reference folding mechanism has been retrieved and applied exactly to the Sun, Moon, Bhakakṣā and Ākāśakakṣā angular scales, with an explicitly conditional local projection for the Lokāloka faces. Arjuna's Indra journey supplies a qualitatively matching description of change in viewing distance; the other journey supplies evidence for path access and exceptional return. Conflating projection with physical path-shortening would discard the critical distinction made by both astronomical commentators. The missing link is a source-defined common reference frame between the two traditions and a physical mechanism associating the Cakra-enabled route with actual distance reduction. No speculative factor is used to fill that gap.
 
+# Sudarśana passage and the Arya–SS physical folding test
+
+2 January 2027 — Direct follow-up to the recovered Arya–SS folding chapter. Question: does the actual sequence of Sudarśana opening a passage and the abbreviated return allow a physical application of the already verified Sun–Moon fold? All native coordinates, order, unit choices and prior witness variants are retained; no new distance scaling or velocity is fitted.
+
+## 1. Cakra operation: an ordered event, not a new vehicle
+
+Harivaṃśa CE 103.20–23 (received 2.113.21–24) first describes increasing resistance, then the action of the Cakra. The decisive verse is CE 103.22:
+
+> ततश्चक्रेण गोविन्दः पाटयित्वा तु तत्तमः ।
+> आकाशं दर्शयामास रथपन्थानमुत्तमम् ॥
+
+Literal analysis: cakreṇa is instrumental (with the Cakra); pāṭayitvā is an absolutive (having split); darśayām āsa is causative (made visible/showed); rathapanthānam identifies the result as a usable chariot path. The two earlier stages, paṅkabhūtaṃ (mud-like / become mud) and parvatabhūtaṃ (mountain-like / become a mountain), are reported as felt resistance; the horses stop. The action is not merely a light switched on. No frequency, force, rotation rate, portal diameter or travel velocity is given. Compare received HV 2.113.3–7: the ocean fears that making a route available would let others cross; Kṛṣṇa assures exclusivity. At 2.113.17 Nīlakaṇṭha glosses vivara as gūḍhasthānam (hidden place/opening). The same chariot traverses successive enabled routes, rather than the Cakra being identified as its drive.
+
+Bhāgavata 10.89.48–51 (common modern numbering; the collected Sanskrit commentary witness numbers these verses 49–52) distinguishes the Cakra's motion from the chariot:
+
+> तान् दृष्ट्वा भगवान् कृष्णो महायोगेश्वरेश्वरः ।
+> सहस्रादित्यसङ्काशं स्वचक्रं प्राहिणोत् पुरः ॥
+
+> तमः सुघोरं गहनं कृतं महद्
+> विदारयद् भूरितरेण रोचिषा ।
+> मनोजवं निर्विविशे सुदर्शनं
+> गुणच्युतो रामशरो यथा चमूः ॥
+
+The Cakra is sent ahead (puraḥ), penetrates (nirviviśe) while cleaving (vidārayat) by/with its greater brilliance (rociṣā, instrumental). Manojava describes Sudarśana in this sentence, not a measured speed of the chariot. The comparison to an arrow passing through an army supplies a penetration image, not a modern force law. The following dvāreṇa cakrānupathena (10.89.51) is an explicit opening along the Cakra's path. This supports route access and continuity, but the text does not state a spacetime throat or identify the radiation as plasma.
+
+## 2. Commentary cross-check: what is the obstruction?
+
+| Witness | Original clause / reading | Consequence |
+| --- | --- | --- |
+| Śrīdhara Svāmī, Bhāvārthadīpikā, ad kṛtam | प्रकृतिपरिणामरूपं नालोकाभावमात्रम् | Darkness is described as a transformation of prakṛti, not mere absence of illumination. |
+| Jīva Gosvāmī, Laghu-vaiṣṇava-toṣaṇī, ad kṛtam | परमेश्वरेणैव सम्पादितं तमोभूमिगतम् | Takes it as constituted by the Lord and explicitly invokes the Harivaṃśa's mud-like darkness; independent optical darkness is insufficient. |
+| Vaṃśīdhara, Bhāvārthadīpikāprakāśa, ad kṛtam / dvāreṇa | सप्तावरणभेदेन | Reads the gateway as piercing seven coverings; this is a commentary-level cosmological interpretation, not a measured shell thickness or tunnel length. |
+| Viśvanātha Cakravartī, Sārārthadarśinī, ad kṛtam / bhraṣṭagatayaḥ | गहनं निबिडम् | Dense darkness; the loss of course of the divine horses is explained within Kṛṣṇa's human-like līlā, so a literal mechanical incapacity is not the only traditional reading. |
+| Nīlakaṇṭha, HV 2.114.6 | आगमनकाले | Associates the shortening of the road specifically with the time of return. |
+
+The received HV 2.114.14 gives Kṛṣṇa's own explanation: अहं तमो घनीभूतमहमेव च पाटकः — he is both the condensed darkness and the one who splits it (CE 104.13). HV 2.114.12 gives parallel agency over the ocean. It is a theological explanation of power over the medium and barrier, not the name of a physical apparatus or mathematical fold. The commentary register does not supply an independent physical constitutive law.
+
+## 3. Most important new constraint: return as they came
+
+> ततो वयं पुनः सर्वे ब्राह्मणस्य च ते सुताः ।
+> यथागता निवृत्ताः स्म तथैव भरतर्षभ ॥
+
+HV CE 103.29 / received 2.113.30 says everyone returned as they had come. CE 103.30 / received 2.113.31 reports arrival at Dvārakā kṣaṇena before half the day had passed. BhP 10.89.61 independently uses yathāgatam for the return to their own abode. Both constrain an account of travel: the narrative expressly describes return in the same manner / along the same route, rather than specifying a distinct shortcut route. Neither proves that every geometric segment or medium condition was identical.
+
+Arjuna asks separately about the splitting of darkness (HV CE 104.5), the shortened long road (104.6), and rapid going/returning (104.7). The CE apparatus addition 104.6cdx1132 intensifies the road question (yo 'yaṃ dīrgho mahāmārgaḥ saṃkṣiptaḥ kena hetunā); 104.13x1135 adds yogaśaktyā gataś cāhaṃ kṣipram āgatavāṃs tataḥ. These are apparatus witnesses, not verses silently added to the constituted CE text; the latter explicitly attributes travel and quick return to yoga power without defining its mechanism. kṣaṇa is not calibrated to a numerical modern timestamp in this narrative; the half-day marker is time of arrival, not an independently specified departure clock or flight duration.
+
+## 4. Mathematical test: do the actual Arya–SS equations shorten a journey?
+
+The controlling equation already derived from SS 4.3 and Arya/Bhāskara I is D_Q = D_R Q/R. Raṅganātha explicitly describes the derived disk as गणितार्थमवस्तुभूतः साधितः and denies that the Sun is physically situated on the lunar sphere. Bhāskara I (Kālakriyā 25) likewise states that the planets remain in their kakṣās and the multipliers perform dṛṣṭiparikarma. See the preceding recovered research chapter. This test keeps the same operator and measures what it does to a trajectory.
+
+For a local Euclidean polar reference model (not a claim of the Purāṇic metric), let r be the native range and θ the direction of a trajectory. The physical differential path is ds² = dr² + r² dθ² (in a plane). Mapping all points onto the fixed reference circle Q retains θ, giving ds_Q = Q |dθ|. If θ is constant and r changes, ds_Q = 0 while ds = |dr|. Thus a radial journey through successive layers disappears in the projection, not in actual space. This is a rank-loss test: the radius must be retained as independent information for inversion. For a fixed-r arc, ds_Q = (Q/r) ds exactly, but at unchanged time t, the coordinate speed transforms also: v_Q = (Q/r)v. Hence ds_Q/v_Q = ds/v. Integrating the consistent quantities leaves flight time invariant. This directly falsifies use of the established projection alone as a physical travel-time compressor.
+
+| Exact native scale test | Projected length ratio s_Q/s | Projected speed ratio v_Q/v | Time ratio |
+| --- | --- | --- | --- |
+| Sun to Moon (both schools) | 4,320,000 / 57,753,336 | 4,320,000 / 57,753,336 | 1 |
+| Bhakakṣā to solar kakṣā (both) | 1/60 | 1/60 | 1 |
+| Arya Ākāśakakṣā to Bhakakṣā | 1/72,000 | 1/72,000 | 1 |
+| SS Ākāśakakṣā to Bhakakṣā | 1/72,000,000 | 1/72,000,000 | 1 |
+
+These ratios are for the same angular arc on circles with a shared origin; the radial distance between the circles is not the arc. The numerical invariance is exact rational arithmetic. A smaller *physical* path or longer/faster motion would require independent evidence beyond these equations. No arbitrary factor is applied to the shell.
+
+## 5. Two mechanisms consistent with the return constraint, with different predictions
+
+| Model | Mathematical representation | Textual test / missing evidence |
+| --- | --- | --- |
+| Route enabling, fixed geometry | T = ∫ ds/v + τ; τ represents delays/blocking, not changed distance | Outbound horses stop, Cakra opens an accessible route; a cleared route could reduce delays on return if it remains accessible. No continued barrier-opening events are described on return. Persistence and equal speed are hypotheses, not explicit facts. |
+| Actual distance shortening, fixed endpoints | T = ∫ ds_phys/v; hypothetical shorter ds_phys or a different accessible curve | Arjuna's question about the shortened road permits testing this model. Same-route wording constrains a different route, but does not rule out changed geometry along the same named route. Neither a physical length factor nor a metric is supplied. |
+| Coordinate-only Arya–SS fold | T_Q = ∫ ds_Q/v_Q = T for like arcs | Exact identity: cannot by itself shorten travel. Physical compression would require a new rule not found in Arya/SS. |
+
+If the outbound and return route lengths and cruising speeds were identical and the only difference were obstacle delay, T_out − T_return = τ_out − τ_return. This is the simplest testable baseline suggested by the stopped horses and the repeated-route clauses; it is not proof that the obstacle remained open. A measured pair of elapsed times plus independent path lengths or cruising speeds would separate delay removal, speed change and genuine physical distance shortening. One reported quick return, even coupled with the question about a shortened road, cannot identify all the unknowns. Sudarśana's path is the narrative enabling condition, not a demonstrated wormhole, plasma drive or geometry transform.
+
+## 6. Frozen coordinate audit and conclusion
+
+Retained order: Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell. Retained native values: SS Bhakakṣā 41,092,218.9524246 yojanas (Earth-centred); Lokāloka inner/outer horizontal radii 41,100,000 / 166,100,000 (Meru-centred reconstruction); SS Ākāśakakṣā 2,958,639,764,574,571 (Earth-centred); Brahmāṇḍa adopted 250,000,000 Sun-to-egg marker (BhP 5.20.43). No recomputation or cross-datum identification. The journey crosses Lokāloka in received HV 2.113.20 (CE apparatus) and independently in BhP 10.89; no exact crossing radius or flight length is assigned.
+
+Conclusion: the strongest Sanskrit connection is a chariot passage opened by the Cakra through a constituted obstruction, followed by a return as they had come, and a separate question about road shortening. The same-route constraint makes barrier-state change an important alternative to physical folding. The proven Sun–Moon mechanism can represent the directions and apparent transverse scales of the journey but mathematically cannot shorten elapsed travel time by itself. Connecting Sudarśana to actual spatial folding requires an independent physical law or distance/time observations, which neither source currently supplies. The passage is not identified with a black hole, wormhole or specific technology.
+
+Sources: [HV CE 103](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103); [HV CE 104 including apparatus readings](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.104); [HV 2.113 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html); [HV 2.114 with Nīlakaṇṭha](https://vishvasa.github.io/purANam_vaiShNavam/hari-vaMshaH/nIla-kaNTha-chatur-dharaH/02_viShNu-parva/114/); [BhP 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/); [10.89.50](https://vedabase.io/en/library/sb/10/89/50/); [10.89.51](https://vedabase.io/en/library/sb/10/89/51/); [10.89.60–61](https://vedabase.io/en/library/sb/10/89/60-61/); [Sanskrit collected commentaries (numbering +1 here)](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=avestan); [SS 4.3 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [Arya with Bhāskara I Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm); [Recovered folding paper exact revision](https://github.com/JayaKumarPommala/ResearchPapers/blob/59c176eddb16561dd671619429b90633192804e9/yojana-folding/Yojana_Folding_Across_Siddhantas.md).
+
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
 31 December 2026 — Supplement to the existing Aśvin, Arjuna, cosmic-boundary and metrological investigations. The crucial distinction is that the epic expressly assigns celestial-vehicle carriage to **Saṃvaha**, whereas siddhāntic **Pravaha** is a common driver of celestial rotation. Neither is automatically an identified physical propulsion technology. All baseline cosmological positions, source-specific metrology and exclusions remain unchanged.
