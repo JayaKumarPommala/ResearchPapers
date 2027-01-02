@@ -5516,6 +5516,40 @@ Sources: [CE 1.57](https://ambuda.org/texts/mahabharatam/1.57); [CE 12.324](http
 
 Cross-case result: the original text now offers two independent controls for differing access (Devala vs Jaigīṣavya; Vasu's release vs final ascent) and one explicit speed-shortened perception (Ghaṭotkaca). Vādirāja's distinct Śvetadvīpa arithmetic supplies a genuine literary/metrical variant, not direct physical folding. Neither manojava nor any plasma/solar-wind identification is numerically solved. Aindra-yoga one-day interval, Meru muhūrta stop, residents' 13,000-year lifespan and the Vasu restoration interval measure different quantities. Existing Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell order, native values and Arya/SS transformations are frozen. No new coordinate imposed. Remaining: full commentary collation for Arjuna, Jājali, 3.221, 14.93, Vasu's final segment, and systematic corpus-level travel lemma/entity census including Budha/Śani. These are not marked complete. Source excerpts were reviewed; not every commentator or variant is accessible in indexed pages.
 
+## 5e. Manojava — speed-of-mind reference (मनोजव)
+
+Reference register only; it supplements the Mahābhārata travel inventory without modifying the frozen coordinates, Sun–Moon folding transformations or boundary order. CE = Critical Edition verse numbering as displayed in Ambuda.
+
+| Traveller / reference | Passage | Sanskrit | Operational meaning and limitation |
+| --- | --- | --- | --- |
+| Yudhiṣṭhira / Yakṣa | [CE 3.297.40–41](https://ambuda.org/texts/mahabharatam/3.297) | मनः शीघ्रतरं वायोः | Mind is swifter than Vāyu; comparative riddle, no particular wind or numerical rate. |
+| Agni / Bṛhaspati | [CE 5.15.27–29](https://ambuda.org/texts/mahabharatam/5.15) | विचीयातिमनोगतिः । निमेषान्तरमात्रेण बृहस्पतिमुपागमत् | Agni searches directions, mountains, forests, Earth and antarikṣa, then returns within a nimeṣa; trajectory length unknown. |
+| Arjuna: Aindra-yoga | [CE 3.38.27–30](https://ambuda.org/texts/mahabharatam/3.38) | एकाह्नैव … मनोजवगतिर्भूत्वा योगयुक्तो यथानिलः | One day to the sacred mountain; subsequent mountain travel is narrated separately. Neither the route length nor an Amarāvatī transit time is supplied. |
+| Arjuna: Mātali's chariot | [CE 3.164.35–38](https://ambuda.org/texts/mahabharatam/3.164) | मनोमारुतरंहसः | Mātali drives horses of mind/wind-like speed; departure and stability in the chariot are described. No distance/time pair. |
+| Hari's eight-wheeled vehicle | [CE 6.9.16–18](https://ambuda.org/texts/mahabharatam/6.9) | अष्टचक्रं हि तद्यानं भूतयुक्तं मनोजवम् | Mind-swift and fiery; no measured speed. Nīlakaṇṭha also reads it on an adhyātma level. |
+| Brahmā's vimāna | [CE 13.14.141](https://ambuda.org/texts/mahabharatam/13.14) | हंसयुक्तं मनोजवम् | Divine haṃsa-yoked, mind-swift vimāna; Brahmā is seen aboard, not timed in flight. |
+| Garuḍa | [CE 1.25.6](https://ambuda.org/texts/mahabharatam/1.25) | वितत्य पक्षावाकाशमुत्पपात मनोजवः | Mind-swift ascent with wings spread. No duration or measured route. |
+| Jājali | [CE 12.253.4](https://ambuda.org/texts/mahabharatam/12.253) | चचार लोकान्विप्रर्षिः प्रेक्षमाणो मनोजवः | Moves among worlds with mind-like speed; no calibrated duration or distance. |
+
+**Variant and commentary control.** The received Udyoga text 5.15.30–31 retains the nimeṣa interval but reads विचिन्त्याथ मनोगतिः rather than CE विचीयातिमनोगतिः; the Nīlakaṇṭha-text presentation puts the nimeṣa line at the start of verse 31. The following verses distinguish Agni's initial search from entry into water, which he says is inaccessible to him until Bṛhaspati intervenes. This corrects any earlier inventory statement that Agni's search has no elapsed-time indication; its total route length remains unresolved. [Received and Nīlakaṇṭha readings](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/05_udyogaparva/01_senodyogaparva/015_bRhaspatyagnisaMvAde/).
+
+**Commentarial interpretation.** Nīlakaṇṭha on the received Bhīṣma 6.8.16 (CE 6.9.16) distinguishes the adhyātma reading of the eight-wheeled vehicle as the puryaṣṭaka / liṅga and glosses मनोजवं शीघ्रगं भवति प्राणनादिक्रियाः करोतीत्यर्थः (swift in its operation, performing life-functions); the adhidaiva sense is separate. [Original commentary](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/06_bhIShmaparva/01_jambUkhaNDavinirmANaparva/008/). This is not a numerical speed rating. The same mind/wind comparison is applied to ordinary battlefield chariots, e.g. CE 5.135.29, 7.137.4 and 9.22.10; it cannot automatically designate a single measured cosmic velocity.
+
+**Cross-reference, not an expansion of the Mahābhārata corpus.** The pre-existing Vedic reference Ṛgveda 1.118.1 describes the Aśvins' chariot as मनसो जवीयान् (swifter than mortal mind); Sāyaṇa explains travel through the entire jagat in a kṣaṇa, without defining either the track length or its clock. [Existing Sāyaṇa source](https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.118). This provides a comparison, not an equality with light speed, Prāvaha Vāyu, plasma speed or any one of the earlier journeys.
+
+### Numerical reference — conditional metrology
+
+| Reference | Value | Interpretation |
+| --- | --- | --- |
+| Vacuum light speed, c | 299,792.458 km/s | Exact SI reference; not an assigned value of manojava. |
+| 1 nimeṣa | 0.4266667 s | Conditional Bhāgavata 3.11 time ladder with 24-minute nāḍikā; light covers 127,911.449 km (~8,761.06 yojanas at 14.6 km/yojana). |
+| 1 kṣaṇa | 1.28 s | Same conditional clock; light covers 383,734.346 km (~26,283.17 yojanas at 14.6 km/yojana). |
+| Mind-speed reference v_m | Unresolved | No source-derived universal numerical velocity, and no defensible numerical bound against c. |
+
+For a later independently established path of D_y yojanas and elapsed time t_s seconds, the existing illustrative conversion gives v_ref = 14.6 × D_y / t_s km/s and β_ref = v_ref / 299,792.458. For Agni, substituting the conditional nimeṣa into the formula leaves D_y unknown; the clock conversion itself is not established for the Mahābhārata narrative. In Arjuna's shortened journey the actual path length and time must refer to the same reference frame and segment; a projection or folding factor cannot be substituted for a measured traversal. No light-speed, superluminal, vacuum/plasma propulsion or wormhole claim follows from manojava alone. Keep v_m unassigned as a reference parameter; do not alter Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell.
+
+Numerical benchmark: [NIST speed of light](https://physics.nist.gov/cgi-bin/cuu/Value?c); conditional metrology: [Bhāgavata 3.11.7–8](https://vedabase.io/en/library/sb/3/11/7/) and [3.11.8](https://vedabase.io/en/library/sb/3/11/8/).
+
 ## 6. Mechanism reconstruction — separation of carrier, energy, control and gate
 
 | Evidence | Textually assigned operation | Unsupported identification |
