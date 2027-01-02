@@ -5103,6 +5103,137 @@ Conclusion: the strongest Sanskrit connection is a chariot passage opened by the
 
 Sources: [HV CE 103](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103); [HV CE 104 including apparatus readings](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.104); [HV 2.113 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html); [HV 2.114 with Nīlakaṇṭha](https://vishvasa.github.io/purANam_vaiShNavam/hari-vaMshaH/nIla-kaNTha-chatur-dharaH/02_viShNu-parva/114/); [BhP 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/); [10.89.50](https://vedabase.io/en/library/sb/10/89/50/); [10.89.51](https://vedabase.io/en/library/sb/10/89/51/); [10.89.60–61](https://vedabase.io/en/library/sb/10/89/60-61/); [Sanskrit collected commentaries (numbering +1 here)](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=avestan); [SS 4.3 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [Arya with Bhāskara I Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm); [Recovered folding paper exact revision](https://github.com/JayaKumarPommala/ResearchPapers/blob/59c176eddb16561dd671619429b90633192804e9/yojana-folding/Yojana_Folding_Across_Siddhantas.md).
 
+# Comparative celestial journeys: Arjuna, Uttaṅka, Gālava, Satyabhāmā and additional travellers
+
+2 January 2027 — Comparative travel audit. Distinguish Arjuna’s embodied Indraloka ascent, his subsequent Nivātakavaca and Hiraṇyapura expeditions, and the separate Kṛṣṇa–Arjuna retrieval journey. Prioritize actual departure, carrier, access condition, obstruction, return and the clock. The order Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell and every pre-existing coordinate remain unchanged. CE denotes Mahābhārata Critical Edition; received-text numbering is not interchangeable. Sanskrit excerpts below are from the linked primary text or identified commentary; English descriptions are analytical paraphrases.
+
+## 1. Arjuna’s separate journeys — Indraloka is not the outer darkness passage
+
+CE 3.43.1–20: after the Lokapālas depart, Indra sends Mātali and his radiant chariot. The vehicle illuminates the sky; the apparent splitting of clouds is marked by iva (simile). Ten thousand horses are described with wind-like rapidity. Mātali invites Arjuna, promises return, and states an access qualification: the chariot cannot be seen, touched or mounted by one without sufficient tapas (3.43.14–17). Arjuna performs preparatory acts and mounts. Thus both carrier and eligibility are explicit, not interchangeable.
+
+> नभो वितिमिरं कुर्वञ्जलदान्पाटयन्निव । — CE 3.43.3, illuminating the sky, as if splitting clouds.
+
+> पश्य पुण्यकृतां लोकान्सशरीरो दिवं व्रज । — CE 3.164.33, see the worlds of the meritorious; go to heaven with your body.
+
+CE 3.164.31–34 is Arjuna’s own retelling: the divya, māyāmaya, puṇya Indra-chariot is under Mātali’s control; Arjuna circumambulates Śaiśira mountain and boards. Saśarīra explicitly distinguishes this from postmortem ascent or an inference of purely subtle-body transit. CE 3.43.28–35 describes distant stars appearing small and inhabitants luminous without ordinary solar, lunar or fire illumination; it does not state crossing Lokāloka. The duration of residence with the gods is not a measured outbound flight time. The existing Indraloka chapter's source-specific reference frame is retained.
+
+CE 3.165–169: a separate mission after heavenly training leads to the Nivātakavacas' ocean realm. Mātali drives the divine chariot; darkness produced by māyā compromises movement, the horses stop, and restored visibility enables controlled movement. CE 3.170: Hiraṇyapura is a mobile city with changing direction/position. The city is not Arjuna’s propulsion system. These are additional journeys, not alternative readings of the ascent or a claim that the ocean is the Garbhodaka ocean.
+
+Bhāgavata 10.89.48–61 and Harivaṃśa CE 104 / received Viṣṇuparvan 2.113–114: much later Kṛṣṇa and Arjuna travel westward, traverse regions and reach Lokāloka/darkness; in this account the horses cannot proceed normally, Sudarśana precedes the carrier, and radiance beyond is encountered. The return is by the previous route. The Harivaṃśa question about shortening the long journey is distinct from Indraloka. Nīlakaṇṭha's return-specific explanation and the Arya–SS physical folding test in the immediately preceding chapter are preserved. No evidence that Mātali or the Indra-chariot participates in this later episode.
+
+Sources: [CE 3.43](https://ambuda.org/texts/mahabharatam/3.43); [CE 3.164](https://ambuda.org/texts/mahabharatam/3.164); [CE 3.168](https://ambuda.org/texts/mahabharatam/3.168); [CE 3.170](https://ambuda.org/texts/mahabharatam/3.170); [BhP 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/); [HV with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html).
+
+## 2. Uttaṅka: opening the route and rapid transport are separate operations
+
+Ādi CE 1.3.137–138, 157–164, 172–176: Takṣaka enters an opening in the earth; Uttaṅka follows through the same opening, aided by Indra. In Nāgaloka the horse produces smoke and flame when Uttaṅka blows into it. This coerces Takṣaka into returning the earrings. Uttaṅka then worries about the distance and the deadline. The person there tells him to mount that horse, which will take him to his teacher’s house in a kṣaṇa. He boards, arrives at the appropriate time, and later receives the teacher’s explanation identifying the horse as Agni and the person as Parjanya. The fire/smoke action precedes transport, so neither is a demonstration of a rocket nozzle.
+
+> एष त्वां क्षणादेवोपाध्यायकुलं प्रापयिष्यतीति । — CE 1.3.161.
+
+> यः पुरुषः स पर्जन्यः । योऽश्वः सोऽग्निः । — CE 1.3.173.
+
+The teacher also interprets the wheel, spokes, seasons, and day/night threads in calendrical terms; Indra and amṛta protect Uttaṅka, not an explicitly specified fuel. Nīlakaṇṭha, received Ādi 1.3.166–167, explains the year as Prajāpati (saṃvatsaraḥ prajāpatiḥ), discusses inference of elapsed time from solar and related motion, and interprets Agni in an adhyātmic register as the experiencing jīva (bhoktā jīva ity arthaḥ). The commentary recognizes cosmological/ritual/spiritual symbolism; it does not supply thrust, temperature, flight equations, or an equivalence between Agni and ionized exhaust.
+
+Aśvamedhika parallel, CE 14.57.26–34: Uttaṅka attempts excavation with a staff. Indra in brāhmaṇa guise tells him that Nāgaloka lies thousands of yojanas away; the staff alone is insufficient. The Vajra is joined to the staff, and repeated action opens a road to Nāgaloka. The separate statement describing the realm's thousands-of-yojanas extent must not be mistaken for the travel distance.
+
+> इतो हि नागलोको वै योजनानि सहस्रशः । — CE 14.57.29.
+
+> वज्रपाणिस्तदा दण्डं वज्रास्त्रेण युयोज ह । — CE 14.57.31.
+
+> नागलोकस्य पन्थानमकरोज्जनमेजय । — CE 14.57.32.
+
+CE 14.57.42 identifies the horse as blazing Jātavedas, the teacher’s teacher (Agni); at 53–54 Uttaṅka circumambulates Agni and hastens back. This recension does not explicitly remount the horse or specify the Ādi version’s kṣaṇa. Received Aśvamedhika 14.58 (numbering differs), Nīlakaṇṭha explains dhmyataḥ as dhmyamānasya (being blown upon) and reads the concluding divine assistance as favor to those devoted to their gurus. No valid numerical speed results from taking one version's distance and another one's time. No text locates this Nāgaloka opening on the frozen outer-layer coordinates.
+
+Sources: [Ādi CE 1.3](https://ambuda.org/texts/mahabharatam/1.3); [Ādi received text and Nīlakaṇṭha](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/01_Adiparva/03_pauShyaparva/003_pauShyaparva/); [Aśvamedhika CE 14.57](https://ambuda.org/texts/mahabharatam/14.57).
+
+## 3. Gālava: Garuḍa, wind generated by wings, darkness and passenger limits
+
+Udyoga CE 5.110.4–15: Gālava rides Garuḍa. He describes trees seemingly following, disturbance of water, great noise and inability to distinguish Sun, directions or sky. He sees darkness but not the carrier’s body, only the bright eyes. He cannot endure Garuḍa’s speed and asks him to stop. They land on Ṛṣabha, then meet Śāṇḍilī (CE 5.111). Garuḍa loses his wings after inwardly contemplating removal of the ascetic; after explanation and her permission they are restored, and he returns by the route he came. That narrative itself explains the wing loss, not an engineering fault.
+
+> पक्षवातप्रणुन्नानां — CE 5.110.6, driven by the wind of the wings.
+
+> न दृश्यते रविस्तात न दिशो न च खं खग । — CE 5.110.11.
+
+> तम एव तु पश्यामि शरीरं ते न लक्षये । — CE 5.110.12.
+
+> न वेगं विषहामि ते । — CE 5.110.15, I cannot endure your speed.
+
+Textual variant CE 5.110.13 salilād agnim utthitam (fire arising from water) versus Kumbhakonam received 5.112.13 śarīrād agnim utthitam (fire arising from the body). Do not derive plasma heating from the latter against the CE reading. Received 5.112.20 describes time as not arbitrarily produced (na cāpi kṛtrimaḥ kālaḥ); the accompanying Kumbhakonam commentary explains kṛtrimaḥ as voluntarily producible and kāla as death. That gloss is not attributed here to Nīlakaṇṭha. The relative perceived motion, sound and passenger stress are informative, but there is no numerical speed, pressure, density or acceleration. In CE 5.110 the wind is generated by Garuḍa’s wings; the text does not say an external Vāyu field carries Garuḍa. Gālava's loss of visibility is not sufficient evidence of Lokāloka. Contrast Arjuna’s access-qualified carriage and later obstacle-specific response.
+
+Sources: [CE 5.110](https://ambuda.org/texts/mahabharatam/5.110); [CE 5.111](https://ambuda.org/texts/mahabharatam/5.111); [Kumbhakonam 5.112 with glosses](https://sa.wikisource.org/wiki/महाभारतम्-05-उद्योगपर्व-112).
+
+## 4. Satyabhāmā: Garuḍa carries passengers to the explicit Svarga gate
+
+Bhāgavata 10.59.2–4: Kṛṣṇa travels with his wife on Garuḍa to Prāgjyotiṣapura. Its defenses include obstacles of mountains, weapons, water, fire and wind. Different implements remove different obstacles: Sudarśana is assigned fire, water and wind, not the propulsion of Garuḍa. Śrīdhara explicitly explains why Garuḍa is chosen: the place is surrounded by difficult obstacles. Jīva Gosvāmin describes the wind defense as very strong adverse wind rotating like a potter’s wheel (kulālacakravad bhraman). The rotating wind is a local defensive barrier; neither commentator says it is the heliopause, interstellar plasma or the outer Brahmāṇḍa shell.
+
+> सभार्यो गरुडारूढः प्राग्ज्योतिषपुरं ययौ । — BhP 10.59.2.
+
+> चक्रेणाग्निं जलं वायुं — BhP 10.59.4.
+
+> अनिलदुर्गः कुलालचक्रवद् भ्रमन् महाबलिष्ठदुष्टवायुः । — Jīva, ad 10.59.3.
+
+Viṣṇu Purāṇa 5.29–30 preserves the next stage particularly clearly. Having collected Varuṇa's umbrella and Maṇiparvata, Garuḍa carries Kṛṣṇa and Satyabhāmā onward. VP 5.30.1 names the gate of Svarga; Kṛṣṇa sounds the conch and the gods come to meet him. VP 5.30.2–3 describes Garuḍa readily carrying the passengers and objects. The subsequent Pārijāta story includes a return to Earth with material obtained in Svarga (also BhP 10.59.38–40). The gate visit is therefore an embodied round trip with a carrier and cargo in the narrative, not only spiritual attainment. Importantly, the Cakra removes earlier Prāgjyotiṣa defenses; the source does not say that it opens Svarga's gate on this later leg.
+
+> स्वर्गद्वारगतो हरिः — VP 5.30.1, Hari at the gate of Svarga.
+
+> सभार्यं च हृषीकेशं लीलयैव वहन्ययौ । — VP 5.30, Garuḍa readily bears Hṛṣīkeśa with his wife.
+
+This is the closest independent comparison to Arjuna's Indraloka journey: a stated celestial destination, passengers, a distinct carrier, a threshold, and return. It is also a close functional comparison to the later outer passage because the same divine person and Cakra remove obstructions — but these are distinct locations, not proof of an identical gate.
+
+Sources: [BhP 10.59.2](https://vedabase.io/en/library/sb/10/59/2/); [BhP 10.59.4](https://vedabase.io/en/library/sb/10/59/4/); [Śrīdhara and Jīva Sanskrit commentaries](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/50-59/59/); [VP 5.29](https://sa.wikisource.org/wiki/विष्णुपुराणम्/पञ्चमांशः/अध्यायः_२९); [VP 5.30 Sanskrit root](https://vishvasa.github.io/purANam_vaiShNavam/viShNu-purANam/viShNu-chitta-TIkA/mUlam_me/05/30/); [BhP 10.59.38–40](https://vedabase.io/en/library/sb/10/59/38-39/).
+
+## 5. Additional journeys not to be omitted from the mechanism comparison
+
+| Journey and primary source | Carrier and access | Destination and return | What is established / limitation |
+| --- | --- | --- | --- |
+| Kṛṣṇa–Balarāma, BhP 10.45.39–49 | Chariot, conch announcement; 49 describes wind-like speed and cloud-like sound | Ocean episode, then Saṃyamanī, Yama's city; return with guru's son; later return to Mathurā | Named other-world city, retrieval and return; no route distance or measured transit interval. |
+| Kṛṣṇa–Balarāma, BhP 10.85.34 onward | Yoga-māyā taken as support; no named physical vehicle | Sutala, Bali; return of Devakī’s six sons | Explicit alternative mode of access; no reason to assign a chariot or fit a coordinate. |
+| Khaṭvāṅga, BhP 9.9.42; 2.1.13 with Śrīdhara | Śrīdhara explicitly specifies a vimāna and very rapid descent | From the gods to his own city on Earth | Muhūrta is the remaining life, not calibrated flight duration. If same clock applies, the flight plus preparation must fit that remainder; no distance. |
+| Kardama–Devahūti, BhP 3.23.12,23,38–41 | Yoga produces a kāmaga vimāna; bathing and boarding explicitly described | Visits mountain valleys of the eight Lokapālas, other worlds; aerial travel | Will-directed carrier and two passengers; wind-like motion is a simile, not a specified fuel. No numerical travel time or distance. |
+| Mātali–Nārada, MBh CE 5.96.6–9 and following chapters | Both enter the earth, Varuṇa grants permission; no stated vehicle on this leg | Nāgaloka/underworld excursion for a bridegroom search | Same Mātali as Arjuna, but different operation; do not automatically insert Indra's chariot. |
+| Uparicara Vasu, MBh CE 1.57.13–14,31 | Indra gifts great crystal sky-going vimāna; mortal occupant | Dwells in the airborne palace, visited by Gandharvas/Apsarases | Specific material description and royal mortal occupant; no completed Indraloka-to-Earth route asserted. |
+| Garuḍa’s Amṛta expedition, MBh CE 1.29.4 | Garuḍa contracts his own body to pass between spokes of revolving obstacle | Amṛta retrieval; separate expedition to the gods | Saṃkṣip applies to aṅga (body), not adhvan (route). Preserve distinction from Harivaṃśa shortened journey. |
+| Dhruva and Sunīti, BhP 4.12.19,30–35 | Descending vimāna, Vaikuṇṭha messengers; separate vehicle seen for mother | Ascent beyond celestial positions toward Viṣṇu's station | One-way attainment, not a demonstrated returned traveller; keep distinct from Arjuna. |
+| Aśvin–Bhujyu, RV 1.116.3–5 (earlier chapter) | Rescue with extraordinary conveyance; days/nights stated | Ocean rescue to safety | Actual time language, no independently calibrated route length commensurate with those days. No derived mind-speed. |
+| Kakudmī, BhP 9.3.28–34 (earlier chapter) | Visit to Brahmā with daughter; no explicit carrier in this passage | Brahmaloka and terrestrial return | Time discrepancy is separately studied. Do not use the elapsed yugas as a propulsion clock. |
+
+> रथेनानिलरंहसा । — BhP 10.45.49; chariot with wind-like rapidity.
+
+> सुतलं संविविशतुर्योगमायामुपाश्रितौ । — BhP 10.85.34.
+
+> मुहूर्तमायुर्ज्ञात्वैत्य स्वपुरं सन्दधे मनः । — BhP 9.9.42.
+
+> ततोऽतिशीघ्रं विमानेन भुवम् आगत्य — Śrīdhara ad BhP 2.1.13.
+
+> विमानं कामगं — BhP 3.23.12; चरँल्लोकान् यथानिलः — 3.23.41.
+
+> आकाशगं त्वां मद्दत्तं विमानमुपपत्स्यते । — MBh CE 1.57.13.
+
+Sources: [BhP 10.45.42–44](https://vedabase.io/en/library/sb/10/45/42-44/); [BhP 10.45.49](https://vedabase.io/en/library/sb/10/45/49/); [BhP 10.85.34](https://vedabase.io/en/library/sb/10/85/34/); [BhP 9.9.42](https://vedabase.io/en/library/sb/9/9/42/); [Śrīdhara on 2.1.13](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/02/01_dhyAnavidhiH/?transliteration_target=cham); [BhP 3.23.12](https://vedabase.io/en/library/sb/3/23/12/); [BhP 3.23.23](https://vedabase.io/en/library/sb/3/23/23/); [BhP 3.23.39](https://vedabase.io/en/library/sb/3/23/39/); [BhP 3.23.41](https://vedabase.io/en/library/sb/3/23/41/); [MBh CE 5.96](https://ambuda.org/texts/mahabharatam/5.96); [MBh CE 1.57](https://ambuda.org/texts/mahabharatam/1.57); [MBh CE 1.29](https://ambuda.org/texts/mahabharatam/1.29); [BhP 4.12](https://vedabase.io/en/library/sb/4/12/); [BhP 9.3](https://vedabase.io/en/library/sb/9/3/).
+
+## 6. Mechanism reconstruction — separation of carrier, energy, control and gate
+
+| Evidence | Textually assigned operation | Unsupported identification |
+| --- | --- | --- |
+| Agni / Jātavedas | Uttaṅka: horse and smoke/flame; separate help on return, with explicitly symbolic commentary | Physical combustion engine, plasma thruster, measured power |
+| Vajra | Uttaṅka Aśvamedhika: joins staff and opens the Nāgaloka road | A wormhole or the Lokāloka outer gateway |
+| Garuḍa | Carries Gālava, Kṛṣṇa and Satyabhāmā; wing-generated wind and passenger stress in Gālava | Mechanical bird or solar-wind sail as literal textual conclusion |
+| Sudarśana | Removes specific elements at Prāgjyotiṣa; leads the Kṛṣṇa–Arjuna chariot through darkness | A universal propulsion engine or established spacetime folding device |
+| Vāyu / Saṃvaha | Bṛhadāraṇyaka 3.3.2 separately describes Indra (suparṇa) handing travellers to Vāyu, who carries inside himself; CE 12.315.43 assigns celestial vimāna carriage to Saṃvaha | Same literal field or carrier in all journeys; identification with solar wind or galactic magnetic field |
+| Indra / Mātali | Provides, drives and authorizes an embodied ascent; competent passenger and driver matter | Proof that the divine chariot ran through Vāyu handoff |
+| Yoga / yoga-māyā | Creates a will-directed vehicle for Kardama; supports entry to Sutala without stated vehicle | Measured space-time metric or general substitute for a vehicle |
+
+Common functional sequence (not a universal physical machine): authorization/qualification → select carrier or access mode → travel → encounter route-specific obstacle → appropriate intervention → enter destination → mission → return if the narrative states it. Uttaṅka shows road-opening power distinct from rapid transport; Satyabhāmā shows carrier and obstacle-clearing device distinct; Arjuna likewise shows a carrier, operator, authorization and an obstacle-specific device. Gālava provides an independent passenger-limit case. Mere loss of visibility is not a coordinate marker. Bṛhadāraṇyaka's separate Vāyu transfer is the most direct carrier-handoff text but has a different sacrificial context.
+
+Modern model check: plasma can exert force on charged particles through electric and magnetic fields, and solar wind can transport magnetized charged plasma. A massive neutral human-rated carrier requires a demonstrated coupling mechanism plus momentum/energy accounting. A naturally wind-driven sail differs from a powered plasma thruster; neither opens an impenetrable material barrier or changes a metric by definition. The texts here specify no density, field strength, mass-to-charge ratio, thrust, power, or metric. Fire, radiance, rotating wind, and restricted travel are functional analogies only. No physical plasma, light-speed, black-hole or wormhole identification is established.
+
+## 7. Frozen coordinates and Arya–SS folding: no coordinate or speed changes
+
+Preserve the research ordering Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell and the previously recorded native source quantities: B = 41,092,218.9524246; Lᵢ = 41,100,000 and Lₒ = 166,100,000 (Meru frame); A = 2,958,639,764,574,571; P = 250,000,000 (Sun-to-egg marker). These source quantities have different native centers and interpretations; P is not relabeled a common-center radius. Their cross-source frame conversion remains as established in the preceding chapters. No additional narrative assigns a new numerical location to Amarāvatī, Nāgaloka or any vehicle gate.
+
+The Arya–SS projection mechanism from the preceding chapter changes a reported component of displacement and its corresponding projected component of velocity together. It cannot by itself change actual proper travel distance or elapsed time. Gālava's reported apparent motion gives a qualitative reference-frame comparison; Uttaṅka supplies variant-specific time/distance language but not a joint interval in one recension; Khaṭvāṅga supplies a remaining-life constraint, not a measured transit interval; Arjuna supplies a shortening claim, not metrical calibration. A numerical speed of mind, actual shortcut geometry or heliopause crossing cannot be obtained by combining those incomplete data. No new geometry is substituted for the frozen framework.
+
+Research status: primary passages verified for the central cases; accessible Sanskrit commentaries collated for Uttaṅka (Nīlakaṇṭha), Satyabhāmā (Śrīdhara, Jīva), Khaṭvāṅga (Śrīdhara), and Gālava (received Kumbhakonam gloss, attribution not assumed). The parallel variants were deliberately kept separate. This is a targeted expansion, not a claim of exhaustive collation of every Purāṇa or all unpublished manuscripts. Open questions: no quantitative distance/time pair for the proposed physical interlayer travel; no bridge from the localized Prāgjyotiṣa wind defense to the Brahmāṇḍa boundary; no confirmed same mechanism for Saṃvaha, Vāyu transfer and Garuḍa wing wind. Brahmaloka attainment, Mārkaṇḍeya and Indradyumna are excluded from the mechanical comparison as requested.
+
 # Pravaha, Saṃvaha and the seven Vāyu domains: vehicle and mind-speed audit
 
 31 December 2026 — Supplement to the existing Aśvin, Arjuna, cosmic-boundary and metrological investigations. The crucial distinction is that the epic expressly assigns celestial-vehicle carriage to **Saṃvaha**, whereas siddhāntic **Pravaha** is a common driver of celestial rotation. Neither is automatically an identified physical propulsion technology. All baseline cosmological positions, source-specific metrology and exclusions remain unchanged.
