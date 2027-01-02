@@ -5210,6 +5210,34 @@ Sources: [BhP 10.59.2](https://vedabase.io/en/library/sb/10/59/2/); [BhP 10.59.4
 
 Sources: [BhP 10.45.42–44](https://vedabase.io/en/library/sb/10/45/42-44/); [BhP 10.45.49](https://vedabase.io/en/library/sb/10/45/49/); [BhP 10.85.34](https://vedabase.io/en/library/sb/10/85/34/); [BhP 9.9.42](https://vedabase.io/en/library/sb/9/9/42/); [Śrīdhara on 2.1.13](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/02/01_dhyAnavidhiH/?transliteration_target=cham); [BhP 3.23.12](https://vedabase.io/en/library/sb/3/23/12/); [BhP 3.23.23](https://vedabase.io/en/library/sb/3/23/23/); [BhP 3.23.39](https://vedabase.io/en/library/sb/3/23/39/); [BhP 3.23.41](https://vedabase.io/en/library/sb/3/23/41/); [MBh CE 5.96](https://ambuda.org/texts/mahabharatam/5.96); [MBh CE 1.57](https://ambuda.org/texts/mahabharatam/1.57); [MBh CE 1.29](https://ambuda.org/texts/mahabharatam/1.29); [BhP 4.12](https://vedabase.io/en/library/sb/4/12/); [BhP 9.3](https://vedabase.io/en/library/sb/9/3/).
 
+## 5a. Two additional decisive cases: Nārada with Sūrya and Durvāsā with Sudarśana in pursuit
+
+Sabha CE 2.11.1–7: Sūrya comes to the human realm in human form and describes Brahmā’s assembly to Nārada. Nārada asks how it is accessible — tapas, karma, suitable medicines, or māyā. The next CE verse states that Sūrya takes him along to the assembly. The received version inserts a thousand-year vow and Himalayan observance before the taking-along (received 2.11.8–10). Nīlakaṇṭha ad 2.11.9 explains Brahmavrata as worship of Brahman in the heart. This is an explicit example where meditative qualification and assisted visit coexist, not a statement that physical travel to Brahmaloka is achieved by ordinary technology. No chariot, ray, plasma stream or carrier structure is named; Sūrya is the assisting agent, not identified as the physical solar sphere. The duration in the received text is preparatory, not transit.
+
+> औषधैर्वा तथा युक्तैरुत वा मायया यया । — CE 2.11.6.
+
+> ततः स भगवान्सूर्यो मामुपादाय वीर्यवान् । — CE 2.11.7, Sūrya took me along.
+
+> ब्रह्मव्रतं हार्दब्रह्मोपासनाम् । — Nīlakaṇṭha, received 2.11.9.
+
+Brahmā’s hall changes form in a kṣaṇa and Nārada expressly says its measure or configuration is unknown (CE 2.11.8–9). It shines by its own light beyond familiar illuminants (12). His report to Yudhiṣṭhira establishes return to the human conversation, but does not give a return route. Compare Nārada's description of Indra's Sabha (CE 2.7.2), a sky-going, will-moving structure 100 yojanas wide, 150 long, 5 high. These are hall dimensions, not Amarāvatī’s distance from Earth or Meru, nor the travel radius. Yama’s hall is also described as freely moving (2.8.2–3), and Varuṇa's as located within water (2.9.1–2). This is further reason to distinguish the descriptions of a celestial city, a mobile hall, a vehicle, and the boundary of a loka.
+
+> वैहायसी कामगमा पञ्चयोजनमुच्छ्रिता । — CE 2.7.2.
+
+Bhāgavata 9.4.51–60: Durvāsā flees through directions, sky, earth, openings, seas and realms of their rulers, with Sudarśana continuing to follow him. He approaches Brahmā (52), then Śiva resident at Kailāsa (55), then explicitly Vaikuṇṭha (60). At 9.5.1 he returns to Ambarīṣa for reconciliation. At 9.5.22 he subsequently leaves for Brahmaloka through the sky (vihāyasā); at 9.5.23 the king's waiting period is stated as one year. That is total terrestrial elapsed absence including the visits and conversations; no individual leg's duration, route length or named vehicle is stated. It is not an example of permanent Brahmaloka attainment. The Cakra is an autonomous pursuer across multiple realms in this narrative, distinct from the leading/path-clearing role in Arjuna’s journey. No commentary specific to these Durvāsā verses was independently verified here; do not invent an identification of Vaikuṇṭha with a particular physical radius.
+
+> दिशो नभः क्ष्मां विवरान्समुद्रान् — BhP 9.4.51.
+
+> वैकुण्ठाख्यं यदध्यास्ते श्रीनिवासः श्रिया सह । — BhP 9.4.60.
+
+> ययौ विहायसामन्त्र्य ब्रह्मलोकमहैतुकम् । — BhP 9.5.22.
+
+> संवत्सरोऽत्यगात् तावद् यावता नागतो गतः । — BhP 9.5.23.
+
+Comparative implication: Nārada has an assisting agent and an explicitly requested access method; Durvāsā has multi-realm transit and a terrestrial clock; Uttaṅka has a path-opening agent and separate transport; Kṛṣṇa–Arjuna has the chariot and leading Cakra. None supplies all data needed to calculate a physical shortcut, and none establishes that the solar photosphere, solar wind, or magnetic field is the carrier. These cases refine the functional model without changing the frozen layer geometry.
+
+Sources: [MBh CE 2.7](https://ambuda.org/texts/mahabharatam/2.7); [CE 2.8](https://ambuda.org/texts/mahabharatam/2.8); [CE 2.9](https://ambuda.org/texts/mahabharatam/2.9); [CE 2.11](https://ambuda.org/texts/mahabharatam/2.11); [Received 2.11 with Nīlakaṇṭha](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/02_sabhAparva/02_lokapAlasabhAkhyAnaparva/011_brahma-sabhA/); [BhP 9.4.51](https://vedabase.io/en/library/sb/9/4/51/); [9.4.52](https://vedabase.io/en/library/sb/9/4/52/); [9.4.55](https://vedabase.io/en/library/sb/9/4/55/); [9.4.60](https://vedabase.io/en/library/sb/9/4/60/); [9.5.1](https://vedabase.io/en/library/sb/9/5/1/); [9.5.22](https://vedabase.io/en/library/sb/9/5/22/); [9.5.23](https://vedabase.io/en/library/sb/9/5/23/).
+
 ## 6. Mechanism reconstruction — separation of carrier, energy, control and gate
 
 | Evidence | Textually assigned operation | Unsupported identification |
