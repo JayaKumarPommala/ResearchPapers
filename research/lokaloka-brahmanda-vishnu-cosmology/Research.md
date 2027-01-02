@@ -5103,6 +5103,69 @@ Conclusion: the strongest Sanskrit connection is a chariot passage opened by the
 
 Sources: [HV CE 103](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.103); [HV CE 104 including apparatus readings](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.104); [HV 2.113 with Nīlakaṇṭha](https://www.dvaipayana.net/harivamsa/vishnuparva/hv_2_113.html); [HV 2.114 with Nīlakaṇṭha](https://vishvasa.github.io/purANam_vaiShNavam/hari-vaMshaH/nIla-kaNTha-chatur-dharaH/02_viShNu-parva/114/); [BhP 10.89.48–49](https://vedabase.io/en/library/sb/10/89/48-49/); [10.89.50](https://vedabase.io/en/library/sb/10/89/50/); [10.89.51](https://vedabase.io/en/library/sb/10/89/51/); [10.89.60–61](https://vedabase.io/en/library/sb/10/89/60-61/); [Sanskrit collected commentaries (numbering +1 here)](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/88-90/71/?transliteration_target=avestan); [SS 4.3 with Raṅganātha](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/); [Arya with Bhāskara I Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/aryabhcu.htm); [Recovered folding paper exact revision](https://github.com/JayaKumarPommala/ResearchPapers/blob/59c176eddb16561dd671619429b90633192804e9/yojana-folding/Yojana_Folding_Across_Siddhantas.md).
 
+# Arjuna’s vehicles and the gates between worlds
+
+Where does the chariot stop? In the journey to Indra, Arjuna dismounts in Amarāvatī after he has travelled on a named star route. In the Harivaṃśa rescue, he stays aboard while Kṛṣṇa alone enters the radiance. Following the passenger through each transition tells us which obstacle the vehicle can cross.
+
+## From Mandara to Indra’s presence
+
+> नक्षत्रमार्गं विपुलं सुरवीथीति विश्रुतम् ।
+
+“The broad path of the stars, known as Suravīthī.” [Vana 3.44.12](https://ambuda.org/texts/mahabharatam/3.44) · [Received 3.43.12](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/03_vanaparva/05_indralokAbhigamanaparva/01_svarvRttAntam/043_indrasabhAvarNanam/)
+
+1. **Mandara · departure.** Indra sends Mātali. Arjuna says that tapas is required even to see or touch the vehicle. He asks Mātali to board and steady the team first. After bathing, recitation and leave-taking, Arjuna mounts. In his own account Mātali invites him to heaven bodily, सशरीरो दिवं व्रज. [3.43.11–27](https://ambuda.org/texts/mahabharatam/3.43) · [3.164.31–35](https://ambuda.org/texts/mahabharatam/3.164)
+
+2. **Ascent · what looks like a star.** Arjuna rises beyond the sight of people below. He sees luminous realms and thousands of vimānas. Mātali explains that the meritorious beings in their own stations appeared star-like from Earth. The narrator compares their apparent smallness at a distance to lamps. [3.43.28–35](https://ambuda.org/texts/mahabharatam/3.43)
+
+3. **Airāvata · the gate.** Arjuna sees the four-tusked elephant standing द्वारि, at an entrance. The narrator gives no opening command, vehicle change or jump here. Airāvata marks the place in this account. [3.43.36](https://ambuda.org/texts/mahabharatam/3.43)
+
+4. **Siddhamārga · approach.** Arjuna takes the path of the Siddhas, passes the realms of kings and sees Amarāvatī. Lomaśa elsewhere follows a siddhamārga by his own power while Ghaṭotkaca and companions carry other travellers. The expression can describe a path used with different means of travel. [3.43.37–38](https://ambuda.org/texts/mahabharatam/3.43) · [3.145.4–11](https://ambuda.org/texts/mahabharatam/3.145)
+
+5. **Amarāvatī · entry.** Arjuna sees Nandana and enters Indra’s city. He sees divine vehicles described as kāmagāni, able to move at will, some stationary and others arriving. [3.44.1–8](https://ambuda.org/texts/mahabharatam/3.44)
+
+6. **Suravīthī · the star route.** After city entry, the text names the broad nakṣatramārga. Arjuna proceeds at Indra’s direction. Nārada is among those present. Only at verse 16 does Arjuna dismount before Indra. This ordering supports continuity of the chariot through the preceding stages. [3.44.9–16](https://ambuda.org/texts/mahabharatam/3.44)
+
+7. **Return · a second viewpoint.** The waiting Pāṇḍavas see Indra’s luminous conveyance arrive under Mātali’s control. Arjuna gets down on the mountain. The brothers honour the vehicle and driver, and Mātali returns to Indra in the chariot. The text leaves the intermediate return route open. [3.161.16–26](https://ambuda.org/texts/mahabharatam/3.161)
+
+## What moves the vehicle and what can stop it?
+
+The distinction between a vehicle, its driver and its route becomes clearest when something goes wrong. The following passages include later missions with Mātali, kept separate from the first ascent.
+
+| Evidence | Operation described | What can be inferred |
+| --- | --- | --- |
+| [3.43.1–8, 18–19](https://ambuda.org/texts/mahabharatam/3.43) · [3.164.35–39](https://ambuda.org/texts/mahabharatam/3.164) | Ten thousand wind-swift horses carry Indra’s divine ratha. Mātali restrains them with reins and then urges them on. He remarks that Arjuna’s footing stays steady at the start. | The team supplies movement in the account and the driver controls it. The text gives no physical explanation of lift or numerical acceleration. |
+| [3.165.10–16](https://ambuda.org/texts/mahabharatam/3.165) · [3.168.13–28](https://ambuda.org/texts/mahabharatam/3.168) | During the Nivātakavaca mission, darkness disorients Mātali. He drops his golden goad and calls out for Arjuna. Arjuna counters the māyā. Mātali manoeuvres when light returns. | Visibility affects the driver’s ability to steer. This episode needs no inter-world crossing to explain the loss of control. |
+| [3.169.6–12](https://ambuda.org/texts/mahabharatam/3.169) | When the horses have no room for a step, the text calls them capable of moving in the air and describes a sudden leap. The attackers then seize the horses’ feet and both wheels. | The story retains the team and wheels even when it describes aerial movement. |
+| [1.158.40–55](https://ambuda.org/texts/mahabharatam/1.158) · [Nīlakaṇṭha on received 1.169.53–54](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/01_Adiparva/11_chaitrarathaparva/02_chitraratha-snehaH/169_chitraratha-yuddham/) | The Gandharva offers another team with speed at will, कामजवाः. Nīlakaṇṭha emphasizes the excellence of the horses and uses रथचालकम्, that which moves the chariot. | This supports the horses’ role in motion. The passage gives no reason to identify this team with Indra’s or assign a fixed speed to every horse. |
+| [12.315.41–43](https://ambuda.org/texts/mahabharatam/12.315) · [5.110.4–15](https://ambuda.org/texts/mahabharatam/5.110) | Saṃvaha, the fourth wind, carries divine vimānas through the sky. In Gālava’s account Garuḍa carries him and the wings generate wind, pakṣavāta. | The direction of cause differs. Wind carries vehicles in one passage. A moving carrier creates wind in the other. Neither account names a solar or magnetic source for Mātali’s ratha. |
+| [3.170.15–29](https://ambuda.org/texts/mahabharatam/3.170) · [5.98.1–3](https://ambuda.org/texts/mahabharatam/5.98) | Hiraṇyapura moves up, sideways, underground and into water. Mātali handles the pursuing chariot separately. Nārada also describes a Hiraṇyapura in Pātāla. | The mobile city and the pursuing chariot have different operators. A shared city name alone cannot supply fixed coordinates for the chase. |
+
+## Which gates actually connect worlds?
+
+In these passages dvāra means an entrance, mārga or patha a route, and vīthī an avenue. Calling all three a “stargate” would collapse several different events. A gateway can be guarded, a route can pass among stars, and an obstacle can be cut open. The text would have to connect these events explicitly to establish one device.
+
+| Passage | Who crosses and how | Implication |
+| --- | --- | --- |
+| [Nārada, 3.25.6–8](https://ambuda.org/texts/mahabharatam/3.25) · [Asita Devala, 2.53.6](https://ambuda.org/texts/mahabharatam/2.53) | Arjuna describes Nārada as regularly traversing सर्वलोकद्वाराणि, the gates of all worlds, and names Devaloka, Brahmaloka and the domains of Gandharvas and Apsarases. Devala also frequents world gates. | Strong evidence for recurring access within the epic. Neither verse describes the hardware of a gate or the vehicle used. |
+| [Yayāti, 5.118.18–22](https://ambuda.org/texts/mahabharatam/5.118) · [5.119.8–14](https://ambuda.org/texts/mahabharatam/5.119) | The account mentions keepers of vimānas and guards at heaven’s gate. As Yayāti falls, he takes hold of a river of sacrificial smoke connecting heaven and Earth and descends among four kings. | This is an explicit connecting medium on a descent. No vehicle swap is described at the gate. |
+| [Gāyantikā, 5.109.11–19](https://ambuda.org/texts/mahabharatam/5.109) · [Nīlakaṇṭha on 5.111](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/05_udyogaparva/06_bhagavadyAnaparva/111_gAlavacharite/) | Sages guard the northern entrance. Nara and Nārāyaṇa are exceptional travellers beyond a perilous region. Nīlakaṇṭha records the variant Gāyantikā as a particular cavity and interprets the danger as perishing in snow. | [Gālava chooses east, 5.110.1–4](https://ambuda.org/texts/mahabharatam/5.110), after Garuḍa calls the east a gateway in [5.106.17](https://ambuda.org/texts/mahabharatam/5.106). Their flight cannot demonstrate transit through the northern opening. |
+| [Uttaṅka, 14.57.29–36](https://ambuda.org/texts/mahabharatam/14.57) · [Nārada and Mātali, 5.96.1–9](https://ambuda.org/texts/mahabharatam/5.96) | Indra joins the vajra to Uttaṅka’s staff. The earth splits to make a road. Uttaṅka enters and then sees the gate. Elsewhere Nārada and Mātali enter the earth, meet Varuṇa and receive leave to explore Nāgaloka. | Opening a way, seeing the entrance and obtaining permission are distinct actions. The two journeys differ even though both reach Nāgaloka. |
+| [Droṇa, 7.165.50–57](https://ambuda.org/texts/mahabharatam/7.165) | Droṇa enters nakṣatrapatha, the path of the stars, in the account of his death. | The expression alone cannot identify a bodily flight, vehicle or the specific Suravīthī of Arjuna. |
+
+## Kṛṣṇa and Arjuna travel together in two distinct accounts
+
+[Droṇa 7.57.2, 17–34, 81](https://ambuda.org/texts/mahabharatam/7.57) places the encounter in a dream, स्वप्ने. Seated in concentration, Arjuna goes to Śiva mentally, जगाम मनसा भवम्. He sees himself in the sky with Kṛṣṇa, who holds his right arm. They see northern landmarks, travel in viṣṇupada and return to camp after Śiva grants leave. The northern direction and the word viṣṇupada also occur in 5.109.19. The account omits the name Gāyantikā, its guards and a chariot. A shared term makes the connection worth comparing, but cannot locate a crossing.
+
+The [Harivaṃśa, chapters 102–104](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_conau.htm), is a separate supplement. In the child-recovery episode Kṛṣṇa has Arjuna replace Dāruka as driver. Water is stilled. Mountains grant a passage. At the dense darkness the horses stop. Kṛṣṇa cleaves the obstruction with his discus and reveals a track for the chariot, रथपन्थानम्. The word in 103.22 is cakra. After this obstacle, Kṛṣṇa alone enters the radiance. Arjuna and the brāhmaṇa remain in the vehicle, and Kṛṣṇa returns with four children.
+
+Addition *1128 after 103.19 explicitly names Lokāloka. Addition *1135 after 104.13 invokes yogaśakti. Keeping these readings separate allows us to identify where the route changes without assigning the discus a numerical speed or a mechanism for folding distance.
+
+## Conclusion
+
+The clearest reconstruction of the Indraloka journey is a bodily passenger travelling in a controlled chariot along an authorized route. The strongest evidence for opening a blocked route comes from Uttaṅka’s staff and, separately, Kṛṣṇa’s discus. No passage checked places Arjuna’s Indraloka chariot at a Vāyu handoff or identifies a pair of openings that transport it instantly. No travel distance, speed of mind or folding factor follows from the gate names. The frozen coordinates and layer order remain unchanged.
+
+The Sanskrit checks used the 18 [GRETIL books](https://gretil.sub.uni-goettingen.de/gretil.html) and the linked chapter texts. Searches included suravīth, nakṣatramārg, nakṣatrapath, siddhamārg, lokadvār and svargadvār, followed by reading the surrounding episodes. This is a comparison of the cited witnesses. It leaves other manuscript readings open.
+
 # Comparative celestial journeys: Arjuna, Uttaṅka, Gālava, Satyabhāmā and additional travellers
 
 2 January 2027 — Comparative travel audit. Distinguish Arjuna’s embodied Indraloka ascent, his subsequent Nivātakavaca and Hiraṇyapura expeditions, and the separate Kṛṣṇa–Arjuna retrieval journey. Prioritize actual departure, carrier, access condition, obstruction, return and the clock. The order Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell and every pre-existing coordinate remain unchanged. CE denotes Mahābhārata Critical Edition; received-text numbering is not interchangeable. Sanskrit excerpts below are from the linked primary text or identified commentary; English descriptions are analytical paraphrases.
