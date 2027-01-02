@@ -5238,6 +5238,108 @@ Comparative implication: Nārada has an assisting agent and an explicitly reques
 
 Sources: [MBh CE 2.7](https://ambuda.org/texts/mahabharatam/2.7); [CE 2.8](https://ambuda.org/texts/mahabharatam/2.8); [CE 2.9](https://ambuda.org/texts/mahabharatam/2.9); [CE 2.11](https://ambuda.org/texts/mahabharatam/2.11); [Received 2.11 with Nīlakaṇṭha](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/02_sabhAparva/02_lokapAlasabhAkhyAnaparva/011_brahma-sabhA/); [BhP 9.4.51](https://vedabase.io/en/library/sb/9/4/51/); [9.4.52](https://vedabase.io/en/library/sb/9/4/52/); [9.4.55](https://vedabase.io/en/library/sb/9/4/55/); [9.4.60](https://vedabase.io/en/library/sb/9/4/60/); [9.5.1](https://vedabase.io/en/library/sb/9/5/1/); [9.5.22](https://vedabase.io/en/library/sb/9/5/22/); [9.5.23](https://vedabase.io/en/library/sb/9/5/23/).
 
+## 5b. Frequent Earth–loka travel: Nārada, Brahmā, Hanumān, Garuḍa and the arriving Lokapālas
+
+2 January 2027 — Expand the comparative registry from exceptional outbound mortal journeys to recurring visits to Earth, return journeys, and different classes of traveller. The earlier frozen coordinate order and all native numerical quantities remain unchanged. A narrative of arrival is not automatically evidence of a measurable trajectory, and a deity's manifestation is not automatically the motion of the corresponding visible astronomical object.
+
+### Nārada: continuous passage, altered embodiment and occasional shared transport
+
+> यः सर्वलोकद्वाराणि नित्यं संचरते वशी । देवलोकाद्ब्रह्मलोकं गन्धर्वाप्सरसामपि ॥ — MBh CE 3.25.7.
+
+Arjuna explicitly identifies Nārada as continually traversing the gateways of all lokas, including Devaloka, Brahmaloka, Gandharva and Apsaras realms. The received northern 3.24.7 and Southern 3.24.7 preserve this reading. No Nīlakaṇṭha mechanism gloss was available on that exact verse in the collated page; his gloss on the following verse concerns discernment and powers, not propulsion.
+
+> अन्तर्बहिश्च लोकांस्त्रीन् पर्येम्यस्कन्दितव्रतः । अनुग्रहान्महाविष्णोरविघातगतिः क्वचित् ॥ — BhP 1.6.31.
+
+Nārada says that his movement is unobstructed through the three worlds, within and without, by the grace of Mahāviṣṇu. Śrīdhara's Sanskrit gloss distinguishes ordinary karmic beings from those who attain Brahmaloka through austerity: ye karmiṇas te bahir na yānti, ye tapa-ādibhir brahma-lokaṃ gatās te 'ntar na yānti. Viśvanātha interprets his independence in contrast to sages appointed to karmic or knowledge-related functions. Importantly, 1.6.28 describes the acquisition of a pure bhāgavatī body and the falling away of his five-element body. The account is therefore not interchangeable with Arjuna's expressly saśarīra ascent. Verse 32 mentions a vīṇā played during the movement; the instrument is not called the vehicle. BhP 6.5.43 records Dakṣa's curse that Nārada should have no fixed residence while wandering in the worlds. These establish narrated capacity and circumstances, not a numerical travel frequency.
+
+Concrete recurrent appearances: Nārada visits Dvārakā in BhP 10.69 and again appears in court (10.70.32–35); Kṛṣṇa explicitly calls him a traveller through the worlds. In MBh CE 2.11.7 Sūrya takes him to Brahmā's assembly (received 2.11.10 with the prior vow); in BhP 3.24.20 he accompanies Brahmā and the Kumāras on the latter's haṃsa-yāna. In MBh CE 5.96 he enters the Nāga realm with Mātali. Thus the narrative does not restrict him to a single means of movement.
+
+Sources: [MBh CE 3.25](https://ambuda.org/texts/mahabharatam/3.25); [Received 3.24 and Nīlakaṇṭha](https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/03_vanaparva/03_arjunAbhigamanaparva/02_munyupadeshaH/024_dvaitavanapraveshaH/); [BhP 1.6.28](https://vedabase.io/en/library/sb/1/6/28/); [1.6.31](https://vedabase.io/en/library/sb/1/6/31/); [1.6.32](https://vedabase.io/en/library/sb/1/6/32/); [Śrīdhara and other Sanskrit commentaries, 1.6](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/01/06_nAradajanma/); [BhP 6.5.43](https://vedabase.io/en/library/sb/6/5/43/); [BhP 10.69](https://vedabase.io/en/library/sb/10/69/); [10.70.32](https://vedabase.io/en/library/sb/10/70/32/); [10.70.35](https://vedabase.io/en/library/sb/10/70/35/).
+
+### Brahmā: recurrent descent, named carrier, passengers and return
+
+> हंसो हंसेन यानेन त्रिधामपरमं ययौ । — BhP 3.24.20.
+
+Kardama/Devahūti episode (3.24.10–20): Brahmā visits the couple and, accompanied by Nārada and the Kumāras, departs toward his highest abode on the haṃsa carrier. This is an explicit multi-passenger return. BhP 5.1.7–9 describes him descending from his own abode (sva-bhavanād avatatāra), receiving greetings from celestial beings in vimānas, and being recognized by Nārada as arriving by haṃsa-yāna. At 5.1.21 Brahmā returns to his abode. The mountain in the Priyavrata account belongs to the Purāṇic geography; do not assign it a modern geographic coordinate. BhP 7.3.6,14–17 describes the distressed gods going to Brahmaloka and Brahmā subsequently visiting Hiraṇyakaśipu's retreat with Bhṛgu, Dakṣa and others. BhP 4.6.8 records Brahmā and the gods going from his abode to Kailāsa; 4.7.7 records the party with Śiva and Brahmā proceeding to Dakṣa's sacrifice. VR received 1.2.23 identifies Brahmā personally coming to Vālmīki. These are not all the same manifestation or carrier statement.
+
+Vṛndāvana, BhP 10.13.40,62 and 10.14.41: Brahmā's return is described in terms of his own measure (ātma-mānena truṭy-anehasā) while a year has elapsed in Vraja. Later he dismounts from his own carrier, touches Earth bodily and returns to his abode. Śrīdhara ad 10.13.62 explicitly glosses nija-dhoraṇataḥ as sva-vāhanāt (from his own vehicle). Sanātana and Viśvanātha ad 10.13.40 describe very rapid movement/return, the truṭi of Brahmā's clock and year in Vraja. This is an independent narrative clock pair, but it does not separately time flight or specify the distance or the physical metric. Do not reinterpret it as the instrumentally measured speed of his vehicle or replace the user's previously frozen Brahmā-time model.
+
+> तावदेत्यात्मभूरात्ममानेन त्रुट्यनेहसा । — BhP 10.13.40.
+
+> दृष्ट्वा त्वरेण निजधोरणतोऽवतीर्य पृथ्व्यां वपुः — BhP 10.13.62.
+
+> निज-धोरणतः स्व-वाहनात् — Śrīdhara, BhP 10.13.62.
+
+> स्वधाम प्रत्यपद्यत — BhP 10.14.41.
+
+Sources: [BhP 3.24.20](https://vedabase.io/en/library/sb/3/24/20/); [5.1.7](https://vedabase.io/en/library/sb/5/1/7/); [5.1.8](https://vedabase.io/en/library/sb/5/1/8/); [5.1.9](https://vedabase.io/en/library/sb/5/1/9/); [5.1.21](https://vedabase.io/en/library/sb/5/1/21/); [7.3.6](https://vedabase.io/en/library/sb/7/3/6/); [7.3.14](https://vedabase.io/en/library/sb/7/3/14/); [4.6.8](https://vedabase.io/en/library/sb/4/6/8/); [4.7.7](https://vedabase.io/en/library/sb/4/7/7/); [10.13.40](https://vedabase.io/en/library/sb/10/13/40/); [10.13.62](https://vedabase.io/en/library/sb/10/13/62/); [10.14.41](https://vedabase.io/en/library/sb/10/14/41/); [Sanskrit commentaries BhP 10.13](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/12-17/13/); [VR Bāla 1.2](https://valmikiramayan.net/utf8/baala/sarga2/balaitrans2.htm).
+
+### Before Arjuna's ascent: the Lokapālas come to him and return
+
+MBh CE 3.42.5–15,35–41 provides unusually precise carrier distinctions for a shared earthly meeting. Varuṇa arrives with aquatic beings and other companions (no specified carrier in these lines); Kubera arrives in a luminous vimāna with Yakṣas; Yama arrives in a radiant vimāna with Pitṛs; Śakra arrives on Airāvata with Indrāṇī. On departure all return by their arrival route and are characterized as swift as mind / at will. The muhūrta language at 3.42.13 describes the interval after preceding arrivals, not the duration of Indra's journey from Svarga. Indra explicitly promises the Mātali-operated chariot will come to Earth to collect Arjuna (38). The next chapter narrates that pickup. Kumbhakonam received 3.41.49, Pālimāru 3.41.43 and Gorakhpur 3.41.48 preserve the same mind-speed wording; no absolute speed follows.
+
+> अथ जाम्बूनदवपुर्विमानेन महार्चिषा । — CE 3.42.7, Kubera.
+
+> वैवस्वतो धर्मराजो विमानेनावभासयन् । — CE 3.42.10, Yama.
+
+> ततो मुहूर्ताद्भगवानैरावतशिरोगतः । आजगाम सहेन्द्राण्या शक्रः सुरगणैर्वृतः ॥ — CE 3.42.13.
+
+> यथागतेन विबुधाः सर्वे काममनोजवाः । — CE 3.42.41.
+
+Independent mass arrival: VR received Yuddha 6.117.2–4 names Kubera, Yama with Pitṛs, Indra, Varuṇa, Mahādeva and Brahmā; they collectively arrive at Laṅkā in sun-like vimānas. Rāmāyaṇaśiromaṇi ad 6.117.2–4 explicitly connects the vehicles to arrival at Laṅkā (vimānaiḥ laṅkām āgamya). BhP 10.63.9 independently describes Brahmā, god-rulers, sages, Siddhas, Cāraṇas, Gandharvas, Apsarases and Yakṣas arriving in vimānas to observe the Bāṇa episode. These passages concern multiple vehicles and classes, not a universal single machine.
+
+> एते सर्वे समागम्य विमानैः सूर्यसंनिभैः । — VR received 6.117.4.
+
+Sources: [MBh CE 3.42](https://ambuda.org/texts/mahabharatam/3.42); [Southern 3.41](https://vishvasa.github.io/mahAbhAratam/vyAsaH/dAxinAtya-pAThaH/sarva-prastutiH/03_vanaparva/04_kairAtaparva/041_dikpAlAgamanam/); [VR 6.117](https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga117/yuddhaitrans117.htm); [Rāmāyaṇaśiromaṇi 6.117](https://indike.org/pramana/in.lit.ramayana.valmiki%21siromani.6.117); [BhP 10.63.9](https://vedabase.io/en/library/sb/10/63/9/).
+
+### Earth contact restriction: not a universal levitation or propulsion theory
+
+VR Aranya received 3.5.5–8 describes Indra at Śarabhaṅga's hermitage in the sky, with a chariot and not touching the ground. The sage's subsequent post-body ascent is separate from Indra's visit. In MBh CE 3.54.23–24, Damayantī distinguishes Indra, Agni, Varuṇa and Yama from Nala by their revealed divine marks, including not touching the ground and not sweating/blinking; Nala has an ordinary shadow and physical-ground contact. The gods intentionally took Nala's appearance earlier. Viśvanātha ad BhP 10.13.62 explicitly recognizes the rule that gods do not touch the ground (na hi devā bhuvaṃ spṛśanti) and reads Brahmā's exceptional bodily prostration as overcoming divine pride. Baladeva connects the exception to the sacred character of the place. Therefore the narrative convention is qualified and can be overridden. These passages do not describe anti-gravity machinery, electromagnetic suspension, or evidence of a gaseous body. This is a distinct condition from Nārada's travel eligibility or Arjuna's carrier restriction.
+
+> असंस्पृशन्तं वसुधाम् — VR received 3.5.6.
+
+> स्थितानस्पृशतः क्षितिम् — MBh CE 3.54.23.
+
+> न हि देवा भुवं स्पृशन्तीति — Viśvanātha, BhP 10.13.62.
+
+Sources: [VR received 3.5](https://sanskritdocuments.org/sites/valmikiramayan/aranya/sarga5/aranyaitrans5.htm); [Tilaka ad 3.5](https://indike.org/pramana/in.lit.ramayana.valmiki%21tilaka.3.5); [MBh CE 3.54](https://ambuda.org/texts/mahabharatam/3.54); [BhP commentary 10.13.62](https://vishvasa.github.io/purANam_vaiShNavam/bhAgavatam/gauDIya-prastutiH/10/12-17/13/).
+
+### Hanumān and Garuḍa: equal speed in the epic; overtaking in a later tradition
+
+> मारुतस्य समो वेगे गरुडस्य समो जवे । अयुतं योजनानां तु गमिष्यामीति मे मतिः ॥ — VR Baroda CE 4.66.24, received 4.67.27/28.
+
+Hanumān declares himself equal to Māruta in speed and to Garuḍa in rapidity, and expresses confidence he could go ten thousand yojanas. This is a claimed capability before the Laṅkā flight, not a measured distance covered in a specified interval. The neighbouring lightning/nimeṣa simile (received 4.67.25 in IIT Kanpur numbering) applies to a contemplated sudden descent, not an elapsed time for the ten-thousand-yojana claim. Maheśvaratīrtha's commentary on surrounding lines discusses resolve, certainty and bold capacity, rather than assigning a measured speed. The text neither identifies Garuḍa as a manufactured machine nor supplies a numerical speed for Vāyu.
+
+The requested specific Dvārakā story is independently located in Philip Lutgendorf, Hanuman's Tale: The Messages of a Divine Monkey (2007), tale 37, pp. 171–172. In this retelling Kṛṣṇa sends Garuḍa to summon Hanumān; on the last leg Garuḍa departs, and Hanumān reaches Dvārakā while Garuḍa is still en route. A separately recorded Śrīdhara Mahārāja oral account (1984) gives a different encounter, where Hanumān carries Garuḍa with him. Garga Saṃhitā Dvārakā-khaṇḍa 21.1–4 lists Hanumān and Sudarśana guarding different doors, but is not the same return-race story. No specific Sanskrit verse for the overtaking variant was securely identified in the accessible primary editions. Do not assign it to Vālmīki, the Mahābhārata, or Parāśara Saṃhitā without textual verification. The retelling is a lead, not primary evidence for a numerical speed or outer-loka transit.
+
+The race, if assumed to involve identical departure/destination points and a later departure for Hanumān, would imply a larger average speed over equal path lengths. The source does not measure those paths, velocities, or time delays. Malaya to Dvārakā is narrated as a terrestrial aerial journey, not specifically crossing Lokāloka. Distinguish it from Vālmīki's comparison of Hanumān to Vāyu and Garuḍa and from the Garuḍa Amṛta expedition. No claim of actual faster-than-light travel follows.
+
+Sources: [VR CE 4.66.24](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.4.66.24); [Received 4.67.28](https://heritage.iitk.ac.in/VRAM/4.67.28); [Maheśvaratīrtha 4.67](https://indike.org/pramana/in.lit.ramayana.valmiki%21mahesvaratirtha.4.67); [Lutgendorf, tale 37 (secondary source)](https://journeytothewestresearch.com/wp-content/uploads/2019/01/philip_lutgendorf_hanumans_tale_the_messages_obookfi.pdf#page=187); [1984 oral variant](https://www.sridharavani.com/transcripts/combined_transcripts/transcripts1984a.htm); [Garga Saṃhitā 6.21](https://anantasatsang.org/scripture/radha-bhakti/garga-samhita/dvaraka-khanda-chapter-021).
+
+### Additional independently attested arrivals and traveller classes
+
+| Traveller(s) | Primary episode | Mode, destination or restriction |
+| --- | --- | --- |
+| Indra / Indrāṇī / Airāvata | MBh CE 3.42.13; BhP 10.27.1,22–23,28 | Airāvata expressly carries Indra to Arjuna; Indra and Surabhi reach Vraja, heavenly Gaṅgā water carried by Airāvata; Indra returns to divam. No transit rate. |
+| Surabhi | BhP 10.27.1 | Goloka → Kṛṣṇa in Vraja; named origin, no distinct carrier specified. Do not assume this Goloka is an identical physical place to other uses of the term. |
+| Sūrya | MBh CE 2.11.1–7; 3.290.10 | Human-form visit, assistance to Nārada; Kuntī's mantra summons Sūrya. No equation to motion of the solar photosphere. |
+| Hari / Garuḍa / accompanying gods | BhP 8.3.31–33 | Hari conveyed by Garuḍa to Gajendra, descends from carrier; Cakra used subsequently. Gajendra's Purāṇic location is Trikūṭa, not automatically modern Earth geography. |
+| Yama | MBh CE 3.281.15 | Individually arrives for Satyavān and speaks to Sāvitrī, who follows. No vehicle stated here; not an ordinary vehicle journey by Satyavān. |
+| Kubera and Yakṣas | MBh CE 3.42.7–8; BhP 4.12.1 | Vimāna arrival to Arjuna; later comes to Dhruva with attendants. No speed or carrier on second occasion specified. |
+| Varuṇa, aquatic beings, Nāgas | MBh CE 3.42.5–6,26–27 | Arrive at Arjuna's mountain and grant Varuṇa's teachings; no named carrier in arrival verses. |
+| Agni, Indra, Varuṇa, Yama | MBh CE 3.54.23–24 | Attend Damayantī's assembly, assume a mortal's form, reveal divine marks. No named vehicle. |
+| Śiva and Brahmā, gods, ṛṣis | BhP 4.6.8; 4.7.7 | Brahmā's party visits Kailāsa then accompanies Śiva to Dakṣa's sacrifice; no specific carrier for this leg. |
+| Aśvin pair (Nāsatyas) | BhP 9.3.11; ṚV 1.116.3–5 | Come to Cyavana's āśrama; separate Bhujyu rescue with extraordinary conveyances discussed earlier. Do not conflate legs. |
+| Four Kumāras | BhP 3.15.26–27; 3.24.20 | Reach Vaikuṇṭha by yoga-māyā, pass six enclosures and encounter seventh gate; later travel with Brahmā and Nārada on haṃsa-yāna. Distinct journeys and gates. |
+| Bhṛgu, Dakṣa and other sages | BhP 7.3.14; 4.6.8 | Accompany Brahmā to Hiraṇyakaśipu and Kailāsa; not every individual has a named separate carrier. |
+| Gandharvas, Apsarases, Siddhas, Cāraṇas, Yakṣas | BhP 10.63.9 | Group of celestial visitors in vimānas; named classes, no individual route lengths. |
+| Indra, Mātali | VR received 3.5; MBh CE 3.42–43 | Sky-borne visit to Śarabhaṅga; Indra sends Mātali to collect Arjuna. Related carrier type, not established same specific chariot. |
+| Garuḍa | VR received Yuddha 6.50; MBh CE 1.29 and 5.110; VP 5.29–30 | Rescues Rāma and Lakṣmaṇa from serpent bonds; Amṛta expedition, Gālava journey and Svarga trip separately attested. |
+
+Sources: [BhP 10.27.1](https://vedabase.io/en/library/sb/10/27/1/); [10.27.22–23](https://vedabase.io/en/library/sb/10/27/22-23/); [10.27.28](https://vedabase.io/en/library/sb/10/27/28/); [MBh CE 3.290](https://ambuda.org/texts/mahabharatam/3.290); [BhP 8.3.31–33](https://vedabase.io/en/library/sb/8/3/31/); [MBh CE 3.281](https://ambuda.org/texts/mahabharatam/3.281); [BhP 4.12.1](https://vedabase.io/en/library/sb/4/12/1/); [BhP 9.3.11](https://vedabase.io/en/library/sb/9/3/11/); [BhP 3.15.26](https://vedabase.io/en/library/sb/3/15/26/); [3.15.27](https://vedabase.io/en/library/sb/3/15/27/); [VR Garuḍa rescue](https://heritage.iitk.ac.in/VRAM/6.50.58).
+
+Synthesis: distinguish autonomous travel (Nārada, Hanumān), shared carrier (Brahmā, Kumāras, Nārada), celestial vehicle dispatched for an eligible mortal (Arjuna), celestial visitors arriving separately (Lokapālas), and yoga-māyā access (Kumāras). Texts also describe divine manifestations independently of carriers. No source places all the gateways on the same cosmic surface, and no passage replaces the previously frozen Bhakakṣā → Lokāloka → Ākāśakakṣā → Brahmāṇḍa shell or the Arya–SS projection constraints. This is an expanded targeted registry rather than an exhaustive census of all characters and all Purāṇic manuscripts; the exact Sanskrit source for the Hanumān–Garuḍa overtaking retelling remains unverified.
+
 ## 6. Mechanism reconstruction — separation of carrier, energy, control and gate
 
 | Evidence | Textually assigned operation | Unsupported identification |
